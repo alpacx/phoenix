@@ -1,0 +1,333 @@
+{
+  "parent_checkpoint": "layout-batch12.json",
+  "parent_sha256": "0f5732823dea6904a40d38cbd3bb02828acd9d90433c1f5cb05d5b38df58ea9d",
+  "scope": "Local routing on copies; existing batch12 routes and attachments are preserved.",
+  "mdio": {
+    "terminals": [
+      "R514.1",
+      "U5.14"
+    ],
+    "fixed_geometry": {
+      "result": "no_path",
+      "src": 831,
+      "dst": 23,
+      "from_a": {
+        "layer_cells": {
+          "F": 31896,
+          "In1": 0,
+          "In2": 7102,
+          "In3": 19328,
+          "In4": 0,
+          "B": 22486
+        },
+        "via_cells": 158
+      },
+      "from_b": {
+        "layer_cells": {
+          "F": 23,
+          "In1": 0,
+          "In2": 0,
+          "In3": 0,
+          "In4": 0,
+          "B": 0
+        },
+        "via_cells": 0
+      }
+    },
+    "ablations": {
+      "one": {
+        "result": "no_path",
+        "src": 831,
+        "dst": 23,
+        "from_a": {
+          "layer_cells": {
+            "F": 31896,
+            "In1": 0,
+            "In2": 7102,
+            "In3": 19328,
+            "In4": 0,
+            "B": 22486
+          },
+          "via_cells": 158
+        },
+        "from_b": {
+          "layer_cells": {
+            "F": 23,
+            "In1": 0,
+            "In2": 0,
+            "In3": 0,
+            "In4": 0,
+            "B": 0
+          },
+          "via_cells": 0
+        }
+      },
+      "reset-local": {
+        "result": "no_path",
+        "src": 831,
+        "dst": 28,
+        "from_a": {
+          "layer_cells": {
+            "F": 31896,
+            "In1": 0,
+            "In2": 7102,
+            "In3": 19328,
+            "In4": 0,
+            "B": 22486
+          },
+          "via_cells": 158
+        },
+        "from_b": {
+          "layer_cells": {
+            "F": 495,
+            "In1": 0,
+            "In2": 0,
+            "In3": 0,
+            "In4": 0,
+            "B": 0
+          },
+          "via_cells": 0
+        }
+      },
+      "io-one": {
+        "result": "no_path",
+        "src": 831,
+        "dst": 28,
+        "from_a": {
+          "layer_cells": {
+            "F": 31896,
+            "In1": 0,
+            "In2": 7102,
+            "In3": 19328,
+            "In4": 0,
+            "B": 22486
+          },
+          "via_cells": 158
+        },
+        "from_b": {
+          "layer_cells": {
+            "F": 495,
+            "In1": 0,
+            "In2": 0,
+            "In3": 0,
+            "In4": 0,
+            "B": 0
+          },
+          "via_cells": 0
+        }
+      },
+      "io-two": {
+        "result": "no_path",
+        "src": 831,
+        "dst": 28,
+        "from_a": {
+          "layer_cells": {
+            "F": 31896,
+            "In1": 0,
+            "In2": 7102,
+            "In3": 19328,
+            "In4": 0,
+            "B": 22486
+          },
+          "via_cells": 158
+        },
+        "from_b": {
+          "layer_cells": {
+            "F": 495,
+            "In1": 0,
+            "In2": 0,
+            "In3": 0,
+            "In4": 0,
+            "B": 0
+          },
+          "via_cells": 0
+        }
+      }
+    },
+    "r510_reseat": {
+      "displacement_mm": [
+        0,
+        -0.175
+      ],
+      "mdio_guard_tests": {
+        "0.45": {
+          "result": "no_path",
+          "src": 831,
+          "dst": 28,
+          "from_a": {
+            "layer_cells": {
+              "F": 37956,
+              "In1": 0,
+              "In2": 21469,
+              "In3": 45772,
+              "In4": 0,
+              "B": 33282
+            },
+            "via_cells": 2449
+          },
+          "from_b": {
+            "layer_cells": {
+              "F": 775,
+              "In1": 0,
+              "In2": 0,
+              "In3": 0,
+              "In4": 0,
+              "B": 0
+            },
+            "via_cells": 0
+          }
+        },
+        "0.55": {
+          "result": "no_path",
+          "src": 831,
+          "dst": 28,
+          "from_a": {
+            "layer_cells": {
+              "F": 31896,
+              "In1": 0,
+              "In2": 7102,
+              "In3": 19328,
+              "In4": 0,
+              "B": 22486
+            },
+            "via_cells": 158
+          },
+          "from_b": {
+            "layer_cells": {
+              "F": 775,
+              "In1": 0,
+              "In2": 0,
+              "In3": 0,
+              "In4": 0,
+              "B": 0
+            },
+            "via_cells": 0
+          }
+        }
+      },
+      "r510_to_r521_reconnection": {
+        "result": "blocked_endpoint",
+        "src": 619,
+        "dst": 0
+      }
+    }
+  },
+  "rxdv_crs": {
+    "terminals": [
+      "U5.26",
+      "R523.1"
+    ],
+    "fixed_geometry": {
+      "result": "no_path",
+      "src": 23,
+      "dst": 854,
+      "from_a": {
+        "layer_cells": {
+          "F": 23,
+          "In1": 0,
+          "In2": 0,
+          "In3": 0,
+          "In4": 0,
+          "B": 0
+        },
+        "via_cells": 0
+      },
+      "from_b": {
+        "layer_cells": {
+          "F": 10412,
+          "In1": 0,
+          "In2": 12461,
+          "In3": 24698,
+          "In4": 0,
+          "B": 10796
+        },
+        "via_cells": 904
+      }
+    },
+    "clock_launch_ablated": {
+      "result": "no_path",
+      "src": 28,
+      "dst": 854,
+      "from_a": {
+        "layer_cells": {
+          "F": 940,
+          "In1": 0,
+          "In2": 0,
+          "In3": 0,
+          "In4": 0,
+          "B": 0
+        },
+        "via_cells": 0
+      },
+      "from_b": {
+        "layer_cells": {
+          "F": 10412,
+          "In1": 0,
+          "In2": 12461,
+          "In3": 24698,
+          "In4": 0,
+          "B": 10796
+        },
+        "via_cells": 904
+      }
+    },
+    "clock_and_ground_ablated": {
+      "0.55": {
+        "result": "no_path",
+        "src": 28,
+        "dst": 854,
+        "from_a": {
+          "layer_cells": {
+            "F": 3542,
+            "In1": 0,
+            "In2": 0,
+            "In3": 0,
+            "In4": 0,
+            "B": 0
+          },
+          "via_cells": 0
+        },
+        "from_b": {
+          "layer_cells": {
+            "F": 10412,
+            "In1": 0,
+            "In2": 12461,
+            "In3": 24698,
+            "In4": 0,
+            "B": 10796
+          },
+          "via_cells": 904
+        }
+      },
+      "0.45": {
+        "result": "no_path",
+        "src": 28,
+        "dst": 854,
+        "from_a": {
+          "layer_cells": {
+            "F": 3542,
+            "In1": 0,
+            "In2": 0,
+            "In3": 0,
+            "In4": 0,
+            "B": 0
+          },
+          "via_cells": 0
+        },
+        "from_b": {
+          "layer_cells": {
+            "F": 44492,
+            "In1": 0,
+            "In2": 25585,
+            "In3": 49993,
+            "In4": 0,
+            "B": 40102
+          },
+          "via_cells": 5301
+        }
+      }
+    }
+  },
+  "adopted": false,
+  "assembly_ready": false
+}

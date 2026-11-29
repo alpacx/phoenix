@@ -1,0 +1,410 @@
+{
+  "adopted": false,
+  "parent_checkpoint": "layout-batch5.json",
+  "parent_sha256": "60854493ccc9d3ce67307e3e231b43655cba9db70ffe84da9fc7dbc66c7d72ea",
+  "scope": "Alternative ordinary through-via sites for +1V8_SYS U2.T4 after excluding the previously rejected via centre. The circular exclusion applies only to vias. Existing pads, tracks, and rules are unchanged.",
+  "previous_via_mm": [
+    28.35,
+    11.675
+  ],
+  "trials": [
+    {
+      "exclude_old_via_radius_mm": [
+        0.02
+      ],
+      "route": {
+        "result": "path",
+        "net": "+1V8_SYS",
+        "a": "2d28ed20-6454-4c4f-9cdb-23441dd7d909",
+        "b": "6b993be1-70fb-4fe8-acea-bb8c3071043a",
+        "width": 0.25,
+        "clearance": 0.2,
+        "lpddr_clearance": 0.1,
+        "guard": 0.45,
+        "grid": 0.025,
+        "cost": 1.702,
+        "length_mm": 0.202,
+        "vias": [
+          [
+            28.35,
+            11.65
+          ]
+        ],
+        "segments": [
+          [
+            "F.Cu",
+            [
+              28.2,
+              11.775
+            ],
+            [
+              28.275,
+              11.7
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              28.275,
+              11.7
+            ],
+            [
+              28.3,
+              11.7
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              28.3,
+              11.7
+            ],
+            [
+              28.35,
+              11.65
+            ]
+          ]
+        ]
+      },
+      "native_drc": {
+        "open_joins": 302,
+        "advertised_violations": 121
+      },
+      "ground_delta": {
+        "lost_ground_area_mm2": {
+          "In4.Cu": 0.504172450343,
+          "In1.Cu": 0.504172450343
+        },
+        "preexisting_copper_losses": [
+          {
+            "uuid": "6b993be1-70fb-4fe8-acea-bb8c3071043a",
+            "layer": "B.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.244565063663
+          },
+          {
+            "uuid": "2329d8b7-f655-4fa2-a60b-ed95189af049",
+            "layer": "B.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.1430283678065
+          },
+          {
+            "uuid": "2d28ed20-6454-4c4f-9cdb-23441dd7d909",
+            "layer": "F.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.02810500277
+          },
+          {
+            "uuid": "b8b8fdba-5748-4bef-8714-94531a241410",
+            "layer": "F.Cu",
+            "net": "LPDDR4_CS0N_B",
+            "loss_mm2": 0.0101073468905
+          },
+          {
+            "uuid": "2ae04fab-54d7-42dc-9e11-03fef7d01c3d",
+            "layer": "F.Cu",
+            "net": "LPDDR4_CS0N_B",
+            "loss_mm2": 0.000369790184
+          }
+        ]
+      }
+    },
+    {
+      "exclude_old_via_radius_mm": [
+        0.035,
+        0.06,
+        0.09,
+        0.12,
+        0.2
+      ],
+      "route": {
+        "result": "path",
+        "net": "+1V8_SYS",
+        "a": "2d28ed20-6454-4c4f-9cdb-23441dd7d909",
+        "b": "6b993be1-70fb-4fe8-acea-bb8c3071043a",
+        "width": 0.25,
+        "clearance": 0.2,
+        "lpddr_clearance": 0.1,
+        "guard": 0.45,
+        "grid": 0.025,
+        "cost": 1.977,
+        "length_mm": 0.477,
+        "vias": [
+          [
+            27.65,
+            12.175
+          ]
+        ],
+        "segments": [
+          [
+            "F.Cu",
+            [
+              27.775,
+              12.05
+            ],
+            [
+              27.65,
+              12.175
+            ]
+          ],
+          [
+            "B.Cu",
+            [
+              27.65,
+              12.175
+            ],
+            [
+              27.65,
+              11.875
+            ]
+          ]
+        ]
+      },
+      "native_drc": {
+        "open_joins": 302,
+        "advertised_violations": 121
+      },
+      "ground_delta": {
+        "lost_ground_area_mm2": {
+          "In4.Cu": 0.806755223448,
+          "In1.Cu": 0.806755182624
+        },
+        "preexisting_copper_losses": [
+          {
+            "uuid": "39cce7ea-2746-4a93-9dbb-cc9a9cbb52c1",
+            "layer": "F.Cu",
+            "net": "+1V1_LPDDR4",
+            "loss_mm2": 0.070831906818
+          },
+          {
+            "uuid": "ab4c880e-d34e-433e-8a50-62890e5e6f1c",
+            "layer": "F.Cu",
+            "net": "LPDDR4_DQ4_B",
+            "loss_mm2": 0.070831906818
+          },
+          {
+            "uuid": "2d28ed20-6454-4c4f-9cdb-23441dd7d909",
+            "layer": "F.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.0336572785085
+          },
+          {
+            "uuid": "e0e1c60c-cd2a-48f7-a903-9509b8286041",
+            "layer": "F.Cu",
+            "net": "LPDDR4_DQ4_B",
+            "loss_mm2": 0.020463969668
+          },
+          {
+            "uuid": "6b993be1-70fb-4fe8-acea-bb8c3071043a",
+            "layer": "B.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.004855488443
+          },
+          {
+            "uuid": "b7933543-c0f2-4774-a3e6-11bf6e2221ab",
+            "layer": "B.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.002520553719
+          }
+        ]
+      }
+    }
+  ],
+  "rejection": "Exact In1 copper projection loses reference under existing LPDDR4_CS0N_B or LPDDR4_DQ4_B, depending on the site. Neither via was adopted.",
+  "microshift_parent": {
+    "checkpoint": "layout-batch6.json",
+    "sha256": "fac82827357a7e5ba99b052663c1f34004447a58c4389160a846d27bc3e1ef99"
+  },
+  "microshift_trials": [
+    {
+      "site_mm": [
+        28.36,
+        11.675
+      ],
+      "open_joins": 301,
+      "violations": 121,
+      "new_type_names": [],
+      "ground_delta": {
+        "lost_ground_area_mm2": {
+          "In4.Cu": 0.499474622536,
+          "In1.Cu": 0.499474623116
+        },
+        "preexisting_copper_losses": [
+          {
+            "uuid": "6b993be1-70fb-4fe8-acea-bb8c3071043a",
+            "layer": "B.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.239661034187
+          },
+          {
+            "uuid": "2329d8b7-f655-4fa2-a60b-ed95189af049",
+            "layer": "B.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.141021155768
+          },
+          {
+            "uuid": "2d28ed20-6454-4c4f-9cdb-23441dd7d909",
+            "layer": "F.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.0298331123795
+          },
+          {
+            "uuid": "b8b8fdba-5748-4bef-8714-94531a241410",
+            "layer": "F.Cu",
+            "net": "LPDDR4_CS0N_B",
+            "loss_mm2": 0.0047130438805
+          },
+          {
+            "uuid": "2ae04fab-54d7-42dc-9e11-03fef7d01c3d",
+            "layer": "F.Cu",
+            "net": "LPDDR4_CS0N_B",
+            "loss_mm2": 4.80886115e-05
+          }
+        ]
+      }
+    },
+    {
+      "site_mm": [
+        28.355,
+        11.675
+      ],
+      "open_joins": 301,
+      "violations": 121,
+      "new_type_names": [],
+      "ground_delta": {
+        "lost_ground_area_mm2": {
+          "In4.Cu": 0.499827479396,
+          "In1.Cu": 0.499827479222
+        },
+        "preexisting_copper_losses": [
+          {
+            "uuid": "6b993be1-70fb-4fe8-acea-bb8c3071043a",
+            "layer": "B.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.241411034187
+          },
+          {
+            "uuid": "2329d8b7-f655-4fa2-a60b-ed95189af049",
+            "layer": "B.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.13956167951
+          },
+          {
+            "uuid": "2d28ed20-6454-4c4f-9cdb-23441dd7d909",
+            "layer": "F.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.0310322728635
+          },
+          {
+            "uuid": "b8b8fdba-5748-4bef-8714-94531a241410",
+            "layer": "F.Cu",
+            "net": "LPDDR4_CS0N_B",
+            "loss_mm2": 0.005317804723
+          },
+          {
+            "uuid": "2ae04fab-54d7-42dc-9e11-03fef7d01c3d",
+            "layer": "F.Cu",
+            "net": "LPDDR4_CS0N_B",
+            "loss_mm2": 6.5409801e-05
+          }
+        ]
+      }
+    },
+    {
+      "site_mm": [
+        28.365,
+        11.67
+      ],
+      "open_joins": 301,
+      "violations": 121,
+      "new_type_names": [],
+      "ground_delta": {
+        "lost_ground_area_mm2": {
+          "In4.Cu": 0.5000771418605,
+          "In1.Cu": 0.5000771430325
+        },
+        "preexisting_copper_losses": [
+          {
+            "uuid": "6b993be1-70fb-4fe8-acea-bb8c3071043a",
+            "layer": "B.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.23823410926
+          },
+          {
+            "uuid": "2329d8b7-f655-4fa2-a60b-ed95189af049",
+            "layer": "B.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.143496025768
+          },
+          {
+            "uuid": "2d28ed20-6454-4c4f-9cdb-23441dd7d909",
+            "layer": "F.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.0278560189815
+          },
+          {
+            "uuid": "b8b8fdba-5748-4bef-8714-94531a241410",
+            "layer": "F.Cu",
+            "net": "LPDDR4_CS0N_B",
+            "loss_mm2": 0.004785547235
+          },
+          {
+            "uuid": "2ae04fab-54d7-42dc-9e11-03fef7d01c3d",
+            "layer": "F.Cu",
+            "net": "LPDDR4_CS0N_B",
+            "loss_mm2": 6.0506655e-05
+          }
+        ]
+      }
+    },
+    {
+      "site_mm": [
+        28.365,
+        11.68
+      ],
+      "open_joins": 301,
+      "violations": 128,
+      "new_type_names": [
+        "hole_clearance"
+      ],
+      "ground_delta": {
+        "lost_ground_area_mm2": {
+          "In4.Cu": 0.4981610211015,
+          "In1.Cu": 0.4981610211015
+        },
+        "preexisting_copper_losses": [
+          {
+            "uuid": "6b993be1-70fb-4fe8-acea-bb8c3071043a",
+            "layer": "B.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.237566850003
+          },
+          {
+            "uuid": "2329d8b7-f655-4fa2-a60b-ed95189af049",
+            "layer": "B.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.141412769528
+          },
+          {
+            "uuid": "2d28ed20-6454-4c4f-9cdb-23441dd7d909",
+            "layer": "F.Cu",
+            "net": "+1V8_SYS",
+            "loss_mm2": 0.0294145781375
+          },
+          {
+            "uuid": "b8b8fdba-5748-4bef-8714-94531a241410",
+            "layer": "F.Cu",
+            "net": "LPDDR4_CS0N_B",
+            "loss_mm2": 0.0034963748435
+          },
+          {
+            "uuid": "2ae04fab-54d7-42dc-9e11-03fef7d01c3d",
+            "layer": "F.Cu",
+            "net": "LPDDR4_CS0N_B",
+            "loss_mm2": 1.43141535e-05
+          }
+        ]
+      }
+    }
+  ]
+}

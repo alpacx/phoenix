@@ -1,0 +1,154 @@
+{
+  "parent_checkpoint": "layout-batch10.json",
+  "parent_sha256": "1fe6896052b0771863760eadd5e8562b5b30747fc8ce7b2e832145d4bc7fabf4",
+  "net": "VDD_LOGIC",
+  "capacitor": "C1612",
+  "target": "C1614.1",
+  "fixed_placement_widths_mm": [
+    0.35,
+    0.5
+  ],
+  "fixed_placement_results": [
+    "no_path",
+    "no_path"
+  ],
+  "relocation": {
+    "result": "path",
+    "net": "VDD_LOGIC",
+    "a": "C1612.1",
+    "b": "C1614.1",
+    "width": 0.35,
+    "clearance": 0.2,
+    "lpddr_clearance": 0.2,
+    "guard": 0.55,
+    "grid": 0.05,
+    "cost": 0.2,
+    "length_mm": 0.2,
+    "vias": [],
+    "segments": [
+      [
+        "B.Cu",
+        [
+          52.59,
+          20.95
+        ],
+        [
+          52.59,
+          20.75
+        ]
+      ]
+    ],
+    "placement": {
+      "ref": "C1612",
+      "side": "B",
+      "rot": 270,
+      "x": 52.89,
+      "y": 21.83,
+      "from": [
+        50.5,
+        22.0,
+        180.0,
+        "B"
+      ]
+    }
+  },
+  "ground_route": {
+    "result": "path",
+    "net": "GND",
+    "a": "C1612.2",
+    "b": "9643c59d-5e34-48b7-8e07-37a356593197",
+    "width": 0.35,
+    "clearance": 0.2,
+    "lpddr_clearance": 0.2,
+    "guard": 0.7,
+    "grid": 0.025,
+    "cost": 0.447,
+    "length_mm": 0.447,
+    "vias": [],
+    "segments": [
+      [
+        "B.Cu",
+        [
+          53.34,
+          22.085
+        ],
+        [
+          53.39,
+          22.085
+        ]
+      ],
+      [
+        "B.Cu",
+        [
+          53.39,
+          22.085
+        ],
+        [
+          53.415,
+          22.06
+        ]
+      ],
+      [
+        "B.Cu",
+        [
+          53.415,
+          22.06
+        ],
+        [
+          53.565,
+          22.06
+        ]
+      ],
+      [
+        "B.Cu",
+        [
+          53.565,
+          22.06
+        ],
+        [
+          53.715,
+          21.91
+        ]
+      ]
+    ]
+  },
+  "removed_ground_track": "e088fe31-dfb0-41aa-8e4c-d70e9e3bc0b1",
+  "saved_candidate_open_joins": 297,
+  "saved_candidate_drc_counts": {
+    "via_dangling": 121
+  },
+  "ground_fill_loss_mm2": {
+    "In4.Cu": 0.0,
+    "In1.Cu": 0.0
+  },
+  "nearest_load_pad": "U1.1J12",
+  "pad_to_load_mm": {
+    "initial": 5.546791865574191,
+    "candidate": 7.323530569336077
+  },
+  "non_increasing_distance_screen": {
+    "radius_mm": 3,
+    "grid_mm": 0.15,
+    "backside": [
+      {
+        "candidates": 2
+      },
+      {
+        "result": "no_pose",
+        "tried": 2
+      }
+    ],
+    "multilayer": [
+      {
+        "candidates": 2
+      },
+      {
+        "result": "no_pose",
+        "tried": 2
+      }
+    ]
+  },
+  "result": "not_adopted",
+  "scope": "Continuity and routing screen; the successful geometry increases C1612 distance to the closest VDD_LOGIC load pad. Decoupling is unqualified.",
+  "assembly_ready": false
+}

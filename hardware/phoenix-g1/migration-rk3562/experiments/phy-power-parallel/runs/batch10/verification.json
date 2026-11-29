@@ -1,0 +1,300 @@
+{
+  "parent_sha256": "98349181ef9526c58e81d855c31c91de07206d53e1698a1434c8754d805f4745",
+  "board_sha256": "1fe6896052b0771863760eadd5e8562b5b30747fc8ce7b2e832145d4bc7fabf4",
+  "open_joins": 298,
+  "open_nets": 193,
+  "verified_pairs": 908,
+  "drc_signature_count": 121,
+  "preservation": {
+    "existing_pad_instances_preserved": 2008,
+    "existing_tracks_vias_preserved": 8549,
+    "explicitly_replaced_copper": {
+      "8190bfa0-ef00-48d9-93b2-8d847d33cd50": [
+        "LCD_DC",
+        0,
+        35950000,
+        19500000,
+        35250000,
+        18800000,
+        200000,
+        null
+      ],
+      "8754ee23-73e0-46f3-b0ac-fff2585d12a8": [
+        "LCD_DC",
+        0,
+        36500000,
+        19500000,
+        35950000,
+        19500000,
+        200000,
+        null
+      ],
+      "89016c25-1e88-4c4d-bb08-1d6dec78de0e": [
+        "EXP_GPIO1",
+        6,
+        35800000,
+        21300000,
+        35800000,
+        17100000,
+        200000,
+        null
+      ]
+    },
+    "added_tracks_vias": 79,
+    "existing_connected_pad_groups_preserved": 136
+  },
+  "restored_pad_groups": {
+    "U1.N1": [
+      "R1813.1",
+      "U1.N1",
+      "U21.4"
+    ],
+    "U1.L3": [
+      "J3.28",
+      "R8102.1",
+      "U1.L3",
+      "U8101.6"
+    ]
+  },
+  "new_pad_pair": [
+    "U1.N2",
+    "R1814.1"
+  ],
+  "additional_connected_pair": [
+    "U1.N2",
+    "U21.5"
+  ],
+  "existing_pads_and_copper_ground_coverage": {
+    "lost_ground_area_mm2": {
+      "In4.Cu": 1.6928127088715,
+      "In1.Cu": 1.6928127084925
+    },
+    "preexisting_copper_losses": []
+  },
+  "ground_outline_inventory": {
+    "In1.Cu": {
+      "parent_outlines": 1,
+      "current_outlines": 1,
+      "parent_area_mm2": 3066.2786556950186,
+      "current_area_mm2": 3064.5858430334974
+    },
+    "In4.Cu": {
+      "parent_outlines": 1,
+      "current_outlines": 1,
+      "parent_area_mm2": 2962.109378910646,
+      "current_area_mm2": 2960.4165662033606
+    }
+  },
+  "changed_via_samples": 1598,
+  "new_route_return_profile": {
+    "new_vias": [
+      {
+        "position_mm": [
+          25.05,
+          30.35
+        ],
+        "diameter_mm": 0.45,
+        "drill_mm": 0.2,
+        "nearest_ground_vias": [
+          {
+            "position_mm": [
+              22.5,
+              30.75
+            ],
+            "distance_mm": 2.5811818998280613
+          },
+          {
+            "position_mm": [
+              24.02,
+              32.799999
+            ],
+            "distance_mm": 2.6577048556980514
+          },
+          {
+            "position_mm": [
+              22.5,
+              33.15
+            ],
+            "distance_mm": 3.787149323699819
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          35.9,
+          19.175
+        ],
+        "diameter_mm": 0.45,
+        "drill_mm": 0.2,
+        "nearest_ground_vias": [
+          {
+            "position_mm": [
+              38.05,
+              18.15
+            ],
+            "distance_mm": 2.38183227789028
+          },
+          {
+            "position_mm": [
+              34.15,
+              17.5
+            ],
+            "distance_mm": 2.4224213093514515
+          },
+          {
+            "position_mm": [
+              38.05,
+              20.7
+            ],
+            "distance_mm": 2.63592962728522
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          31.075,
+          21.425
+        ],
+        "diameter_mm": 0.45,
+        "drill_mm": 0.2,
+        "nearest_ground_vias": [
+          {
+            "position_mm": [
+              30.0,
+              20.0
+            ],
+            "distance_mm": 1.785007002787384
+          },
+          {
+            "position_mm": [
+              31.05,
+              24.3
+            ],
+            "distance_mm": 2.875108693597513
+          },
+          {
+            "position_mm": [
+              28.02,
+              20.75
+            ],
+            "distance_mm": 3.128681831059208
+          }
+        ]
+      }
+    ],
+    "new_copper": [
+      {
+        "net": "LCD_DC",
+        "layer": "F.Cu",
+        "reference": "In1.Cu",
+        "length_mm": 1.5406854249492379,
+        "area_mm2": 0.337256661517,
+        "uncovered_mm2": 0.060865544414
+      },
+      {
+        "net": "LCD_RESET_N",
+        "layer": "F.Cu",
+        "reference": "In1.Cu",
+        "length_mm": 1.632842712474619,
+        "area_mm2": 0.388207164365,
+        "uncovered_mm2": 0.2006806385425
+      },
+      {
+        "net": "LCD_RESET_N",
+        "layer": "In2.Cu",
+        "reference": "In1.Cu",
+        "length_mm": 11.420636713297897,
+        "area_mm2": 2.3116468447595,
+        "uncovered_mm2": 0.200680242615
+      },
+      {
+        "net": "LCD_RESET_N",
+        "layer": "In3.Cu",
+        "reference": "In4.Cu",
+        "length_mm": 5.7569805153500715,
+        "area_mm2": 1.17713681964,
+        "uncovered_mm2": 0.3777663757115
+      },
+      {
+        "net": "EXP_GPIO1",
+        "layer": "In2.Cu",
+        "reference": "In1.Cu",
+        "length_mm": 4.2056349186104045,
+        "area_mm2": 0.8716316320415,
+        "uncovered_mm2": 0.059399798873
+      }
+    ]
+  },
+  "cut_test": {
+    "removed": [
+      "0bbacb37-e1e2-4330-8252-a4f90ac8b043",
+      "3e327684-99af-4228-b116-b4194aa37c2d",
+      "49cec851-b8f8-4a9e-8edd-d408785824a0",
+      "58eaabf2-646f-440d-b271-935949c1a1e3",
+      "7e385cb8-3991-42bc-b2dd-746dfcee4cd4",
+      "9369725d-0950-41a5-8335-de446eccd318",
+      "c8d13e8f-6fa6-4477-9ede-e62c3308138c",
+      "ec7bd47b-a239-4568-9dfe-a3795089118b",
+      "f4fc67d3-5716-4dda-b6be-e478d9f8123d",
+      "0b84087f-a7e3-4766-967f-ce70b055d335",
+      "9b13976e-9f4a-4e9e-8aed-36b098f5ab18",
+      "e91ff3fe-27c9-42ae-9183-63c924a588ea",
+      "07acc7c9-f290-4255-bf00-a9ab4d6c91ff",
+      "0be42723-e6de-4751-a85c-c873c80106f3",
+      "17399247-20a9-4a03-9db1-cdfa1759a7a7",
+      "30451268-cdad-42cd-ac68-214d831e9f38",
+      "31ad0fd5-8207-4552-b05b-82b0188bd5c9",
+      "492c485e-e01c-441e-a386-a02c46f0d513",
+      "4e9dd936-cbce-4fec-ae74-820366d5d702",
+      "613e9b6e-1f1e-409b-865d-d704cb2123fc",
+      "63b442bb-7c69-4890-88a3-fd99821f6bc8",
+      "71e97746-53cf-4c22-870a-41ac88021459",
+      "7ab2bb2e-f1db-4441-ac23-6949f7e74664",
+      "7dc04b4c-eb0e-458b-bfc0-e4ae285d9585",
+      "93eaade6-86c8-4405-8bd4-d8321e53456d",
+      "9444294a-f84c-4fb4-aac0-daf99260f5ee",
+      "9f16f510-169d-44e7-a61f-a6a442e88cb2",
+      "b022b820-2062-4058-9319-1ca9cbd55dc3",
+      "b69100b6-8e19-4901-8fe4-9c6a55b141f6",
+      "e1ad8615-2534-4d3c-beae-e767f49e20a9",
+      "e38d2a2e-5472-49a4-a16e-d204031d11c7",
+      "eadb7ff0-5cb9-4342-a56a-a982d071130c",
+      "f2cd7270-0865-49e1-bc6d-1b42eda79544",
+      "073c9d6f-16da-4d5a-855f-bf7444c21bf2",
+      "0f5b3f6f-2f58-4233-8f4a-586453c4ef23",
+      "19ce53f9-1091-4dd5-a3c2-316fe47ad45f",
+      "1ae5e42e-4129-4fc5-a8fb-b84b9c4eb950",
+      "24b40814-76c9-4fd6-94aa-92bbc1c97493",
+      "260cb735-53bb-48cc-b720-c7910c77fd84",
+      "4c5b0cd5-aaeb-481d-a8fc-8446914e2815",
+      "510156c6-dc75-4cec-8e5c-7fbe905b96ee",
+      "524b4334-217d-4a2c-afe4-1ec7fff4252d",
+      "55f32d10-6c50-4f4a-be1f-1d478e369bac",
+      "563eec5f-cbae-4c71-80a9-969f6ad53272",
+      "56e951c7-3250-44de-96bf-5a0640bd440f",
+      "5f410159-0b5e-4caf-88fc-ed0913d61c24",
+      "620b97ba-a20c-4b8c-a676-799fdbab167e",
+      "67c314dd-1c92-4423-b567-26c0def89f13",
+      "697311d6-4447-4504-94ac-94aca14ae3d9",
+      "733d79f4-0c3e-4dc9-b794-40966eb70fa4",
+      "7456dc13-7ae9-4777-866d-5e63875885df",
+      "93fc2255-727f-4a8d-ab15-3d51c4e45bf9",
+      "94ae317e-d720-41cd-bdf0-a7b9e9f5fbdb",
+      "a1208f77-f2d9-41e5-bdf8-36a13e4249f5",
+      "a8ecc75e-e77f-4c02-b2d4-d52ae5c8138f",
+      "cc7d366f-c0c8-45da-a75f-9146e2e1a0a2",
+      "d8c89cf1-57ae-471e-9e04-38efbf0e6185",
+      "d8d7ff6b-5cd7-45c8-94d1-e74b32070b32",
+      "d90bfab8-abe3-4007-a6fc-88a930172a64",
+      "daddd9c9-2424-4c50-8347-84cc94c1dd37",
+      "e1413c29-81d2-450d-9aa8-a61165d95f1b",
+      "e852af62-2072-412f-9916-83d1e43061a9",
+      "f50d053d-33f8-4a80-8ee5-8707d3a5ef11"
+    ],
+    "broken_pair": [
+      "U1.N2",
+      "R1814.1"
+    ],
+    "previous_verified_pairs": 907
+  }
+}

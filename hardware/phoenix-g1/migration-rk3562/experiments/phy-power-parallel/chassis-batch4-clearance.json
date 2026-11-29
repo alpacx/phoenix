@@ -1,0 +1,150 @@
+{
+  "board_sha256": "1d85a8580428da643fd7b39c7b855a985a4c1fea3b6b5c6587e11f6ea7395457",
+  "sources": [
+    "reference/HR911130A.pdf page 1, P10 / 1000 pF 2 kV / four 75 ohm terminations",
+    "native KiCad loaded filled zones"
+  ],
+  "candidates": [
+    {
+      "terminals": [
+        "P10",
+        "SHIELD0"
+      ],
+      "width_mm": 1,
+      "length_mm": 3.8606346628501385,
+      "projected_copper_within_2mm": {
+        "F.Cu": [
+          "ETH_MDI3_N",
+          "ETH_MDI3_P",
+          "EXP_I2C_SDA",
+          "GND",
+          "VDD_LOGIC",
+          "unassigned pin / mounting hole"
+        ],
+        "In1.Cu": [
+          "ETH_MDI3_N",
+          "ETH_MDI3_P",
+          "EXP_I2C_SDA",
+          "GND",
+          "VDD_LOGIC",
+          "unassigned pin / mounting hole"
+        ],
+        "In2.Cu": [
+          "ETH_MDI3_N",
+          "ETH_MDI3_P",
+          "EXP_I2C_SDA",
+          "GND",
+          "VDD_LOGIC",
+          "unassigned pin / mounting hole"
+        ],
+        "In3.Cu": [
+          "+5V_MAIN",
+          "ETH_MDI3_N",
+          "ETH_MDI3_P",
+          "EXP_I2C_SDA",
+          "GND",
+          "VDD_LOGIC",
+          "unassigned pin / mounting hole"
+        ],
+        "In4.Cu": [
+          "ETH_MDI3_N",
+          "ETH_MDI3_P",
+          "EXP_I2C_SDA",
+          "GND",
+          "VDD_LOGIC",
+          "unassigned pin / mounting hole"
+        ],
+        "B.Cu": [
+          "ETH_MDI3_N",
+          "ETH_MDI3_P",
+          "EXP_I2C_SDA",
+          "GND",
+          "PMIC_SCL",
+          "VDD_LOGIC",
+          "unassigned pin / mounting hole"
+        ]
+      },
+      "overlapping_filled_zones": [
+        [
+          "In1.Cu",
+          "GND"
+        ],
+        [
+          "In4.Cu",
+          "GND"
+        ]
+      ]
+    },
+    {
+      "terminals": [
+        "SHIELD0",
+        "SHIELD1"
+      ],
+      "width_mm": 1,
+      "length_mm": 15.48,
+      "projected_copper_within_2mm": {
+        "F.Cu": [
+          "ETH_CENTER_TAP",
+          "EXP_I2C_SDA",
+          "GND",
+          "RESET_N",
+          "VDD_GPU",
+          "VDD_GPU_COM",
+          "VDD_LOGIC",
+          "unassigned pin / mounting hole"
+        ],
+        "In1.Cu": [
+          "EXP_I2C_SDA",
+          "GND",
+          "VDD_LOGIC",
+          "unassigned pin / mounting hole"
+        ],
+        "In2.Cu": [
+          "+3V3_PMU",
+          "EXP_I2C_SDA",
+          "GND",
+          "VDD_LOGIC",
+          "unassigned pin / mounting hole"
+        ],
+        "In3.Cu": [
+          "+5V_MAIN",
+          "EXP_I2C_SDA",
+          "GND",
+          "VDD_LOGIC",
+          "unassigned pin / mounting hole"
+        ],
+        "In4.Cu": [
+          "EXP_I2C_SDA",
+          "GND",
+          "VDD_LOGIC",
+          "unassigned pin / mounting hole"
+        ],
+        "B.Cu": [
+          "ETH_MDI2_N",
+          "ETH_MDI2_P",
+          "ETH_MDI3_N",
+          "ETH_MDI3_P",
+          "EXP_I2C_SDA",
+          "GND",
+          "PMIC_SCL",
+          "VDD_LOGIC",
+          "WIFI_XIN",
+          "WIFI_XTAL_OUT",
+          "unassigned pin / mounting hole"
+        ]
+      },
+      "overlapping_filled_zones": [
+        [
+          "In1.Cu",
+          "GND"
+        ],
+        [
+          "In4.Cu",
+          "GND"
+        ]
+      ]
+    }
+  ],
+  "geometry_acceptance": "2 mm is an exploratory lateral keepout, not a board insulation rating.",
+  "adopted": false
+}
