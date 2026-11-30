@@ -6,7 +6,7 @@
 
 | ID | Stato del lotto | Obiettivo del lotto | Responsabile / sessione | Feature branch | Commit base / checkpoint padre | Ultimo aggiornamento / consegna |
 |---|---|---|---|---|---|---|
-| ETH | Disponibile | — | — | — | — | — |
+| ETH | In lavorazione | RGMII, MDIO, reset e alimentazione PHY | Codex / Sol 6.2 | feature/eth-phy-routing | c6692a1 / batch13 | Zone U5 e uscita U1 prenotate |
 | MEM | Disponibile | — | — | — | — | — |
 | PWR | Disponibile | — | — | — | — | — |
 | FLASH | Disponibile | — | — | — | — | — |
@@ -17,7 +17,7 @@
 | STACK | Disponibile | — | — | — | — | — |
 | MECH | Disponibile | — | — | — | — | — |
 | BOM | Disponibile | — | — | — | — | — |
-| TEST | In lavorazione | Piano prima accensione e collaudo | Codex / Sol 6.2 | feature/test-bringup-plan | 0c2fd0a / batch13 | 2026-11-30T13:01+01:00 |
+| TEST | Pronto per integrazione | Piano prima accensione e collaudo | Codex / Sol 6.2 | feature/test-bringup-plan | 0c2fd0a / batch13 | 2026-11-30T13:04+01:00 · [Piano](/tmp/phoenix-test.VtFzqB/hardware/phoenix-g1/migration-rk3562/review/bringup-test-plan.md) · 0 collegamenti chiusi |
 
 ### Chi aggiorna il registro e quando
 
