@@ -1,6 +1,6 @@
 """Locate both AC coupling capacitors as a pair on the mux surface with matched leads."""
 from collections import Counter
-import sys
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -9,11 +9,16 @@ from pcb_bounds import inflated_box
 from pcb_power_leg import make
 
 root = Path(__file__).resolve().parents[1]/"migration-rk3562/experiments/phy-power-parallel"
-base = json.loads((root/"layout-emmc-data-power.json").read_text())
-source = root/base["board"]
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--checkpoint", type=Path, default=root/"layout-emmc-data-power.json")
+parser.add_argument("--output", type=Path)
+parser.add_argument("--release-u19", action="store_true")
+args = parser.parse_args()
+base = json.loads(args.checkpoint.read_text())
+source = args.checkpoint.parent/base["board"]
 assert hashlib.sha256(source.read_bytes()).hexdigest() == base["sha256"]
 rows = []
-release_enable = "--release-u19" in sys.argv
+release_enable = args.release_u19
 released = {}
 for pin_ids, refs in [(("17","16"),("C601","C602")),(("21","20"),("C603","C604"))]:
     board = p.LoadBoard(str(source))
@@ -84,5 +89,5 @@ for pin_ids, refs in [(("17","16"),("C601","C602")),(("21","20"),("C603","C604")
                  "most_frequent_obstacles":blockers.most_common(15),"external_copper_blockers":copper_blockers.most_common(12),"options":options})
 report={"parent_sha256":base["sha256"],"pairs":rows,"u19_attached_copper_released":released,"board_adopted":False,
         "conditions":"Simultaneous symmetric 0.20 mm F.Cu routes out of the mux with 45-degree unstacked fanout, no vias, both footprints preserve polarity; courtyard clearance 0.10 mm. Candidate geometry requires field solver, cap transitions, reference plane and native DRC before adoption."}
-(root/("usb3-mux-coupling-u19-release.json" if release_enable else "usb3-mux-coupling-pair-window.json")).write_text(json.dumps(report,indent=2)+"\n")
+(args.output or root/("usb3-mux-coupling-u19-release.json" if release_enable else "usb3-mux-coupling-pair-window.json")).write_text(json.dumps(report,indent=2)+"\n")
 print([(r["caps"],r["counts"],len(r["options"])) for r in rows])
