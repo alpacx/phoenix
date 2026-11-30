@@ -1,12 +1,40 @@
 # Phoenix RK3562 — backlog hardware per lavori paralleli
 
+## Registro condiviso delle prese in carico
+
+**Prima di avviare l’esecutore, il supervisore deve aver acquisito i lock e scritto “In lavorazione” nella tabella qui sotto.** Il registro operativo è questo file nel worktree del branch `hardware`, individuabile con `git worktree list`. Tutti i supervisori aggiornano la stessa copia, anche quando l’esecutore lavora su un feature branch. Le modifiche locali sono visibili ai worktree dello stesso repository tramite quel percorso. Cloni separati richiedono un registro e un servizio di prenotazione condivisi prima di lavorare in parallelo.
+
+| ID | Stato del lotto | Obiettivo del lotto | Responsabile / sessione | Feature branch | Commit base / checkpoint padre | Ultimo aggiornamento / consegna |
+|---|---|---|---|---|---|---|
+| ETH | Disponibile | — | — | — | — | — |
+| MEM | Disponibile | — | — | — | — | — |
+| PWR | Disponibile | — | — | — | — | — |
+| FLASH | Disponibile | — | — | — | — | — |
+| USB | Disponibile | — | — | — | — | — |
+| WIFI | Disponibile | — | — | — | — | — |
+| IO | Disponibile | — | — | — | — | — |
+| GND | Disponibile | — | — | — | — | — |
+| STACK | Disponibile | — | — | — | — | — |
+| MECH | Disponibile | — | — | — | — | — |
+| BOM | Disponibile | — | — | — | — | — |
+| TEST | Disponibile | — | — | — | — | — |
+
+### Chi aggiorna il registro e quando
+
+1. **Presa in carico — supervisore.** Scegli un pacchetto disponibile. Usa come radice dei lock la sottocartella `phoenix-task-locks` del percorso restituito da `git rev-parse --path-format=absolute --git-common-dir`. Acquisisci con `mkdir` atomico il lock `<ID>` e, per il CAD, i lock delle zone condivise. Registra nel lock proprietario, hash PCB padre, obiettivo, XY, strati, componenti e worktree. Un lock esistente rende indisponibile la risorsa anche se la tabella dice «Disponibile». In caso di conflitto libera solo i lock appena acquisiti da te.
+2. **Avvio — supervisore.** Prepara il feature branch. Aggiorna la riga con stato **In lavorazione**, obiettivo preciso, identificativo del responsabile, branch, commit di partenza, checkpoint e data/ora con fuso. Rileggi la riga dal worktree `hardware` prima di avviare l’esecutore. Se la registrazione fallisce, sospendi l’avvio.
+3. **Sospensione o consegna — supervisore.** In caso di stop scrivi **Sospeso** e il punto di ripresa. A lotto completato scrivi **Pronto per integrazione** e indica il percorso della consegna, le verifiche e i collegamenti netti chiusi. In entrambi i casi conserva la prenotazione.
+4. **Esito — integratore.** Dopo verifica e merge su `hardware`, scrivi **Integrato** con il commit e l’esito. Se servono correzioni, scrivi **Da correggere** e mantieni la prenotazione. In caso di scarto definitivo scrivi **Scartato** con il motivo. Dopo aver registrato integrazione o scarto, libera i lock del lotto. Se il pacchetto richiede altro lavoro, aggiungi una nuova riga **Disponibile** per il lotto successivo, conservando la riga precedente.
+
+**Scritture concorrenti.** Per ogni aggiornamento della tabella, anche da parte dell’integratore, acquisisci con `mkdir` il lock breve `phoenix-task-locks/_registro`. Se è occupato, attendi. Dopo averlo acquisito, rileggi il file dal disco, modifica solo la riga interessata, verifica il salvataggio e rilascia il lock breve. Se riga e lock di pacchetto discordano, il supervisore verifica con il proprietario prima di riassegnare. Questa procedura vale anche per i task di sola analisi.
+
 ## Base comune
 
 Il [checkpoint batch13](experiments/phy-power-parallel/layout-batch13.json) registra **295 collegamenti minimi aperti su 192 reti**. Il [DRC](experiments/phy-power-parallel/runs/batch13/drc.json) identifica i due estremi e le coordinate di ogni collegamento. La [verifica](experiments/phy-power-parallel/runs/batch13/verification.json) e il [README della migrazione](README.md) conservano rispettivamente le prove e le ipotesi già scartate. SHA-256 del PCB di partenza: `c0f5cbd0d09839608ac64f4faee5bc33324c5e2d9c1dd30c5398b45004ef4d90`.
 
 ## Prima assegnazione
 
-Tutti i pacchetti sono da assegnare. Per partire con tre LLM, assegnare **ETH** a un progettista CAD, **MEM** a un secondo progettista per uno studio di escape su copia privata e **STACK** a un revisore in sola lettura. ETH e MEM possono esplorare sullo stesso checkpoint. Prima di fissare le uscite dal SoC devono concordare con l’integratore pad, strati e spazio per i via. Ripartire dall’ultimo risultato accettato ogni volta che un lotto concorrente occupa quello spazio.
+Per partire con tre LLM, assegnare **ETH** a un progettista CAD, **MEM** a un secondo progettista per uno studio di escape su copia privata e **STACK** a un revisore in sola lettura. ETH e MEM possono esplorare sullo stesso checkpoint. Prima di fissare le uscite dal SoC devono concordare con l’integratore pad, strati e spazio per i via. Ripartire dall’ultimo risultato accettato ogni volta che un lotto concorrente occupa quello spazio.
 
 | ID | Primo risultato da consegnare | Dipendenze e conflitti da riservare |
 |---|---|---|
@@ -31,7 +59,7 @@ Solo a task completato l’integratore verifica la consegna rispetto a `hardware
 
 ## Come integrare senza perdere lavoro
 
-1. Un solo integratore tiene il registro delle assegnazioni. Per ogni lotto annota ID, agente, hash padre, pad e reti, rettangolo XY in mm, strati e passivi mobili. Una collisione su area, via, piani o componenti richiede coordinamento anche con nomi di rete diversi.
+1. Il supervisore registra nelle prenotazioni di ciascun lotto ID, agente, hash padre, pad e reti, rettangolo XY in mm, strati e passivi mobili. Una collisione su area, via, piani o componenti richiede coordinamento anche con nomi di rete diversi.
 2. Ciascun agente scrive solo nella propria copia del progetto e nella directory di consegna del proprio lotto. Il PCB accettato, regole, librerie, manifest e README condivisi sono di competenza dell’integratore. I lotti di sola verifica consegnano un report. Gli agenti CAD consegnano una modifica riproducibile, hash padre e candidato, oggetti toccati e risultati prima/dopo.
 3. L’integratore applica un solo lotto alla volta. Se l’hash padre è superato, riapplica le modifiche alla base corrente oppure restituisce il lotto per revisione. Evitare il merge testuale di due PCB KiCad e la sostituzione del PCB corrente con una copia derivata dal vecchio padre.
 4. Ricaricare da disco e verificare continuità dei pad obiettivo, coppie pregresse (911 al batch13), quattro verifiche USB e conteggi globali. Confrontare DRC per tipo, oggetti e posizione, verificare larghezze, ritorni, decoupling e distanze applicabili. Registrare separatamente collegamenti netti chiusi e miglioramenti a conteggio invariato.
