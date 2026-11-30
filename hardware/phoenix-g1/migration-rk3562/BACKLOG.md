@@ -7,7 +7,7 @@
 | ID | Stato del lotto | Obiettivo del lotto | Responsabile / sessione | Feature branch | Commit base / checkpoint padre | Ultimo aggiornamento / consegna |
 |---|---|---|---|---|---|---|
 | ETH | Da correggere | RGMII, MDIO, reset e alimentazione PHY | Codex / Sol 6.2 | feature/eth-phy-routing | c6692a1 / batch13 | 0 collegamenti chiusi. Candidato PHY_SW disponibile nel worktree locale; qualifica elettrica e margine di fabbricazione aperti. MDI in attesa di STACK. Prenotazione mantenuta. |
-| MEM | Integrato | Byte lane, clock, comandi e 1,1 V sul lato U2 | Codex / Sol 6.2 | feature/mem-u2-bundle | 542b4e0 / batch13 | Candidato locale 1,1 V verificato. 3 tratti allargati, 0 collegamenti chiusi. Segnali e alimentazioni aperte residui nel report. [Candidato CAD](experiments/phy-power-parallel/layout-mem-u2-local-width.json) integrato come esperimento. Batch13 resta il riferimento. |
+| MEM | Integrato | Byte lane, clock, comandi e 1,1 V sul lato U2 | Codex / Sol 6.2 | feature/mem-u2-bundle | 542b4e0 / batch13 | Candidato locale 1,1 V verificato. 3 tratti allargati, 0 collegamenti chiusi. Segnali e alimentazioni aperte residui nel report. [Candidato CAD](experiments/phy-power-parallel/layout-mem-u2-local-width.json) integrato come esperimento sul batch13. |
 | PWR | Integrato | Distribuzione e rail locali U4/PMIC | Codex / Sol 6.2 | feature/power-pmic-bundle | 727adec / batch13 | 1 collegamento chiuso C415–U4.48. [Verifiche](experiments/phy-power-parallel/runs/batch13-pwr-local). Checkpoint corrente, 294 collegamenti aperti. |
 | FLASH | Da correggere | Bundle storage, radio e I/O lato periferiche | Codex / Sol 6.2 | feature/storage-radio-io | a5070a8 / batch13 | 0 collegamenti chiusi. [Verifiche](https://github.com/alpacx/phoenix/tree/feature/storage-radio-io/hardware/phoenix-g1/migration-rk3562/review/storage-radio-io-batch13). Prenotazione mantenuta. |
 | USB | Da correggere | USB2, VBUS e continuità locale SuperSpeed lato connettore | Codex / Sol 6.2 | feature/usb-connector-bundle | 329405e / batch13 | 0 collegamenti chiusi. VBUS locale verificato. [Report](https://github.com/alpacx/phoenix/tree/feature/usb-connector-bundle/hardware/phoenix-g1/migration-rk3562/experiments/usb-connector-bundle). Prenotazione mantenuta. |
@@ -31,6 +31,8 @@
 **Scritture concorrenti.** Per ogni aggiornamento della tabella, anche da parte dell’integratore, acquisisci con `mkdir` il lock breve `phoenix-task-locks/_registro`. Se è occupato, attendi. Dopo averlo acquisito, rileggi il file dal disco, modifica solo la riga interessata, verifica il salvataggio e rilascia il lock breve. Se riga e lock di pacchetto discordano, il supervisore verifica con il proprietario prima di riassegnare. Questa procedura vale anche per i task di sola analisi.
 
 ## Base comune
+
+Per nuovi lotti usa il [checkpoint corrente](README.md#checkpoint-corrente) e verifica il suo hash. Le metriche e l’inventario qui sotto documentano il batch13 storico.
 
 Il [checkpoint batch13](experiments/phy-power-parallel/layout-batch13.json) registra **295 collegamenti minimi aperti su 192 reti**. Il [DRC](experiments/phy-power-parallel/runs/batch13/drc.json) identifica i due estremi e le coordinate di ogni collegamento. La [verifica](experiments/phy-power-parallel/runs/batch13/verification.json) e il [README della migrazione](README.md) conservano rispettivamente le prove e le ipotesi già scartate. SHA-256 del PCB di partenza: `c0f5cbd0d09839608ac64f4faee5bc33324c5e2d9c1dd30c5398b45004ef4d90`.
 
