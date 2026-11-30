@@ -9,10 +9,10 @@
 | ETH | Da correggere | RGMII, MDIO, reset e alimentazione PHY | Codex / Sol 6.2 | feature/eth-phy-routing | c6692a1 / batch13 | 0 collegamenti chiusi. Candidato PHY_SW disponibile nel worktree locale; qualifica elettrica e margine di fabbricazione aperti. MDI in attesa di STACK. Prenotazione mantenuta. |
 | MEM | Integrato | Byte lane, clock, comandi e 1,1 V sul lato U2 | Codex / Sol 6.2 | feature/mem-u2-bundle | 542b4e0 / batch13 | Candidato locale 1,1 V verificato. 3 tratti allargati, 0 collegamenti chiusi. Segnali e alimentazioni aperte residui nel report. [Candidato CAD](experiments/phy-power-parallel/layout-mem-u2-local-width.json) integrato come esperimento. Batch13 resta il riferimento. |
 | PWR | Disponibile | — | — | — | — | — |
-| FLASH | Disponibile | — | — | — | — | — |
+| FLASH | In lavorazione | Bundle storage, radio e I/O lato periferiche | Codex / Sol 6.2 | feature/storage-radio-io | a5070a8 / batch13 | U1 e PHY riservati a ETH. |
 | USB | Disponibile | — | — | — | — | — |
-| WIFI | Disponibile | — | — | — | — | — |
-| IO | Disponibile | — | — | — | — | — |
+| WIFI | In lavorazione | Bundle storage, radio e I/O lato periferiche | Codex / Sol 6.2 | feature/storage-radio-io | a5070a8 / batch13 | U1 e PHY riservati a ETH. |
+| IO | In lavorazione | Bundle storage, radio e I/O lato periferiche | Codex / Sol 6.2 | feature/storage-radio-io | a5070a8 / batch13 | U1 e PHY riservati a ETH. |
 | GND | Integrato | Classificare 121 via_dangling | Codex / Sol 6.2 | feature/gnd-audit-via | e222d45 / batch13 | 0c2fd0a · [Report](review/gnd-batch13-via-audit.md) · 0 collegamenti chiusi |
 | STACK | Integrato | Stack-up e vincoli USB SS, MDI, memoria e RF | Codex / Sol 6.2 | feature/stack-high-speed | bba9966 / batch13 | [Report](review/stack-high-speed.md). DRC ripetuto, 0 collegamenti chiusi. Conferme fabbricante aperte. |
 | MECH | Disponibile | — | — | — | — | — |
