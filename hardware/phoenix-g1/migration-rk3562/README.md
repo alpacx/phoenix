@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint ETH RXD2](experiments/phy-power-parallel/layout-eth-rxd2-local.json) chiude U5.23–R509.2 e lascia **293 collegamenti aperti su 191 reti**. Conserva 121 firme DRC e verifica 913 coppie più quattro del selettore USB. Timing e qualifica elettrica rimangono aperti.
+
+## Checkpoint precedente PWR
+
 Il [checkpoint PWR](experiments/phy-power-parallel/layout-batch13-pwr-local.json) chiude C415–U4.48 e porta il PCB a **294 collegamenti aperti**. La verifica conserva le 121 firme DRC, i piani di massa e i controlli USB.
 
 ## Checkpoint precedente batch13
