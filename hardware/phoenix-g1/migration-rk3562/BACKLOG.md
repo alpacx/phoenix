@@ -19,6 +19,8 @@
 | BOM | Disponibile | — | — | — | — | — |
 | TEST | Pronto per integrazione | Piano prima accensione e collaudo | Codex / Sol 6.2 | feature/test-bringup-plan | 0c2fd0a / batch13 | 2026-11-30T13:04+01:00 · [Piano](/tmp/phoenix-test.VtFzqB/hardware/phoenix-g1/migration-rk3562/review/bringup-test-plan.md) · 0 collegamenti chiusi |
 
+**Sincronizzazione con GitHub.** Prima di prenotare, verifica lo stato della riga su `origin/hardware`. Pubblica su `origin/hardware` ogni cambio di stato del registro con un push normale. Avvia l’esecutore solo dopo che il push della presa in carico è riuscito. Se Git rifiuta il push perché il remoto è avanzato, rileggi il registro remoto prima di riprovare. Se il lotto o una risorsa necessaria è già prenotata, lascia la precedenza alla presa in carico pubblicata e scegli un altro lotto. I lock locali continuano a proteggere i worktree che condividono la stessa directory Git.
+
 ### Chi aggiorna il registro e quando
 
 1. **Presa in carico — supervisore.** Scegli un pacchetto disponibile. Usa come radice dei lock la sottocartella `phoenix-task-locks` del percorso restituito da `git rev-parse --path-format=absolute --git-common-dir`. Acquisisci con `mkdir` atomico il lock `<ID>` e, per il CAD, i lock delle zone condivise. Registra nel lock proprietario, hash PCB padre, obiettivo, XY, strati, componenti e worktree. Un lock esistente rende indisponibile la risorsa anche se la tabella dice «Disponibile». In caso di conflitto libera solo i lock appena acquisiti da te.
