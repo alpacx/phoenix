@@ -10,7 +10,7 @@ Lo screening usa il PCB del [checkpoint batch13](../phy-power-parallel/layout-ba
 | SuperSpeed, inviluppo 7628 | 0 percorsi in 32 prove, 9 con estremità bloccata e 23 senza percorso |
 | SuperSpeed, accesso 3313 | 0 percorsi in 32 prove |
 | VBUS | 13 pad VBUS_RAW e 15 VBUS_PROTECTED in due gruppi continui, connessione U15.5–C1203.1 confermata |
-| Ritorni locali | 24 pad GND nello stesso gruppo dei quattro pin GND di J1. Tutti hanno piste o vie collegate. Le zone riempite GND in In1 e In4 hanno un contorno ciascuna. |
+| Ritorni locali | 25 pad GND nello stesso gruppo dei quattro pin GND di J1. Tutti hanno piste o vie collegate. Le zone riempite GND in In1 e In4 hanno un contorno ciascuna. |
 
 La tabella pad/rete nel [rapporto](batch13-screen.json) distingue le coppie TX/RX di entrambe le orientazioni e i due terminali dei condensatori serie TX. Per SuperSpeed sono state provate le singole polarità come filtro di accesso, su PCB a piazzamento fisso. La ricerca usa una griglia di 0,05 mm, margine di 3 mm rispetto al rettangolo dei terminali, distanza del rame estraneo di 0,20 mm e guardia di 0,70 mm per le vie. In1 e In4 sono riservati alla massa. Il caso 7628 prova la larghezza di 0,30 mm e il caso 3313 0,10 mm per il fronte e 0,20 mm per la ricerca multistrato. Sul 3313, 0,10 mm è una misura dello studio e richiederebbe una regola locale autorizzata per essere adottata. La prova multistrato 3313 è un filtro di accesso. Lo studio dello stack propone 0,34 mm per la sezione controllata interna e 0,25 mm di gap. La ricerca non applica vincoli di accoppiamento, skew o qualità del piano e il suo esito vale per le finestre e geometrie indicate. [Report sugli stack e vincoli elettrici](../../review/stack-high-speed.md)
 
