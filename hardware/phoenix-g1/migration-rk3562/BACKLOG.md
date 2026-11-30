@@ -23,6 +23,12 @@ Tutti i pacchetti sono da assegnare. Per partire con tre LLM, assegnare **ETH** 
 | BOM | Confrontare BOM, footprint, varianti montate e disponibilità JLCPCB. Evidenziare sostituzioni che cambiano package, pinout o caratteristiche elettriche. | Indipendente dal rame. Consegnare elenco delle eccezioni prima del congelamento della distinta. |
 | TEST | Preparare piano di prima accensione con punti di misura, sequenza rail, corrente USB-C disponibile, recovery/boot da flash, memoria, Ethernet, USB, radio e temperatura sotto carico. | Piano eseguibile subito. Misure e collaudo richiedono un prototipo. |
 
+## Un feature branch per ogni task
+
+Quando prende in carico un task, anche di sola analisi, l’agente crea da `hardware` aggiornato un branch dedicato nel formato `feature/<id-task>-<descrizione-breve>`, per esempio `feature/eth-rgmii-mdio`. Registra il nome del branch e il commit di partenza accanto all’assegnazione. Tutto il lavoro del task, inclusi i checkpoint intermedi, resta sul suo branch.
+
+Solo a task completato l’integratore verifica la consegna rispetto a `hardware` corrente ed esegue il merge del feature branch su `hardware`. Per i task CAD valgono i controlli sotto. Per i task di analisi occorre un report che soddisfi il criterio di consegna. Un task parziale, sospeso o da correggere rimane sul proprio feature branch.
+
 ## Come integrare senza perdere lavoro
 
 1. Un solo integratore tiene il registro delle assegnazioni. Per ogni lotto annota ID, agente, hash padre, pad e reti, rettangolo XY in mm, strati e passivi mobili. Una collisione su area, via, piani o componenti richiede coordinamento anche con nomi di rete diversi.
