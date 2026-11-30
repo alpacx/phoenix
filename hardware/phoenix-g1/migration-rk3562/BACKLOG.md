@@ -15,7 +15,7 @@
 | IO | Da correggere | Bundle storage, radio e I/O lato periferiche | Codex / Sol 6.2 | feature/storage-radio-io | a5070a8 / batch13 | 0 collegamenti chiusi. [Verifiche](https://github.com/alpacx/phoenix/tree/feature/storage-radio-io/hardware/phoenix-g1/migration-rk3562/review/storage-radio-io-batch13). Prenotazione mantenuta. |
 | GND | Integrato | Classificare 121 via_dangling | Codex / Sol 6.2 | feature/gnd-audit-via | e222d45 / batch13 | 0c2fd0a · [Report](review/gnd-batch13-via-audit.md) · 0 collegamenti chiusi |
 | STACK | Integrato | Stack-up e vincoli USB SS, MDI, memoria e RF | Codex / Sol 6.2 | feature/stack-high-speed | bba9966 / batch13 | [Report](review/stack-high-speed.md). DRC ripetuto, 0 collegamenti chiusi. Conferme fabbricante aperte. |
-| MECH | Disponibile | — | — | — | — | — |
+| MECH | In lavorazione | Ingombri, fissaggi e dissipazione passiva | Codex / Sol 6.2 | feature/mech-envelope | 435ae9d / batch13-pwr-local | Analisi CAD in sola lettura. |
 | BOM | Disponibile | — | — | — | — | — |
 | TEST | Integrato | Piano prima accensione e collaudo | Codex / Sol 6.2 | feature/test-bringup-plan | 0c2fd0a / batch13 | 2026-11-30T13:04+01:00 · [Piano](review/bringup-test-plan.md) · 0 collegamenti chiusi |
 
