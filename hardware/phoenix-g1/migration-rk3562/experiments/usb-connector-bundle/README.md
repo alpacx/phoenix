@@ -26,3 +26,25 @@ Dalla root del repository, con Python KiCad 10 e NumPy. La variabile `KICAD_CLI`
 KICAD_PYTHON=/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/3.9/bin/python3
 "$KICAD_PYTHON" hardware/phoenix-g1/migration-rk3562/experiments/usb-connector-bundle/screen.py
 ```
+
+## Riassetto e variante VBUS sul checkpoint PWR
+
+Il [checkpoint PWR](../phy-power-parallel/layout-batch13-pwr-local.json) ha 294 unioni aperte. Su copie, il [riassetto congiunto](pwr-joint-contacts.json) libera i sei tratti della giunzione USB_DM esistente e sei elementi a partire dal lancio J1.B5 di CC2. Prova tutti i sei ordini di ripristino D+, D− e CC2, con tre combinazioni di strati e guardia delle vie. Nessuna delle 18 prove completa le tre giunzioni. D+ o D− posata per prima trova un tratto frontale da 1,107 mm nella zona in cui le due polarità si incrociano. Due prove completano CC2 e D−, ma il percorso residuo per D+ resta chiuso. La ricerca usa piste da 0,20 mm e una finestra locale con margine di 1,65 mm. Le geometrie parziali restano diagnostiche.
+
+SuperSpeed conserva la posa di mux e protezioni. Il [controllo delle vie](pwr-ss-via-pairs.json) trova tre e sette siti singoli per U6.17 e U6.16. La distanza massima fra i due insiemi è 0,140 mm contro un minimo di screening di 0,652 mm. U6.21 e U6.20 non trovano siti. Spostando sul fronte i condensatori di accoppiamento, [6 e 1 pose per coppia](pwr-ss-front-capacitors.json) superano il controllo dei cortili ma incontrano rame estraneo. Liberando anche U19 e il suo rame collegato in una [copia diagnostica](pwr-ss-front-capacitors-u19-released.json), 531 e 56 pose superano i cortili, e zero superano il rame. Le prove sono limitate alle geometrie di lancio e alle finestre dei rapporti.
+
+Il [coupon VBUS_RAW](../phy-power-parallel/layout-batch13-usb-vbus-width.json) allarga da 0,50 a 0,70 mm un segmento frontale di 2,159 mm. Questo segmento collega il nodo C1901.1 ai cinque pad di ingresso di U24. Il taglio su una copia interrompe il collegamento di tutti e cinque da J1 e lascia i cinque pad nello stesso gruppo. Per il solo segmento, a 20 °C con rame nominale da 35 µm, la resistenza stimata scende da 2,127 a 1,519 mΩ e la caduta stimata scende di 1,823 mV a 3 A. Il confronto poligonale mostra In1 e In4 identici al PWR. Sotto la proiezione del nuovo tratto, In1 copre 1,8000 mm² su 1,8967 mm², con un vuoto residuo di 0,0967 mm². Il DRC mantiene 121 firme preesistenti e 294 unioni aperte. Il PCB ricaricato supera la prova con 912 coppie di layout e 4 del selettore. Corrente ammissibile, temperatura, caduta complessiva, transitori ed ESD restano da qualificare. [Verifica](../phy-power-parallel/runs/batch13-usb-vbus-width/verification.json) · [DRC](../phy-power-parallel/runs/batch13-usb-vbus-width/drc.json) · [Selettore](../phy-power-parallel/runs/batch13-usb-vbus-width/usb.json)
+
+Dalla root, usando `KICAD_PYTHON` definito sopra
+
+```sh
+EXPERIMENTS=hardware/phoenix-g1/migration-rk3562/experiments
+USB="$EXPERIMENTS/usb-connector-bundle"
+PWR="$EXPERIMENTS/phy-power-parallel/layout-batch13-pwr-local.json"
+TOOLS=hardware/phoenix-g1/tools
+"$KICAD_PYTHON" "$USB/screen_joint_contacts.py"
+"$KICAD_PYTHON" "$TOOLS/find_usb3_mux_barrel_pairs.py" --checkpoint "$PWR" --output "$USB/pwr-ss-via-pairs.json"
+"$KICAD_PYTHON" "$TOOLS/fit_usb3_tx_coupling_pair.py" --checkpoint "$PWR" --output "$USB/pwr-ss-front-capacitors.json"
+"$KICAD_PYTHON" "$TOOLS/fit_usb3_tx_coupling_pair.py" --release-u19 --checkpoint "$PWR" --output "$USB/pwr-ss-front-capacitors-u19-released.json"
+"$KICAD_PYTHON" "$USB/widen_vbus.py"
+```

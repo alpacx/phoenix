@@ -1,6 +1,7 @@
 """Find joint conventional-via transitions for both SuperSpeed transmitter pairs at the mux."""
 from collections import Counter
 from pathlib import Path
+import argparse
 import hashlib
 import json
 import math
@@ -9,7 +10,12 @@ from pcb_bounds import inflated_box
 from pcb_power_leg import make, barrel
 
 root = Path(__file__).resolve().parents[1]/"migration-rk3562/experiments/phy-power-parallel"
-base = json.loads((root/"layout-emmc-data-power.json").read_text()); source=root/base["board"]
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--checkpoint", type=Path, default=root/"layout-emmc-data-power.json")
+parser.add_argument("--output", type=Path, default=root/"usb3-mux-barrel-pair-window.json")
+args = parser.parse_args()
+base = json.loads(args.checkpoint.read_text())
+source = args.checkpoint.parent/base["board"]
 assert hashlib.sha256(source.read_bytes()).hexdigest()==base["sha256"]
 b=p.LoadBoard(str(source));mux=b.FindFootprintByReference("U6")
 layers=[p.F_Cu,p.In1_Cu,p.In2_Cu,p.In3_Cu,p.In4_Cu,p.B_Cu]
@@ -65,5 +71,5 @@ for numbers in (("17","16"),("21","20")):
                 options.append({"sites_nm":[a,c],"length_delta_um":round(skew/1000,2),"ground_barrel_max_mm":round(max(ag,cg)/1e6,4)})
     rows.append({"pair":numbers,"simultaneous_options":options,"constraints":dict(pair_counts),"spacing_min_max_mm":([min(spacing_range),max(spacing_range)] if spacing_range else []),"skew_um_ground_mm":sorted(set(achievable))})
 result={"parent_sha256":base["sha256"],"rows":rows,"adopted":False,"scope":"0.45/0.20 mm through vias outside terminals, first 2.05 mm from the mux; two lead orders, both conductors, no changes to existing copper. Coupled stack, return barrel plane membership, native DRC and residual path to AC capacitors need separate validation."}
-(root/"usb3-mux-barrel-pair-window.json").write_text(json.dumps(result,indent=2)+"\n")
+args.output.write_text(json.dumps(result,indent=2)+"\n")
 print([(r.get("pin",r.get("pair")),r.get("reachable_sites",len(r.get("simultaneous_options",[])))) for r in rows])
