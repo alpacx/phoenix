@@ -7,7 +7,7 @@
 | ID | Stato del lotto | Obiettivo del lotto | Responsabile / sessione | Feature branch | Commit base / checkpoint padre | Ultimo aggiornamento / consegna |
 |---|---|---|---|---|---|---|
 | ETH | Da correggere | RGMII, MDIO, reset e alimentazione PHY | Codex / Sol 6.2 | feature/eth-phy-routing | c6692a1 / batch13 | 0 collegamenti chiusi. Candidato PHY_SW disponibile nel worktree locale; qualifica elettrica e margine di fabbricazione aperti. MDI in attesa di STACK. Prenotazione mantenuta. |
-| MEM | In lavorazione | Byte lane, clock, comandi e 1,1 V sul lato U2 | Codex / Sol 6.2 | feature/mem-u2-bundle | 542b4e0 / batch13 | Zona U2 prenotata. U1 resta riservato a ETH. |
+| MEM | Pronto per integrazione | Byte lane, clock, comandi e 1,1 V sul lato U2 | Codex / Sol 6.2 | feature/mem-u2-bundle | 542b4e0 / batch13 | Candidato locale 1,1 V verificato. 3 tratti allargati, 0 collegamenti chiusi. Segnali e alimentazioni aperte residui nel report. Prenotazione mantenuta. |
 | PWR | Disponibile | — | — | — | — | — |
 | FLASH | Disponibile | — | — | — | — | — |
 | USB | Disponibile | — | — | — | — | — |
