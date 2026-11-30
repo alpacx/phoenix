@@ -1,0 +1,98 @@
+{
+  "parent_sha256": "0e53e2d6db129e6a80131e5e06d34a22ea74e3e25eb4090569c2e4f655907cd1",
+  "board_sha256": "0d256b924ee6d600089520e6ac6683e3485fc5dd1bbf296cf066074cfe58c853",
+  "drc_counts": {
+    "via_dangling": 121
+  },
+  "remaining_minimum_joins": 292,
+  "track_uuid": "18219404-7e9c-46d5-aaef-6ca97da32c19",
+  "net": "VBUS_RAW",
+  "layer": "F.Cu",
+  "length_mm": 2.159282288168918,
+  "width_before_mm": 0.5,
+  "width_after_mm": 0.7,
+  "retained_vbus_path": {
+    "net": "VBUS_RAW",
+    "pads": [
+      "J1.A4",
+      "C1901.1",
+      "U24.9",
+      "U24.10",
+      "U24.11",
+      "U24.12",
+      "U24.13"
+    ],
+    "missing": []
+  },
+  "planes": [
+    {
+      "layer": "In1.Cu",
+      "outlines": 1,
+      "lost_mm2": 0,
+      "added_mm2": 0
+    },
+    {
+      "layer": "In4.Cu",
+      "outlines": 1,
+      "lost_mm2": 0,
+      "added_mm2": 0
+    }
+  ],
+  "track_reference_projected_mm2": 1.896651178184,
+  "track_reference_void_mm2": 0.0966519440865,
+  "resistance": {
+    "assumed_copper_um": 35.0,
+    "imposed_temperature_c": 20,
+    "before_mohm": 2.1272015227446945,
+    "after_mohm": 1.5194296591033534,
+    "delta_drop_mv_at_3a": 1.8233155909240235
+  },
+  "cut_connectivity": {
+    "net": "VBUS_RAW",
+    "pads": [
+      "J1.A4",
+      "C1901.1",
+      "U24.9",
+      "U24.10",
+      "U24.11",
+      "U24.12",
+      "U24.13"
+    ],
+    "missing": [
+      "U24.10",
+      "U24.11",
+      "U24.12",
+      "U24.13",
+      "U24.9"
+    ]
+  },
+  "guard_bank_after_cut": {
+    "net": "VBUS_RAW",
+    "pads": [
+      "U24.9",
+      "U24.10",
+      "U24.11",
+      "U24.12",
+      "U24.13"
+    ],
+    "missing": []
+  },
+  "preservation": {
+    "existing_pad_instances_preserved": 2008,
+    "existing_tracks_vias_preserved": 8813,
+    "explicitly_replaced_copper": {
+      "18219404-7e9c-46d5-aaef-6ca97da32c19": [
+        "VBUS_RAW",
+        0,
+        10200000,
+        4900000,
+        8750000,
+        6500000,
+        500000,
+        null
+      ]
+    },
+    "added_tracks_vias": 0,
+    "existing_connected_pad_groups_preserved": 140
+  }
+}

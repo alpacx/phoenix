@@ -48,3 +48,30 @@ TOOLS=hardware/phoenix-g1/tools
 "$KICAD_PYTHON" "$TOOLS/fit_usb3_tx_coupling_pair.py" --release-u19 --checkpoint "$PWR" --output "$USB/pwr-ss-front-capacitors-u19-released.json"
 "$KICAD_PYTHON" "$USB/widen_vbus.py"
 ```
+
+## Ripresa sul checkpoint Ethernet RXD2
+
+Il [coupon aggiornato](../phy-power-parallel/runs/eth-rxd2-usb-vbus-width/README.md)
+riapplica lo stesso allargamento VBUS sul checkpoint Ethernet RXD2. Mantiene
+292 unioni aperte, 121 firme DRC e gli stessi poligoni di massa. Il selettore
+sulla copia ricaricata verifica 914 coppie di layout e quattro proprie.
+
+Una seconda ricerca USB2 ha provato una geometria diversa dalle precedenti
+prove sequenziali. Ha cercato due vie passanti da 0,45/0,20 mm per una sola
+polarità, con lancio frontale fino a 2,0 mm, griglia di 25 µm e separazione
+fra centri delle vie di almeno 0,65 mm. Con la guardia delle vie da 0,70 mm
+non trova coppie, anche liberando i 12 elementi del lancio CC2 e del ponte
+DM. A 0,45 mm, liberando solo i sei elementi di CC2 e mantenendo DM,
+D+ dispone di un solo sito B6 a (7,05 mm, 20,55 mm) e 30 siti A6
+abbinabili. Le 60 combinazioni di strato e sito raggiungibili nel modello
+restano su In2 o B.Cu. Il solo barile B6, senza aggiungere piste D+ o
+il barile A6, blocca il ripristino di CC2 nelle finestre provate.
+Nessun raccordo USB2 è stato adottato. [Ricerca](eth-rxd2-connector-via-pairs.json)
+
+Dalla root, con `KICAD_PYTHON` definito sopra
+
+```sh
+USB=hardware/phoenix-g1/migration-rk3562/experiments/usb-connector-bundle
+"$KICAD_PYTHON" "$USB/widen_vbus.py" --parent layout-eth-rxd2-strap.json --name eth-rxd2-usb-vbus-width
+"$KICAD_PYTHON" "$USB/screen_connector_via_pairs.py"
+```
