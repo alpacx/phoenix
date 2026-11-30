@@ -1,0 +1,406 @@
+{
+  "source_sha256": "0e53e2d6db129e6a80131e5e06d34a22ea74e3e25eb4090569c2e4f655907cd1",
+  "grid_mm": 0.025,
+  "window_each_side_mm": 3.0,
+  "guards_mm": [
+    0.35,
+    0.5
+  ],
+  "width_mm": 0.2,
+  "baseline": [
+    {
+      "terminal": "U25.10",
+      "network": "WIFI_XIN",
+      "reached": 5505,
+      "max_extent_mm": 3.4238,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U25.11",
+      "network": "WIFI_XOUT",
+      "reached": 6507,
+      "max_extent_mm": 3.3768,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U25.15",
+      "network": "WIFI_D3",
+      "reached": 17602,
+      "max_extent_mm": 3.9051,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U25.16",
+      "network": "WIFI_CMD",
+      "reached": 4660,
+      "max_extent_mm": 3.4,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U25.17",
+      "network": "WIFI_CLK",
+      "reached": 18116,
+      "max_extent_mm": 4.2074,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U25.18",
+      "network": "WIFI_D0",
+      "reached": 15098,
+      "max_extent_mm": 4.2426,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U25.19",
+      "network": "WIFI_D1",
+      "reached": 12152,
+      "max_extent_mm": 4.2426,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U8001.C2",
+      "network": "EMMC_VDDI",
+      "reached": 49,
+      "max_extent_mm": 0.1061,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U8001.M5",
+      "network": "EMMC_CMD",
+      "reached": 39,
+      "max_extent_mm": 0.1458,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U8001.M6",
+      "network": "EMMC_CLK",
+      "reached": 670,
+      "max_extent_mm": 1.3363,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U8001.N2",
+      "network": "GND",
+      "reached": 49,
+      "max_extent_mm": 0.1061,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U8001.N5",
+      "network": "GND",
+      "reached": 36,
+      "max_extent_mm": 0.1061,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U8001.C4",
+      "network": "GND",
+      "reached": 49,
+      "max_extent_mm": 0.1061,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    }
+  ],
+  "passives_removed_from_search": [
+    "C2002",
+    "C2008",
+    "C2009",
+    "R2012"
+  ],
+  "terminal_tracks_removed_from_search": {
+    "c7d42ac6-b45b-400a-9a77-37bbc9a556af": "WIFI_VBAT",
+    "cd6b4fff-c2db-489c-baad-11e864481b4f": "WIFI_VBAT",
+    "d36dee86-2b1b-4a74-b844-f03daeffbca6": "WIFI_VBAT",
+    "126f20d4-cd21-4f49-9002-278602ddb027": "GND",
+    "3c441fad-55dc-41b4-82b6-0cb4f4adc380": "GND",
+    "679bad55-0e25-4a5d-bfce-a69cea6057b4": "GND",
+    "fac3392a-2d59-4a1e-a622-eebe684e9a0c": "GND",
+    "6200a8f5-88e8-41f0-a0af-14222aff5fbf": "GND",
+    "e3143585-d6f1-4510-b7ab-106f73ab8176": "GND",
+    "0435d4dd-5e06-4387-87bb-73cabd2e2df7": "WIFI_D2",
+    "0a97e754-ff41-43a8-8a83-0136ab44fa86": "+3V3_IO"
+  },
+  "vbat_tail_tracks_removed_from_search": [
+    "26b8a13d-17ac-448f-89fb-247c19402cd1",
+    "31aa9ce9-4308-4316-b0ac-a2d33e2978e9",
+    "33f29c45-cd17-4e6b-ab06-d2245222beac",
+    "353e0242-3ab2-4c44-9a96-66cb081d5a15",
+    "3fa4d0c6-560e-470a-a90e-c6956616d320",
+    "5e010159-4be5-4f4a-a1cd-7321885812d7",
+    "86f4cc23-1a8b-4c90-bd18-e7fcbec5bf18",
+    "feb925f3-03b4-4a53-8178-382cbe40a55a"
+  ],
+  "flash_passives_removed_from_search": [
+    "R8002",
+    "R8004",
+    "C8001"
+  ],
+  "flash_tracks_removed_from_search": [
+    "07d0c86a-52c1-48bc-86a1-5489dd248bab",
+    "0975f1cf-d32c-455f-a2ac-00bb0259025c",
+    "0f9d3008-ffab-467d-ab0f-aa63608b6c6f",
+    "33908bea-d6d5-43b2-adcf-e0febc5fb16f",
+    "3c9ca941-2008-4e9d-b7f5-71a97fc12d9c",
+    "43130775-8562-4afb-8bef-7f10e42669cb",
+    "47d1ce11-1066-4507-8013-8403b7c6d5fa",
+    "4b15c89d-e153-419c-ab82-7e9d4c6b90ed",
+    "4f8427f4-8385-4701-aae6-fa62d09d4ee2",
+    "6686c837-96f0-4021-953c-55d6f36b29a9",
+    "8296e329-2f10-46b4-81b6-301709f0dd6c",
+    "8adc3ebf-23cb-473e-9b2c-424fbc8e5c51",
+    "8b27a6f9-5f63-46d4-b9bd-ea7dc2b9491f",
+    "a5a397a2-b51c-44e8-9435-e1b3a52aae23",
+    "aaf1f472-d3af-45d2-a55c-407fac9ff63b",
+    "bded5af3-3225-4c00-bbc4-65f413d9eed6",
+    "c5f8b8ed-cf80-4b08-8f8d-e5e2682c5e39",
+    "d029148d-6e38-4f86-be0a-33dc85809e6b",
+    "ff987831-db60-4c6e-9029-8f7130ca6831"
+  ],
+  "passives_only": [
+    {
+      "terminal": "U25.10",
+      "network": "WIFI_XIN",
+      "reached": 5505,
+      "max_extent_mm": 3.4238,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U25.11",
+      "network": "WIFI_XOUT",
+      "reached": 6507,
+      "max_extent_mm": 3.3768,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U25.15",
+      "network": "WIFI_D3",
+      "reached": 17602,
+      "max_extent_mm": 3.9051,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U25.16",
+      "network": "WIFI_CMD",
+      "reached": 4660,
+      "max_extent_mm": 3.4,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U25.17",
+      "network": "WIFI_CLK",
+      "reached": 18116,
+      "max_extent_mm": 4.2074,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U25.18",
+      "network": "WIFI_D0",
+      "reached": 15098,
+      "max_extent_mm": 4.2426,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U25.19",
+      "network": "WIFI_D1",
+      "reached": 12152,
+      "max_extent_mm": 4.2426,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    }
+  ],
+  "flash_after_local_fanout_release": [
+    {
+      "terminal": "U8001.C2",
+      "network": "EMMC_VDDI",
+      "reached": 49,
+      "max_extent_mm": 0.1061,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U8001.M5",
+      "network": "EMMC_CMD",
+      "reached": 1242,
+      "max_extent_mm": 1.8195,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U8001.M6",
+      "network": "EMMC_CLK",
+      "reached": 1242,
+      "max_extent_mm": 1.7454,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U8001.N2",
+      "network": "GND",
+      "reached": 49,
+      "max_extent_mm": 0.1061,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U8001.N5",
+      "network": "GND",
+      "reached": 49,
+      "max_extent_mm": 0.1061,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    },
+    {
+      "terminal": "U8001.C4",
+      "network": "GND",
+      "reached": 49,
+      "max_extent_mm": 0.1061,
+      "ordinary_sites": 0,
+      "within_1p50_mm_ground_via": 0,
+      "closest_representatives": []
+    }
+  ],
+  "passives_and_vbat_tail": {
+    "0.35": [
+      {
+        "terminal": "U25.10",
+        "network": "WIFI_XIN",
+        "reached": 5513,
+        "max_extent_mm": 3.4238,
+        "ordinary_sites": 14,
+        "within_1p50_mm_ground_via": 14,
+        "closest_representatives": [
+          {
+            "position_mm": [
+              65.8625,
+              21.525
+            ],
+            "nearest_existing_ground_via_mm": 0.73623
+          }
+        ]
+      },
+      {
+        "terminal": "U25.11",
+        "network": "WIFI_XOUT",
+        "reached": 11222,
+        "max_extent_mm": 4.2426,
+        "ordinary_sites": 253,
+        "within_1p50_mm_ground_via": 93,
+        "closest_representatives": [
+          {
+            "position_mm": [
+              65.8625,
+              21.525
+            ],
+            "nearest_existing_ground_via_mm": 0.73623
+          },
+          {
+            "position_mm": [
+              69.6125,
+              26.925
+            ],
+            "nearest_existing_ground_via_mm": 1.97314
+          },
+          {
+            "position_mm": [
+              69.9125,
+              26.95
+            ],
+            "nearest_existing_ground_via_mm": 1.68008
+          },
+          {
+            "position_mm": [
+              70.0375,
+              27.225
+            ],
+            "nearest_existing_ground_via_mm": 1.48813
+          }
+        ]
+      }
+    ],
+    "0.5": [
+      {
+        "terminal": "U25.10",
+        "network": "WIFI_XIN",
+        "reached": 5513,
+        "max_extent_mm": 3.4238,
+        "ordinary_sites": 0,
+        "within_1p50_mm_ground_via": 0,
+        "closest_representatives": []
+      },
+      {
+        "terminal": "U25.11",
+        "network": "WIFI_XOUT",
+        "reached": 11222,
+        "max_extent_mm": 4.2426,
+        "ordinary_sites": 201,
+        "within_1p50_mm_ground_via": 90,
+        "closest_representatives": [
+          {
+            "position_mm": [
+              69.7125,
+              26.925
+            ],
+            "nearest_existing_ground_via_mm": 1.87771
+          },
+          {
+            "position_mm": [
+              70.0125,
+              26.95
+            ],
+            "nearest_existing_ground_via_mm": 1.58592
+          },
+          {
+            "position_mm": [
+              70.0375,
+              27.25
+            ],
+            "nearest_existing_ground_via_mm": 1.48371
+          }
+        ]
+      }
+    ]
+  }
+}
