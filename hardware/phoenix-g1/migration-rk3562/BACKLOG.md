@@ -14,7 +14,7 @@
 | WIFI | Disponibile | — | — | — | — | — |
 | IO | Disponibile | — | — | — | — | — |
 | GND | Integrato | Classificare 121 via_dangling | Codex / Sol 6.2 | feature/gnd-audit-via | e222d45 / batch13 | 0c2fd0a · [Report](review/gnd-batch13-via-audit.md) · 0 collegamenti chiusi |
-| STACK | Disponibile | — | — | — | — | — |
+| STACK | In lavorazione | Stack-up e vincoli USB SS, MDI, memoria e RF | Codex / Sol 6.2 | feature/stack-high-speed | bba9966 / batch13 | Analisi documentale |
 | MECH | Disponibile | — | — | — | — | — |
 | BOM | Disponibile | — | — | — | — | — |
 | TEST | Pronto per integrazione | Piano prima accensione e collaudo | Codex / Sol 6.2 | feature/test-bringup-plan | 0c2fd0a / batch13 | 2026-11-30T13:04+01:00 · [Piano](/tmp/phoenix-test.VtFzqB/hardware/phoenix-g1/migration-rk3562/review/bringup-test-plan.md) · 0 collegamenti chiusi |
