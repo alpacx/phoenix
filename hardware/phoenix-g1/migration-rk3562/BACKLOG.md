@@ -13,11 +13,11 @@
 | USB | Disponibile | — | — | — | — | — |
 | WIFI | Disponibile | — | — | — | — | — |
 | IO | Disponibile | — | — | — | — | — |
-| GND | Disponibile | — | — | — | — | — |
+| GND | Integrato | Classificare 121 via_dangling | Codex / Sol 6.2 | feature/gnd-audit-via | e222d45 / batch13 | 0c2fd0a · [Report](review/gnd-batch13-via-audit.md) · 0 collegamenti chiusi |
 | STACK | Disponibile | — | — | — | — | — |
 | MECH | Disponibile | — | — | — | — | — |
 | BOM | Disponibile | — | — | — | — | — |
-| TEST | Disponibile | — | — | — | — | — |
+| TEST | In lavorazione | Piano prima accensione e collaudo | Codex / Sol 6.2 | feature/test-bringup-plan | 0c2fd0a / batch13 | 2026-11-30T13:01+01:00 |
 
 ### Chi aggiorna il registro e quando
 
