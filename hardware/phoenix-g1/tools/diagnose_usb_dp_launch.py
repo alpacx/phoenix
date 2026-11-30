@@ -2,11 +2,16 @@
 from pathlib import Path
 from collections import Counter,deque,defaultdict
 from functools import lru_cache
-import hashlib,json,math
+import argparse,hashlib,json,math
 import pcbnew as p
 from pcb_bounds import inflated_box
 from pcb_power_leg import make,ls,barrel
-r=Path(__file__).resolve().parents[1]/'migration-rk3562/experiments/phy-power-parallel';base=json.loads((r/'layout-npu-c434-paired-load.json').read_text());src=r/base['board'];assert hashlib.sha256(src.read_bytes()).hexdigest()==base['sha256']
+r=Path(__file__).resolve().parents[1]/'migration-rk3562/experiments/phy-power-parallel'
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--checkpoint', type=Path, default=r/'layout-npu-c434-paired-load.json')
+parser.add_argument('--output', type=Path, default=r/'usb-dp-b6-physical-barriers.json')
+args = parser.parse_args()
+base=json.loads(args.checkpoint.read_text());src=args.checkpoint.parent/base['board'];assert hashlib.sha256(src.read_bytes()).hexdigest()==base['sha256']
 b=p.LoadBoard(str(src));j=b.FindFootprintByReference('J1');q=j.FindPadByNumber('B6');goal=j.FindPadByNumber('A6');start=tuple(q.GetPosition());code=q.GetNetCode();fc=p.F_Cu;V=lambda at:p.VECTOR2I(*at)
 box=inflated_box(q,4000000);objects=[o for o in [*b.GetTracks(),*(q for f in b.GetFootprints() for q in f.Pads())] if box.Intersects(o.GetBoundingBox())]
 labels={o.m_Uuid.AsString():dict(net=o.GetNetname(),kind=o.GetClass(),label=o.GetParentFootprint().GetReference()+'.'+o.GetNumber() if isinstance(o,p.PAD) else None) for o in objects}
@@ -45,4 +50,4 @@ for key,count in cut.most_common():
     info=labels[key];row=dict(id=key,**info,unique_blocked_edges=count)
     if info['kind'] in ('PCB_TRACK','PCB_VIA'):row['with_object_removed']=walk(frozenset([key]))[0]
     tests.append(row)
-(r/'usb-dp-b6-physical-barriers.json').write_text(json.dumps(dict(parent_sha256=base['sha256'],base=fixed,individual=tests),indent=2)+'\n');print(fixed,tests)
+args.output.write_text(json.dumps(dict(parent_sha256=base['sha256'],base=fixed,individual=tests),indent=2)+'\n');print(fixed,tests)
