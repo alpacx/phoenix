@@ -6,7 +6,7 @@
 
 | ID | Stato del lotto | Obiettivo del lotto | Responsabile / sessione | Feature branch | Commit base / checkpoint padre | Ultimo aggiornamento / consegna |
 |---|---|---|---|---|---|---|
-| ETH | Da correggere | RGMII, MDIO, reset e alimentazione PHY | Codex / Sol 6.2 | feature/eth-phy-routing | c6692a1 / batch13 | 0 collegamenti chiusi. Candidato PHY_SW disponibile nel worktree locale; qualifica elettrica e margine di fabbricazione aperti. MDI in attesa di STACK. Prenotazione mantenuta. |
+| ETH | In lavorazione | Riassetto PHY e corridoi RGMII/MDIO | Codex / Sol 6.2 | feature/eth-phy-routing | beac332 / batch13-pwr-local | Zone U1 e U5 già prenotate. |
 | MEM | Integrato | Byte lane, clock, comandi e 1,1 V sul lato U2 | Codex / Sol 6.2 | feature/mem-u2-bundle | 542b4e0 / batch13 | Candidato locale 1,1 V verificato. 3 tratti allargati, 0 collegamenti chiusi. Segnali e alimentazioni aperte residui nel report. [Candidato CAD](experiments/phy-power-parallel/layout-mem-u2-local-width.json) integrato come esperimento sul batch13. |
 | PWR | Integrato | Distribuzione e rail locali U4/PMIC | Codex / Sol 6.2 | feature/power-pmic-bundle | 727adec / batch13 | 1 collegamento chiuso C415–U4.48. [Verifiche](experiments/phy-power-parallel/runs/batch13-pwr-local). Checkpoint corrente, 294 collegamenti aperti. |
 | FLASH | Da correggere | Bundle storage, radio e I/O lato periferiche | Codex / Sol 6.2 | feature/storage-radio-io | a5070a8 / batch13 | 0 collegamenti chiusi. [Verifiche](https://github.com/alpacx/phoenix/tree/feature/storage-radio-io/hardware/phoenix-g1/migration-rk3562/review/storage-radio-io-batch13). Prenotazione mantenuta. |
