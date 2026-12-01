@@ -1,0 +1,435 @@
+{
+  "$schema": "https://schemas.kicad.org/drc.v1.json",
+  "coordinate_units": "mm",
+  "date": "2026-12-01T16:21:19",
+  "ignored_checks": [
+    {
+      "description": "Footprint has no courtyard defined",
+      "key": "missing_courtyard"
+    },
+    {
+      "description": "Track endpoint not centered on via",
+      "key": "track_not_centered_on_via"
+    },
+    {
+      "description": "Tuning profile track geometries",
+      "key": "tuning_profile_track_geometries"
+    },
+    {
+      "description": "Footprint doesn't match symbol's footprint filters",
+      "key": "footprint_filters_mismatch"
+    },
+    {
+      "description": "Footprint component type doesn't match footprint pads",
+      "key": "footprint_type_mismatch"
+    }
+  ],
+  "included_severities": [
+    "error",
+    "warning"
+  ],
+  "kicad_version": "10.0.7",
+  "schematic_parity": [],
+  "source": "phy-joint.kicad_pcb",
+  "unconnected_items": [
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pista [+3V3_SYS] su B.Cu, lung. 1.3800 mm",
+          "pos": {
+            "x": 59.1,
+            "y": 4.0
+          },
+          "uuid": "57f6fcb8-9ade-4376-b904-30559c489c69"
+        },
+        {
+          "description": "Pista [+3V3_SYS] su F.Cu, lung. 0.0250 mm",
+          "pos": {
+            "x": 60.575,
+            "y": 3.775
+          },
+          "uuid": "2dc5f49c-1b64-4612-bab0-cf5a101ddf1d"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    }
+  ],
+  "violations": [
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1912 mm)",
+      "items": [
+        {
+          "description": "Pista [PMIC_VDC] su B.Cu, lung. 0.5233 mm",
+          "pos": {
+            "x": 58.98,
+            "y": 4.95
+          },
+          "uuid": "16026682-f4b7-4b93-9efc-ca1af6560c4b"
+        },
+        {
+          "description": "Via [GND] su F.Cu - B.Cu",
+          "pos": {
+            "x": 58.4,
+            "y": 4.8
+          },
+          "uuid": "22adbd94-d53e-441a-af57-97409ae98b59"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1904 mm)",
+      "items": [
+        {
+          "description": "Via [PMIC_VDC] su F.Cu - B.Cu",
+          "pos": {
+            "x": 59.35,
+            "y": 4.75
+          },
+          "uuid": "2a6f5b85-3ba6-45db-9c3b-4037a0209c44"
+        },
+        {
+          "description": "Pista [+1V8_SYS] su F.Cu, lung. 0.0250 mm",
+          "pos": {
+            "x": 59.55,
+            "y": 4.275
+          },
+          "uuid": "e8d2a794-e8e2-45f8-9c60-0831992798cc"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Elementi che cortocircuitano (coll GND e +1V8_SYS)",
+      "items": [
+        {
+          "description": "Piazzola 2 [GND] di C425 su F.Cu",
+          "pos": {
+            "x": 58.5,
+            "y": 3.15
+          },
+          "uuid": "cd29a783-fa33-4a85-a7ac-b01086bd75e2"
+        },
+        {
+          "description": "Via [+1V8_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 58.225,
+            "y": 2.45
+          },
+          "uuid": "fe3c99bb-488a-4d64-ad88-7a682d87ae41"
+        }
+      ],
+      "severity": "error",
+      "type": "shorting_items"
+    },
+    {
+      "description": "Elementi che cortocircuitano (coll +1V8_SYS e GND)",
+      "items": [
+        {
+          "description": "Pista [+1V8_SYS] su F.Cu, lung. 1.4162 mm",
+          "pos": {
+            "x": 59.55,
+            "y": 1.95
+          },
+          "uuid": "7aa94848-7a57-40d7-91d2-391a3b30a084"
+        },
+        {
+          "description": "Piazzola 2 [GND] di C425 su F.Cu",
+          "pos": {
+            "x": 58.5,
+            "y": 3.15
+          },
+          "uuid": "cd29a783-fa33-4a85-a7ac-b01086bd75e2"
+        }
+      ],
+      "severity": "error",
+      "type": "shorting_items"
+    },
+    {
+      "description": "Elementi che cortocircuitano (coll +1V8_SYS e GND)",
+      "items": [
+        {
+          "description": "Pista [+1V8_SYS] su F.Cu, lung. 2.2771 mm",
+          "pos": {
+            "x": 59.55,
+            "y": 1.95
+          },
+          "uuid": "72c8689e-4fc4-4fa5-8486-9ff4179f25ab"
+        },
+        {
+          "description": "Piazzola 2 [GND] di C425 su F.Cu",
+          "pos": {
+            "x": 58.5,
+            "y": 3.15
+          },
+          "uuid": "cd29a783-fa33-4a85-a7ac-b01086bd75e2"
+        }
+      ],
+      "severity": "error",
+      "type": "shorting_items"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0566 mm)",
+      "items": [
+        {
+          "description": "Pista [+1V8_SYS] su F.Cu, lung. 1.2728 mm",
+          "pos": {
+            "x": 59.3,
+            "y": 2.65
+          },
+          "uuid": "35ff5afb-4ffb-460b-87df-8c305a07eb44"
+        },
+        {
+          "description": "Piazzola 2 [GND] di C425 su F.Cu",
+          "pos": {
+            "x": 58.5,
+            "y": 3.15
+          },
+          "uuid": "cd29a783-fa33-4a85-a7ac-b01086bd75e2"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1904 mm)",
+      "items": [
+        {
+          "description": "Pista [+1V8_SYS] su F.Cu, lung. 0.1500 mm",
+          "pos": {
+            "x": 59.55,
+            "y": 4.275
+          },
+          "uuid": "07fc3b96-d83d-4602-8422-b913820d32e3"
+        },
+        {
+          "description": "Via [PMIC_VDC] su F.Cu - B.Cu",
+          "pos": {
+            "x": 59.35,
+            "y": 4.75
+          },
+          "uuid": "2a6f5b85-3ba6-45db-9c3b-4037a0209c44"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1950 mm)",
+      "items": [
+        {
+          "description": "Via [GND] su F.Cu - B.Cu",
+          "pos": {
+            "x": 58.4,
+            "y": 4.8
+          },
+          "uuid": "22adbd94-d53e-441a-af57-97409ae98b59"
+        },
+        {
+          "description": "Pista [PMIC_VDC] su B.Cu, lung. 0.6100 mm",
+          "pos": {
+            "x": 58.61,
+            "y": 5.32
+          },
+          "uuid": "a94e6080-0e43-4003-bd1f-859509f77df5"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1381 mm)",
+      "items": [
+        {
+          "description": "Piazzola 1 [PMIC_SW5] di L405 su F.Cu",
+          "pos": {
+            "x": 61.2,
+            "y": 1.4
+          },
+          "uuid": "073eefeb-6e83-47ed-96b0-c4a95b9edba2"
+        },
+        {
+          "description": "Piazzola 1 [+3V3_SYS] di C425 su F.Cu",
+          "pos": {
+            "x": 60.4,
+            "y": 3.15
+          },
+          "uuid": "b27cf777-8038-41b2-bc08-021df21db3ba"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1250 mm)",
+      "items": [
+        {
+          "description": "Piazzola 1 [+3V3_SYS] di C425 su F.Cu",
+          "pos": {
+            "x": 60.4,
+            "y": 3.15
+          },
+          "uuid": "b27cf777-8038-41b2-bc08-021df21db3ba"
+        },
+        {
+          "description": "Piazzola 2 [+1V8_SYS] di L405 su F.Cu",
+          "pos": {
+            "x": 59.8,
+            "y": 1.4
+          },
+          "uuid": "cfbed162-1397-42fa-a2ac-b18e8aecef02"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.0000 mm)",
+      "items": [
+        {
+          "description": "Piazzola 2 [GND] di C425 su F.Cu",
+          "pos": {
+            "x": 58.5,
+            "y": 3.15
+          },
+          "uuid": "cd29a783-fa33-4a85-a7ac-b01086bd75e2"
+        },
+        {
+          "description": "Via [+1V8_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 58.225,
+            "y": 2.45
+          },
+          "uuid": "fe3c99bb-488a-4d64-ad88-7a682d87ae41"
+        }
+      ],
+      "severity": "error",
+      "type": "hole_clearance"
+    },
+    {
+      "description": "Courtyards overlap",
+      "items": [
+        {
+          "description": "Impronta L405",
+          "pos": {
+            "x": 60.5,
+            "y": 1.4
+          },
+          "uuid": "0eeda68f-58f6-427b-a66f-408fbea5f7db"
+        },
+        {
+          "description": "Impronta C425",
+          "pos": {
+            "x": 59.45,
+            "y": 3.15
+          },
+          "uuid": "14e204d5-ae38-495f-8579-e8433d60f699"
+        }
+      ],
+      "severity": "error",
+      "type": "courtyards_overlap"
+    },
+    {
+      "description": "Courtyards overlap",
+      "items": [
+        {
+          "description": "Impronta C425",
+          "pos": {
+            "x": 59.45,
+            "y": 3.15
+          },
+          "uuid": "14e204d5-ae38-495f-8579-e8433d60f699"
+        },
+        {
+          "description": "Impronta C435",
+          "pos": {
+            "x": 57.3,
+            "y": 1.4
+          },
+          "uuid": "9e68253e-785d-47b1-876d-f33279306811"
+        }
+      ],
+      "severity": "error",
+      "type": "courtyards_overlap"
+    },
+    {
+      "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+      "items": [
+        {
+          "description": "Pista [+1V8_SYS] su F.Cu, lung. 2.2771 mm",
+          "pos": {
+            "x": 59.55,
+            "y": 1.95
+          },
+          "uuid": "72c8689e-4fc4-4fa5-8486-9ff4179f25ab"
+        },
+        {
+          "description": "Piazzola 2 [GND] di C425 su F.Cu",
+          "pos": {
+            "x": 58.5,
+            "y": 3.15
+          },
+          "uuid": "cd29a783-fa33-4a85-a7ac-b01086bd75e2"
+        }
+      ],
+      "severity": "error",
+      "type": "solder_mask_bridge"
+    },
+    {
+      "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+      "items": [
+        {
+          "description": "Pista [+1V8_SYS] su F.Cu, lung. 1.4162 mm",
+          "pos": {
+            "x": 59.55,
+            "y": 1.95
+          },
+          "uuid": "7aa94848-7a57-40d7-91d2-391a3b30a084"
+        },
+        {
+          "description": "Piazzola 2 [GND] di C425 su F.Cu",
+          "pos": {
+            "x": 58.5,
+            "y": 3.15
+          },
+          "uuid": "cd29a783-fa33-4a85-a7ac-b01086bd75e2"
+        }
+      ],
+      "severity": "error",
+      "type": "solder_mask_bridge"
+    },
+    {
+      "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+      "items": [
+        {
+          "description": "Via [+1V8_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 58.225,
+            "y": 2.45
+          },
+          "uuid": "fe3c99bb-488a-4d64-ad88-7a682d87ae41"
+        },
+        {
+          "description": "Piazzola 2 [GND] di C425 su F.Cu",
+          "pos": {
+            "x": 58.5,
+            "y": 3.15
+          },
+          "uuid": "cd29a783-fa33-4a85-a7ac-b01086bd75e2"
+        }
+      ],
+      "severity": "error",
+      "type": "solder_mask_bridge"
+    }
+  ],
+  "candidate_disposition": "REJECTED",
+  "remaining_minimum_joins": 288,
+  "open_join_net_delta": {
+    "PMIC_VDC": -1,
+    "+3V3_SYS": 1
+  }
+}
