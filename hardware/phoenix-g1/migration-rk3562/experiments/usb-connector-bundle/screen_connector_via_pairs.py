@@ -103,30 +103,51 @@ def screen_case(board, release_dm, release_cc2, guard):
     return {"removed_uuids": sorted(removed), "via_guard_mm": guard, "signals": results}
 
 
-def probe_cc2_recovery(source, position):
-    board = pcb.LoadBoard(str(source))
+def add_dp_barrel_after_cc2_release(board, position):
+    detached = [t for t in board.GetTracks()
+                if t.GetNetname() == "USB_CC2" and t.m_Uuid.AsString()[:8] in CC2_LOCAL_PREFIXES]
+    assert len(detached) == len(CC2_LOCAL_PREFIXES)
+    for track in detached:
+        board.Remove(track)
     via = pcb.PCB_VIA(board)
     via.SetViaType(pcb.VIATYPE_THROUGH)
     via.SetWidth(pcb.FromMM(.45))
     via.SetDrill(pcb.FromMM(.2))
     via.SetLayerPair(pcb.F_Cu, pcb.B_Cu)
     via.SetPosition(pcb.VECTOR2I(*(pcb.FromMM(coord) for coord in position)))
-    via.SetNetCode(board.FindNet("USB_DP").GetNetCode())
     board.Add(via)
+    via.SetNetCode(board.FindNet("USB_DP").GetNetCode())
+    return via.m_Uuid.AsString()
+
+
+def assert_serialized_dp_barrel(path, uuid):
+    # KiCad can reassign a via to copper at the same location when serializing.
+    # Inspect the saved record that the next router process actually reads.
+    import re
+    copper = path.read_text()
+    record = next(part.group() for part in re.finditer(r'^\t\(via\b.*?^\t\)', copper, re.M | re.S)
+                  if f'(uuid "{uuid}")' in part.group())
+    assert '(net "USB_DP")' in record and '(layers "F.Cu" "B.Cu")' in record, record
+
+
+def probe_cc2_recovery(source, position):
+    board = pcb.LoadBoard(str(source))
+    uuid = add_dp_barrel_after_cc2_release(board, position)
     first, second = TERMINALS["CC2"]
     with tempfile.TemporaryDirectory() as directory:
         temporary = Path(directory) / source.name
         pcb.SaveBoard(str(temporary), board)
+        assert_serialized_dp_barrel(temporary, uuid)
         run = subprocess.run(
             [sys.executable, str(TOOLS / "route_open_join.py"), str(temporary), str(temporary),
              "--a", first, "--b", second, "--layers", "F,In2,In3,B", "--margin", "1.65",
-             "--guard", ".45", "--grid", str(GRID), "--rip", ",".join(sorted(CC2_LOCAL_PREFIXES)),
-             "--dry"], capture_output=True, text=True)
+             "--guard", ".45", "--grid", str(GRID), "--dry"],
+            capture_output=True, text=True)
     if run.returncode not in (0, 2, 3):
         raise RuntimeError(run.stderr + run.stdout)
     result = json.loads(next(line for line in run.stdout.splitlines() if line.startswith("{")))
-    return {"occupied_dp_via_mm": position, "cc2_anchor": second,
-            "margin_mm": 1.65, "via_guard_mm": .45, **result}
+    return {"occupied_dp_via_mm": position, "serialized_barrel_net": "USB_DP",
+            "cc2_anchor": second, "margin_mm": 1.65, "via_guard_mm": .45, **result}
 
 
 def main():

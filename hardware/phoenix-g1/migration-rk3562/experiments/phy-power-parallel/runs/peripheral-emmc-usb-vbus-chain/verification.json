@@ -1,0 +1,162 @@
+{
+  "parent_sha256": "8eff00ccce542974621ba75257bfd8d7f493dd4e9acce836eb95d0ad05a97897",
+  "board_sha256": "e6c962789e35003b13d1f069149db188e68a79eceb55b31967e8ad01a788e313",
+  "drc_counts": {
+    "via_dangling": 121
+  },
+  "remaining_minimum_joins": 290,
+  "planes": [
+    {
+      "layer": "In1.Cu",
+      "outlines": 1,
+      "lost_mm2": 0,
+      "added_mm2": 0
+    },
+    {
+      "layer": "In4.Cu",
+      "outlines": 1,
+      "lost_mm2": 0,
+      "added_mm2": 0
+    }
+  ],
+  "preservation": {
+    "existing_pad_instances_preserved": 2008,
+    "existing_tracks_vias_preserved": 8834,
+    "explicitly_replaced_copper": {
+      "18219404-7e9c-46d5-aaef-6ca97da32c19": [
+        "VBUS_RAW",
+        0,
+        10200000,
+        4900000,
+        8750000,
+        6500000,
+        500000,
+        null
+      ],
+      "35bcb7b9-4a74-4e1e-b56a-e80809f631cb": [
+        "VBUS_PROTECTED",
+        0,
+        8250000,
+        11100000,
+        8250000,
+        9500000,
+        500000,
+        null
+      ]
+    },
+    "added_tracks_vias": 0,
+    "existing_connected_pad_groups_preserved": 140
+  },
+  "segments": [
+    {
+      "uuid": "18219404-7e9c-46d5-aaef-6ca97da32c19",
+      "net": "VBUS_RAW",
+      "layer": "F.Cu",
+      "length_mm": 2.159282288168918,
+      "original_width_mm": 0.5,
+      "new_width_mm": 0.7,
+      "resistance_20c_35um_copper_mohm_before": 2.1272015227446945,
+      "resistance_20c_35um_copper_mohm_after": 1.5194296591033534,
+      "reference_projected_mm2": 1.896651178184,
+      "reference_void_mm2": 0.0966519440865,
+      "continuity": {
+        "net": "VBUS_RAW",
+        "pads": [
+          "C1901.1",
+          "U24.9",
+          "U24.10",
+          "U24.11",
+          "U24.12",
+          "U24.13"
+        ],
+        "missing": []
+      },
+      "cut": {
+        "detached_from_source": {
+          "net": "VBUS_RAW",
+          "pads": [
+            "C1901.1",
+            "U24.9",
+            "U24.10",
+            "U24.11",
+            "U24.12",
+            "U24.13"
+          ],
+          "missing": [
+            "U24.10",
+            "U24.11",
+            "U24.12",
+            "U24.13",
+            "U24.9"
+          ]
+        },
+        "retained_target_bank": {
+          "net": "VBUS_RAW",
+          "pads": [
+            "U24.9",
+            "U24.10",
+            "U24.11",
+            "U24.12",
+            "U24.13"
+          ],
+          "missing": []
+        }
+      }
+    },
+    {
+      "uuid": "35bcb7b9-4a74-4e1e-b56a-e80809f631cb",
+      "net": "VBUS_PROTECTED",
+      "layer": "F.Cu",
+      "length_mm": 1.6,
+      "original_width_mm": 0.5,
+      "new_width_mm": 0.7,
+      "resistance_20c_35um_copper_mohm_before": 1.5762285714285715,
+      "resistance_20c_35um_copper_mohm_after": 1.1258775510204082,
+      "reference_projected_mm2": 1.50515457997,
+      "reference_void_mm2": 0.0,
+      "continuity": {
+        "net": "VBUS_PROTECTED",
+        "pads": [
+          "C1902.1",
+          "U24.4",
+          "U24.5",
+          "U24.6",
+          "U24.7",
+          "U24.8"
+        ],
+        "missing": []
+      },
+      "cut": {
+        "detached_from_source": {
+          "net": "VBUS_PROTECTED",
+          "pads": [
+            "C1902.1",
+            "U24.4",
+            "U24.5",
+            "U24.6",
+            "U24.7",
+            "U24.8"
+          ],
+          "missing": [
+            "U24.4",
+            "U24.5",
+            "U24.6",
+            "U24.7",
+            "U24.8"
+          ]
+        },
+        "retained_target_bank": {
+          "net": "VBUS_PROTECTED",
+          "pads": [
+            "U24.4",
+            "U24.5",
+            "U24.6",
+            "U24.7",
+            "U24.8"
+          ],
+          "missing": []
+        }
+      }
+    }
+  ]
+}

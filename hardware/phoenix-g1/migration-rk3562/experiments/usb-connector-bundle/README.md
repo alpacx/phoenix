@@ -75,3 +75,39 @@ USB=hardware/phoenix-g1/migration-rk3562/experiments/usb-connector-bundle
 "$KICAD_PYTHON" "$USB/widen_vbus.py" --parent layout-eth-rxd2-strap.json --name eth-rxd2-usb-vbus-width
 "$KICAD_PYTHON" "$USB/screen_connector_via_pairs.py"
 ```
+
+## Riassetto USB sul checkpoint eMMC
+
+Il [riassetto di U9 e CC2](emmc-usb-placement.json) parte dal
+[checkpoint eMMC](../phy-power-parallel/layout-peripheral-rxd0-emmc-vccq.json)
+e mantiene il ponte D−. Su copie temporanee libera i raccordi locali
+CC1, CC2 e massa di U9 e il lancio CC2 di J1. Nella finestra x = 9,50–13,75 mm,
+y = 14,25–19,25 mm, con griglia di posa da 0,25 mm, quattro orientazioni
+e controllo rame e cortili su entrambi i lati, trova 16 pose posteriori
+e zero frontali. Prova tre ordini di ripristino per ciascuna posa, per un
+totale di 48. Dieci pose consentono il primo tratto da J1.B5 a U9.5,
+ma nessuna consente a seguire D+. Nei 16 tentativi che ripristinano prima
+i due ritorni U9, nessuno raggiunge il raccordo CC1 al ramo di J1.
+Le geometrie parziali restano diagnostiche.
+
+La prova indipendente occupa il sito (7,05 mm, 20,55 mm) con una via D+.
+La via CC2 originale e il suo lancio vengono rimossi prima del salvataggio
+e il file ricaricato dal router contiene il net USB_DP per la via
+provvisoria. Il ripristino di CC2 resta chiuso in tutte le otto
+combinazioni di rilascio del rame locale CC1, VBUS_RAW e +3V3_AON.
+Il risultato vale per il sito D+ e la finestra provati.
+La stessa verifica di serializzazione è stata applicata anche alla
+[prova RXD2](eth-rxd2-connector-via-pairs.json), che conferma l'esito negativo.
+
+Il [coupon indipendente VBUS](../phy-power-parallel/runs/peripheral-emmc-usb-vbus-chain/README.md)
+allarga due tratti critici a monte e a valle di U24. Mantiene
+290 unioni aperte, 121 firme DRC, gli stessi poligoni di massa e
+916 coppie di layout più quattro del selettore.
+
+Dalla root, con `KICAD_PYTHON` definito sopra
+
+```sh
+USB=hardware/phoenix-g1/migration-rk3562/experiments/usb-connector-bundle
+"$KICAD_PYTHON" "$USB/screen_emmc_usb_placement.py"
+"$KICAD_PYTHON" "$USB/widen_vbus_chain.py"
+```
