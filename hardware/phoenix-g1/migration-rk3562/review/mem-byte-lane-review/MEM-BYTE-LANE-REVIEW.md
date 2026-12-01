@@ -1,6 +1,6 @@
 # Escape LPDDR4 · byte 0 del canale B
 
-**Per il prossimo tentativo, tenere In3** come primo corridoio da riprogettare per DQS0±. Conservare In2 come opzione mirata per singoli DQ dopo la verifica delle interferenze con FLASH e PWR. Entrambe le assegnazioni misurate richiedono un nuovo escape congiunto. **Zero collegamenti chiusi.**
+**Per il prossimo tentativo, tenere In3** come primo corridoio da riprogettare per DQS0±. Conservare In2 come opzione mirata per singoli DQ dopo la verifica delle interferenze con FLASH e PWR. Tutte e tre le assegnazioni misurate richiedono un nuovo escape congiunto. **Zero collegamenti chiusi.**
 
 L'analisi usa il [checkpoint adottato PHY_CFG_EXT](../../experiments/phy-power-parallel/layout-eth-cfg-ext.json), SHA-256 `dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0`. KiCad 10.0.7 conferma 289 unioni aperte e 121 segnalazioni `via_dangling`. Per UUID, coordinate, descrizione e severità coincidono con il DRC archiviato del checkpoint e con quello del batch13. Sono vie passanti di 63 reti LPDDR4, 58 a U1 e 63 a U2, secondo l'inventario dei gruppi connessi. Tutte le 290 vie GND hanno rame su In1 e In4 con il centro nei rispettivi riempimenti. L'audit storico spiega come distinguere questi gruppi dal rame dei ritorni. [Audit delle 121 vie](../gnd-batch13-via-audit.md)
 
@@ -40,6 +40,26 @@ I lanci DQS usano come punti di confronto le cuciture GND comuni In1/In4 più vi
 
 **Ostacoli prioritari.** In A il DQ0 entra nel margine del ramo `+1V1_LPDDR4` su In3 presso (29,759, 14,871) e della via a (30,200, 15,200), che resta un ostacolo di foratura anche in B. In B il DQ0 incontra inoltre `+3V3_IO` a partire da (33,255, 14,896), `EMMC_D0` presso (34,129, 14,902) ed `EXP_GPIO1` presso (34,803, 14,907). Le deviazioni DQS di B entrano nel margine delle vie del rail a (29,875, 10,600) e (33,400, 9,400). Sono coordinate del primo campione o del centro via, distinte nel JSON per oggetto. [Dati e UUID](geometry.json)
 
+## C · Byte lane intera sul retro con settore DQS separato
+
+Ho aggiunto una geometria comune su B.Cu, con In4 come riferimento del tronco. Le 11 reti partono dalle stesse vie passanti e includono un tratto parallelo di 6 mm fra x 34 e 40 mm. I centri DQS sono a y 11,250 e 11,650 mm. I centri DQ/DM sono distribuiti a passo 0,400 mm da y 12,450 a 15,650 mm. Con larghezza 0,200 mm, il settore DQS occupa 0,600 mm, il banco DQ/DM 3,400 mm e il gap fra i due 0,600 mm. Il totale è **4,600 mm da bordo rame a bordo rame**, pari a **5,000 mm** includendo 0,200 mm di margine esterno per lato. I raccordi laterali a questo inviluppo confluiscono dalle coordinate nella tabella dei terminali.
+
+| Misura | C1 · ordine DQS di U2 nel tronco | C2 · ordine DQS di U1 nel tronco |
+| --- | ---: | ---: |
+| Lunghezza minima–massima fra via e via | 18,538–21,271 mm | 18,538–21,271 mm |
+| Lunghezze DQS N / P fra via e via | 20,402 / 19,863 mm | 20,072 / 20,207 mm |
+| Riscontri rete/oggetto su tutta la lane | 376 | 371 |
+| Oggetti estranei distinti lungo x 34–40 mm | 79 | 79 |
+| Campioni DQS senza In4 nel tronco orizzontale | 0 mm | 0 mm |
+| DQ/DM senza In4 nel tronco, somma delle nove tracce | 15,975 mm | 15,975 mm |
+| Inversione DQS fra raccordi sullo stesso strato | Lato U1, circa (42,317, 13,092) | Lato U2, circa (31,560, 12,127) |
+
+Fra x 34 e 40 mm si incontrano **36 pad, 22 vie e 21 segmenti**. Il tratto DQS a y 11,250 mm passa per i pad dell'eMMC, incluso U8001.C2 a (35,250, 11,250) su EMMC_VDDI. Il banco dati raggiunge la finestra di U8001.A3 a (35,750, 12,250) e di altri pad. Compare anche il ramo D0 intorno a (35,0, 14,2), il ramo da 1,1 V a (34,0, 14,1) e la via GND a (38,0, 14,95). Le polilinee del tronco, con passo regolare, danno il margine nominale fra conduttori. Nei punti di ingresso e uscita i segmenti diagonali possono avvicinarsi alle adiacenze del tronco. Il DQ2 ha il maggiore vuoto aggregato nel tronco, pari a 3,500 mm su 6 mm.
+
+**Riassetto minimo osservato.** La topologia di C richiede una nuova finestra B.Cu che aggiri il footprint U8001 e lasci spazio al ritorno. Uno spostamento del solo rame di D0 lascerebbe i pad nella finestra. Per mantenere la finestra fissa servirebbe invece valutare lo spostamento dell'eMMC, dei suoi collegamenti e del rail DDR. In entrambi gli ordini, quantomeno uno dei due raccordi DQS deve cambiare percorso sui lanci in cui si inverte l'ordine. Per le geometrie fissate, il grafo dei conflitti fra coppie a meno di 0,3999 mm pone un limite inferiore di **sette percorsi da ritoccare presso U2 e otto presso U1** in ciascuna variante. Il limite viene calcolato separatamente per settore e conta il più piccolo insieme di percorsi che tocca tutte le coppie in conflitto. Il conteggio indica il minimo per eliminare i conflitti rilevati fra le tracce attuali. La realizzabilità dei nuovi raccordi richiede una verifica separata. Il trasloco del tronco cambia il grafo e richiede una nuova misura.
+
+**Esito C.** Il retro dà continuità in proiezione alle due mezzerie DQS e alla mezzeria DQ3 nel tratto parallelo. La contesa con le piazzole eMMC, il 1,1 V e il riferimento dei DQ/DM rende il trasferimento coerente meno adatto del riassetto locale In3 come prossimo tentativo. La regione B.Cu resta da rivalutare soltanto con una riserva congiunta MEM/FLASH/PWR e un nuovo corridoio. Zero chiusure.
+
 ## Riserva di alimentazione e piano di lavoro
 
 1. **Riservare con PWR, FLASH e STACK** le vie di lancio delle 11 reti e la finestra iniziale fra x 26,35–48,45 e y 9,42–16,55 mm su F.Cu/In2/In3, con In1/In4 per ritorni e antipad. L'inviluppo include 0,45 mm oltre i centri estremi dei tratti misurati. La riserva è una proposta da riallineare prima del routing, insieme alle uscite CK e CA, al ramo DDR di L403.2 e alle risorse eMMC/IO. Rendere esplicito il conflitto In2 con `EMMC_D0`, `EXP_GPIO1` e `+3V3_IO` prima di considerare spostamenti di rame.
@@ -55,9 +75,9 @@ I lanci DQS usano come punti di confronto le cuciture GND comuni In1/In4 più vi
 
 ## Metodo e riproduzione
 
-Campioni alla mezzeria distanziati ≤0,025 mm, larghezza comune 0,20 mm, margini di screening da bordo pista di 0,20 mm per rame estraneo e 0,25 mm per fori. Un riscontro indica che almeno un campione entra nell'inviluppo dell'oggetto. Le forme KiCad delle piste, pad e vie sono lette dal PCB, includendo i fori delle vie con pad interno disattivato. Per i riferimenti si leggono le zone GND salvate, includendo antipad e vuoti. Le stime non includono il conduttore di larghezza finita nella copertura della proiezione, i ritardi verticali, la continuità del percorso di corrente, la diafonia effettiva o l'impedenza. Le due opzioni sono screening finiti su un'immagine congelata del rame. Le lunghezze fra via e via più i raccordi locali non sono misure di ritardo da die a die.
+Campioni alla mezzeria distanziati ≤0,025 mm, larghezza comune 0,20 mm, margini di screening da bordo pista di 0,20 mm per rame estraneo e 0,25 mm per fori. Un riscontro indica che almeno un campione entra nell'inviluppo dell'oggetto. Le forme KiCad delle piste, pad e vie sono lette dal PCB, includendo i fori delle vie con pad interno disattivato. Per i riferimenti si leggono le zone GND salvate, includendo antipad e vuoti. Le stime non includono il conduttore di larghezza finita nella copertura della proiezione, i ritardi verticali, la continuità del percorso di corrente, la diafonia effettiva o l'impedenza. Le tre opzioni sono screening finiti su un'immagine congelata del rame. Le lunghezze fra via e via più i raccordi locali non sono misure di ritardo da die a die.
 
-La verifica riusa DRC nativo, `pcbnew`, inventario MEM, metodo di campionamento delle zone e polilinee dello studio DQS. Il calcolo aggiunge il confronto a coordinate fisse dei due gruppi di undici percorsi, con collisioni rispetto allo stato salvato e fra percorsi proposti. La seconda esecuzione con KiCad 10.0.7 ha rigenerato il JSON byte per byte. Il Python di KiCad per macOS ha emesso un avviso wxWidgets headless durante entrambe le analisi, concluse con codice zero. Eseguire dalla root del worktree.
+La verifica riusa DRC nativo, `pcbnew`, inventario MEM, metodo di campionamento delle zone e polilinee dello studio DQS. Il calcolo aggiunge il confronto a coordinate fisse dei gruppi di undici percorsi, con collisioni rispetto allo stato salvato e fra percorsi proposti. La seconda esecuzione con KiCad 10.0.7 ha rigenerato il JSON byte per byte. Il Python di KiCad per macOS ha emesso un avviso wxWidgets headless durante entrambe le analisi, concluse con codice zero. Eseguire dalla root del worktree.
 
 ```sh
 k=/Applications/KiCad/KiCad.app/Contents

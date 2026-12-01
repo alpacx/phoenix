@@ -43,7 +43,7 @@ position = lambda item: tuple(item.GetPosition())
 mm = lambda xy: [round(p.ToMM(v), 6) for v in xy]
 vec = lambda xy: p.VECTOR2I(*xy)
 vias = {uid(item): item for item in tracks if isinstance(item, via_type)}
-refs = {p.In2_Cu: p.In1_Cu, p.In3_Cu: p.In4_Cu}
+refs = {p.In2_Cu: p.In1_Cu, p.In3_Cu: p.In4_Cu, p.B_Cu: p.In4_Cu}
 planes = {
     layer: [zone.GetFilledPolysList(layer) for zone in board.Zones()
             if zone.GetNetname() == "GND" and zone.HasFilledPolysForLayer(layer)]
@@ -139,6 +139,8 @@ def screen(net, layer, path):
              if item.GetNetname() != net
              and any(bounds_intersect(bounds, start, end) for start, end in links)]
     hits = {}
+    trunk_uncovered = 0.0
+    trunk_hits = set()
     uncovered = 0.0
     outside_current_gap = 0.0
     run_length = max_gap = 0.0
@@ -148,6 +150,8 @@ def screen(net, layer, path):
             run_length = 0
         else:
             uncovered += measure
+            if 34000000 <= xy[0] <= 40000000:
+                trunk_uncovered += measure
             run_length += measure
             max_gap = max(max_gap, run_length)
             if min(math.dist(xy, pt) for pt in (a, b)) > 600000:
@@ -158,9 +162,13 @@ def screen(net, layer, path):
             copper = shape is not None and shape.Collide(point, copper_nm)
             hole = radius and math.dist(xy, position(item)) < radius
             if copper or hole:
+                if 34000000 <= xy[0] <= 40000000:
+                    trunk_hits.add(uid(item))
                 entry = hits.setdefault(uid(item), {
                     "net": item.GetNetname(), "type": type(item).__name__, "sample_xy_mm": mm(xy),
                     "item_position_mm": mm(position(item)), "copper": False, "hole": False,
+                    "pad": (f"{item.GetParentFootprint().GetReference()}.{item.GetNumber()}"
+                            if isinstance(item, p.PAD) else None),
                 })
                 entry["copper"] |= bool(copper)
                 entry["hole"] |= bool(hole)
@@ -172,6 +180,8 @@ def screen(net, layer, path):
         "longest_uncovered_run_mm": round(p.ToMM(max_gap), 3),
         "uncovered_beyond_0p6_from_both_launches_mm": round(p.ToMM(outside_current_gap), 3),
         "foreign_hits": dict(sorted(hits.items())),
+        "foreign_hits_in_x34_to_40": sorted(trunk_hits),
+        "uncovered_mm_in_x34_to_40": round(p.ToMM(trunk_uncovered), 3),
         "terminals_u2_u1": details,
     }
 
@@ -187,6 +197,10 @@ def samples(path):
 
 def pair_screen(assignment):
     results = []
+    def minimum_in_sector(distances, low, high):
+        values = [distance for distance, pt, _ in distances if low <= pt[0] < high]
+        return round(p.ToMM(min(values)), 4) if values else None
+
     for (net1, (layer1, path1)), (net2, (layer2, path2)) in combinations(assignment.items(), 2):
         links = list(zip(path2, path2[1:]))
         closest = (
@@ -200,6 +214,13 @@ def pair_screen(assignment):
                 "nets": [net1, net2], "same_layer": layer1 == layer2,
                 "sampled_xy_distance_mm": round(p.ToMM(nearest), 3),
                 "sample_xy_mm": mm(point),
+                "minimum_by_x_sector_mm": {
+                    label: minimum_in_sector(distances, low, high)
+                    for label, low, high in [
+                        ("U2", 0, 34000000), ("trunk", 34000000, 40000000),
+                        ("U1", 40000000, 90000000),
+                    ]
+                },
                 "first_path_within_0p4_mm_of_second_mm": round(
                     p.ToMM(sum(measure for distance, _, measure in distances if distance < 400000)), 3),
             })
@@ -223,6 +244,45 @@ options = {
         for net, path in direct.items()
     },
 }
+# Common rear-layer bus. DQS has its own sector, separated from DQ/DM.
+# Try each DQS order to show which endpoint bears the polarity crossover.
+singles = sorted(
+    (net for net in direct if "DQS" not in net),
+    key=lambda net: (direct[net][0][1], direct[net][1][1]),
+)
+strobe_p = "LPDDR4_DQS0P_B"
+strobe_n = "LPDDR4_DQS0N_B"
+
+def rear_bundle(strobes):
+    levels = dict(zip(strobes, (11250000, 11650000)))
+    levels.update({net: 12450000 + 400000 * idx for idx, net in enumerate(singles)})
+    return {net: (p.B_Cu, [path[0], (34000000, levels[net]),
+                           (40000000, levels[net]), path[-1]])
+            for net, path in direct.items()}
+
+options["C_rear_bus_U2_strobe_order"] = rear_bundle((strobe_n, strobe_p))
+options["C_rear_bus_U1_strobe_order"] = rear_bundle((strobe_p, strobe_n))
+
+def minimum_changes(assignment, pairs, sector):
+    conflict_edges = [set(row["nets"]) for row in pairs if row["same_layer"]
+                      and row["minimum_by_x_sector_mm"][sector] is not None
+                      and row["minimum_by_x_sector_mm"][sector] < 0.3999]
+    for count in range(len(assignment) + 1):
+        for changed in combinations(assignment, count):
+            if all(edge.intersection(changed) for edge in conflict_edges):
+                return {"pair_count": len(conflict_edges), "min_changed_paths": count,
+                        "example_changed_paths": changed}
+
+def assess(assignment):
+    pairs = pair_screen(assignment)
+    return {
+        "nets": {net: screen(net, layer, path) for net, (layer, path) in assignment.items()},
+        "pair_screen_below_0p4_mm": pairs,
+        "pair_change_lower_bound_by_sector": {
+            sector: minimum_changes(assignment, pairs, sector) for sector in ("U2", "trunk", "U1")
+        },
+    }
+
 results = {
     "board_sha256": digest,
     "drc": {"via_dangling": len(warned), "open_joins": len(drc["unconnected_items"]),
@@ -230,8 +290,7 @@ results = {
             "warned_by_package": audit,
             "warned_GND_vias": 0, "common_ground_bridges": len(bridges)},
     "options": {
-        name: {"nets": {net: screen(net, layer, path) for net, (layer, path) in assignment.items()},
-               "pair_screen_below_0p4_mm": pair_screen(assignment)}
+        name: assess(assignment)
         for name, assignment in options.items()
     },
 }
