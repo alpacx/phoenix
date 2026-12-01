@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint eMMC VCCQ](experiments/phy-power-parallel/layout-peripheral-rxd0-emmc-vccq.json) chiude N4–R8006.2. Restano **290 collegamenti aperti su 190 reti**. Conserva le 121 firme DRC e verifica 916 coppie più quattro del selettore USB. Alimentazione e timing restano da qualificare.
+
+## Checkpoint precedente ETH RXD0
+
 Il [checkpoint ETH RXD0 strap](experiments/phy-power-parallel/layout-eth-rxd0-strap.json) chiude R526.1–R507.2. Restano **291 collegamenti aperti su 190 reti**. Conserva le 121 firme DRC e i piani In1/In4. Verificate 915 coppie e quattro del selettore USB. U5.25 e il lato MAC restano aperti.
 
 ## Checkpoint precedente ETH RXD2 e strap
