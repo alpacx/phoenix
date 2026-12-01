@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint ETH RXD0 strap](experiments/phy-power-parallel/layout-eth-rxd0-strap.json) chiude R526.1–R507.2. Restano **291 collegamenti aperti su 190 reti**. Conserva le 121 firme DRC e i piani In1/In4. Verificate 915 coppie e quattro del selettore USB. U5.25 e il lato MAC restano aperti.
+
+## Checkpoint precedente ETH RXD2 e strap
+
 Il [checkpoint ETH RXD2 e strap](experiments/phy-power-parallel/layout-eth-rxd2-strap.json) aggiunge R524.1 al gruppo RXD2. Restano **292 collegamenti aperti su 190 reti**. Il confronto conserva le 121 firme DRC e i piani In1/In4. Verificate 914 coppie più quattro del selettore USB. Restano aperti il collegamento verso U1.W2 e la qualifica elettrica.
 
 ## Checkpoint precedente ETH RXD2
