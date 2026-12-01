@@ -111,3 +111,33 @@ USB=hardware/phoenix-g1/migration-rk3562/experiments/usb-connector-bundle
 "$KICAD_PYTHON" "$USB/screen_emmc_usb_placement.py"
 "$KICAD_PYTHON" "$USB/widen_vbus_chain.py"
 ```
+
+## Traslazione lungo bordo sul checkpoint Ethernet CFG_EXT
+
+Sul [checkpoint Ethernet CFG_EXT](../phy-power-parallel/layout-eth-cfg-ext.json)
+abbiamo traslato insieme J1, U7, U8 e U9 lungo Y, con otto offset da ±0,25
+a ±1,00 mm. La quota X e la proiezione nominale oltre il bordo restano
+quelle del [disegno meccanico](../../review/mechanical-batch13-pwr-local.md).
+Il progetto non definisce una tolleranza del vano USB-C in Y. Le prove sono
+reversibili e qualsiasi adozione richiederebbe la verifica di apertura,
+inserzione, corsa del plug e ingombro del cavo.
+
+La ricerca trasla anche le piste e vie locali dei net CC1, CC2, D−,
+VBUS_RAW e massa interamente entro x < 9,20 mm e y = 14,25–25,75 mm.
+Cinque delle otto pose evitano sovrapposizioni di courtyard. Tutte
+presentano interferenze dei pad con piste estranee, da 11 a 39.
+La ricerca a griglia da 25 µm non trova alcun D+ fra B6 e A6, sia
+con il rame traslato sia liberando il lancio CC2. Le copie di prova non
+richiudono i raccordi ai punti fissi del PCB. Nessuna posa è adottata.
+[Risultati](eth-cfg-ext-usb-translation.json)
+
+Dalla root, con `KICAD_PYTHON` definito sopra
+
+```sh
+USB=hardware/phoenix-g1/migration-rk3562/experiments/usb-connector-bundle
+"$KICAD_PYTHON" "$USB/screen_connector_translation.py"
+```
+
+Il [coupon indipendente VBUS a larghezza graduata](../phy-power-parallel/runs/eth-cfg-ext-usb-vbus-shoulder/README.md)
+documenta anche il ramo verso U15 e verifica 917 coppie di layout più
+quattro del selettore senza variazioni di DRC, piani di massa o unioni.
