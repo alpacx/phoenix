@@ -1,0 +1,164 @@
+{
+  "parent_sha256": "c0f5cbd0d09839608ac64f4faee5bc33324c5e2d9c1dd30c5398b45004ef4d90",
+  "sha256": "1e54c044a35b166edd802652dcfbd7e4d39035d457c92c8018a53b201a42df82",
+  "remaining_minimum_joins": 295,
+  "previous_pairs_verified": 911,
+  "local_pairs_verified": 33,
+  "preservation": {
+    "existing_pad_instances_preserved": 2008,
+    "existing_tracks_vias_preserved": 8799,
+    "explicitly_replaced_copper": {
+      "0a0fbf6d-eefc-4546-bada-4cdc39688e7c": [
+        "PHY_SW",
+        0,
+        61200000,
+        28600000,
+        60860869,
+        28260869,
+        200000,
+        null
+      ],
+      "af757493-03ec-4b52-8bf8-0738a0601add": [
+        "PHY_SW",
+        0,
+        60350000,
+        27850000,
+        58362500,
+        28585529,
+        1550000,
+        null
+      ]
+    },
+    "added_tracks_vias": -1,
+    "existing_connected_pad_groups_preserved": 138
+  },
+  "new_drc": [],
+  "ground_plane_polygon_delta": {
+    "In1.Cu": {
+      "lost_mm2": 0.0,
+      "gained_mm2": 0.0
+    },
+    "In4.Cu": {
+      "lost_mm2": 0.0,
+      "gained_mm2": 0.0
+    }
+  },
+  "new_mechanical_reservations": [],
+  "changed_vias": [],
+  "switch": {
+    "width_mm": 1.55,
+    "head_nm": [
+      60500000,
+      28040000
+    ],
+    "trunk_length_before_mm": 2.1192355130662093,
+    "trunk_length_after_mm": 2.2060163507646537,
+    "removed_neck_length_mm": 0.4796036596211501,
+    "pad_overlap_mm2_lower_bound": 0.016920114123,
+    "pad_area_mm2": 0.12,
+    "copper_union_area_before_mm2": 5.7618684794265,
+    "copper_union_area_after_mm2": 5.80927855091,
+    "in1_uncovered_copper_mm2": 0.0,
+    "nearest_foreign_objects": [
+      {
+        "object": "U5.31",
+        "net": "",
+        "uuid": "f7609c40-061d-483a-a04f-d85815fc4fc0",
+        "clearance_lower_bound_mm": 0.202619
+      },
+      {
+        "object": "+3V3_PHY",
+        "net": "+3V3_PHY",
+        "uuid": "fb32adca-6c7f-4197-b799-8cc87590cc07",
+        "clearance_lower_bound_mm": 0.213803
+      },
+      {
+        "object": "+3V3_PHY",
+        "net": "+3V3_PHY",
+        "uuid": "97f8b439-efdf-413d-b242-5f8c074196dd",
+        "clearance_lower_bound_mm": 0.225
+      },
+      {
+        "object": "+3V3_PHY",
+        "net": "+3V3_PHY",
+        "uuid": "bdff9591-d015-46f5-9fb6-62305655d9e5",
+        "clearance_lower_bound_mm": 0.250877
+      },
+      {
+        "object": "U5.29",
+        "net": "+3V3_PHY",
+        "uuid": "f69d7768-5a97-4e96-9c3f-c665b5672c5e",
+        "clearance_lower_bound_mm": 0.258247
+      },
+      {
+        "object": "+1V0_PHY",
+        "net": "+1V0_PHY",
+        "uuid": "46743736-2990-40ce-b1eb-8754f2ac10bc",
+        "clearance_lower_bound_mm": 0.3
+      },
+      {
+        "object": "+3V3_PHY",
+        "net": "+3V3_PHY",
+        "uuid": "51300417-a7a4-4bdd-a12b-7239892abe16",
+        "clearance_lower_bound_mm": 0.359341
+      },
+      {
+        "object": "L501.2",
+        "net": "+1V0_PHY",
+        "uuid": "08d0ed57-3c91-467c-90cc-734ceae212de",
+        "clearance_lower_bound_mm": 0.4
+      }
+    ],
+    "nearest_ethernet_signals": [
+      {
+        "object": "PHY_CFG_LDO0",
+        "net": "PHY_CFG_LDO0",
+        "uuid": "7d7a616b-fafb-4c26-b58d-51e6a31b1072",
+        "clearance_lower_bound_mm": 0.409597
+      },
+      {
+        "object": "PHY_CFG_LDO0",
+        "net": "PHY_CFG_LDO0",
+        "uuid": "2b22e778-5c81-4aa4-b812-29d202b44dda",
+        "clearance_lower_bound_mm": 0.534597
+      },
+      {
+        "object": "U5.32",
+        "net": "PHY_CFG_EXT",
+        "uuid": "ace9bfb7-a29f-45bf-a17e-83a06fa3827d",
+        "clearance_lower_bound_mm": 0.590195
+      },
+      {
+        "object": "PHY_CFG_LDO0",
+        "net": "PHY_CFG_LDO0",
+        "uuid": "7b5ff12b-47e8-4266-a16b-bbe3ad9bb7d4",
+        "clearance_lower_bound_mm": 0.621149
+      },
+      {
+        "object": "PHY_CFG_LDO0",
+        "net": "PHY_CFG_LDO0",
+        "uuid": "c195c1bc-c34a-4ac3-a18b-1c0a5a27beef",
+        "clearance_lower_bound_mm": 0.925208
+      },
+      {
+        "object": "U5.33",
+        "net": "PHY_CFG_LDO0",
+        "uuid": "530fbadb-adc6-4923-9412-a8d21c0f3955",
+        "clearance_lower_bound_mm": 0.977772
+      },
+      {
+        "object": "PHY_RXCLK",
+        "net": "PHY_RXCLK",
+        "uuid": "11af9820-0dff-4844-b48e-945b17c61d59",
+        "clearance_lower_bound_mm": 1.035497
+      },
+      {
+        "object": "U5.27",
+        "net": "PHY_RXCLK",
+        "uuid": "1e1ad506-c3e8-41b0-9305-3e3671f90d04",
+        "clearance_lower_bound_mm": 1.04368
+      }
+    ],
+    "isolated_cut_detected": true
+  }
+}
