@@ -1,0 +1,627 @@
+{
+  "source_sha256": "08c392aa7f8707220e50f7ea5b22a68cfd1b7bab8b17f3bc5ad74350945c0389",
+  "local_window_mm": [
+    34.0,
+    4.5,
+    40.0,
+    13.0
+  ],
+  "pad_pitch_mm": 0.5,
+  "baseline_via_mm": [
+    0.45,
+    0.2
+  ],
+  "released_candidate_groups_by_net": {
+    "EMMC_3V3": 54,
+    "EMMC_D0": 2,
+    "EMMC_IO_1V8": 14,
+    "EMMC_RESET_N": 2,
+    "EMMC_STRB": 3,
+    "GND": 43
+  },
+  "variants": {
+    "untouched": {
+      "virtual_track_via_removals": [],
+      "virtual_removed_passives": [],
+      "screen": [
+        {
+          "terminal": "U8001.M5",
+          "network": "EMMC_CMD",
+          "reached": 39,
+          "max_extent_mm": 0.1458,
+          "ordinary_sites": 0,
+          "within_1p50_mm_ground_via": 0,
+          "closest_representatives": []
+        },
+        {
+          "terminal": "U8001.M6",
+          "network": "EMMC_CLK",
+          "reached": 670,
+          "max_extent_mm": 1.3363,
+          "ordinary_sites": 0,
+          "within_1p50_mm_ground_via": 0,
+          "closest_representatives": []
+        },
+        {
+          "terminal": "U8001.C2",
+          "network": "EMMC_VDDI",
+          "reached": 49,
+          "max_extent_mm": 0.1061,
+          "ordinary_sites": 0,
+          "within_1p50_mm_ground_via": 0,
+          "closest_representatives": []
+        },
+        {
+          "terminal": "U8001.N4",
+          "network": "EMMC_IO_1V8",
+          "reached": 210,
+          "max_extent_mm": 0.6295,
+          "ordinary_sites": 0,
+          "within_1p50_mm_ground_via": 0,
+          "closest_representatives": []
+        }
+      ]
+    },
+    "prior_release": {
+      "virtual_track_via_removals": [
+        "07d0c86a-52c1-48bc-86a1-5489dd248bab",
+        "0975f1cf-d32c-455f-a2ac-00bb0259025c",
+        "0f9d3008-ffab-467d-ab0f-aa63608b6c6f",
+        "33908bea-d6d5-43b2-adcf-e0febc5fb16f",
+        "3c9ca941-2008-4e9d-b7f5-71a97fc12d9c",
+        "43130775-8562-4afb-8bef-7f10e42669cb",
+        "47d1ce11-1066-4507-8013-8403b7c6d5fa",
+        "4b15c89d-e153-419c-ab82-7e9d4c6b90ed",
+        "4f8427f4-8385-4701-aae6-fa62d09d4ee2",
+        "6686c837-96f0-4021-953c-55d6f36b29a9",
+        "8296e329-2f10-46b4-81b6-301709f0dd6c",
+        "8adc3ebf-23cb-473e-9b2c-424fbc8e5c51",
+        "8b27a6f9-5f63-46d4-b9bd-ea7dc2b9491f",
+        "a5a397a2-b51c-44e8-9435-e1b3a52aae23",
+        "aaf1f472-d3af-45d2-a55c-407fac9ff63b",
+        "bded5af3-3225-4c00-bbc4-65f413d9eed6",
+        "c5f8b8ed-cf80-4b08-8f8d-e5e2682c5e39",
+        "d029148d-6e38-4f86-be0a-33dc85809e6b",
+        "ff987831-db60-4c6e-9029-8f7130ca6831"
+      ],
+      "virtual_removed_passives": [
+        "R8002",
+        "R8004",
+        "C8001"
+      ],
+      "screen": [
+        {
+          "terminal": "U8001.M5",
+          "network": "EMMC_CMD",
+          "reached": 1242,
+          "max_extent_mm": 1.8195,
+          "ordinary_sites": 0,
+          "within_1p50_mm_ground_via": 0,
+          "closest_representatives": []
+        },
+        {
+          "terminal": "U8001.M6",
+          "network": "EMMC_CLK",
+          "reached": 1242,
+          "max_extent_mm": 1.7454,
+          "ordinary_sites": 0,
+          "within_1p50_mm_ground_via": 0,
+          "closest_representatives": []
+        },
+        {
+          "terminal": "U8001.C2",
+          "network": "EMMC_VDDI",
+          "reached": 49,
+          "max_extent_mm": 0.1061,
+          "ordinary_sites": 0,
+          "within_1p50_mm_ground_via": 0,
+          "closest_representatives": []
+        },
+        {
+          "terminal": "U8001.N4",
+          "network": "EMMC_IO_1V8",
+          "reached": 1379,
+          "max_extent_mm": 2.4466,
+          "ordinary_sites": 0,
+          "within_1p50_mm_ground_via": 0,
+          "closest_representatives": []
+        }
+      ]
+    },
+    "local_emmc": {
+      "virtual_track_via_removals": [
+        "01dddd01-08da-4335-a457-7925782859a7",
+        "048c1913-e71a-4c78-a187-95abfc84d019",
+        "07d0c86a-52c1-48bc-86a1-5489dd248bab",
+        "0975f1cf-d32c-455f-a2ac-00bb0259025c",
+        "0b22d16f-8b78-4af8-be07-075d6d92d716",
+        "1b271a04-e0ac-4dcd-bfec-0b108a30c5c9",
+        "1b968a12-29ee-46bf-9ba7-e18dd0a9aa0a",
+        "1c740b9a-f3b0-47ae-8f5f-8d24f4552a5c",
+        "2896dc30-20c8-4ae3-a2bf-454dcabb05ca",
+        "29deedff-9c05-4265-be57-cd2b1b3a3327",
+        "31d737bb-2568-43ea-ad5c-480775b2bcc1",
+        "31f64fe6-6ef8-483a-b533-d649047c651d",
+        "33908bea-d6d5-43b2-adcf-e0febc5fb16f",
+        "3838b875-0a01-4cfd-a88c-d901642f1e78",
+        "38db7be1-b7a4-4687-9aac-ef85dd8d1ab7",
+        "3c9ca941-2008-4e9d-b7f5-71a97fc12d9c",
+        "414b5a7e-e552-4c94-830e-894b88369f5c",
+        "43130775-8562-4afb-8bef-7f10e42669cb",
+        "44d19fce-05e2-4c16-8d10-e4be08e8657c",
+        "47cee4d5-c0fe-4386-960f-0c92e29026f8",
+        "47d1ce11-1066-4507-8013-8403b7c6d5fa",
+        "4b15c89d-e153-419c-ab82-7e9d4c6b90ed",
+        "56f69d14-d209-475e-99fb-83ee43d901d1",
+        "5ea3b010-10e1-4117-81f4-8048c8c19353",
+        "64968671-2932-4574-8f01-d1a0b562afc1",
+        "65f32984-6bef-4365-b340-662c7e1a8976",
+        "65f647dd-7d9f-4d43-b0ac-06e5e82b841f",
+        "6686c837-96f0-4021-953c-55d6f36b29a9",
+        "69bf324c-b493-4fc7-aa2b-cd9a514ac316",
+        "6e7f560d-fc9d-405e-91b5-cc5802391694",
+        "78bcbba3-632c-49ad-a76c-756b7cc4466d",
+        "7c3f08cd-d847-4faf-afdc-cebbd9aedcd5",
+        "7edf18e4-8d31-43be-b860-8eb3f26dc069",
+        "842cf266-8d83-4400-a1c2-2ae45c7ad870",
+        "85f67388-74d1-43b6-8352-02855e08153a",
+        "86209a54-ec59-4922-8f44-7d9c2b89d606",
+        "881529b1-7cf4-4211-91f5-24a851041134",
+        "8adc3ebf-23cb-473e-9b2c-424fbc8e5c51",
+        "8b27a6f9-5f63-46d4-b9bd-ea7dc2b9491f",
+        "8f8bef4a-73ca-4cb1-827a-2eb9713f9009",
+        "92509c3d-51de-4586-8be8-42e39c140389",
+        "97387d25-d29b-4939-acff-76cb50ea4a0c",
+        "9c6ce617-3306-42bf-8161-72352026add3",
+        "a4c1bf33-1b8b-4881-b34c-0fd53a0aad37",
+        "a5a397a2-b51c-44e8-9435-e1b3a52aae23",
+        "aaf1f472-d3af-45d2-a55c-407fac9ff63b",
+        "af2df6fd-c78f-42b5-bb36-7e1ddb1dab65",
+        "b7f5bf4d-f21c-45c5-8a4a-7165e68d19f6",
+        "bded5af3-3225-4c00-bbc4-65f413d9eed6",
+        "be8aae45-5b4e-4b4d-ab9d-3956fd572dda",
+        "bed2899d-c1cd-42f8-ada9-2285e77f8f99",
+        "bf60989c-10b3-4d76-89f4-70d703c09370",
+        "c16c3aa5-f1d7-4ce6-871c-44611fae79b9",
+        "c5f8b8ed-cf80-4b08-8f8d-e5e2682c5e39",
+        "c6c276bc-9398-4ded-94bc-69176fe3d696",
+        "cbab1618-44b1-4cd2-b1b1-a86970d129e6",
+        "cf67968a-80eb-42c3-96dc-abbd3832c56b",
+        "d029148d-6e38-4f86-be0a-33dc85809e6b",
+        "d0ec70c0-b50f-4283-bb11-f07b6ec34f86",
+        "d259e91f-eb5d-40c5-8cff-91ff11598496",
+        "d581d2a4-6ba5-449b-88f4-bc1a0e7efff8",
+        "e25136b6-ea2f-441a-abce-857fe8d6b8e5",
+        "e2fabc78-1dd7-40d2-907f-dd6f6eb71b9c",
+        "e6da108e-6ec7-4fc3-8806-2fe446a6fbc7",
+        "e7d919d1-5ae7-4e26-80df-c761f3695b6c",
+        "f6573a2e-d0d8-42dd-ad91-a26460b90e5d",
+        "f91ea28b-6747-4b51-af8a-8de37522803d",
+        "f9249f0f-5022-4cab-afca-59a74749ae44",
+        "fbd07923-bc77-4177-8991-ae6e31fcda3c",
+        "fc912ee8-81e7-4acd-83b5-b095867bc68b",
+        "fe77813b-5c5c-4ae2-ac34-9b56a05d20f8",
+        "fee46b16-1871-4079-830a-366099a81a8e",
+        "ff60009d-d01f-4fca-ae2a-427162a15177",
+        "ff987831-db60-4c6e-9029-8f7130ca6831",
+        "ffcf738a-f506-4792-94df-f722719bded8"
+      ],
+      "virtual_removed_passives": [],
+      "screen": [
+        {
+          "terminal": "U8001.M5",
+          "network": "EMMC_CMD",
+          "reached": 4077,
+          "max_extent_mm": 5.0454,
+          "ordinary_sites": 28,
+          "within_1p50_mm_ground_via": 1,
+          "closest_representatives": [
+            {
+              "position_mm": [
+                39.75,
+                9.5
+              ],
+              "nearest_existing_ground_via_mm": 1.20416
+            },
+            {
+              "position_mm": [
+                39.75,
+                10.0
+              ],
+              "nearest_existing_ground_via_mm": 1.58114
+            },
+            {
+              "position_mm": [
+                39.0,
+                10.75
+              ],
+              "nearest_existing_ground_via_mm": 1.58114
+            },
+            {
+              "position_mm": [
+                39.75,
+                10.5
+              ],
+              "nearest_existing_ground_via_mm": 2.01246
+            },
+            {
+              "position_mm": [
+                39.5,
+                10.75
+              ],
+              "nearest_existing_ground_via_mm": 2.01246
+            }
+          ]
+        },
+        {
+          "terminal": "U8001.M6",
+          "network": "EMMC_CLK",
+          "reached": 4077,
+          "max_extent_mm": 4.7572,
+          "ordinary_sites": 28,
+          "within_1p50_mm_ground_via": 1,
+          "closest_representatives": [
+            {
+              "position_mm": [
+                39.75,
+                9.5
+              ],
+              "nearest_existing_ground_via_mm": 1.20416
+            },
+            {
+              "position_mm": [
+                39.75,
+                10.0
+              ],
+              "nearest_existing_ground_via_mm": 1.58114
+            },
+            {
+              "position_mm": [
+                39.0,
+                10.75
+              ],
+              "nearest_existing_ground_via_mm": 1.58114
+            },
+            {
+              "position_mm": [
+                39.75,
+                10.5
+              ],
+              "nearest_existing_ground_via_mm": 2.01246
+            },
+            {
+              "position_mm": [
+                39.5,
+                10.75
+              ],
+              "nearest_existing_ground_via_mm": 2.01246
+            }
+          ]
+        },
+        {
+          "terminal": "U8001.C2",
+          "network": "EMMC_VDDI",
+          "reached": 49,
+          "max_extent_mm": 0.1061,
+          "ordinary_sites": 0,
+          "within_1p50_mm_ground_via": 0,
+          "closest_representatives": []
+        },
+        {
+          "terminal": "U8001.N4",
+          "network": "EMMC_IO_1V8",
+          "reached": 3468,
+          "max_extent_mm": 5.3648,
+          "ordinary_sites": 2,
+          "within_1p50_mm_ground_via": 1,
+          "closest_representatives": [
+            {
+              "position_mm": [
+                39.75,
+                9.5
+              ],
+              "nearest_existing_ground_via_mm": 1.20416
+            },
+            {
+              "position_mm": [
+                39.75,
+                10.0
+              ],
+              "nearest_existing_ground_via_mm": 1.58114
+            }
+          ]
+        }
+      ]
+    },
+    "local_emmc_with_ground": {
+      "virtual_track_via_removals": [
+        "01dddd01-08da-4335-a457-7925782859a7",
+        "048c1913-e71a-4c78-a187-95abfc84d019",
+        "07d0c86a-52c1-48bc-86a1-5489dd248bab",
+        "0975f1cf-d32c-455f-a2ac-00bb0259025c",
+        "09c8b702-636d-4602-a8db-ddacb004c407",
+        "0afd9ac4-1f84-448f-b64f-6f44d4ff493b",
+        "0b22d16f-8b78-4af8-be07-075d6d92d716",
+        "0bfa369f-f2a4-4d15-9550-75f83fce1269",
+        "0c451d45-e591-418d-90fb-455bac0aae58",
+        "1b271a04-e0ac-4dcd-bfec-0b108a30c5c9",
+        "1b968a12-29ee-46bf-9ba7-e18dd0a9aa0a",
+        "1c2c4697-e047-499a-8ac0-6bfb4e998d5e",
+        "1c740b9a-f3b0-47ae-8f5f-8d24f4552a5c",
+        "21b2a0a0-6e33-4185-a7fb-39302438fcb3",
+        "24e3b1ee-1aa9-4104-a77e-1ed2a498f8aa",
+        "2896dc30-20c8-4ae3-a2bf-454dcabb05ca",
+        "29deedff-9c05-4265-be57-cd2b1b3a3327",
+        "2ee29e65-e1e9-4659-bdb3-6c946ec9a874",
+        "31d737bb-2568-43ea-ad5c-480775b2bcc1",
+        "31f64fe6-6ef8-483a-b533-d649047c651d",
+        "33908bea-d6d5-43b2-adcf-e0febc5fb16f",
+        "34b9661d-5b33-4353-9bfa-5fb769c857a5",
+        "3838b875-0a01-4cfd-a88c-d901642f1e78",
+        "389e8967-d7a6-4fdd-9e80-82b0655c6519",
+        "38db7be1-b7a4-4687-9aac-ef85dd8d1ab7",
+        "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+        "3be570f9-8709-4f6b-a44c-db33fe17aa5a",
+        "3c9ca941-2008-4e9d-b7f5-71a97fc12d9c",
+        "414b5a7e-e552-4c94-830e-894b88369f5c",
+        "42c11818-d1bd-4a79-92b9-083ce3a1b4f3",
+        "43130775-8562-4afb-8bef-7f10e42669cb",
+        "434f3aaa-fc2d-4dce-9d74-de2e1f3b84a4",
+        "437106e3-1ecd-4251-ae41-e54a2353ea07",
+        "44d19fce-05e2-4c16-8d10-e4be08e8657c",
+        "47cee4d5-c0fe-4386-960f-0c92e29026f8",
+        "47d1ce11-1066-4507-8013-8403b7c6d5fa",
+        "48c80b17-752f-4ea0-9f4d-a4f6a027e055",
+        "4a29ca3c-78c5-4536-80cb-89bdd4703dfc",
+        "4b15c89d-e153-419c-ab82-7e9d4c6b90ed",
+        "4c50e1f7-d80e-4ced-8277-663f7ee12f3f",
+        "4c9a4b9c-006b-4735-88bc-c3a2cb999edd",
+        "56f69d14-d209-475e-99fb-83ee43d901d1",
+        "5ea3b010-10e1-4117-81f4-8048c8c19353",
+        "64968671-2932-4574-8f01-d1a0b562afc1",
+        "65f32984-6bef-4365-b340-662c7e1a8976",
+        "65f647dd-7d9f-4d43-b0ac-06e5e82b841f",
+        "6686c837-96f0-4021-953c-55d6f36b29a9",
+        "69bf324c-b493-4fc7-aa2b-cd9a514ac316",
+        "6c7ba2a6-3019-4fcc-829c-273f42fb1d27",
+        "6ce51681-04ca-489b-8471-dfa600e43d94",
+        "6e7f560d-fc9d-405e-91b5-cc5802391694",
+        "704f28ab-7632-42d0-8219-ed7c1ec2928c",
+        "78bcbba3-632c-49ad-a76c-756b7cc4466d",
+        "7c3f08cd-d847-4faf-afdc-cebbd9aedcd5",
+        "7d1f488c-ae35-4d31-b338-2441202f45e4",
+        "7edf18e4-8d31-43be-b860-8eb3f26dc069",
+        "7f2c1063-f002-4a3c-b67c-22df809e987a",
+        "842cf266-8d83-4400-a1c2-2ae45c7ad870",
+        "84976069-bcae-4524-8363-17c58c7ac9ea",
+        "85dcf294-ec2f-43ec-be3c-8b13d30aed4b",
+        "85f67388-74d1-43b6-8352-02855e08153a",
+        "86209a54-ec59-4922-8f44-7d9c2b89d606",
+        "87d4510c-b470-47c3-b54b-bc0efaea7253",
+        "881529b1-7cf4-4211-91f5-24a851041134",
+        "89975695-f94b-44b4-8ed0-5a5d0f7e8100",
+        "8adc3ebf-23cb-473e-9b2c-424fbc8e5c51",
+        "8b27a6f9-5f63-46d4-b9bd-ea7dc2b9491f",
+        "8d9505a5-a2b3-428f-b38b-60d2de9d983b",
+        "8f8bef4a-73ca-4cb1-827a-2eb9713f9009",
+        "8fc1b969-d223-413a-b0cb-335fb5a3605b",
+        "92509c3d-51de-4586-8be8-42e39c140389",
+        "95127306-ca7d-41e8-a0b6-abea39d525d3",
+        "97387d25-d29b-4939-acff-76cb50ea4a0c",
+        "9c6ce617-3306-42bf-8161-72352026add3",
+        "9c8027a8-3d80-49cd-929b-543847b03693",
+        "a0751056-bccd-4156-ac45-f62a8fb8cfe6",
+        "a4c1bf33-1b8b-4881-b34c-0fd53a0aad37",
+        "a5a397a2-b51c-44e8-9435-e1b3a52aae23",
+        "aaf1f472-d3af-45d2-a55c-407fac9ff63b",
+        "af2df6fd-c78f-42b5-bb36-7e1ddb1dab65",
+        "b7f5bf4d-f21c-45c5-8a4a-7165e68d19f6",
+        "b9840875-1108-488a-84e3-67b61fdaafcd",
+        "bded5af3-3225-4c00-bbc4-65f413d9eed6",
+        "be8aae45-5b4e-4b4d-ab9d-3956fd572dda",
+        "bed2899d-c1cd-42f8-ada9-2285e77f8f99",
+        "bf60989c-10b3-4d76-89f4-70d703c09370",
+        "c16c3aa5-f1d7-4ce6-871c-44611fae79b9",
+        "c1934c3b-4b0f-4aa7-968b-07ead3f5deab",
+        "c5f8b8ed-cf80-4b08-8f8d-e5e2682c5e39",
+        "c6c276bc-9398-4ded-94bc-69176fe3d696",
+        "c8aa39b4-fef7-49c6-ad71-b292419bae5b",
+        "cbab1618-44b1-4cd2-b1b1-a86970d129e6",
+        "cf67968a-80eb-42c3-96dc-abbd3832c56b",
+        "d029148d-6e38-4f86-be0a-33dc85809e6b",
+        "d06c4d7d-da17-4d32-a320-b4bb671d6236",
+        "d0ec70c0-b50f-4283-bb11-f07b6ec34f86",
+        "d0ef105c-1dec-4f11-a805-cd6db52b5024",
+        "d259e91f-eb5d-40c5-8cff-91ff11598496",
+        "d581d2a4-6ba5-449b-88f4-bc1a0e7efff8",
+        "da15b030-8172-4ba9-a14e-c411eae20586",
+        "e25136b6-ea2f-441a-abce-857fe8d6b8e5",
+        "e2fabc78-1dd7-40d2-907f-dd6f6eb71b9c",
+        "e3a042d0-7850-4ede-a967-c93d05d70f21",
+        "e6da108e-6ec7-4fc3-8806-2fe446a6fbc7",
+        "e7d919d1-5ae7-4e26-80df-c761f3695b6c",
+        "f16f8003-3137-4da9-a7f1-2dc979605d68",
+        "f32752b5-4bd0-450d-aa24-b315e44b784d",
+        "f3b65de2-f482-4b15-b55d-0327351eabec",
+        "f6573a2e-d0d8-42dd-ad91-a26460b90e5d",
+        "f91ea28b-6747-4b51-af8a-8de37522803d",
+        "f9249f0f-5022-4cab-afca-59a74749ae44",
+        "fbd07923-bc77-4177-8991-ae6e31fcda3c",
+        "fc912ee8-81e7-4acd-83b5-b095867bc68b",
+        "fe77813b-5c5c-4ae2-ac34-9b56a05d20f8",
+        "fee46b16-1871-4079-830a-366099a81a8e",
+        "ff60009d-d01f-4fca-ae2a-427162a15177",
+        "ff987831-db60-4c6e-9029-8f7130ca6831",
+        "ffcf738a-f506-4792-94df-f722719bded8"
+      ],
+      "virtual_removed_passives": [],
+      "screen": [
+        {
+          "terminal": "U8001.M5",
+          "network": "EMMC_CMD",
+          "reached": 4182,
+          "max_extent_mm": 5.0454,
+          "ordinary_sites": 30,
+          "within_1p50_mm_ground_via": 3,
+          "closest_representatives": [
+            {
+              "position_mm": [
+                36.25,
+                8.0
+              ],
+              "nearest_existing_ground_via_mm": 1.04403
+            },
+            {
+              "position_mm": [
+                39.75,
+                9.0
+              ],
+              "nearest_existing_ground_via_mm": 0.94868
+            },
+            {
+              "position_mm": [
+                39.75,
+                9.5
+              ],
+              "nearest_existing_ground_via_mm": 1.20416
+            },
+            {
+              "position_mm": [
+                39.75,
+                10.0
+              ],
+              "nearest_existing_ground_via_mm": 1.58114
+            },
+            {
+              "position_mm": [
+                39.0,
+                10.75
+              ],
+              "nearest_existing_ground_via_mm": 1.58114
+            },
+            {
+              "position_mm": [
+                39.75,
+                10.5
+              ],
+              "nearest_existing_ground_via_mm": 2.01246
+            },
+            {
+              "position_mm": [
+                39.5,
+                10.75
+              ],
+              "nearest_existing_ground_via_mm": 2.01246
+            }
+          ]
+        },
+        {
+          "terminal": "U8001.M6",
+          "network": "EMMC_CLK",
+          "reached": 4182,
+          "max_extent_mm": 4.7572,
+          "ordinary_sites": 30,
+          "within_1p50_mm_ground_via": 3,
+          "closest_representatives": [
+            {
+              "position_mm": [
+                36.25,
+                8.0
+              ],
+              "nearest_existing_ground_via_mm": 1.04403
+            },
+            {
+              "position_mm": [
+                39.75,
+                9.0
+              ],
+              "nearest_existing_ground_via_mm": 0.94868
+            },
+            {
+              "position_mm": [
+                39.75,
+                9.5
+              ],
+              "nearest_existing_ground_via_mm": 1.20416
+            },
+            {
+              "position_mm": [
+                39.75,
+                10.0
+              ],
+              "nearest_existing_ground_via_mm": 1.58114
+            },
+            {
+              "position_mm": [
+                39.0,
+                10.75
+              ],
+              "nearest_existing_ground_via_mm": 1.58114
+            },
+            {
+              "position_mm": [
+                39.75,
+                10.5
+              ],
+              "nearest_existing_ground_via_mm": 2.01246
+            },
+            {
+              "position_mm": [
+                39.5,
+                10.75
+              ],
+              "nearest_existing_ground_via_mm": 2.01246
+            }
+          ]
+        },
+        {
+          "terminal": "U8001.C2",
+          "network": "EMMC_VDDI",
+          "reached": 49,
+          "max_extent_mm": 0.1061,
+          "ordinary_sites": 0,
+          "within_1p50_mm_ground_via": 0,
+          "closest_representatives": []
+        },
+        {
+          "terminal": "U8001.N4",
+          "network": "EMMC_IO_1V8",
+          "reached": 3559,
+          "max_extent_mm": 5.3648,
+          "ordinary_sites": 4,
+          "within_1p50_mm_ground_via": 3,
+          "closest_representatives": [
+            {
+              "position_mm": [
+                36.25,
+                8.0
+              ],
+              "nearest_existing_ground_via_mm": 1.04403
+            },
+            {
+              "position_mm": [
+                39.75,
+                9.0
+              ],
+              "nearest_existing_ground_via_mm": 0.94868
+            },
+            {
+              "position_mm": [
+                39.75,
+                9.5
+              ],
+              "nearest_existing_ground_via_mm": 1.20416
+            },
+            {
+              "position_mm": [
+                39.75,
+                10.0
+              ],
+              "nearest_existing_ground_via_mm": 1.58114
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
