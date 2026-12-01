@@ -1,0 +1,193 @@
+{
+  "sha256": "cb2656a78cc9aa28f42865967963b0de67d5598f8dfba2ea9411d4a3b646cfb2",
+  "parent_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "preservation": {
+    "existing_pad_instances_preserved": 2008,
+    "existing_tracks_vias_preserved": 8885,
+    "explicitly_replaced_copper": {
+      "1d9f232e-ac64-4aec-ae60-bc5366b8a9c4": [
+        "+3V3_SYS",
+        0,
+        64150000,
+        8300000,
+        64550000,
+        7900000,
+        500000,
+        null
+      ],
+      "2e1830b2-d07d-49d4-a181-e26cfbd5e1e1": [
+        "+3V3_SYS",
+        0,
+        64550000,
+        7900000,
+        64950000,
+        7500000,
+        500000,
+        null
+      ],
+      "36a23714-2777-430c-8262-56cc6a5f6043": [
+        "GND",
+        0,
+        64769999,
+        5780000,
+        65300000,
+        5250000,
+        200000,
+        null
+      ],
+      "44da8dac-6aa1-4baf-821e-2884b198498c": [
+        "+3V3_SYS",
+        0,
+        64950000,
+        7500000,
+        65310000,
+        7500000,
+        500000,
+        null
+      ],
+      "64d1f7e5-b06f-4aea-80c2-a6c3f99ef21b": [
+        "GND",
+        0,
+        64739999,
+        5780000,
+        64769999,
+        5780000,
+        200000,
+        null
+      ],
+      "6854f379-4274-4387-b0df-0a9deb0b48da": [
+        "+3V3_SYS",
+        0,
+        63410000,
+        8300000,
+        64150000,
+        8300000,
+        127000,
+        null
+      ],
+      "74330d69-ae52-45a7-8071-ef3e6ee5b8a7": [
+        "PMIC_1V8D",
+        0,
+        64230000,
+        7250000,
+        64739999,
+        6740000,
+        200000,
+        null
+      ],
+      "796c1f27-8d96-4a3d-8194-b3edae7f89b1": [
+        "GND",
+        0,
+        87980000,
+        33000000,
+        88630000,
+        33000000,
+        300000,
+        null
+      ],
+      "b6885cb7-1f60-4541-897a-165506fd2951": [
+        "PMIC_1V8D",
+        0,
+        63850000,
+        7250000,
+        64230000,
+        7250000,
+        200000,
+        null
+      ],
+      "fd3c7ebd-edb2-440c-a144-35c4e21afcbd": [
+        "+3V3_SYS",
+        0,
+        65310000,
+        7500000,
+        66050000,
+        6760000,
+        650000,
+        null
+      ]
+    },
+    "added_tracks_vias": 5,
+    "existing_connected_pad_groups_preserved": 141
+  },
+  "layout_pairs": 918,
+  "native_drc_signatures_unchanged": true,
+  "replay_copper_identical": true,
+  "local_pairs": [
+    [
+      "U4.44",
+      "C414.1"
+    ],
+    [
+      "C414.2",
+      "U4.40"
+    ],
+    [
+      "C414.2",
+      "U4.47"
+    ],
+    [
+      "U4.48",
+      "C415.1"
+    ],
+    [
+      "C415.2",
+      "U4.47"
+    ],
+    [
+      "U4.45",
+      "C424.1"
+    ],
+    [
+      "L403.2",
+      "C1646.1"
+    ]
+  ],
+  "planes": {
+    "In1.Cu": {
+      "lost_mm2": 0.0,
+      "gained_mm2": 0.0
+    },
+    "In4.Cu": {
+      "lost_mm2": 0.0,
+      "gained_mm2": 0.0
+    }
+  },
+  "new_track_projection_without_in1_mm2": {
+    "PMIC_1V8A": 0.0,
+    "PMIC_1V8D": 0.0,
+    "GND": 0.0,
+    "+3V3_SYS": 0.0
+  },
+  "conservative_land_overlap_mm2": {
+    "U4.44": 0.0010494889355,
+    "C414.1": 0.0854086460535,
+    "U4.48": 0.001948248115,
+    "C415.1": 0.0844575735865,
+    "U4.40": 0.001948248115,
+    "C414.2": 0.0881314641995,
+    "C415.2": 0.088244248479,
+    "U4.45": 0.051971498663,
+    "C424.1": 0.8004285675275
+  },
+  "electrical_geometry": {
+    "squares_to_c424_before_after": [
+      10.419541101272708,
+      10.269315785709571
+    ],
+    "changed_common_branch_squares_before_after": [
+      6.958142503441784,
+      7.504481628001037
+    ],
+    "l403_output_pad_overlap_mm2_before_after": [
+      0.584080824107,
+      0.654335912595
+    ],
+    "changed_front_length_mm_by_net": {
+      "PMIC_1V8A": 1.007385297519547,
+      "PMIC_1V8D": 1.1385274303173705,
+      "GND": 1.591813115779082,
+      "+3V3_SYS": 3.151896831689821
+    },
+    "scope": "Geometria CAD. Servono verifiche di carico, transitori e fabbricazione."
+  }
+}
