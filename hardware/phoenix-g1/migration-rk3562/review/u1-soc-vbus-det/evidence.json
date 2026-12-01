@@ -1,0 +1,548 @@
+{
+  "parent_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "peripheral_audit_commit": "0f4c8c9b3c517c20eec5699b56e487dec9199f6c",
+  "baseline_verification": {
+    "layout_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+    "selector_sha256": "3b39cf42dd30dd5c18a20fcce554d182d98656b10774aeb05a910601d339f05f",
+    "shared_parent_sha256": "02a1533baeddff4eacdbcbc8b6e6ea209aa1dd280f7ff08d73bccf7d0e228c8d",
+    "changed_footprint_poses": [
+      "C1011",
+      "C1305",
+      "C1602",
+      "C1610",
+      "C1614",
+      "C1618",
+      "C1619",
+      "C1622",
+      "C1625",
+      "C1626",
+      "C1629",
+      "C1632",
+      "C1633",
+      "C1645",
+      "C1681",
+      "C1682",
+      "C1683",
+      "C415",
+      "C424",
+      "C433",
+      "C443",
+      "C454",
+      "C512",
+      "C514",
+      "C517",
+      "C8003",
+      "L501",
+      "R1507",
+      "R1602",
+      "R2011",
+      "R2103",
+      "R2104",
+      "R424",
+      "R507",
+      "R508",
+      "R509",
+      "R514",
+      "R521",
+      "R524",
+      "R525",
+      "R526",
+      "R527",
+      "R528",
+      "TP11"
+    ],
+    "validated_layout_pairs": 917,
+    "validated_selector_pairs": 4,
+    "remaining_minimum_joins": 289,
+    "introduced_drc": [],
+    "scope": "Reloaded temporary combined PCB; source boards retained."
+  },
+  "soc_vbus_det": {
+    "target": "R1505.2",
+    "diagonal": {
+      "(-1, -1)": {
+        "pad_clear": 0,
+        "pads": {
+          "('U1.1N14', ('F.Cu',))": 36,
+          "('C1606.2', ('B.Cu',))": 37,
+          "('U1.1P13', ('F.Cu',))": 36,
+          "('U1.1N13', ('F.Cu',))": 41
+        },
+        "classes": []
+      },
+      "(1, -1)": {
+        "pad_clear": 0,
+        "pads": {
+          "('U1.1N14', ('F.Cu',))": 41,
+          "('C1634.1', ('B.Cu',))": 37,
+          "('U1.1P15', ('F.Cu',))": 36,
+          "('U1.1N15', ('F.Cu',))": 36
+        },
+        "classes": []
+      },
+      "(-1, 1)": {
+        "pad_clear": 0,
+        "pads": {
+          "('U1.1R14', ('F.Cu',))": 36,
+          "('C1606.2', ('B.Cu',))": 37,
+          "('U1.1P13', ('F.Cu',))": 41,
+          "('U1.1R13', ('F.Cu',))": 36
+        },
+        "classes": []
+      },
+      "(1, 1)": {
+        "pad_clear": 0,
+        "pads": {
+          "('U1.1R14', ('F.Cu',))": 41,
+          "('C1634.1', ('B.Cu',))": 37,
+          "('U1.1P15', ('F.Cu',))": 41,
+          "('U1.1R15', ('F.Cu',))": 31
+        },
+        "classes": []
+      }
+    },
+    "diagnostic_pad_exclusions": {
+      "(-1, -1)": {
+        "pad_clear": 37,
+        "pads": {
+          "('U1.1N14', ('F.Cu',))": 36,
+          "('U1.1P13', ('F.Cu',))": 36,
+          "('U1.1N13', ('F.Cu',))": 41
+        },
+        "classes": [
+          {
+            "nets": [
+              "+1V1_LPDDR4",
+              "EXP_SPI_CLK",
+              "EXP_SPI_CS0_N",
+              "GND"
+            ],
+            "count": 37,
+            "example": {
+              "xy_nm": [
+                46637500,
+                23587500
+              ],
+              "objects": [
+                [
+                  "1adefda6-9323-4163-9f69-02194ff2eed8",
+                  "+1V1_LPDDR4",
+                  [
+                    "In2.Cu"
+                  ]
+                ],
+                [
+                  "4052b8d9-8fed-4281-8812-17f7c99f80e5",
+                  "GND",
+                  [
+                    "F.Cu",
+                    "F-track"
+                  ]
+                ],
+                [
+                  "5ac99e3f-8170-4a62-bcbc-8ea2e9a952a6",
+                  "EXP_SPI_CS0_N",
+                  [
+                    "In3.Cu"
+                  ]
+                ],
+                [
+                  "71097dc7-4b92-4ed2-8b8d-d30f091e141e",
+                  "GND",
+                  [
+                    "F.Cu",
+                    "F-track"
+                  ]
+                ],
+                [
+                  "79d6066a-1109-4945-afd7-fa62fcefded4",
+                  "GND",
+                  [
+                    "B.Cu"
+                  ]
+                ],
+                [
+                  "b4560a0a-e6f6-4cbd-8ef1-a6dbe31260fe",
+                  "GND",
+                  [
+                    "F.Cu",
+                    "F-track"
+                  ]
+                ],
+                [
+                  "c3dfec40-d597-4b73-b8d6-c321cf7945a7",
+                  "EXP_SPI_CLK",
+                  [
+                    "In3.Cu"
+                  ]
+                ],
+                [
+                  "dd8ceefd-8195-4171-8d7a-356498a226f9",
+                  "GND",
+                  [
+                    "F.Cu",
+                    "F-track"
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "(1, -1)": {
+        "pad_clear": 37,
+        "pads": {
+          "('U1.1N14', ('F.Cu',))": 41,
+          "('U1.1P15', ('F.Cu',))": 36,
+          "('U1.1N15', ('F.Cu',))": 36
+        },
+        "classes": [
+          {
+            "nets": [
+              "+1V1_LPDDR4",
+              "EXP_I2C_SCL",
+              "EXP_SPI_CLK",
+              "GND"
+            ],
+            "count": 37,
+            "example": {
+              "xy_nm": [
+                47162500,
+                23587500
+              ],
+              "objects": [
+                [
+                  "1adefda6-9323-4163-9f69-02194ff2eed8",
+                  "+1V1_LPDDR4",
+                  [
+                    "In2.Cu"
+                  ]
+                ],
+                [
+                  "4052b8d9-8fed-4281-8812-17f7c99f80e5",
+                  "GND",
+                  [
+                    "F.Cu",
+                    "F-track"
+                  ]
+                ],
+                [
+                  "79d6066a-1109-4945-afd7-fa62fcefded4",
+                  "GND",
+                  [
+                    "B.Cu"
+                  ]
+                ],
+                [
+                  "abc5a357-2fc3-4679-9a90-37d450452838",
+                  "EXP_I2C_SCL",
+                  [
+                    "In3.Cu"
+                  ]
+                ],
+                [
+                  "b4560a0a-e6f6-4cbd-8ef1-a6dbe31260fe",
+                  "GND",
+                  [
+                    "F.Cu",
+                    "F-track"
+                  ]
+                ],
+                [
+                  "c3dfec40-d597-4b73-b8d6-c321cf7945a7",
+                  "EXP_SPI_CLK",
+                  [
+                    "In3.Cu"
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "(-1, 1)": {
+        "pad_clear": 37,
+        "pads": {
+          "('U1.1R14', ('F.Cu',))": 36,
+          "('U1.1P13', ('F.Cu',))": 41,
+          "('U1.1R13', ('F.Cu',))": 36
+        },
+        "classes": [
+          {
+            "nets": [
+              "+1V1_LPDDR4",
+              "EXP_I2C_SCL",
+              "EXP_SPI_CLK",
+              "GND",
+              "WIFI_HOST_WAKE"
+            ],
+            "count": 27,
+            "example": {
+              "xy_nm": [
+                46625000,
+                24200000
+              ],
+              "objects": [
+                [
+                  "1adefda6-9323-4163-9f69-02194ff2eed8",
+                  "+1V1_LPDDR4",
+                  [
+                    "In2.Cu"
+                  ]
+                ],
+                [
+                  "79d6066a-1109-4945-afd7-fa62fcefded4",
+                  "GND",
+                  [
+                    "B.Cu"
+                  ]
+                ],
+                [
+                  "96172f29-af56-40cf-97d5-e84a5582b077",
+                  "WIFI_HOST_WAKE",
+                  [
+                    "In2.Cu"
+                  ]
+                ],
+                [
+                  "9f7ca0fa-40bb-49be-b9e6-6050c1a58429",
+                  "GND",
+                  [
+                    "F.Cu",
+                    "F-track"
+                  ]
+                ],
+                [
+                  "abc5a357-2fc3-4679-9a90-37d450452838",
+                  "EXP_I2C_SCL",
+                  [
+                    "In3.Cu"
+                  ]
+                ],
+                [
+                  "c3dfec40-d597-4b73-b8d6-c321cf7945a7",
+                  "EXP_SPI_CLK",
+                  [
+                    "In3.Cu"
+                  ]
+                ],
+                [
+                  "dd8ceefd-8195-4171-8d7a-356498a226f9",
+                  "GND",
+                  [
+                    "F.Cu",
+                    "F-track"
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "nets": [
+              "EXP_I2C_SCL",
+              "EXP_SPI_CLK",
+              "GND",
+              "WIFI_HOST_WAKE"
+            ],
+            "count": 10,
+            "example": {
+              "xy_nm": [
+                46637500,
+                24212500
+              ],
+              "objects": [
+                [
+                  "79d6066a-1109-4945-afd7-fa62fcefded4",
+                  "GND",
+                  [
+                    "B.Cu"
+                  ]
+                ],
+                [
+                  "96172f29-af56-40cf-97d5-e84a5582b077",
+                  "WIFI_HOST_WAKE",
+                  [
+                    "In2.Cu"
+                  ]
+                ],
+                [
+                  "9f7ca0fa-40bb-49be-b9e6-6050c1a58429",
+                  "GND",
+                  [
+                    "F.Cu",
+                    "F-track"
+                  ]
+                ],
+                [
+                  "abc5a357-2fc3-4679-9a90-37d450452838",
+                  "EXP_I2C_SCL",
+                  [
+                    "In3.Cu"
+                  ]
+                ],
+                [
+                  "c3dfec40-d597-4b73-b8d6-c321cf7945a7",
+                  "EXP_SPI_CLK",
+                  [
+                    "In3.Cu"
+                  ]
+                ],
+                [
+                  "dd8ceefd-8195-4171-8d7a-356498a226f9",
+                  "GND",
+                  [
+                    "F.Cu",
+                    "F-track"
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "(1, 1)": {
+        "pad_clear": 37,
+        "pads": {
+          "('U1.1R14', ('F.Cu',))": 41,
+          "('U1.1P15', ('F.Cu',))": 41,
+          "('U1.1R15', ('F.Cu',))": 31
+        },
+        "classes": [
+          {
+            "nets": [
+              "EXP_I2C_SCL",
+              "GND",
+              "WIFI_HOST_WAKE"
+            ],
+            "count": 37,
+            "example": {
+              "xy_nm": [
+                47162500,
+                24212500
+              ],
+              "objects": [
+                [
+                  "96172f29-af56-40cf-97d5-e84a5582b077",
+                  "WIFI_HOST_WAKE",
+                  [
+                    "In2.Cu"
+                  ]
+                ],
+                [
+                  "9f7ca0fa-40bb-49be-b9e6-6050c1a58429",
+                  "GND",
+                  [
+                    "F.Cu",
+                    "F-track"
+                  ]
+                ],
+                [
+                  "abc5a357-2fc3-4679-9a90-37d450452838",
+                  "EXP_I2C_SCL",
+                  [
+                    "In3.Cu"
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "front": [
+      {
+        "net": "SOC_VBUS_DET",
+        "center": [
+          46.9,
+          23.9
+        ],
+        "front_cells": 90,
+        "via_cells": 0,
+        "nearest_sites": [],
+        "via_box_mm": null
+      },
+      {
+        "net": "SOC_VBUS_DET",
+        "center": [
+          46.9,
+          23.9
+        ],
+        "front_cells": 343,
+        "via_cells": 0,
+        "nearest_sites": [],
+        "via_box_mm": null
+      },
+      {
+        "net": "SOC_VBUS_DET",
+        "center": [
+          46.9,
+          23.9
+        ],
+        "front_cells": 1341,
+        "via_cells": 0,
+        "nearest_sites": [],
+        "via_box_mm": null
+      }
+    ],
+    "full_routes": [
+      {
+        "grid_mm": 0.05,
+        "result": "no_path",
+        "src": 41,
+        "dst": 698
+      },
+      {
+        "grid_mm": 0.025,
+        "result": "no_path",
+        "src": 148,
+        "dst": 2843
+      }
+    ]
+  },
+  "thermal_shutdown": {
+    "target": "R1507.1",
+    "diagonal": {
+      "(-1, -1)": {
+        "pad_clear": 0,
+        "pads": {
+          "('U1.1P13', ('F.Cu',))": 36,
+          "('C1606.2', ('B.Cu',))": 37,
+          "('U1.1R12', ('F.Cu',))": 36,
+          "('U1.1P12', ('F.Cu',))": 41
+        },
+        "classes": []
+      },
+      "(1, -1)": {
+        "pad_clear": 0,
+        "pads": {
+          "('U1.1P13', ('F.Cu',))": 41,
+          "('C1606.2', ('B.Cu',))": 37,
+          "('U1.1R14', ('F.Cu',))": 36,
+          "('U1.1P14', ('F.Cu',))": 36
+        },
+        "classes": []
+      },
+      "(-1, 1)": {
+        "pad_clear": 0,
+        "pads": {
+          "('C1606.2', ('B.Cu',))": 109,
+          "('U1.1R12', ('F.Cu',))": 41
+        },
+        "classes": []
+      },
+      "(1, 1)": {
+        "pad_clear": 0,
+        "pads": {
+          "('C1606.2', ('B.Cu',))": 109,
+          "('U1.1R14', ('F.Cu',))": 41
+        },
+        "classes": []
+      }
+    },
+    "full_route": {
+      "result": "no_path",
+      "src": 183,
+      "dst": 825
+    }
+  }
+}
