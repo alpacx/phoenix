@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint PHY_CFG_EXT](experiments/phy-power-parallel/layout-eth-cfg-ext.json) porta il PCB a **289 collegamenti aperti su 189 reti**. Conserva le 121 firme DRC e verifica 917 coppie più quattro del selettore USB. Avvio del PHY, alimentazione da 1 V e fabbricazione restano da qualificare.
+
+## Checkpoint precedente eMMC VCCQ
+
 Il [checkpoint eMMC VCCQ](experiments/phy-power-parallel/layout-peripheral-rxd0-emmc-vccq.json) chiude N4–R8006.2. Restano **290 collegamenti aperti su 190 reti**. Conserva le 121 firme DRC e verifica 916 coppie più quattro del selettore USB. Alimentazione e timing restano da qualificare.
 
 ## Checkpoint precedente ETH RXD0
