@@ -1,0 +1,208 @@
+{
+  "parent_sha256": "08c392aa7f8707220e50f7ea5b22a68cfd1b7bab8b17f3bc5ad74350945c0389",
+  "board_sha256": "8eff00ccce542974621ba75257bfd8d7f493dd4e9acce836eb95d0ad05a97897",
+  "previous_pairs": 915,
+  "new_pair": [
+    "U8001.N4",
+    "R8006.2"
+  ],
+  "drc_counts": {
+    "via_dangling": 121
+  },
+  "remaining_minimum_joins": 290,
+  "cut_on_copy_restores_open_joins": 291,
+  "preservation": {
+    "existing_pad_instances_preserved": 2008,
+    "existing_tracks_vias_preserved": 8815,
+    "explicitly_replaced_copper": {
+      "3be570f9-8709-4f6b-a44c-db33fe17aa5a": [
+        "GND",
+        2,
+        36750000,
+        8250000,
+        37250000,
+        8300000,
+        300000,
+        null
+      ],
+      "43130775-8562-4afb-8bef-7f10e42669cb": [
+        "EMMC_RESET_N",
+        0,
+        36500000,
+        7300000,
+        36500000,
+        7300000,
+        450000,
+        200000
+      ],
+      "47d1ce11-1066-4507-8013-8403b7c6d5fa": [
+        "EMMC_RESET_N",
+        2,
+        36750000,
+        7650000,
+        36500000,
+        7300000,
+        200000,
+        null
+      ]
+    },
+    "added_tracks_vias": 18,
+    "existing_connected_pad_groups_preserved": 141
+  },
+  "sampled_returns": {
+    "changed_via_centers_nm": [
+      [
+        36250000,
+        8000000
+      ],
+      [
+        36500000,
+        7300000
+      ],
+      [
+        36775000,
+        7350000
+      ]
+    ],
+    "samples_by_net_and_layer": {
+      "+3V3_IO In2.Cu": {
+        "sampled": 490,
+        "lost": 0,
+        "gained": 0,
+        "lost_in_same_rail_antipad": 0,
+        "lost_examples": []
+      },
+      "EMMC_IO_1V8 B.Cu": {
+        "sampled": 74,
+        "lost": 0,
+        "gained": 0,
+        "lost_in_same_rail_antipad": 0,
+        "lost_examples": []
+      },
+      "EMMC_RESET_N In3.Cu": {
+        "sampled": 317,
+        "lost": 65,
+        "gained": 0,
+        "lost_in_same_rail_antipad": 65,
+        "lost_examples": [
+          {
+            "track": "84b1f29e-bcea-4b60-9b77-8e69903c2176",
+            "point_nm": [
+              36906368,
+              7155888
+            ]
+          },
+          {
+            "track": "84b1f29e-bcea-4b60-9b77-8e69903c2176",
+            "point_nm": [
+              36927675,
+              7354750
+            ]
+          },
+          {
+            "track": "84b1f29e-bcea-4b60-9b77-8e69903c2176",
+            "point_nm": [
+              36918283,
+              7154612
+            ]
+          },
+          {
+            "track": "84b1f29e-bcea-4b60-9b77-8e69903c2176",
+            "point_nm": [
+              36928936,
+              7254043
+            ]
+          },
+          {
+            "track": "84b1f29e-bcea-4b60-9b77-8e69903c2176",
+            "point_nm": [
+              36939589,
+              7353473
+            ]
+          }
+        ]
+      },
+      "EMMC_STRB B.Cu": {
+        "sampled": 117,
+        "lost": 0,
+        "gained": 0,
+        "lost_in_same_rail_antipad": 0,
+        "lost_examples": []
+      },
+      "EMMC_STRB F.Cu": {
+        "sampled": 86,
+        "lost": 0,
+        "gained": 0,
+        "lost_in_same_rail_antipad": 0,
+        "lost_examples": []
+      },
+      "LCD_BL_PWM F.Cu": {
+        "sampled": 659,
+        "lost": 0,
+        "gained": 0,
+        "lost_in_same_rail_antipad": 0,
+        "lost_examples": []
+      },
+      "LPDDR4_A1_A In3.Cu": {
+        "sampled": 191,
+        "lost": 0,
+        "gained": 0,
+        "lost_in_same_rail_antipad": 0,
+        "lost_examples": []
+      }
+    },
+    "sample_pitch_mm": 0.012,
+    "via_window_radius_mm": 1.0,
+    "scope": "Center and edges of unchanged straight copper only. Local ground-fill comparison; no field or impedance simulation."
+  },
+  "plane_projection": {
+    "planes": {
+      "In4.Cu": {
+        "old_outlines": 1,
+        "new_outlines": 1,
+        "lost_mm2": 0.7100552979275,
+        "gained_mm2": 0.200001012857
+      },
+      "In1.Cu": {
+        "old_outlines": 1,
+        "new_outlines": 1,
+        "lost_mm2": 0.7100552738975,
+        "gained_mm2": 0.2000010370675
+      }
+    },
+    "preexisting_reference_loss_over_1um2": [
+      {
+        "net": "EMMC_RESET_N",
+        "uuid": "84b1f29e-bcea-4b60-9b77-8e69903c2176",
+        "layer": "In3.Cu",
+        "area_mm2": 0.0521455767375
+      },
+      {
+        "net": "EMMC_RESET_N",
+        "uuid": "32f85dd3-5cfd-4c00-9880-65133911c438",
+        "layer": "B.Cu",
+        "area_mm2": 0.0288416366395
+      }
+    ],
+    "new_route_coverage": [
+      {
+        "net": "EMMC_IO_1V8",
+        "layer": "B.Cu",
+        "copper_mm2": 0.281517243202,
+        "outside_adjacent_reference_mm2": 0.1011716972895
+      },
+      {
+        "net": "EMMC_IO_1V8",
+        "layer": "In3.Cu",
+        "copper_mm2": 0.859141634495,
+        "outside_adjacent_reference_mm2": 0.1388248967835
+      },
+      {
+        "net": "EMMC_RESET_N",
+        "layer": "B.Cu",
+        "copper_mm2": 0.113385833555,
+        "outside_adjacent_reference_mm2": 0.103644653446
+      }
+    ]
+  }
+}
