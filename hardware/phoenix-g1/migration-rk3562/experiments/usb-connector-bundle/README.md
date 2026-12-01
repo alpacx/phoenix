@@ -141,3 +141,48 @@ USB=hardware/phoenix-g1/migration-rk3562/experiments/usb-connector-bundle
 Il [coupon indipendente VBUS a larghezza graduata](../phy-power-parallel/runs/eth-cfg-ext-usb-vbus-shoulder/README.md)
 documenta anche il ramo verso U15 e verifica 917 coppie di layout più
 quattro del selettore senza variazioni di DRC, piani di massa o unioni.
+
+## Fanout USB2 lato protezione sul checkpoint Ethernet CFG_EXT
+
+Con J1 fermo e il ponte D− esistente, la ricerca prova la coppia
+J1.A6–U9.1 e J1.A7–U9.2 dopo il riposizionamento di U9.
+La finestra della posa è x = 7,25–15,75 mm e y = 11,50–23,00 mm,
+a passi di 0,50 mm e su entrambi i lati. Per ciascuna configurazione
+del lancio CC2, il controllo dei pad e dei courtyard seleziona
+260 pose geometriche. Si campionano 24 pose distribuite nella finestra
+e due ordini di posa per coppia.
+
+Con il lancio CC2 mantenuto, nessuna delle 48 prove traccia entrambe
+le polarità. Liberando il lancio, 12 prove tracciano entrambe
+le polarità con 2–4 vie per tratta e almeno 1,602 mm di differenza
+fra le lunghezze geometriche. Tre si fermano al ripristino di U9.5.
+Nelle altre nove il ripristino si ferma fra J1.B5 e il rame CC2
+mantenuto. Le copie parziali lasciano quindi aperte le prove di DRC,
+continuità e riferimento per il fanout completo.
+[Ricerca della coppia prima del ripristino](eth-cfg-ext-usb2-esd-fanout.json)
+
+Una seconda prova ripristina CC2 prima della coppia sulle 12 pose
+che avevano tracciato D+ e D−. Dei 24 ordini, 22 raggiungono il raccordo
+di U9.5 ma si fermano al lancio J1.B5. Nessun fanout viene adottato.
+[Ripristino CC2 prima della coppia](eth-cfg-ext-usb2-esd-cc2-first.json)
+
+Il filtro indipendente delle due vie di lancio presso U9.1/2 nella posa
+attuale, con griglia da 25 µm, larghezza e clearance da 0,20 mm e
+limite di 2,0 mm per i lanci, trova 155 e 100 siti singoli alla guardia
+di 0,45 mm. Fra questi ci sono 3.462 combinazioni con distanza fra
+centri di almeno 0,65 mm. Alla guardia di 0,70 mm il filtro non trova siti.
+La combinazione geometrica dei centri non verifica la convivenza dei due
+lanci, il rame del resto del percorso, i ritorni o l'impedenza.
+
+Il DRC nativo del PCB padre conserva le 121 firme e 289 unioni aperte.
+La copia ricaricata con il selettore verifica 917 coppie di layout
+e quattro del selettore. L'hash del checkpoint padre coincide.
+
+
+Dalla root, con `KICAD_PYTHON` definito sopra
+
+```sh
+USB=hardware/phoenix-g1/migration-rk3562/experiments/usb-connector-bundle
+"$KICAD_PYTHON" "$USB/screen_usb2_esd_fanout.py"
+"$KICAD_PYTHON" "$USB/screen_usb2_esd_fanout.py" --cc2-first
+```
