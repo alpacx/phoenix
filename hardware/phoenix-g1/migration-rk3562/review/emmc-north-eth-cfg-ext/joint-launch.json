@@ -1,0 +1,66 @@
+{
+  "source_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "released_records": [
+    "0f9d3008-ffab-467d-ab0f-aa63608b6c6f",
+    "3bdc57fb-fb1b-5057-8194-c95ad9518155",
+    "62682b76-caa2-4a1d-b650-5a83c58bd660",
+    "84b1f29e-bcea-4b60-9b77-8e69903c2176",
+    "a375a234-3691-48f9-8ff5-881de5a9ff5b",
+    "afb4c3cc-707d-4119-9432-7198349c7167",
+    "b3add3e0-20ea-407a-95f7-4595df277d90",
+    "cd87009c-f990-425f-971d-4e24ec0331ea",
+    "fddb42f9-fc22-446b-bae0-a3679b9e5d51"
+  ],
+  "results": [
+    {
+      "guard_mm": 0.35,
+      "sites_by_pin": {
+        "U8001.M5": 2,
+        "U8001.K5": 21
+      },
+      "order_results": [
+        {
+          "first": "U8001.M5",
+          "second": "U8001.K5",
+          "separated_pairs": 12,
+          "first_trace_blocked_after_reserving_second_barrel": 12,
+          "second_trace_blocked_after_first_trace": 0,
+          "both_paths": []
+        },
+        {
+          "first": "U8001.K5",
+          "second": "U8001.M5",
+          "separated_pairs": 12,
+          "first_trace_blocked_after_reserving_second_barrel": 0,
+          "second_trace_blocked_after_first_trace": 12,
+          "both_paths": []
+        }
+      ]
+    },
+    {
+      "guard_mm": 0.5,
+      "sites_by_pin": {
+        "U8001.M5": 1,
+        "U8001.K5": 2
+      },
+      "order_results": [
+        {
+          "first": "U8001.M5",
+          "second": "U8001.K5",
+          "separated_pairs": 1,
+          "first_trace_blocked_after_reserving_second_barrel": 1,
+          "second_trace_blocked_after_first_trace": 0,
+          "both_paths": []
+        },
+        {
+          "first": "U8001.K5",
+          "second": "U8001.M5",
+          "separated_pairs": 1,
+          "first_trace_blocked_after_reserving_second_barrel": 0,
+          "second_trace_blocked_after_first_trace": 1,
+          "both_paths": []
+        }
+      ]
+    }
+  ]
+}
