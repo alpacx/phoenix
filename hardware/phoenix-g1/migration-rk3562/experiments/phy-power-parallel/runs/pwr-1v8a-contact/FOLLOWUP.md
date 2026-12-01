@@ -10,3 +10,11 @@ Le prove partono dal PCB contact con SHA-256 `1afb68a2c683cd364cc7046079fc671257
 ## Riproduzione
 
 Eseguire lo schermo con il Python incluso in KiCad. Per riprodurre il coupon su macOS, creare una directory sorella di `pwr-1v8a-contact`, copiare lì `fp-lib-table`, `phy-joint.kicad_pro` e `phy-joint.kicad_dru`, poi eseguire `probe_vdc_geometry.py` con il PCB contact come primo argomento e il nuovo `phy-joint.kicad_pcb` come secondo argomento. Eseguire `kicad-cli pcb drc --format json -o drc.json phy-joint.kicad_pcb` dalla directory della copia. Gli UUID del rame del coupon vengono generati da KiCad. Il confronto riguarda la geometria e gli ostacoli.
+
+## Riassetto VREF con C413 e C424
+
+Le tre copie spostano C413 sul fronte, ridisegnano il percorso +3V3_SYS tra U4.45 e C424 e cercano il ritorno di C413 alla via GND esistente. `front-shift` trasla C424 a (68,100; 6,760) mm. Il terminale di massa di C424 cortocircuita EXP_SPI_MOSI. `front-rotation` ruota C424 a (67,360; 5,700) mm e incontra il cortile di J3, EXP_I2C_SCL e la via PMIC_SCL. Entrambe mostrano 287 giunzioni aperte, con 36 e 19 violazioni aggiuntive nel replay, rispettivamente. `back-rotation` sposta C424 sul retro a (66,100; 6,500) mm. Riusa la via +3V3_SYS a (66,100; 8,100) mm, ma entrambi i terminali del condensatore interferiscono con PMIC_SCL e il VREF termina corto rispetto al pad U4.46. Restano 288 giunzioni e 30 nuove violazioni. Le tre geometrie rimangono respinte e non sono passate alla verifica elettrica e USB. [Geometrie](probe_vref_geometry.py) · [DRC](vref-probe-drc.json)
+
+Per riprodurre le copie usare la procedura del coupon VDC e chiamare `probe_vref_geometry.py` con il nome del caso, il PCB contact e la destinazione.
+
+Per VDC è stato esaminato anche un passaggio sotto il corpo di U4 verso la piazzola esposta. Su 1.740 siti per una via passante da 0,45 mm a passo 25 µm, nessuno è libero. I siti migliori, incluso (59,625; 6,825) mm, sono bloccati dalla piazzola esposta GND U4.69. Lo schermo riguarda le facce esterne e i due strati di instradamento interni. [Risultati](followup-screen.json)

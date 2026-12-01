@@ -69,6 +69,10 @@ def main():
     ]
     rail_rework_histogram = Counter(len(items) for _, items in vdc_after_rail_rework)
 
+    vdc_inner_area = box((58800000, 5540000), (2200000, 2450000))
+    inner_obstacles = list(obstacle_shapes(board, vdc_inner_area, {"PMIC_VDC"}))
+    vdc_inner = list(via_grid(board, inner_obstacles, (59300000, 60000000), (6025000, 7500000)))
+
     feedback_area = box((59100000, 12200000), (3500000, 3400000))
     obstacles = list(obstacle_shapes(board, feedback_area, {"VCCIO_ACODEC", "DDR_FB"}))
     codec, feedback = (
@@ -85,6 +89,11 @@ def main():
                            "histogram_excluding_both_local_supply_nets": rail_rework_histogram,
                            "best_centers_excluding_both_local_supply_nets": sorted(
                                vdc_after_rail_rework, key=lambda row: len(row[1]))[:10]},
+        "vdc_transition_towards_exposed_pad": {
+            "tested_centers": len(vdc_inner),
+            "histogram_layer_object_collisions": Counter(len(items) for _, items in vdc_inner),
+            "best_centers_and_blockers": sorted(vdc_inner, key=lambda row: len(row[1]))[:10],
+        },
         "feedback_after_removing_codec_in_screen": {
             "individual_codec_sites": len(codec), "individual_feedback_sites": len(feedback),
             "pairs_with_center_separation_at_least_650_um": sum(distance >= 650000 for distance, _, _ in pairs),
