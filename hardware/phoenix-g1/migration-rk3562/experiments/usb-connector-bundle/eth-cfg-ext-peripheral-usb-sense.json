@@ -1,0 +1,233 @@
+{
+  "parent_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "archived_netlist_sha256": "4fa6f9833708492ae796040107903b4be4ec645983242fcce0cc0466ac3ce3a7",
+  "groups": {
+    "SOC_VBUS_DET": [
+      [
+        "C1503.1",
+        "R1505.2",
+        "R1506.1"
+      ],
+      [
+        "U1.1P14"
+      ]
+    ],
+    "CC_VBUS_SENSE": [
+      [
+        "R606.2",
+        "U6.5"
+      ]
+    ],
+    "CC_VBUS_SERIES_1": [
+      [
+        "R601.2",
+        "R605.1"
+      ]
+    ],
+    "CC_VBUS_SERIES_2": [
+      [
+        "R605.2",
+        "R606.1"
+      ]
+    ],
+    "USB_DP": [
+      [
+        "J1.A6"
+      ],
+      [
+        "J1.B6"
+      ],
+      [
+        "U1.AF27"
+      ],
+      [
+        "U9.1"
+      ]
+    ],
+    "USB_DM": [
+      [
+        "J1.A7",
+        "J1.B7"
+      ],
+      [
+        "U1.AF26"
+      ],
+      [
+        "U9.2"
+      ]
+    ],
+    "ADDON_USB_DP": [
+      [
+        "J3.19"
+      ],
+      [
+        "U1.AE27"
+      ]
+    ],
+    "ADDON_USB_DM": [
+      [
+        "J3.21"
+      ],
+      [
+        "U1.AE26"
+      ]
+    ]
+  },
+  "sense_supply": {
+    "net": "+3V3_IO",
+    "pads": [
+      "R1505.1",
+      "C1637.1"
+    ],
+    "missing": []
+  },
+  "usb_ground": {
+    "net": "GND",
+    "pads": [
+      "C1503.2",
+      "R1506.2",
+      "J1.A1",
+      "J1.A12",
+      "J1.B1",
+      "J1.B12"
+    ],
+    "missing": []
+  },
+  "cc_sense_vbus_source": {
+    "net": "VBUS_PROTECTED",
+    "pads": [
+      "R601.1",
+      "U6.30",
+      "C1902.1"
+    ],
+    "missing": []
+  },
+  "soc_vbus_det_traces": [
+    {
+      "uuid": "0e004bfd-af06-4ab3-944e-57be16370725",
+      "layer": "F.Cu",
+      "from_mm": [
+        37.0,
+        34.4
+      ],
+      "to_mm": [
+        35.98,
+        34.4
+      ],
+      "width_mm": 0.2,
+      "length_mm": 1.02
+    },
+    {
+      "uuid": "39be0d57-00e3-4589-8742-7e3b10b8d300",
+      "layer": "F.Cu",
+      "from_mm": [
+        37.01,
+        35.5
+      ],
+      "to_mm": [
+        37.0,
+        34.4
+      ],
+      "width_mm": 0.2,
+      "length_mm": 1.10004545360635
+    }
+  ],
+  "sole_soc_vbus_det_open_involves_u1": {
+    "description": "Missing connection between items",
+    "items": [
+      {
+        "description": "Pista [SOC_VBUS_DET] su F.Cu, lung. 1.0200 mm",
+        "pos": {
+          "x": 37.0,
+          "y": 34.4
+        },
+        "uuid": "0e004bfd-af06-4ab3-944e-57be16370725"
+      },
+      {
+        "description": "Piazzola 1P14 [SOC_VBUS_DET] di U1 su F.Cu",
+        "pos": {
+          "x": 46.9,
+          "y": 23.9
+        },
+        "uuid": "57a4af79-0006-40e1-aea1-f510a5cceeb9"
+      }
+    ],
+    "severity": "error",
+    "type": "unconnected_items"
+  },
+  "ideal_divider": {
+    "source_rail": "+3V3_IO",
+    "assumed_rail_v": 3.3,
+    "r1505_ohm": 100000,
+    "r1506_ohm": 1000000,
+    "c1503_f": 1e-07,
+    "nominal_steady_state_v": 3.0,
+    "nominal_rc_time_constant_ms": 9.09090909090909,
+    "limits": "Ideal components and rail step, before pin leakage, tolerances and startup sequencing."
+  },
+  "drc_types": {
+    "via_dangling": 121
+  },
+  "open_joins": 289,
+  "selector": {
+    "layout_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+    "selector_sha256": "3b39cf42dd30dd5c18a20fcce554d182d98656b10774aeb05a910601d339f05f",
+    "shared_parent_sha256": "02a1533baeddff4eacdbcbc8b6e6ea209aa1dd280f7ff08d73bccf7d0e228c8d",
+    "changed_footprint_poses": [
+      "C1011",
+      "C1305",
+      "C1602",
+      "C1610",
+      "C1614",
+      "C1618",
+      "C1619",
+      "C1622",
+      "C1625",
+      "C1626",
+      "C1629",
+      "C1632",
+      "C1633",
+      "C1645",
+      "C1681",
+      "C1682",
+      "C1683",
+      "C415",
+      "C424",
+      "C433",
+      "C443",
+      "C454",
+      "C512",
+      "C514",
+      "C517",
+      "C8003",
+      "L501",
+      "R1507",
+      "R1602",
+      "R2011",
+      "R2103",
+      "R2104",
+      "R424",
+      "R507",
+      "R508",
+      "R509",
+      "R514",
+      "R521",
+      "R524",
+      "R525",
+      "R526",
+      "R527",
+      "R528",
+      "TP11"
+    ],
+    "validated_layout_pairs": 917,
+    "validated_selector_pairs": 4,
+    "remaining_minimum_joins": 289,
+    "introduced_drc": [],
+    "scope": "Reloaded temporary combined PCB; source boards retained."
+  },
+  "ground_outline_counts": {
+    "In1.Cu": 1,
+    "In4.Cu": 1
+  },
+  "scope": "Read-only electrical topology and saved-board connectivity; no U1 routing or bench qualification."
+}

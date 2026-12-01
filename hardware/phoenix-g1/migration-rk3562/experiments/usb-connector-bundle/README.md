@@ -186,3 +186,34 @@ USB=hardware/phoenix-g1/migration-rk3562/experiments/usb-connector-bundle
 "$KICAD_PYTHON" "$USB/screen_usb2_esd_fanout.py"
 "$KICAD_PYTHON" "$USB/screen_usb2_esd_fanout.py" --cc2-first
 ```
+
+## VBUS detect e verifiche USB2 lato periferico
+
+Sul [checkpoint Ethernet CFG_EXT](../phy-power-parallel/layout-eth-cfg-ext.json),
+il gruppo SOC_VBUS_DET è già continuo fra C1503.1, R1505.2 e R1506.1.
+Sono presenti due tratti da 0,20 mm su F.Cu, per 2,120 mm complessivi.
+R1505.1 raggiunge il gruppo +3V3_IO e C1503.2/R1506.2 il gruppo GND di J1.
+Il DRC indica una sola unione aperta per SOC_VBUS_DET, verso U1.1P14.
+Nello schema il partitore è alimentato da +3V3_IO. Con un gradino
+ideale a 3,3 V, 100 kΩ, 1 MΩ e 100 nF producono circa 3,0 V a regime
+e una costante di tempo di 9,09 ms. Rampa del rail, perdite, soglie
+del pin e funzionamento richiedono verifica sul sistema.
+
+La catena di rilevamento VBUS del mux ha già continuità fra R601.2 e
+R605.1, R605.2 e R606.1, R606.2 e U6.5. Il gruppo VBUS_PROTECTED collega
+R601.1 e U6.30 a C1902.1. D+/D− del connettore hanno terminali su J1, U9 e
+U1. Le coppie ADDON_USB terminano su J3 e U1. Nessuna delle quattro reti
+D+/D− usa U5 o U6. Le unioni del ramo VBUS detect e delle coppie ADDON_USB
+richiedono lavoro su U1. Il fanout locale J1–U9 è trattato dalle prove
+precedenti. [Inventario riproducibile](eth-cfg-ext-peripheral-usb-sense.json)
+
+Il PCB è conservato con 289 unioni aperte, 121 firme DRC e un contorno
+GND su ciascuno dei due piani. Il selettore verifica 917 coppie di layout
+e quattro proprie.
+
+Dalla root, con `KICAD_PYTHON` definito sopra
+
+```sh
+USB=hardware/phoenix-g1/migration-rk3562/experiments/usb-connector-bundle
+"$KICAD_PYTHON" "$USB/audit_peripheral_usb_sense.py"
+```
