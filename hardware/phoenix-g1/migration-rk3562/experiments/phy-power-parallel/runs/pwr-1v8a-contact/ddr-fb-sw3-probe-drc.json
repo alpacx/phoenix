@@ -1,0 +1,1468 @@
+{
+  "feedback-single-probe": {
+    "total_violations_by_type": {
+      "shorting_items": 9,
+      "clearance": 8,
+      "hole_clearance": 3,
+      "courtyards_overlap": 2,
+      "solder_mask_bridge": 8,
+      "via_dangling": 121,
+      "silk_over_copper": 2
+    },
+    "introduced_signatures": 32,
+    "remaining_minimum_joins": 287,
+    "added_open_joins_by_net": {},
+    "removed_open_joins_by_net": {
+      "DDR_FB": 1
+    },
+    "violations": [
+      {
+        "description": "Elementi che cortocircuitano (coll VCCIO_ACODEC e DDR_FB)",
+        "items": [
+          {
+            "description": "Piazzola 1 [VCCIO_ACODEC] di C463 su F.Cu",
+            "pos": {
+              "x": 60.65,
+              "y": 13.72
+            },
+            "uuid": "0f9ae5ab-5162-48f5-978a-ec7290c123ea"
+          },
+          {
+            "description": "Via [DDR_FB] su F.Cu - B.Cu",
+            "pos": {
+              "x": 60.25,
+              "y": 13.325
+            },
+            "uuid": "f4e95a0b-101e-43a0-a35a-368080fcd344"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll DDR_FB e GND)",
+        "items": [
+          {
+            "description": "Pista [DDR_FB] su B.Cu, lung. 0.1817 mm",
+            "pos": {
+              "x": 59.9,
+              "y": 11.2
+            },
+            "uuid": "064c1c09-0ae5-4746-acc5-94b7b4adfda0"
+          },
+          {
+            "description": "Pista [GND] su B.Cu, lung. 1.7800 mm",
+            "pos": {
+              "x": 60.0,
+              "y": 11.78
+            },
+            "uuid": "a993a99c-82e0-40f4-88b4-c466345b0ac8"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1034 mm)",
+        "items": [
+          {
+            "description": "Piazzola 1 [VCCIO_ACODEC] di C463 su F.Cu",
+            "pos": {
+              "x": 60.65,
+              "y": 13.72
+            },
+            "uuid": "0f9ae5ab-5162-48f5-978a-ec7290c123ea"
+          },
+          {
+            "description": "Pista [DDR_FB] su F.Cu, lung. 0.1601 mm",
+            "pos": {
+              "x": 60.35,
+              "y": 13.2
+            },
+            "uuid": "d419b9c7-6fe8-4413-b6af-ecf765a2c759"
+          }
+        ],
+        "severity": "error",
+        "type": "clearance"
+      },
+      {
+        "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0400 mm)",
+        "items": [
+          {
+            "description": "Piazzola 2 [GND] di C482 su B.Cu",
+            "pos": {
+              "x": 60.32,
+              "y": 12.1
+            },
+            "uuid": "588f61fc-bd64-401e-8735-a8cc8c6a6b31"
+          },
+          {
+            "description": "Pista [DDR_FB] su B.Cu, lung. 1.7750 mm",
+            "pos": {
+              "x": 59.9,
+              "y": 12.975
+            },
+            "uuid": "6ce7fbd4-61ae-4120-93d6-a83328780238"
+          }
+        ],
+        "severity": "error",
+        "type": "clearance"
+      },
+      {
+        "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1616 mm)",
+        "items": [
+          {
+            "description": "Piazzola 1 [VCCIO_ACODEC] di C463 su F.Cu",
+            "pos": {
+              "x": 60.65,
+              "y": 13.72
+            },
+            "uuid": "0f9ae5ab-5162-48f5-978a-ec7290c123ea"
+          },
+          {
+            "description": "Pista [DDR_FB] su F.Cu, lung. 0.3500 mm",
+            "pos": {
+              "x": 60.35,
+              "y": 12.85
+            },
+            "uuid": "46e8dac1-4005-4bae-95e2-f385b185d927"
+          }
+        ],
+        "severity": "error",
+        "type": "clearance"
+      },
+      {
+        "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1848 mm)",
+        "items": [
+          {
+            "description": "Pista [VCCIO_ACODEC] su F.Cu, lung. 0.1556 mm",
+            "pos": {
+              "x": 60.7,
+              "y": 13.04
+            },
+            "uuid": "6f46b1c9-4619-437e-93d0-2a5d45e3cb91"
+          },
+          {
+            "description": "Pista [DDR_FB] su F.Cu, lung. 0.1601 mm",
+            "pos": {
+              "x": 60.35,
+              "y": 13.2
+            },
+            "uuid": "d419b9c7-6fe8-4413-b6af-ecf765a2c759"
+          }
+        ],
+        "severity": "error",
+        "type": "clearance"
+      },
+      {
+        "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0880 mm)",
+        "items": [
+          {
+            "description": "Piazzola 2 [VDD_CPU] di L1001 su F.Cu",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "2c4d51fa-9b10-4597-8be8-2b22c4f0b14a"
+          },
+          {
+            "description": "Pista [VCCIO_ACODEC] su F.Cu, lung. 0.1697 mm",
+            "pos": {
+              "x": 60.81,
+              "y": 13.6
+            },
+            "uuid": "4c94ad8e-544b-495e-a0b0-a65dc86765b5"
+          }
+        ],
+        "severity": "error",
+        "type": "clearance"
+      },
+      {
+        "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0880 mm)",
+        "items": [
+          {
+            "description": "Piazzola 2 [VDD_CPU] di L1001 su F.Cu",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "2c4d51fa-9b10-4597-8be8-2b22c4f0b14a"
+          },
+          {
+            "description": "Pista [VCCIO_ACODEC] su F.Cu, lung. 0.0400 mm",
+            "pos": {
+              "x": 60.69,
+              "y": 13.72
+            },
+            "uuid": "5e9cefb6-bb2c-4a9d-8c2e-39fe1a1d5f56"
+          }
+        ],
+        "severity": "error",
+        "type": "clearance"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll GND e VDD_CPU)",
+        "items": [
+          {
+            "description": "Piazzola 2 [GND] di C463 su F.Cu",
+            "pos": {
+              "x": 60.65,
+              "y": 14.68
+            },
+            "uuid": "1ea84925-0c4a-446b-8be1-6a88c2370a74"
+          },
+          {
+            "description": "Pista [VDD_CPU] su F.Cu, lung. 3.0200 mm",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "7004ae4d-8d1b-4069-a88a-6eb89b2bbbf8"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll GND e DDR_FB)",
+        "items": [
+          {
+            "description": "Pista [GND] su B.Cu, lung. 1.7800 mm",
+            "pos": {
+              "x": 60.0,
+              "y": 11.78
+            },
+            "uuid": "a993a99c-82e0-40f4-88b4-c466345b0ac8"
+          },
+          {
+            "description": "Piazzola 1 [DDR_FB] di R432 su B.Cu",
+            "pos": {
+              "x": 59.925,
+              "y": 11.02
+            },
+            "uuid": "b0d8c2e4-e161-4ee7-95bb-734233a36964"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1350 mm)",
+        "items": [
+          {
+            "description": "Pista [GND] su B.Cu, lung. 0.4525 mm",
+            "pos": {
+              "x": 60.32,
+              "y": 12.1
+            },
+            "uuid": "9c7558b9-1152-45d3-a6db-893c9b8b0c3f"
+          },
+          {
+            "description": "Piazzola 1 [DDR_FB] di R432 su B.Cu",
+            "pos": {
+              "x": 59.925,
+              "y": 11.02
+            },
+            "uuid": "b0d8c2e4-e161-4ee7-95bb-734233a36964"
+          }
+        ],
+        "severity": "error",
+        "type": "clearance"
+      },
+      {
+        "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.7070 mm)",
+        "items": [
+          {
+            "description": "Piazzola 2 [VDD_CPU] di L1001 su F.Cu",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "2c4d51fa-9b10-4597-8be8-2b22c4f0b14a"
+          },
+          {
+            "description": "Via [GND] su F.Cu - B.Cu",
+            "pos": {
+              "x": 60.5,
+              "y": 15.1
+            },
+            "uuid": "99e72990-a37a-4bb5-ab84-603069ff36f3"
+          }
+        ],
+        "severity": "error",
+        "type": "clearance"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll GND e <no connessione>)",
+        "items": [
+          {
+            "description": "Via [GND] su F.Cu - B.Cu",
+            "pos": {
+              "x": 60.5,
+              "y": 15.1
+            },
+            "uuid": "99e72990-a37a-4bb5-ab84-603069ff36f3"
+          },
+          {
+            "description": "Piazzola 38 [<no net>] di U25 su B.Cu",
+            "pos": {
+              "x": 60.6,
+              "y": 14.3125
+            },
+            "uuid": "b011fb62-e505-472b-8e22-6820a495eb96"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll VDD_CPU e GND)",
+        "items": [
+          {
+            "description": "Piazzola 2 [VDD_CPU] di L1001 su F.Cu",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "2c4d51fa-9b10-4597-8be8-2b22c4f0b14a"
+          },
+          {
+            "description": "Pista [GND] su F.Cu, lung. 0.2700 mm",
+            "pos": {
+              "x": 60.5,
+              "y": 14.83
+            },
+            "uuid": "abe68755-6204-4d3a-9dac-8a1d8f60dbbf"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll GND e VDD_CPU)",
+        "items": [
+          {
+            "description": "Pista [GND] su F.Cu, lung. 0.2121 mm",
+            "pos": {
+              "x": 60.65,
+              "y": 14.68
+            },
+            "uuid": "29fe3436-7496-49fb-91c9-c34ba897f87f"
+          },
+          {
+            "description": "Pista [VDD_CPU] su F.Cu, lung. 3.0200 mm",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "7004ae4d-8d1b-4069-a88a-6eb89b2bbbf8"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.1250 mm)",
+        "items": [
+          {
+            "description": "Piazzola 38 [<no net>] di U25 su B.Cu",
+            "pos": {
+              "x": 60.6,
+              "y": 14.3125
+            },
+            "uuid": "b011fb62-e505-472b-8e22-6820a495eb96"
+          },
+          {
+            "description": "Via [GND] su F.Cu - B.Cu",
+            "pos": {
+              "x": 60.5,
+              "y": 15.1
+            },
+            "uuid": "99e72990-a37a-4bb5-ab84-603069ff36f3"
+          }
+        ],
+        "severity": "error",
+        "type": "hole_clearance"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll VCCIO_ACODEC e VDD_CPU)",
+        "items": [
+          {
+            "description": "Piazzola 1 [VCCIO_ACODEC] di C463 su F.Cu",
+            "pos": {
+              "x": 60.65,
+              "y": 13.72
+            },
+            "uuid": "0f9ae5ab-5162-48f5-978a-ec7290c123ea"
+          },
+          {
+            "description": "Piazzola 2 [VDD_CPU] di L1001 su F.Cu",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "2c4d51fa-9b10-4597-8be8-2b22c4f0b14a"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.1034 mm)",
+        "items": [
+          {
+            "description": "Piazzola 1 [VCCIO_ACODEC] di C463 su F.Cu",
+            "pos": {
+              "x": 60.65,
+              "y": 13.72
+            },
+            "uuid": "0f9ae5ab-5162-48f5-978a-ec7290c123ea"
+          },
+          {
+            "description": "Via [DDR_FB] su F.Cu - B.Cu",
+            "pos": {
+              "x": 60.25,
+              "y": 13.325
+            },
+            "uuid": "f4e95a0b-101e-43a0-a35a-368080fcd344"
+          }
+        ],
+        "severity": "error",
+        "type": "hole_clearance"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll GND e VDD_CPU)",
+        "items": [
+          {
+            "description": "Piazzola 2 [GND] di C463 su F.Cu",
+            "pos": {
+              "x": 60.65,
+              "y": 14.68
+            },
+            "uuid": "1ea84925-0c4a-446b-8be1-6a88c2370a74"
+          },
+          {
+            "description": "Piazzola 2 [VDD_CPU] di L1001 su F.Cu",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "2c4d51fa-9b10-4597-8be8-2b22c4f0b14a"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.0000 mm)",
+        "items": [
+          {
+            "description": "Piazzola 2 [VDD_CPU] di L1001 su F.Cu",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "2c4d51fa-9b10-4597-8be8-2b22c4f0b14a"
+          },
+          {
+            "description": "Via [GND] su F.Cu - B.Cu",
+            "pos": {
+              "x": 60.5,
+              "y": 15.1
+            },
+            "uuid": "99e72990-a37a-4bb5-ab84-603069ff36f3"
+          }
+        ],
+        "severity": "error",
+        "type": "hole_clearance"
+      },
+      {
+        "description": "Courtyards overlap",
+        "items": [
+          {
+            "description": "Impronta R432",
+            "pos": {
+              "x": 59.1,
+              "y": 11.02
+            },
+            "uuid": "019ab109-cbc8-4248-867c-21fa26011218"
+          },
+          {
+            "description": "Impronta C482",
+            "pos": {
+              "x": 60.8,
+              "y": 12.1
+            },
+            "uuid": "ebb927ec-a765-4a6f-a0d8-c8be36f878b1"
+          }
+        ],
+        "severity": "error",
+        "type": "courtyards_overlap"
+      },
+      {
+        "description": "Courtyards overlap",
+        "items": [
+          {
+            "description": "Impronta L1001",
+            "pos": {
+              "x": 61.0,
+              "y": 17.2
+            },
+            "uuid": "d6ec2fde-f244-4d7f-bd16-4b6caf8736b0"
+          },
+          {
+            "description": "Impronta C463",
+            "pos": {
+              "x": 60.65,
+              "y": 14.2
+            },
+            "uuid": "e2d86ea9-27ab-4df0-a792-0f75e747802a"
+          }
+        ],
+        "severity": "error",
+        "type": "courtyards_overlap"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Via [DDR_FB] su F.Cu - B.Cu",
+            "pos": {
+              "x": 60.25,
+              "y": 13.325
+            },
+            "uuid": "f4e95a0b-101e-43a0-a35a-368080fcd344"
+          },
+          {
+            "description": "Piazzola 1 [VCCIO_ACODEC] di C463 su F.Cu",
+            "pos": {
+              "x": 60.65,
+              "y": 13.72
+            },
+            "uuid": "0f9ae5ab-5162-48f5-978a-ec7290c123ea"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura retro fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Pista [GND] su B.Cu, lung. 1.7800 mm",
+            "pos": {
+              "x": 60.0,
+              "y": 11.78
+            },
+            "uuid": "a993a99c-82e0-40f4-88b4-c466345b0ac8"
+          },
+          {
+            "description": "Piazzola 1 [DDR_FB] di R432 su B.Cu",
+            "pos": {
+              "x": 59.925,
+              "y": 11.02
+            },
+            "uuid": "b0d8c2e4-e161-4ee7-95bb-734233a36964"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Pista [GND] su F.Cu, lung. 0.2121 mm",
+            "pos": {
+              "x": 60.65,
+              "y": 14.68
+            },
+            "uuid": "29fe3436-7496-49fb-91c9-c34ba897f87f"
+          },
+          {
+            "description": "Piazzola 2 [VDD_CPU] di L1001 su F.Cu",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "2c4d51fa-9b10-4597-8be8-2b22c4f0b14a"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Pista [VDD_CPU] su F.Cu, lung. 3.0200 mm",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "7004ae4d-8d1b-4069-a88a-6eb89b2bbbf8"
+          },
+          {
+            "description": "Piazzola 2 [GND] di C463 su F.Cu",
+            "pos": {
+              "x": 60.65,
+              "y": 14.68
+            },
+            "uuid": "1ea84925-0c4a-446b-8be1-6a88c2370a74"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Via [GND] su F.Cu - B.Cu",
+            "pos": {
+              "x": 60.5,
+              "y": 15.1
+            },
+            "uuid": "99e72990-a37a-4bb5-ab84-603069ff36f3"
+          },
+          {
+            "description": "Piazzola 2 [VDD_CPU] di L1001 su F.Cu",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "2c4d51fa-9b10-4597-8be8-2b22c4f0b14a"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Piazzola 2 [VDD_CPU] di L1001 su F.Cu",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "2c4d51fa-9b10-4597-8be8-2b22c4f0b14a"
+          },
+          {
+            "description": "Piazzola 1 [VCCIO_ACODEC] di C463 su F.Cu",
+            "pos": {
+              "x": 60.65,
+              "y": 13.72
+            },
+            "uuid": "0f9ae5ab-5162-48f5-978a-ec7290c123ea"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Piazzola 2 [VDD_CPU] di L1001 su F.Cu",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "2c4d51fa-9b10-4597-8be8-2b22c4f0b14a"
+          },
+          {
+            "description": "Piazzola 2 [GND] di C463 su F.Cu",
+            "pos": {
+              "x": 60.65,
+              "y": 14.68
+            },
+            "uuid": "1ea84925-0c4a-446b-8be1-6a88c2370a74"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Pista [GND] su F.Cu, lung. 0.2700 mm",
+            "pos": {
+              "x": 60.5,
+              "y": 14.83
+            },
+            "uuid": "abe68755-6204-4d3a-9dac-8a1d8f60dbbf"
+          },
+          {
+            "description": "Piazzola 2 [VDD_CPU] di L1001 su F.Cu",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "2c4d51fa-9b10-4597-8be8-2b22c4f0b14a"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "Silkscreen clipped by solder mask",
+        "items": [
+          {
+            "description": "Segmento di C463 su F.Silkscreen",
+            "pos": {
+              "x": 60.29,
+              "y": 14.092164
+            },
+            "uuid": "160f9ff3-79bb-4adc-824a-0c1159db5aff"
+          },
+          {
+            "description": "Piazzola 2 [VDD_CPU] di L1001 su F.Cu",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "2c4d51fa-9b10-4597-8be8-2b22c4f0b14a"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_over_copper"
+      },
+      {
+        "description": "Silkscreen clipped by solder mask",
+        "items": [
+          {
+            "description": "Segmento di C463 su F.Silkscreen",
+            "pos": {
+              "x": 61.01,
+              "y": 14.092164
+            },
+            "uuid": "0365fb23-85f3-44f6-b01a-86b5b15975dd"
+          },
+          {
+            "description": "Piazzola 2 [VDD_CPU] di L1001 su F.Cu",
+            "pos": {
+              "x": 61.0,
+              "y": 14.97
+            },
+            "uuid": "2c4d51fa-9b10-4597-8be8-2b22c4f0b14a"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_over_copper"
+      }
+    ]
+  },
+  "sw3-west-probe": {
+    "total_violations_by_type": {
+      "clearance": 6,
+      "shorting_items": 10,
+      "hole_clearance": 3,
+      "courtyards_overlap": 1,
+      "solder_mask_bridge": 9,
+      "via_dangling": 121,
+      "silk_over_copper": 1
+    },
+    "introduced_signatures": 30,
+    "remaining_minimum_joins": 288,
+    "added_open_joins_by_net": {
+      "+1V1_LPDDR4": 1
+    },
+    "removed_open_joins_by_net": {
+      "PMIC_SW3": 1
+    },
+    "violations": [
+      {
+        "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1888 mm)",
+        "items": [
+          {
+            "description": "Pista [PMIC_SW3] su F.Cu, lung. 0.6200 mm",
+            "pos": {
+              "x": 59.65,
+              "y": 12.85
+            },
+            "uuid": "7eed1b52-58b1-42a2-b882-9a3e44e6c6a7"
+          },
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 0.3406 mm",
+            "pos": {
+              "x": 59.3,
+              "y": 12.81
+            },
+            "uuid": "b1f0c507-ce1f-40b4-a6f3-4cd681d34e5b"
+          }
+        ],
+        "severity": "error",
+        "type": "clearance"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll PMIC_SW3 e +3V3_SYS)",
+        "items": [
+          {
+            "description": "Pista [PMIC_SW3] su F.Cu, lung. 1.1500 mm",
+            "pos": {
+              "x": 58.35,
+              "y": 13.85
+            },
+            "uuid": "83844f4d-a06a-4389-bc07-51b90f117ca5"
+          },
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 3.8539 mm",
+            "pos": {
+              "x": 57.7,
+              "y": 13.35
+            },
+            "uuid": "f0c81822-187a-4059-9fd2-1a4787c8c77a"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0379 mm)",
+        "items": [
+          {
+            "description": "Pista [PMIC_SW3] su F.Cu, lung. 0.4243 mm",
+            "pos": {
+              "x": 58.65,
+              "y": 13.55
+            },
+            "uuid": "6ea02949-3dae-4a21-a7e2-fd1bdf861e52"
+          },
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 0.9808 mm",
+            "pos": {
+              "x": 58.64,
+              "y": 13.07
+            },
+            "uuid": "cc4cc26e-b828-497f-92fd-3cea0c447e5f"
+          }
+        ],
+        "severity": "error",
+        "type": "clearance"
+      },
+      {
+        "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1129 mm)",
+        "items": [
+          {
+            "description": "Pista [PMIC_SW3] su F.Cu, lung. 0.9200 mm",
+            "pos": {
+              "x": 59.57,
+              "y": 13.55
+            },
+            "uuid": "4c92f561-6edb-4f8e-9c88-7f2f2068803b"
+          },
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 0.9808 mm",
+            "pos": {
+              "x": 58.64,
+              "y": 13.07
+            },
+            "uuid": "cc4cc26e-b828-497f-92fd-3cea0c447e5f"
+          }
+        ],
+        "severity": "error",
+        "type": "clearance"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll PMIC_SW3 e +3V3_SYS)",
+        "items": [
+          {
+            "description": "Piazzola 1 [PMIC_SW3] di L403 su F.Cu",
+            "pos": {
+              "x": 57.2,
+              "y": 13.86
+            },
+            "uuid": "593ba232-2b16-453b-8a6c-33e45051c506"
+          },
+          {
+            "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+            "pos": {
+              "x": 57.3,
+              "y": 13.3
+            },
+            "uuid": "d16f53a4-a7d0-48aa-85f6-969201b2752d"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll PMIC_SW3 e +3V3_SYS)",
+        "items": [
+          {
+            "description": "Piazzola 1 [PMIC_SW3] di L403 su F.Cu",
+            "pos": {
+              "x": 57.2,
+              "y": 13.86
+            },
+            "uuid": "593ba232-2b16-453b-8a6c-33e45051c506"
+          },
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 3.8539 mm",
+            "pos": {
+              "x": 57.7,
+              "y": 13.35
+            },
+            "uuid": "f0c81822-187a-4059-9fd2-1a4787c8c77a"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1231 mm)",
+        "items": [
+          {
+            "description": "Piazzola 1 [PMIC_SW3] di L403 su F.Cu",
+            "pos": {
+              "x": 57.2,
+              "y": 13.86
+            },
+            "uuid": "593ba232-2b16-453b-8a6c-33e45051c506"
+          },
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 0.3536 mm",
+            "pos": {
+              "x": 58.6,
+              "y": 13.05
+            },
+            "uuid": "cccf024a-94ec-4b9e-9317-27a217ecebc0"
+          }
+        ],
+        "severity": "error",
+        "type": "clearance"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll PMIC_SW3 e +3V3_SYS)",
+        "items": [
+          {
+            "description": "Piazzola 1 [PMIC_SW3] di L403 su F.Cu",
+            "pos": {
+              "x": 57.2,
+              "y": 13.86
+            },
+            "uuid": "593ba232-2b16-453b-8a6c-33e45051c506"
+          },
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 0.9808 mm",
+            "pos": {
+              "x": 58.64,
+              "y": 13.07
+            },
+            "uuid": "cc4cc26e-b828-497f-92fd-3cea0c447e5f"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1965 mm)",
+        "items": [
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 0.3406 mm",
+            "pos": {
+              "x": 59.3,
+              "y": 12.81
+            },
+            "uuid": "b1f0c507-ce1f-40b4-a6f3-4cd681d34e5b"
+          },
+          {
+            "description": "Piazzola 23 [VDDA0V9_IMAGE] di U4 su F.Cu",
+            "pos": {
+              "x": 58.95,
+              "y": 12.41
+            },
+            "uuid": "d9661168-997f-4d7b-8649-688c30f95f5c"
+          }
+        ],
+        "severity": "error",
+        "type": "clearance"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll +3V3_SYS e PMIC_SW3)",
+        "items": [
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 1.0500 mm",
+            "pos": {
+              "x": 58.35,
+              "y": 13.3
+            },
+            "uuid": "44bb3e2f-a47f-4224-a4db-a687b5169813"
+          },
+          {
+            "description": "Piazzola 1 [PMIC_SW3] di L403 su F.Cu",
+            "pos": {
+              "x": 57.2,
+              "y": 13.86
+            },
+            "uuid": "593ba232-2b16-453b-8a6c-33e45051c506"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1888 mm)",
+        "items": [
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 0.4000 mm",
+            "pos": {
+              "x": 59.3,
+              "y": 12.41
+            },
+            "uuid": "4c376800-14e4-455e-9b40-838859f39107"
+          },
+          {
+            "description": "Pista [PMIC_SW3] su F.Cu, lung. 0.6200 mm",
+            "pos": {
+              "x": 59.65,
+              "y": 12.85
+            },
+            "uuid": "7eed1b52-58b1-42a2-b882-9a3e44e6c6a7"
+          }
+        ],
+        "severity": "error",
+        "type": "clearance"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll GND e +3V3_SYS)",
+        "items": [
+          {
+            "description": "Via [GND] su F.Cu - B.Cu",
+            "pos": {
+              "x": 54.7,
+              "y": 15.8
+            },
+            "uuid": "d9673ec2-4883-4998-849d-ff9be8c3b33b"
+          },
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 3.8539 mm",
+            "pos": {
+              "x": 57.7,
+              "y": 13.35
+            },
+            "uuid": "f0c81822-187a-4059-9fd2-1a4787c8c77a"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll GND e +3V3_SYS)",
+        "items": [
+          {
+            "description": "Via [GND] su F.Cu - B.Cu",
+            "pos": {
+              "x": 56.2,
+              "y": 14.3
+            },
+            "uuid": "86d79712-16ea-41a0-b8c8-e7837fcd655d"
+          },
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 3.8539 mm",
+            "pos": {
+              "x": 57.7,
+              "y": 13.35
+            },
+            "uuid": "f0c81822-187a-4059-9fd2-1a4787c8c77a"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll GND e +3V3_SYS)",
+        "items": [
+          {
+            "description": "Via [GND] su F.Cu - B.Cu",
+            "pos": {
+              "x": 55.8,
+              "y": 14.7
+            },
+            "uuid": "09aad864-9abc-40ac-85dd-54f1b6b8ae0c"
+          },
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 3.8539 mm",
+            "pos": {
+              "x": 57.7,
+              "y": 13.35
+            },
+            "uuid": "f0c81822-187a-4059-9fd2-1a4787c8c77a"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll GND e +3V3_SYS)",
+        "items": [
+          {
+            "description": "Pista [GND] su F.Cu, lung. 1.4750 mm",
+            "pos": {
+              "x": 54.7,
+              "y": 17.275
+            },
+            "uuid": "a80ce997-7bc5-46aa-9b54-0a4ba5619efb"
+          },
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 3.8539 mm",
+            "pos": {
+              "x": 57.7,
+              "y": 13.35
+            },
+            "uuid": "f0c81822-187a-4059-9fd2-1a4787c8c77a"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.0000 mm)",
+        "items": [
+          {
+            "description": "Piazzola 1 [+3V3_SYS] di C423 su F.Cu",
+            "pos": {
+              "x": 54.95,
+              "y": 16.05
+            },
+            "uuid": "e47b25c5-777c-4ca4-a9f8-315962067956"
+          },
+          {
+            "description": "Via [GND] su F.Cu - B.Cu",
+            "pos": {
+              "x": 54.7,
+              "y": 15.8
+            },
+            "uuid": "d9673ec2-4883-4998-849d-ff9be8c3b33b"
+          }
+        ],
+        "severity": "error",
+        "type": "hole_clearance"
+      },
+      {
+        "description": "Elementi che cortocircuitano (coll +3V3_SYS e GND)",
+        "items": [
+          {
+            "description": "Piazzola 1 [+3V3_SYS] di C423 su F.Cu",
+            "pos": {
+              "x": 54.95,
+              "y": 16.05
+            },
+            "uuid": "e47b25c5-777c-4ca4-a9f8-315962067956"
+          },
+          {
+            "description": "Piazzola 3 [GND] di J2001 su F.Cu",
+            "pos": {
+              "x": 54.475,
+              "y": 17.5
+            },
+            "uuid": "ffe0cf1e-f016-4421-9c23-06c25dff86fa"
+          }
+        ],
+        "severity": "error",
+        "type": "shorting_items"
+      },
+      {
+        "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.0000 mm)",
+        "items": [
+          {
+            "description": "Piazzola 1 [PMIC_SW3] di L403 su F.Cu",
+            "pos": {
+              "x": 57.2,
+              "y": 13.86
+            },
+            "uuid": "593ba232-2b16-453b-8a6c-33e45051c506"
+          },
+          {
+            "description": "Via [GND] su F.Cu - B.Cu",
+            "pos": {
+              "x": 56.2,
+              "y": 14.3
+            },
+            "uuid": "86d79712-16ea-41a0-b8c8-e7837fcd655d"
+          }
+        ],
+        "severity": "error",
+        "type": "hole_clearance"
+      },
+      {
+        "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.0100 mm)",
+        "items": [
+          {
+            "description": "Piazzola 1 [PMIC_SW3] di L403 su F.Cu",
+            "pos": {
+              "x": 57.2,
+              "y": 13.86
+            },
+            "uuid": "593ba232-2b16-453b-8a6c-33e45051c506"
+          },
+          {
+            "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+            "pos": {
+              "x": 57.3,
+              "y": 13.3
+            },
+            "uuid": "d16f53a4-a7d0-48aa-85f6-969201b2752d"
+          }
+        ],
+        "severity": "error",
+        "type": "hole_clearance"
+      },
+      {
+        "description": "Courtyards overlap",
+        "items": [
+          {
+            "description": "Impronta J2001",
+            "pos": {
+              "x": 53.0,
+              "y": 17.5
+            },
+            "uuid": "8ed88cd1-1ed7-4b53-84b9-2b5df90a3bdc"
+          },
+          {
+            "description": "Impronta C423",
+            "pos": {
+              "x": 54.95,
+              "y": 17.0
+            },
+            "uuid": "c3080e08-0b15-4a10-bb66-bd355890dcbe"
+          }
+        ],
+        "severity": "error",
+        "type": "courtyards_overlap"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Piazzola 3 [GND] di J2001 su F.Cu",
+            "pos": {
+              "x": 54.475,
+              "y": 17.5
+            },
+            "uuid": "ffe0cf1e-f016-4421-9c23-06c25dff86fa"
+          },
+          {
+            "description": "Piazzola 1 [+3V3_SYS] di C423 su F.Cu",
+            "pos": {
+              "x": 54.95,
+              "y": 16.05
+            },
+            "uuid": "e47b25c5-777c-4ca4-a9f8-315962067956"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 1.0500 mm",
+            "pos": {
+              "x": 58.35,
+              "y": 13.3
+            },
+            "uuid": "44bb3e2f-a47f-4224-a4db-a687b5169813"
+          },
+          {
+            "description": "Piazzola 1 [PMIC_SW3] di L403 su F.Cu",
+            "pos": {
+              "x": 57.2,
+              "y": 13.86
+            },
+            "uuid": "593ba232-2b16-453b-8a6c-33e45051c506"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 0.9808 mm",
+            "pos": {
+              "x": 58.64,
+              "y": 13.07
+            },
+            "uuid": "cc4cc26e-b828-497f-92fd-3cea0c447e5f"
+          },
+          {
+            "description": "Piazzola 1 [PMIC_SW3] di L403 su F.Cu",
+            "pos": {
+              "x": 57.2,
+              "y": 13.86
+            },
+            "uuid": "593ba232-2b16-453b-8a6c-33e45051c506"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 3.8539 mm",
+            "pos": {
+              "x": 57.7,
+              "y": 13.35
+            },
+            "uuid": "f0c81822-187a-4059-9fd2-1a4787c8c77a"
+          },
+          {
+            "description": "Piazzola 1 [PMIC_SW3] di L403 su F.Cu",
+            "pos": {
+              "x": 57.2,
+              "y": 13.86
+            },
+            "uuid": "593ba232-2b16-453b-8a6c-33e45051c506"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Pista [+3V3_SYS] su F.Cu, lung. 3.8539 mm",
+            "pos": {
+              "x": 57.7,
+              "y": 13.35
+            },
+            "uuid": "f0c81822-187a-4059-9fd2-1a4787c8c77a"
+          },
+          {
+            "description": "Piazzola 2 [+1V1_LPDDR4] di L403 su F.Cu",
+            "pos": {
+              "x": 57.2,
+              "y": 15.26
+            },
+            "uuid": "165a7492-97bb-4826-8577-9b49d2c5963a"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Via [GND] su F.Cu - B.Cu",
+            "pos": {
+              "x": 56.2,
+              "y": 14.3
+            },
+            "uuid": "86d79712-16ea-41a0-b8c8-e7837fcd655d"
+          },
+          {
+            "description": "Piazzola 1 [PMIC_SW3] di L403 su F.Cu",
+            "pos": {
+              "x": 57.2,
+              "y": 13.86
+            },
+            "uuid": "593ba232-2b16-453b-8a6c-33e45051c506"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+            "pos": {
+              "x": 57.3,
+              "y": 13.3
+            },
+            "uuid": "d16f53a4-a7d0-48aa-85f6-969201b2752d"
+          },
+          {
+            "description": "Piazzola 1 [PMIC_SW3] di L403 su F.Cu",
+            "pos": {
+              "x": 57.2,
+              "y": 13.86
+            },
+            "uuid": "593ba232-2b16-453b-8a6c-33e45051c506"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Via [GND] su F.Cu - B.Cu",
+            "pos": {
+              "x": 54.7,
+              "y": 15.8
+            },
+            "uuid": "d9673ec2-4883-4998-849d-ff9be8c3b33b"
+          },
+          {
+            "description": "Piazzola 1 [+3V3_SYS] di C423 su F.Cu",
+            "pos": {
+              "x": 54.95,
+              "y": 16.05
+            },
+            "uuid": "e47b25c5-777c-4ca4-a9f8-315962067956"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          {
+            "description": "Pista [GND] su F.Cu, lung. 1.4750 mm",
+            "pos": {
+              "x": 54.7,
+              "y": 17.275
+            },
+            "uuid": "a80ce997-7bc5-46aa-9b54-0a4ba5619efb"
+          },
+          {
+            "description": "Piazzola 1 [+3V3_SYS] di C423 su F.Cu",
+            "pos": {
+              "x": 54.95,
+              "y": 16.05
+            },
+            "uuid": "e47b25c5-777c-4ca4-a9f8-315962067956"
+          }
+        ],
+        "severity": "error",
+        "type": "solder_mask_bridge"
+      },
+      {
+        "description": "Silkscreen clipped by solder mask",
+        "items": [
+          {
+            "description": "Segmento di C423 su F.Silkscreen",
+            "pos": {
+              "x": 54.215,
+              "y": 16.738748
+            },
+            "uuid": "50c2e3d3-f5d1-4db8-9af6-475129006a3e"
+          },
+          {
+            "description": "Piazzola 3 [GND] di J2001 su F.Cu",
+            "pos": {
+              "x": 54.475,
+              "y": 17.5
+            },
+            "uuid": "ffe0cf1e-f016-4421-9c23-06c25dff86fa"
+          }
+        ],
+        "severity": "warning",
+        "type": "silk_over_copper"
+      }
+    ]
+  }
+}

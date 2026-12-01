@@ -18,3 +18,11 @@ Le tre copie spostano C413 sul fronte, ridisegnano il percorso +3V3_SYS tra U4.4
 Per riprodurre le copie usare la procedura del coupon VDC e chiamare `probe_vref_geometry.py` con il nome del caso, il PCB contact e la destinazione.
 
 Per VDC è stato esaminato anche un passaggio sotto il corpo di U4 verso la piazzola esposta. Su 1.740 siti per una via passante da 0,45 mm a passo 25 µm, nessuno è libero. I siti migliori, incluso (59,625; 6,825) mm, sono bloccati dalla piazzola esposta GND U4.69. Lo schermo riguarda le facce esterne e i due strati di instradamento interni. [Risultati](followup-screen.json)
+
+## DDR_FB e SW3 con piazzamenti alternativi
+
+Il coupon DDR_FB porta C463 sul fronte a (60,650; 14,200) mm e R432 sul retro a (59,100; 11,020) mm. Destina il sito di via (60,250; 13,325) mm al feedback e avvicina la terminazione di massa. R431 e la presa +1V1_LPDDR4 restano nella posizione precedente. Il PCB ricaricato mostra un’unione DDR_FB in meno e 32 nuove firme DRC. Il bypass C463 e il suo ritorno interferiscono con L1001/VDD_CPU sul fronte e il foro di massa cade in U25 sul retro. Il tentativo si ferma a questi confini. [Geometria DDR_FB](probe_ddr_fb_geometry.py)
+
+Il coupon SW3 ruota L403 di −90° e lo sposta a (57,200; 14,560) mm. C423 passa a (54,950; 17,000) mm. L’uscita U4.25 resta sul fronte e passa da 0,20 a 0,35 mm. L’uscita +3V3_SYS U4.24 conserva le sezioni da 0,127 e 0,50 mm e si sposta verso ovest. Il DRC rileva 30 nuove firme, comprese interferenze presso l’uscita U4.25, un corto alla via +3V3_SYS sotto L403.1 e un problema di cortile tra C423 e J2001. Il riassetto chiude SW3 e apre un’unione +1V1_LPDDR4 perché il coupon lascia separato il nuovo terminale L403.2 dalla distribuzione precedente. [Geometria SW3](probe_sw3_geometry.py) · [DRC nativo dei due coupon](ddr-fb-sw3-probe-drc.json)
+
+Entrambi i coupon sono respinti prima delle verifiche USB e dei ritorni. Per riprodurli seguire la procedura del coupon VDC e chiamare lo script corrispondente con il PCB contact e la destinazione.
