@@ -1,0 +1,3252 @@
+{
+  "board_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "pads": {
+    "U1": {
+      "LPDDR4_DQS0P_B": [
+        46.25,
+        15.45
+      ],
+      "LPDDR4_DQS0N_B": [
+        46.25,
+        16.1
+      ]
+    },
+    "U2": {
+      "LPDDR4_DQS0N_B": [
+        27.2,
+        13.225
+      ],
+      "LPDDR4_DQS0P_B": [
+        27.2,
+        13.875
+      ]
+    }
+  },
+  "original_vias": {
+    "U1": {
+      "LPDDR4_DQS0N_B": [
+        46.1,
+        16.1
+      ],
+      "LPDDR4_DQS0P_B": [
+        46.1,
+        15.45
+      ]
+    },
+    "U2": {
+      "LPDDR4_DQS0N_B": [
+        27.6,
+        12.9
+      ],
+      "LPDDR4_DQS0P_B": [
+        27.6,
+        13.55
+      ]
+    }
+  },
+  "gate_centers": {
+    "U1": [
+      45.4,
+      14.24
+    ],
+    "U2": [
+      30.6,
+      9.875
+    ]
+  },
+  "geometry_only_lower_bounds_mm": {
+    "same_column_max_shift": 0.65,
+    "same_column_sum_shift": 1.3,
+    "max_shift_infimum_unrestricted_x": 0.459619,
+    "max_shift_with_0p3_each_x": 0.540833
+  },
+  "options": {
+    "A_reverse_U2_keep_U1_order": {
+      "0.4": {
+        "unchanged_end": {
+          "package": "U1",
+          "gate_positions_mm": {
+            "LPDDR4_DQS0P_B": [
+              45.4,
+              14.040000000000001
+            ],
+            "LPDDR4_DQS0N_B": [
+              45.4,
+              14.44
+            ]
+          },
+          "in3_pair_edge_gap_mm": -0.0221,
+          "hits": {
+            "LPDDR4_DQS0N_B": [
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": -0.219,
+                "hole_gap_mm": -0.094,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "LPDDR4_A2_B",
+                "uuid": "ad3dbc77-ef8c-4125-a251-f8758431c5ad",
+                "object_xy_mm": [
+                  [
+                    45.0,
+                    14.65
+                  ],
+                  [
+                    45.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": 0.1252,
+                "hole_gap_mm": 0.2502,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "LPDDR4_DQ3_B",
+                "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+                "object_xy_mm": [
+                  [
+                    46.0,
+                    14.65
+                  ],
+                  [
+                    46.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": 0.1463,
+                "hole_gap_mm": 0.2713,
+                "object_is_via": true
+              }
+            ],
+            "LPDDR4_DQS0P_B": [
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": -0.0099,
+                "hole_gap_mm": 0.1151,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "LPDDR4_DQ3_B",
+                "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+                "object_xy_mm": [
+                  [
+                    46.0,
+                    14.65
+                  ],
+                  [
+                    46.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": -0.0588,
+                "hole_gap_mm": 0.0662,
+                "object_is_via": true
+              }
+            ]
+          }
+        },
+        "candidates_per_net": 1825,
+        "filter_counts": {
+          "n_no_rail": 0,
+          "p_no_rail": 0,
+          "n_no_foreign": 0,
+          "p_no_foreign": 0
+        },
+        "theoretical_same_column": {
+          "new_vias_mm": {
+            "LPDDR4_DQS0N_B": [
+              27.6,
+              13.55
+            ],
+            "LPDDR4_DQS0P_B": [
+              27.6,
+              12.9
+            ]
+          },
+          "max_shift_mm": 0.65,
+          "sum_shift_mm": 1.3,
+          "in3_pair_edge_gap_mm": 0.0724,
+          "front_pair_edge_gap_mm": -0.1,
+          "front_barrel_edge_gap_mm": 0.2,
+          "gate_positions_mm": {
+            "LPDDR4_DQS0P_B": [
+              30.6,
+              9.675
+            ],
+            "LPDDR4_DQS0N_B": [
+              30.6,
+              10.075
+            ]
+          },
+          "dqs_order_changed_at": "U2",
+          "rail_hits": [
+            {
+              "test": "in3_raccordo",
+              "net": "+1V1_LPDDR4",
+              "uuid": "ac97cda0-7067-4825-95fa-b18d7d7940da",
+              "object_xy_mm": [
+                [
+                  29.875,
+                  10.6
+                ],
+                [
+                  29.875,
+                  10.6
+                ]
+              ],
+              "copper_gap_mm": -0.1193,
+              "hole_gap_mm": 0.0057,
+              "object_is_via": true
+            },
+            {
+              "test": "barrel_front",
+              "net": "+1V1_LPDDR4",
+              "uuid": "39cce7ea-2746-4a93-9dbb-cc9a9cbb52c1",
+              "object_xy_mm": [
+                [
+                  27.2,
+                  12.575
+                ],
+                [
+                  27.2,
+                  12.575
+                ]
+              ],
+              "copper_gap_mm": 0.1404,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "+1V1_LPDDR4",
+              "uuid": "ac97cda0-7067-4825-95fa-b18d7d7940da",
+              "object_xy_mm": [
+                [
+                  29.875,
+                  10.6
+                ],
+                [
+                  29.875,
+                  10.6
+                ]
+              ],
+              "copper_gap_mm": -0.2258,
+              "hole_gap_mm": -0.1008,
+              "object_is_via": true
+            }
+          ],
+          "all_hits": [
+            {
+              "test": "barrel_front",
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "bec2ad88-9bb3-460c-8947-fb19855ad4f7",
+              "object_xy_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.0,
+                  13.225
+                ]
+              ],
+              "copper_gap_mm": 0.1404,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "barrel_front",
+              "net": "GND",
+              "uuid": "49ad16bc-45fe-499e-ac35-fba1dec5d4ac",
+              "object_xy_mm": [
+                [
+                  28.0,
+                  13.875
+                ],
+                [
+                  28.0,
+                  13.875
+                ]
+              ],
+              "copper_gap_mm": 0.1404,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "GND",
+              "uuid": "4b16744a-fa86-44ce-a039-deaa85be8088",
+              "object_xy_mm": [
+                [
+                  29.82,
+                  11.45
+                ],
+                [
+                  29.82,
+                  11.45
+                ]
+              ],
+              "copper_gap_mm": -0.0919,
+              "hole_gap_mm": 0.0581,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "+1V1_LPDDR4",
+              "uuid": "ac97cda0-7067-4825-95fa-b18d7d7940da",
+              "object_xy_mm": [
+                [
+                  29.875,
+                  10.6
+                ],
+                [
+                  29.875,
+                  10.6
+                ]
+              ],
+              "copper_gap_mm": -0.1193,
+              "hole_gap_mm": 0.0057,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "LPDDR4_CLKP_B",
+              "uuid": "55ea583d-0b7a-41fd-9bae-babd368ab1c4",
+              "object_xy_mm": [
+                [
+                  30.8,
+                  10.3
+                ],
+                [
+                  30.8,
+                  10.3
+                ]
+              ],
+              "copper_gap_mm": -0.0266,
+              "hole_gap_mm": 0.0984,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "object_xy_mm": [
+                [
+                  28.4,
+                  12.9
+                ],
+                [
+                  28.4,
+                  12.9
+                ]
+              ],
+              "copper_gap_mm": -0.1442,
+              "hole_gap_mm": -0.0192,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "LPDDR4_DQ4_B",
+              "uuid": "b1c08b49-54db-4267-b902-9c080b700536",
+              "object_xy_mm": [
+                [
+                  28.4,
+                  12.25
+                ],
+                [
+                  28.4,
+                  12.25
+                ]
+              ],
+              "copper_gap_mm": -0.081,
+              "hole_gap_mm": 0.044,
+              "object_is_via": true
+            },
+            {
+              "test": "barrel_front",
+              "net": "+1V1_LPDDR4",
+              "uuid": "39cce7ea-2746-4a93-9dbb-cc9a9cbb52c1",
+              "object_xy_mm": [
+                [
+                  27.2,
+                  12.575
+                ],
+                [
+                  27.2,
+                  12.575
+                ]
+              ],
+              "copper_gap_mm": 0.1404,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "barrel_front",
+              "net": "LPDDR4_DQ4_B",
+              "uuid": "ab4c880e-d34e-433e-8a50-62890e5e6f1c",
+              "object_xy_mm": [
+                [
+                  28.0,
+                  12.575
+                ],
+                [
+                  28.0,
+                  12.575
+                ]
+              ],
+              "copper_gap_mm": 0.1404,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "barrel_front",
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "bec2ad88-9bb3-460c-8947-fb19855ad4f7",
+              "object_xy_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.0,
+                  13.225
+                ]
+              ],
+              "copper_gap_mm": 0.1404,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "+1V1_LPDDR4",
+              "uuid": "ac97cda0-7067-4825-95fa-b18d7d7940da",
+              "object_xy_mm": [
+                [
+                  29.875,
+                  10.6
+                ],
+                [
+                  29.875,
+                  10.6
+                ]
+              ],
+              "copper_gap_mm": -0.2258,
+              "hole_gap_mm": -0.1008,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "LPDDR4_DQ4_B",
+              "uuid": "b1c08b49-54db-4267-b902-9c080b700536",
+              "object_xy_mm": [
+                [
+                  28.4,
+                  12.25
+                ],
+                [
+                  28.4,
+                  12.25
+                ]
+              ],
+              "copper_gap_mm": -0.182,
+              "hole_gap_mm": -0.057,
+              "object_is_via": true
+            }
+          ]
+        },
+        "grid_results": {}
+      },
+      "0.8": {
+        "unchanged_end": {
+          "package": "U1",
+          "gate_positions_mm": {
+            "LPDDR4_DQS0P_B": [
+              45.4,
+              13.84
+            ],
+            "LPDDR4_DQS0N_B": [
+              45.4,
+              14.64
+            ]
+          },
+          "in3_pair_edge_gap_mm": 0.081,
+          "hits": {
+            "LPDDR4_DQS0N_B": [
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": -0.2811,
+                "hole_gap_mm": -0.1561,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "LPDDR4_A2_B",
+                "uuid": "ad3dbc77-ef8c-4125-a251-f8758431c5ad",
+                "object_xy_mm": [
+                  [
+                    45.0,
+                    14.65
+                  ],
+                  [
+                    45.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": 0.0751,
+                "hole_gap_mm": 0.2001,
+                "object_is_via": true
+              }
+            ],
+            "LPDDR4_DQS0P_B": [
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": 0.0259,
+                "hole_gap_mm": 0.1509,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "LPDDR4_DQ1_B",
+                "uuid": "4e096641-af01-4f0c-9f20-f28a30abf226",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    13.5
+                  ],
+                  [
+                    45.5,
+                    13.5
+                  ]
+                ],
+                "copper_gap_mm": 0.0294,
+                "hole_gap_mm": 0.1544,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "LPDDR4_DQ3_B",
+                "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+                "object_xy_mm": [
+                  [
+                    46.0,
+                    14.65
+                  ],
+                  [
+                    46.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": -0.0977,
+                "hole_gap_mm": 0.0273,
+                "object_is_via": true
+              }
+            ]
+          }
+        },
+        "candidates_per_net": 1825,
+        "filter_counts": {
+          "n_no_rail": 0,
+          "p_no_rail": 0,
+          "n_no_foreign": 0,
+          "p_no_foreign": 0
+        },
+        "theoretical_same_column": {
+          "new_vias_mm": {
+            "LPDDR4_DQS0N_B": [
+              27.6,
+              13.55
+            ],
+            "LPDDR4_DQS0P_B": [
+              27.6,
+              12.9
+            ]
+          },
+          "max_shift_mm": 0.65,
+          "sum_shift_mm": 1.3,
+          "in3_pair_edge_gap_mm": 0.2391,
+          "front_pair_edge_gap_mm": -0.1,
+          "front_barrel_edge_gap_mm": 0.2,
+          "gate_positions_mm": {
+            "LPDDR4_DQS0P_B": [
+              30.6,
+              9.475
+            ],
+            "LPDDR4_DQS0N_B": [
+              30.6,
+              10.275
+            ]
+          },
+          "dqs_order_changed_at": "U2",
+          "rail_hits": [
+            {
+              "test": "in3_raccordo",
+              "net": "+1V1_LPDDR4",
+              "uuid": "ac97cda0-7067-4825-95fa-b18d7d7940da",
+              "object_xy_mm": [
+                [
+                  29.875,
+                  10.6
+                ],
+                [
+                  29.875,
+                  10.6
+                ]
+              ],
+              "copper_gap_mm": -0.0099,
+              "hole_gap_mm": 0.1151,
+              "object_is_via": true
+            },
+            {
+              "test": "barrel_front",
+              "net": "+1V1_LPDDR4",
+              "uuid": "39cce7ea-2746-4a93-9dbb-cc9a9cbb52c1",
+              "object_xy_mm": [
+                [
+                  27.2,
+                  12.575
+                ],
+                [
+                  27.2,
+                  12.575
+                ]
+              ],
+              "copper_gap_mm": 0.1404,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "+1V1_LPDDR4",
+              "uuid": "ac97cda0-7067-4825-95fa-b18d7d7940da",
+              "object_xy_mm": [
+                [
+                  29.875,
+                  10.6
+                ],
+                [
+                  29.875,
+                  10.6
+                ]
+              ],
+              "copper_gap_mm": -0.1291,
+              "hole_gap_mm": -0.0041,
+              "object_is_via": true
+            }
+          ],
+          "all_hits": [
+            {
+              "test": "barrel_front",
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "bec2ad88-9bb3-460c-8947-fb19855ad4f7",
+              "object_xy_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.0,
+                  13.225
+                ]
+              ],
+              "copper_gap_mm": 0.1404,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "barrel_front",
+              "net": "GND",
+              "uuid": "49ad16bc-45fe-499e-ac35-fba1dec5d4ac",
+              "object_xy_mm": [
+                [
+                  28.0,
+                  13.875
+                ],
+                [
+                  28.0,
+                  13.875
+                ]
+              ],
+              "copper_gap_mm": 0.1404,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "GND",
+              "uuid": "4b16744a-fa86-44ce-a039-deaa85be8088",
+              "object_xy_mm": [
+                [
+                  29.82,
+                  11.45
+                ],
+                [
+                  29.82,
+                  11.45
+                ]
+              ],
+              "copper_gap_mm": -0.1815,
+              "hole_gap_mm": -0.0315,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "+1V1_LPDDR4",
+              "uuid": "ac97cda0-7067-4825-95fa-b18d7d7940da",
+              "object_xy_mm": [
+                [
+                  29.875,
+                  10.6
+                ],
+                [
+                  29.875,
+                  10.6
+                ]
+              ],
+              "copper_gap_mm": -0.0099,
+              "hole_gap_mm": 0.1151,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "LPDDR4_CLKP_B",
+              "uuid": "55ea583d-0b7a-41fd-9bae-babd368ab1c4",
+              "object_xy_mm": [
+                [
+                  30.8,
+                  10.3
+                ],
+                [
+                  30.8,
+                  10.3
+                ]
+              ],
+              "copper_gap_mm": -0.1234,
+              "hole_gap_mm": 0.0016,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "object_xy_mm": [
+                [
+                  28.4,
+                  12.9
+                ],
+                [
+                  28.4,
+                  12.9
+                ]
+              ],
+              "copper_gap_mm": -0.1741,
+              "hole_gap_mm": -0.0491,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "LPDDR4_DQ4_B",
+              "uuid": "b1c08b49-54db-4267-b902-9c080b700536",
+              "object_xy_mm": [
+                [
+                  28.4,
+                  12.25
+                ],
+                [
+                  28.4,
+                  12.25
+                ]
+              ],
+              "copper_gap_mm": -0.0368,
+              "hole_gap_mm": 0.0882,
+              "object_is_via": true
+            },
+            {
+              "test": "barrel_front",
+              "net": "+1V1_LPDDR4",
+              "uuid": "39cce7ea-2746-4a93-9dbb-cc9a9cbb52c1",
+              "object_xy_mm": [
+                [
+                  27.2,
+                  12.575
+                ],
+                [
+                  27.2,
+                  12.575
+                ]
+              ],
+              "copper_gap_mm": 0.1404,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "barrel_front",
+              "net": "LPDDR4_DQ4_B",
+              "uuid": "ab4c880e-d34e-433e-8a50-62890e5e6f1c",
+              "object_xy_mm": [
+                [
+                  28.0,
+                  12.575
+                ],
+                [
+                  28.0,
+                  12.575
+                ]
+              ],
+              "copper_gap_mm": 0.1404,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "barrel_front",
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "bec2ad88-9bb3-460c-8947-fb19855ad4f7",
+              "object_xy_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.0,
+                  13.225
+                ]
+              ],
+              "copper_gap_mm": 0.1404,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "+1V1_LPDDR4",
+              "uuid": "ac97cda0-7067-4825-95fa-b18d7d7940da",
+              "object_xy_mm": [
+                [
+                  29.875,
+                  10.6
+                ],
+                [
+                  29.875,
+                  10.6
+                ]
+              ],
+              "copper_gap_mm": -0.1291,
+              "hole_gap_mm": -0.0041,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "LPDDR4_DQ4_B",
+              "uuid": "b1c08b49-54db-4267-b902-9c080b700536",
+              "object_xy_mm": [
+                [
+                  28.4,
+                  12.25
+                ],
+                [
+                  28.4,
+                  12.25
+                ]
+              ],
+              "copper_gap_mm": -0.1515,
+              "hole_gap_mm": -0.0265,
+              "object_is_via": true
+            }
+          ]
+        },
+        "grid_results": {}
+      }
+    },
+    "B_reverse_U1_keep_U2_order": {
+      "0.4": {
+        "unchanged_end": {
+          "package": "U2",
+          "gate_positions_mm": {
+            "LPDDR4_DQS0N_B": [
+              30.6,
+              9.675
+            ],
+            "LPDDR4_DQS0P_B": [
+              30.6,
+              10.075
+            ]
+          },
+          "in3_pair_edge_gap_mm": 0.0724,
+          "hits": {
+            "LPDDR4_DQS0N_B": [
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "+1V1_LPDDR4",
+                "uuid": "ac97cda0-7067-4825-95fa-b18d7d7940da",
+                "object_xy_mm": [
+                  [
+                    29.875,
+                    10.6
+                  ],
+                  [
+                    29.875,
+                    10.6
+                  ]
+                ],
+                "copper_gap_mm": -0.2258,
+                "hole_gap_mm": -0.1008,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "LPDDR4_DQ4_B",
+                "uuid": "b1c08b49-54db-4267-b902-9c080b700536",
+                "object_xy_mm": [
+                  [
+                    28.4,
+                    12.25
+                  ],
+                  [
+                    28.4,
+                    12.25
+                  ]
+                ],
+                "copper_gap_mm": -0.182,
+                "hole_gap_mm": -0.057,
+                "object_is_via": true
+              }
+            ],
+            "LPDDR4_DQS0P_B": [
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "GND",
+                "uuid": "4b16744a-fa86-44ce-a039-deaa85be8088",
+                "object_xy_mm": [
+                  [
+                    29.82,
+                    11.45
+                  ],
+                  [
+                    29.82,
+                    11.45
+                  ]
+                ],
+                "copper_gap_mm": -0.0919,
+                "hole_gap_mm": 0.0581,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "+1V1_LPDDR4",
+                "uuid": "ac97cda0-7067-4825-95fa-b18d7d7940da",
+                "object_xy_mm": [
+                  [
+                    29.875,
+                    10.6
+                  ],
+                  [
+                    29.875,
+                    10.6
+                  ]
+                ],
+                "copper_gap_mm": -0.1193,
+                "hole_gap_mm": 0.0057,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "LPDDR4_CLKP_B",
+                "uuid": "55ea583d-0b7a-41fd-9bae-babd368ab1c4",
+                "object_xy_mm": [
+                  [
+                    30.8,
+                    10.3
+                  ],
+                  [
+                    30.8,
+                    10.3
+                  ]
+                ],
+                "copper_gap_mm": -0.0266,
+                "hole_gap_mm": 0.0984,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "LPDDR4_DQ5_B",
+                "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                "object_xy_mm": [
+                  [
+                    28.4,
+                    12.9
+                  ],
+                  [
+                    28.4,
+                    12.9
+                  ]
+                ],
+                "copper_gap_mm": -0.1442,
+                "hole_gap_mm": -0.0192,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "LPDDR4_DQ4_B",
+                "uuid": "b1c08b49-54db-4267-b902-9c080b700536",
+                "object_xy_mm": [
+                  [
+                    28.4,
+                    12.25
+                  ],
+                  [
+                    28.4,
+                    12.25
+                  ]
+                ],
+                "copper_gap_mm": -0.081,
+                "hole_gap_mm": 0.044,
+                "object_is_via": true
+              }
+            ]
+          }
+        },
+        "candidates_per_net": 1825,
+        "filter_counts": {
+          "n_no_rail": 1825,
+          "p_no_rail": 1825,
+          "n_no_foreign": 0,
+          "p_no_foreign": 0
+        },
+        "theoretical_same_column": {
+          "new_vias_mm": {
+            "LPDDR4_DQS0N_B": [
+              46.1,
+              15.45
+            ],
+            "LPDDR4_DQS0P_B": [
+              46.1,
+              16.1
+            ]
+          },
+          "max_shift_mm": 0.65,
+          "sum_shift_mm": 1.3,
+          "in3_pair_edge_gap_mm": -0.0221,
+          "front_pair_edge_gap_mm": -0.1,
+          "front_barrel_edge_gap_mm": 0.2,
+          "gate_positions_mm": {
+            "LPDDR4_DQS0N_B": [
+              45.4,
+              14.040000000000001
+            ],
+            "LPDDR4_DQS0P_B": [
+              45.4,
+              14.44
+            ]
+          },
+          "dqs_order_changed_at": "U1",
+          "rail_hits": [],
+          "all_hits": [
+            {
+              "test": "barrel_front",
+              "net": "GND",
+              "uuid": "af7ecc48-6278-4c91-8352-3e9b0ba7be12",
+              "object_xy_mm": [
+                [
+                  45.6,
+                  15.45
+                ],
+                [
+                  45.6,
+                  15.45
+                ]
+              ],
+              "copper_gap_mm": 0.15,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "GND",
+              "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+              "object_xy_mm": [
+                [
+                  45.5,
+                  14.95
+                ],
+                [
+                  45.5,
+                  14.95
+                ]
+              ],
+              "copper_gap_mm": -0.0099,
+              "hole_gap_mm": 0.1151,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "LPDDR4_DQ3_B",
+              "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+              "object_xy_mm": [
+                [
+                  46.0,
+                  14.65
+                ],
+                [
+                  46.0,
+                  14.65
+                ]
+              ],
+              "copper_gap_mm": -0.0588,
+              "hole_gap_mm": 0.0662,
+              "object_is_via": true
+            },
+            {
+              "test": "barrel_front",
+              "net": "GND",
+              "uuid": "27b03ea4-7315-40ba-87c1-14593e340f7b",
+              "object_xy_mm": [
+                [
+                  45.6,
+                  16.1
+                ],
+                [
+                  45.6,
+                  16.1
+                ]
+              ],
+              "copper_gap_mm": 0.15,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "GND",
+              "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+              "object_xy_mm": [
+                [
+                  45.5,
+                  14.95
+                ],
+                [
+                  45.5,
+                  14.95
+                ]
+              ],
+              "copper_gap_mm": -0.219,
+              "hole_gap_mm": -0.094,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "LPDDR4_A2_B",
+              "uuid": "ad3dbc77-ef8c-4125-a251-f8758431c5ad",
+              "object_xy_mm": [
+                [
+                  45.0,
+                  14.65
+                ],
+                [
+                  45.0,
+                  14.65
+                ]
+              ],
+              "copper_gap_mm": 0.1252,
+              "hole_gap_mm": 0.2502,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "LPDDR4_DQ3_B",
+              "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+              "object_xy_mm": [
+                [
+                  46.0,
+                  14.65
+                ],
+                [
+                  46.0,
+                  14.65
+                ]
+              ],
+              "copper_gap_mm": 0.1463,
+              "hole_gap_mm": 0.2713,
+              "object_is_via": true
+            }
+          ]
+        },
+        "grid_results": {
+          "least_motion_rail_and_via_spacing": {
+            "new_vias_mm": {
+              "LPDDR4_DQS0N_B": [
+                45.8,
+                15.65
+              ],
+              "LPDDR4_DQS0P_B": [
+                46.4,
+                15.9
+              ]
+            },
+            "max_shift_mm": 0.540833,
+            "sum_shift_mm": 1.081665,
+            "in3_pair_edge_gap_mm": -0.2,
+            "front_pair_edge_gap_mm": 0.1475,
+            "front_barrel_edge_gap_mm": 0.2,
+            "gate_positions_mm": {
+              "LPDDR4_DQS0N_B": [
+                45.4,
+                14.040000000000001
+              ],
+              "LPDDR4_DQS0P_B": [
+                45.4,
+                14.44
+              ]
+            },
+            "dqs_order_changed_at": "U1",
+            "rail_hits": [],
+            "all_hits": [
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "8e73cc7d-9601-4ff4-9023-e0df5fe57ba5",
+                "object_xy_mm": [
+                  [
+                    45.525,
+                    15.55
+                  ],
+                  [
+                    45.525,
+                    16.0
+                  ]
+                ],
+                "copper_gap_mm": -0.1,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "bf405dea-6cb9-46cc-9e2e-6dde1552cef7",
+                "object_xy_mm": [
+                  [
+                    45.05,
+                    15.45
+                  ],
+                  [
+                    45.5,
+                    15.45
+                  ]
+                ],
+                "copper_gap_mm": -0.0144,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "af7ecc48-6278-4c91-8352-3e9b0ba7be12",
+                "object_xy_mm": [
+                  [
+                    45.6,
+                    15.45
+                  ],
+                  [
+                    45.6,
+                    15.45
+                  ]
+                ],
+                "copper_gap_mm": -0.0672,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "27b03ea4-7315-40ba-87c1-14593e340f7b",
+                "object_xy_mm": [
+                  [
+                    45.6,
+                    16.1
+                  ],
+                  [
+                    45.6,
+                    16.1
+                  ]
+                ],
+                "copper_gap_mm": 0.1424,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "front_raccordo",
+                "net": "GND",
+                "uuid": "8e73cc7d-9601-4ff4-9023-e0df5fe57ba5",
+                "object_xy_mm": [
+                  [
+                    45.525,
+                    15.55
+                  ],
+                  [
+                    45.525,
+                    16.0
+                  ]
+                ],
+                "copper_gap_mm": 0.075,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": -0.2026,
+                "hole_gap_mm": -0.0776,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_DQ3_B",
+                "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+                "object_xy_mm": [
+                  [
+                    46.0,
+                    14.65
+                  ],
+                  [
+                    46.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": 0.1102,
+                "hole_gap_mm": 0.2352,
+                "object_is_via": true
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "5f59ad57-b7e5-4441-ba56-0662a521ee1c",
+                "object_xy_mm": [
+                  [
+                    46.825,
+                    15.55
+                  ],
+                  [
+                    46.825,
+                    16.0
+                  ]
+                ],
+                "copper_gap_mm": 0.05,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "d4eb0d24-a19d-42c1-8286-81f92acf78a4",
+                "object_xy_mm": [
+                  [
+                    46.825,
+                    16.2
+                  ],
+                  [
+                    46.825,
+                    16.65
+                  ]
+                ],
+                "copper_gap_mm": 0.1452,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "c8be97bd-1b75-47c1-9bbc-f0ca3668df3b",
+                "object_xy_mm": [
+                  [
+                    46.9,
+                    16.1
+                  ],
+                  [
+                    46.9,
+                    16.1
+                  ]
+                ],
+                "copper_gap_mm": 0.1885,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": -0.1193,
+                "hole_gap_mm": 0.0057,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_A2_B",
+                "uuid": "ad3dbc77-ef8c-4125-a251-f8758431c5ad",
+                "object_xy_mm": [
+                  [
+                    45.0,
+                    14.65
+                  ],
+                  [
+                    45.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": 0.1268,
+                "hole_gap_mm": 0.2518,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_DQ3_B",
+                "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+                "object_xy_mm": [
+                  [
+                    46.0,
+                    14.65
+                  ],
+                  [
+                    46.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": 0.0513,
+                "hole_gap_mm": 0.1763,
+                "object_is_via": true
+              }
+            ]
+          },
+          "largest_in3_gap_preserving_rail": {
+            "new_vias_mm": {
+              "LPDDR4_DQS0N_B": [
+                46.4,
+                15.2
+              ],
+              "LPDDR4_DQS0P_B": [
+                46.1,
+                15.8
+              ]
+            },
+            "max_shift_mm": 0.948683,
+            "sum_shift_mm": 1.298683,
+            "in3_pair_edge_gap_mm": 0.0612,
+            "front_pair_edge_gap_mm": 0.0069,
+            "front_barrel_edge_gap_mm": 0.2208,
+            "gate_positions_mm": {
+              "LPDDR4_DQS0N_B": [
+                45.4,
+                14.040000000000001
+              ],
+              "LPDDR4_DQS0P_B": [
+                45.4,
+                14.44
+              ]
+            },
+            "dqs_order_changed_at": "U1",
+            "rail_hits": [],
+            "all_hits": [
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "095595b3-7212-404a-b7e4-d805665b8ee4",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    14.7
+                  ],
+                  [
+                    46.45,
+                    15.05
+                  ]
+                ],
+                "copper_gap_mm": -0.1669,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "147dd734-32b7-4b71-9047-2c5d10d9aaca",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    15.05
+                  ],
+                  [
+                    46.75,
+                    15.35
+                  ]
+                ],
+                "copper_gap_mm": -0.1836,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "5f59ad57-b7e5-4441-ba56-0662a521ee1c",
+                "object_xy_mm": [
+                  [
+                    46.825,
+                    15.55
+                  ],
+                  [
+                    46.825,
+                    16.0
+                  ]
+                ],
+                "copper_gap_mm": 0.1756,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "LPDDR4_DQ6_B",
+                "uuid": "d2ffed99-3181-46f9-8d1d-a21ef0e462ac",
+                "object_xy_mm": [
+                  [
+                    46.9,
+                    14.8
+                  ],
+                  [
+                    46.9,
+                    14.8
+                  ]
+                ],
+                "copper_gap_mm": 0.1903,
+                "hole_gap_mm": 0.3153,
+                "object_is_via": true
+              },
+              {
+                "test": "front_raccordo",
+                "net": "GND",
+                "uuid": "095595b3-7212-404a-b7e4-d805665b8ee4",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    14.7
+                  ],
+                  [
+                    46.45,
+                    15.05
+                  ]
+                ],
+                "copper_gap_mm": 0.0081,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "front_raccordo",
+                "net": "GND",
+                "uuid": "147dd734-32b7-4b71-9047-2c5d10d9aaca",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    15.05
+                  ],
+                  [
+                    46.75,
+                    15.35
+                  ]
+                ],
+                "copper_gap_mm": -0.0086,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_in3",
+                "net": "LPDDR4_DQ6_B",
+                "uuid": "d2ffed99-3181-46f9-8d1d-a21ef0e462ac",
+                "object_xy_mm": [
+                  [
+                    46.9,
+                    14.8
+                  ],
+                  [
+                    46.9,
+                    14.8
+                  ]
+                ],
+                "copper_gap_mm": 0.1903,
+                "hole_gap_mm": 0.3153,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": 0.1934,
+                "hole_gap_mm": 0.3184,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_DQ3_B",
+                "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+                "object_xy_mm": [
+                  [
+                    46.0,
+                    14.65
+                  ],
+                  [
+                    46.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": -0.2688,
+                "hole_gap_mm": -0.1438,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": -0.1805,
+                "hole_gap_mm": -0.0555,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_A2_B",
+                "uuid": "ad3dbc77-ef8c-4125-a251-f8758431c5ad",
+                "object_xy_mm": [
+                  [
+                    45.0,
+                    14.65
+                  ],
+                  [
+                    45.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": 0.1268,
+                "hole_gap_mm": 0.2518,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_DQ3_B",
+                "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+                "object_xy_mm": [
+                  [
+                    46.0,
+                    14.65
+                  ],
+                  [
+                    46.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": 0.1124,
+                "hole_gap_mm": 0.2374,
+                "object_is_via": true
+              }
+            ]
+          }
+        }
+      },
+      "0.8": {
+        "unchanged_end": {
+          "package": "U2",
+          "gate_positions_mm": {
+            "LPDDR4_DQS0N_B": [
+              30.6,
+              9.475
+            ],
+            "LPDDR4_DQS0P_B": [
+              30.6,
+              10.275
+            ]
+          },
+          "in3_pair_edge_gap_mm": 0.2391,
+          "hits": {
+            "LPDDR4_DQS0N_B": [
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "+1V1_LPDDR4",
+                "uuid": "ac97cda0-7067-4825-95fa-b18d7d7940da",
+                "object_xy_mm": [
+                  [
+                    29.875,
+                    10.6
+                  ],
+                  [
+                    29.875,
+                    10.6
+                  ]
+                ],
+                "copper_gap_mm": -0.1291,
+                "hole_gap_mm": -0.0041,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "LPDDR4_DQ4_B",
+                "uuid": "b1c08b49-54db-4267-b902-9c080b700536",
+                "object_xy_mm": [
+                  [
+                    28.4,
+                    12.25
+                  ],
+                  [
+                    28.4,
+                    12.25
+                  ]
+                ],
+                "copper_gap_mm": -0.1515,
+                "hole_gap_mm": -0.0265,
+                "object_is_via": true
+              }
+            ],
+            "LPDDR4_DQS0P_B": [
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "GND",
+                "uuid": "4b16744a-fa86-44ce-a039-deaa85be8088",
+                "object_xy_mm": [
+                  [
+                    29.82,
+                    11.45
+                  ],
+                  [
+                    29.82,
+                    11.45
+                  ]
+                ],
+                "copper_gap_mm": -0.1815,
+                "hole_gap_mm": -0.0315,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "+1V1_LPDDR4",
+                "uuid": "ac97cda0-7067-4825-95fa-b18d7d7940da",
+                "object_xy_mm": [
+                  [
+                    29.875,
+                    10.6
+                  ],
+                  [
+                    29.875,
+                    10.6
+                  ]
+                ],
+                "copper_gap_mm": -0.0099,
+                "hole_gap_mm": 0.1151,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "LPDDR4_CLKP_B",
+                "uuid": "55ea583d-0b7a-41fd-9bae-babd368ab1c4",
+                "object_xy_mm": [
+                  [
+                    30.8,
+                    10.3
+                  ],
+                  [
+                    30.8,
+                    10.3
+                  ]
+                ],
+                "copper_gap_mm": -0.1234,
+                "hole_gap_mm": 0.0016,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "LPDDR4_DQ5_B",
+                "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                "object_xy_mm": [
+                  [
+                    28.4,
+                    12.9
+                  ],
+                  [
+                    28.4,
+                    12.9
+                  ]
+                ],
+                "copper_gap_mm": -0.1741,
+                "hole_gap_mm": -0.0491,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo_fixed",
+                "net": "LPDDR4_DQ4_B",
+                "uuid": "b1c08b49-54db-4267-b902-9c080b700536",
+                "object_xy_mm": [
+                  [
+                    28.4,
+                    12.25
+                  ],
+                  [
+                    28.4,
+                    12.25
+                  ]
+                ],
+                "copper_gap_mm": -0.0368,
+                "hole_gap_mm": 0.0882,
+                "object_is_via": true
+              }
+            ]
+          }
+        },
+        "candidates_per_net": 1825,
+        "filter_counts": {
+          "n_no_rail": 1825,
+          "p_no_rail": 1825,
+          "n_no_foreign": 0,
+          "p_no_foreign": 0
+        },
+        "theoretical_same_column": {
+          "new_vias_mm": {
+            "LPDDR4_DQS0N_B": [
+              46.1,
+              15.45
+            ],
+            "LPDDR4_DQS0P_B": [
+              46.1,
+              16.1
+            ]
+          },
+          "max_shift_mm": 0.65,
+          "sum_shift_mm": 1.3,
+          "in3_pair_edge_gap_mm": 0.081,
+          "front_pair_edge_gap_mm": -0.1,
+          "front_barrel_edge_gap_mm": 0.2,
+          "gate_positions_mm": {
+            "LPDDR4_DQS0N_B": [
+              45.4,
+              13.84
+            ],
+            "LPDDR4_DQS0P_B": [
+              45.4,
+              14.64
+            ]
+          },
+          "dqs_order_changed_at": "U1",
+          "rail_hits": [],
+          "all_hits": [
+            {
+              "test": "barrel_front",
+              "net": "GND",
+              "uuid": "af7ecc48-6278-4c91-8352-3e9b0ba7be12",
+              "object_xy_mm": [
+                [
+                  45.6,
+                  15.45
+                ],
+                [
+                  45.6,
+                  15.45
+                ]
+              ],
+              "copper_gap_mm": 0.15,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "GND",
+              "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+              "object_xy_mm": [
+                [
+                  45.5,
+                  14.95
+                ],
+                [
+                  45.5,
+                  14.95
+                ]
+              ],
+              "copper_gap_mm": 0.0259,
+              "hole_gap_mm": 0.1509,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "LPDDR4_DQ1_B",
+              "uuid": "4e096641-af01-4f0c-9f20-f28a30abf226",
+              "object_xy_mm": [
+                [
+                  45.5,
+                  13.5
+                ],
+                [
+                  45.5,
+                  13.5
+                ]
+              ],
+              "copper_gap_mm": 0.0294,
+              "hole_gap_mm": 0.1544,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "LPDDR4_DQ3_B",
+              "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+              "object_xy_mm": [
+                [
+                  46.0,
+                  14.65
+                ],
+                [
+                  46.0,
+                  14.65
+                ]
+              ],
+              "copper_gap_mm": -0.0977,
+              "hole_gap_mm": 0.0273,
+              "object_is_via": true
+            },
+            {
+              "test": "barrel_front",
+              "net": "GND",
+              "uuid": "27b03ea4-7315-40ba-87c1-14593e340f7b",
+              "object_xy_mm": [
+                [
+                  45.6,
+                  16.1
+                ],
+                [
+                  45.6,
+                  16.1
+                ]
+              ],
+              "copper_gap_mm": 0.15,
+              "hole_gap_mm": null,
+              "object_is_via": false
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "GND",
+              "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+              "object_xy_mm": [
+                [
+                  45.5,
+                  14.95
+                ],
+                [
+                  45.5,
+                  14.95
+                ]
+              ],
+              "copper_gap_mm": -0.2811,
+              "hole_gap_mm": -0.1561,
+              "object_is_via": true
+            },
+            {
+              "test": "in3_raccordo",
+              "net": "LPDDR4_A2_B",
+              "uuid": "ad3dbc77-ef8c-4125-a251-f8758431c5ad",
+              "object_xy_mm": [
+                [
+                  45.0,
+                  14.65
+                ],
+                [
+                  45.0,
+                  14.65
+                ]
+              ],
+              "copper_gap_mm": 0.0751,
+              "hole_gap_mm": 0.2001,
+              "object_is_via": true
+            }
+          ]
+        },
+        "grid_results": {
+          "least_motion_rail_and_via_spacing": {
+            "new_vias_mm": {
+              "LPDDR4_DQS0N_B": [
+                46.4,
+                15.65
+              ],
+              "LPDDR4_DQS0P_B": [
+                45.8,
+                15.9
+              ]
+            },
+            "max_shift_mm": 0.540833,
+            "sum_shift_mm": 1.081665,
+            "in3_pair_edge_gap_mm": 0.1869,
+            "front_pair_edge_gap_mm": 0.1475,
+            "front_barrel_edge_gap_mm": 0.2,
+            "gate_positions_mm": {
+              "LPDDR4_DQS0N_B": [
+                45.4,
+                13.84
+              ],
+              "LPDDR4_DQS0P_B": [
+                45.4,
+                14.64
+              ]
+            },
+            "dqs_order_changed_at": "U1",
+            "rail_hits": [],
+            "all_hits": [
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "147dd734-32b7-4b71-9047-2c5d10d9aaca",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    15.05
+                  ],
+                  [
+                    46.75,
+                    15.35
+                  ]
+                ],
+                "copper_gap_mm": 0.1346,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "5f59ad57-b7e5-4441-ba56-0662a521ee1c",
+                "object_xy_mm": [
+                  [
+                    46.825,
+                    15.55
+                  ],
+                  [
+                    46.825,
+                    16.0
+                  ]
+                ],
+                "copper_gap_mm": 0.05,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "26e646b3-b276-4aee-9374-c41ee994a6de",
+                "object_xy_mm": [
+                  [
+                    46.9,
+                    15.45
+                  ],
+                  [
+                    46.9,
+                    15.45
+                  ]
+                ],
+                "copper_gap_mm": 0.1885,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": 0.1243,
+                "hole_gap_mm": 0.2493,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_DQ1_B",
+                "uuid": "4e096641-af01-4f0c-9f20-f28a30abf226",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    13.5
+                  ],
+                  [
+                    45.5,
+                    13.5
+                  ]
+                ],
+                "copper_gap_mm": 0.0294,
+                "hole_gap_mm": 0.1544,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_DQ3_B",
+                "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+                "object_xy_mm": [
+                  [
+                    46.0,
+                    14.65
+                  ],
+                  [
+                    46.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": -0.1915,
+                "hole_gap_mm": -0.0665,
+                "object_is_via": true
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "041f6ada-f466-4ca4-918b-6984e969b93e",
+                "object_xy_mm": [
+                  [
+                    45.525,
+                    16.2
+                  ],
+                  [
+                    45.525,
+                    16.65
+                  ]
+                ],
+                "copper_gap_mm": 0.032,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "8e73cc7d-9601-4ff4-9023-e0df5fe57ba5",
+                "object_xy_mm": [
+                  [
+                    45.525,
+                    15.55
+                  ],
+                  [
+                    45.525,
+                    16.0
+                  ]
+                ],
+                "copper_gap_mm": -0.1,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "bf405dea-6cb9-46cc-9e2e-6dde1552cef7",
+                "object_xy_mm": [
+                  [
+                    45.05,
+                    15.45
+                  ],
+                  [
+                    45.5,
+                    15.45
+                  ]
+                ],
+                "copper_gap_mm": 0.1658,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "af7ecc48-6278-4c91-8352-3e9b0ba7be12",
+                "object_xy_mm": [
+                  [
+                    45.6,
+                    15.45
+                  ],
+                  [
+                    45.6,
+                    15.45
+                  ]
+                ],
+                "copper_gap_mm": 0.1424,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "27b03ea4-7315-40ba-87c1-14593e340f7b",
+                "object_xy_mm": [
+                  [
+                    45.6,
+                    16.1
+                  ],
+                  [
+                    45.6,
+                    16.1
+                  ]
+                ],
+                "copper_gap_mm": -0.0672,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "front_raccordo",
+                "net": "GND",
+                "uuid": "8e73cc7d-9601-4ff4-9023-e0df5fe57ba5",
+                "object_xy_mm": [
+                  [
+                    45.525,
+                    15.55
+                  ],
+                  [
+                    45.525,
+                    16.0
+                  ]
+                ],
+                "copper_gap_mm": 0.075,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": -0.3235,
+                "hole_gap_mm": -0.1985,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_A2_B",
+                "uuid": "ad3dbc77-ef8c-4125-a251-f8758431c5ad",
+                "object_xy_mm": [
+                  [
+                    45.0,
+                    14.65
+                  ],
+                  [
+                    45.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": 0.0751,
+                "hole_gap_mm": 0.2001,
+                "object_is_via": true
+              }
+            ]
+          },
+          "largest_in3_gap_preserving_rail": {
+            "new_vias_mm": {
+              "LPDDR4_DQS0N_B": [
+                46.4,
+                15.2
+              ],
+              "LPDDR4_DQS0P_B": [
+                46.15,
+                16.05
+              ]
+            },
+            "max_shift_mm": 0.948683,
+            "sum_shift_mm": 1.550763,
+            "in3_pair_edge_gap_mm": 0.2739,
+            "front_pair_edge_gap_mm": 0.0069,
+            "front_barrel_edge_gap_mm": 0.436,
+            "gate_positions_mm": {
+              "LPDDR4_DQS0N_B": [
+                45.4,
+                13.84
+              ],
+              "LPDDR4_DQS0P_B": [
+                45.4,
+                14.64
+              ]
+            },
+            "dqs_order_changed_at": "U1",
+            "rail_hits": [],
+            "all_hits": [
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "095595b3-7212-404a-b7e4-d805665b8ee4",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    14.7
+                  ],
+                  [
+                    46.45,
+                    15.05
+                  ]
+                ],
+                "copper_gap_mm": -0.1669,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "147dd734-32b7-4b71-9047-2c5d10d9aaca",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    15.05
+                  ],
+                  [
+                    46.75,
+                    15.35
+                  ]
+                ],
+                "copper_gap_mm": -0.1836,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "5f59ad57-b7e5-4441-ba56-0662a521ee1c",
+                "object_xy_mm": [
+                  [
+                    46.825,
+                    15.55
+                  ],
+                  [
+                    46.825,
+                    16.0
+                  ]
+                ],
+                "copper_gap_mm": 0.1756,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "LPDDR4_DQ6_B",
+                "uuid": "d2ffed99-3181-46f9-8d1d-a21ef0e462ac",
+                "object_xy_mm": [
+                  [
+                    46.9,
+                    14.8
+                  ],
+                  [
+                    46.9,
+                    14.8
+                  ]
+                ],
+                "copper_gap_mm": 0.1903,
+                "hole_gap_mm": 0.3153,
+                "object_is_via": true
+              },
+              {
+                "test": "front_raccordo",
+                "net": "GND",
+                "uuid": "095595b3-7212-404a-b7e4-d805665b8ee4",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    14.7
+                  ],
+                  [
+                    46.45,
+                    15.05
+                  ]
+                ],
+                "copper_gap_mm": 0.0081,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "front_raccordo",
+                "net": "GND",
+                "uuid": "147dd734-32b7-4b71-9047-2c5d10d9aaca",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    15.05
+                  ],
+                  [
+                    46.75,
+                    15.35
+                  ]
+                ],
+                "copper_gap_mm": -0.0086,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_in3",
+                "net": "LPDDR4_DQ6_B",
+                "uuid": "d2ffed99-3181-46f9-8d1d-a21ef0e462ac",
+                "object_xy_mm": [
+                  [
+                    46.9,
+                    14.8
+                  ],
+                  [
+                    46.9,
+                    14.8
+                  ]
+                ],
+                "copper_gap_mm": 0.1903,
+                "hole_gap_mm": 0.3153,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_DQ1_B",
+                "uuid": "4e096641-af01-4f0c-9f20-f28a30abf226",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    13.5
+                  ],
+                  [
+                    45.5,
+                    13.5
+                  ]
+                ],
+                "copper_gap_mm": 0.0294,
+                "hole_gap_mm": 0.1544,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_DQ3_B",
+                "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+                "object_xy_mm": [
+                  [
+                    46.0,
+                    14.65
+                  ],
+                  [
+                    46.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": -0.3214,
+                "hole_gap_mm": -0.1964,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": -0.2677,
+                "hole_gap_mm": -0.1427,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_A2_B",
+                "uuid": "ad3dbc77-ef8c-4125-a251-f8758431c5ad",
+                "object_xy_mm": [
+                  [
+                    45.0,
+                    14.65
+                  ],
+                  [
+                    45.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": 0.0751,
+                "hole_gap_mm": 0.2001,
+                "object_is_via": true
+              }
+            ]
+          },
+          "least_motion_preserving_rail_and_in3_gap": {
+            "new_vias_mm": {
+              "LPDDR4_DQS0N_B": [
+                46.4,
+                15.55
+              ],
+              "LPDDR4_DQS0P_B": [
+                45.8,
+                15.8
+              ]
+            },
+            "max_shift_mm": 0.626498,
+            "sum_shift_mm": 1.087475,
+            "in3_pair_edge_gap_mm": 0.2038,
+            "front_pair_edge_gap_mm": 0.0803,
+            "front_barrel_edge_gap_mm": 0.2,
+            "gate_positions_mm": {
+              "LPDDR4_DQS0N_B": [
+                45.4,
+                13.84
+              ],
+              "LPDDR4_DQS0P_B": [
+                45.4,
+                14.64
+              ]
+            },
+            "dqs_order_changed_at": "U1",
+            "rail_hits": [],
+            "all_hits": [
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "095595b3-7212-404a-b7e4-d805665b8ee4",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    14.7
+                  ],
+                  [
+                    46.45,
+                    15.05
+                  ]
+                ],
+                "copper_gap_mm": 0.1775,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "147dd734-32b7-4b71-9047-2c5d10d9aaca",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    15.05
+                  ],
+                  [
+                    46.75,
+                    15.35
+                  ]
+                ],
+                "copper_gap_mm": 0.0639,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "5f59ad57-b7e5-4441-ba56-0662a521ee1c",
+                "object_xy_mm": [
+                  [
+                    46.825,
+                    15.55
+                  ],
+                  [
+                    46.825,
+                    16.0
+                  ]
+                ],
+                "copper_gap_mm": 0.05,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "26e646b3-b276-4aee-9374-c41ee994a6de",
+                "object_xy_mm": [
+                  [
+                    46.9,
+                    15.45
+                  ],
+                  [
+                    46.9,
+                    15.45
+                  ]
+                ],
+                "copper_gap_mm": 0.1599,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": 0.149,
+                "hole_gap_mm": 0.274,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_DQ1_B",
+                "uuid": "4e096641-af01-4f0c-9f20-f28a30abf226",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    13.5
+                  ],
+                  [
+                    45.5,
+                    13.5
+                  ]
+                ],
+                "copper_gap_mm": 0.0294,
+                "hole_gap_mm": 0.1544,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_DQ3_B",
+                "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+                "object_xy_mm": [
+                  [
+                    46.0,
+                    14.65
+                  ],
+                  [
+                    46.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": -0.216,
+                "hole_gap_mm": -0.091,
+                "object_is_via": true
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "041f6ada-f466-4ca4-918b-6984e969b93e",
+                "object_xy_mm": [
+                  [
+                    45.525,
+                    16.2
+                  ],
+                  [
+                    45.525,
+                    16.65
+                  ]
+                ],
+                "copper_gap_mm": 0.1104,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "8e73cc7d-9601-4ff4-9023-e0df5fe57ba5",
+                "object_xy_mm": [
+                  [
+                    45.525,
+                    15.55
+                  ],
+                  [
+                    45.525,
+                    16.0
+                  ]
+                ],
+                "copper_gap_mm": -0.1,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "bf405dea-6cb9-46cc-9e2e-6dde1552cef7",
+                "object_xy_mm": [
+                  [
+                    45.05,
+                    15.45
+                  ],
+                  [
+                    45.5,
+                    15.45
+                  ]
+                ],
+                "copper_gap_mm": 0.086,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "af7ecc48-6278-4c91-8352-3e9b0ba7be12",
+                "object_xy_mm": [
+                  [
+                    45.6,
+                    15.45
+                  ],
+                  [
+                    45.6,
+                    15.45
+                  ]
+                ],
+                "copper_gap_mm": 0.0531,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "27b03ea4-7315-40ba-87c1-14593e340f7b",
+                "object_xy_mm": [
+                  [
+                    45.6,
+                    16.1
+                  ],
+                  [
+                    45.6,
+                    16.1
+                  ]
+                ],
+                "copper_gap_mm": 0.0106,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "front_raccordo",
+                "net": "GND",
+                "uuid": "8e73cc7d-9601-4ff4-9023-e0df5fe57ba5",
+                "object_xy_mm": [
+                  [
+                    45.525,
+                    15.55
+                  ],
+                  [
+                    45.525,
+                    16.0
+                  ]
+                ],
+                "copper_gap_mm": 0.075,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": -0.3185,
+                "hole_gap_mm": -0.1935,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_A2_B",
+                "uuid": "ad3dbc77-ef8c-4125-a251-f8758431c5ad",
+                "object_xy_mm": [
+                  [
+                    45.0,
+                    14.65
+                  ],
+                  [
+                    45.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": 0.0751,
+                "hole_gap_mm": 0.2001,
+                "object_is_via": true
+              }
+            ]
+          },
+          "least_blocked_preserving_rail_and_in3_gap": {
+            "new_vias_mm": {
+              "LPDDR4_DQS0N_B": [
+                46.325,
+                15.25
+              ],
+              "LPDDR4_DQS0P_B": [
+                46.15,
+                16.05
+              ]
+            },
+            "max_shift_mm": 0.879275,
+            "sum_shift_mm": 1.481355,
+            "in3_pair_edge_gap_mm": 0.2388,
+            "front_pair_edge_gap_mm": -0.0429,
+            "front_barrel_edge_gap_mm": 0.3689,
+            "gate_positions_mm": {
+              "LPDDR4_DQS0N_B": [
+                45.4,
+                13.84
+              ],
+              "LPDDR4_DQS0P_B": [
+                45.4,
+                14.64
+              ]
+            },
+            "dqs_order_changed_at": "U1",
+            "rail_hits": [],
+            "all_hits": [
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "095595b3-7212-404a-b7e4-d805665b8ee4",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    14.7
+                  ],
+                  [
+                    46.45,
+                    15.05
+                  ]
+                ],
+                "copper_gap_mm": -0.0892,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "147dd734-32b7-4b71-9047-2c5d10d9aaca",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    15.05
+                  ],
+                  [
+                    46.75,
+                    15.35
+                  ]
+                ],
+                "copper_gap_mm": -0.0952,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_DQ1_B",
+                "uuid": "4e096641-af01-4f0c-9f20-f28a30abf226",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    13.5
+                  ],
+                  [
+                    45.5,
+                    13.5
+                  ]
+                ],
+                "copper_gap_mm": 0.0294,
+                "hole_gap_mm": 0.1544,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_DQ3_B",
+                "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+                "object_xy_mm": [
+                  [
+                    46.0,
+                    14.65
+                  ],
+                  [
+                    46.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": -0.2676,
+                "hole_gap_mm": -0.1426,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": -0.2677,
+                "hole_gap_mm": -0.1427,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_A2_B",
+                "uuid": "ad3dbc77-ef8c-4125-a251-f8758431c5ad",
+                "object_xy_mm": [
+                  [
+                    45.0,
+                    14.65
+                  ],
+                  [
+                    45.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": 0.0751,
+                "hole_gap_mm": 0.2001,
+                "object_is_via": true
+              }
+            ]
+          },
+          "least_blocked_with_both_pair_gaps": {
+            "new_vias_mm": {
+              "LPDDR4_DQS0N_B": [
+                46.4,
+                15.55
+              ],
+              "LPDDR4_DQS0P_B": [
+                45.875,
+                15.95
+              ]
+            },
+            "max_shift_mm": 0.626498,
+            "sum_shift_mm": 1.174791,
+            "in3_pair_edge_gap_mm": 0.2038,
+            "front_pair_edge_gap_mm": 0.0803,
+            "front_barrel_edge_gap_mm": 0.21,
+            "gate_positions_mm": {
+              "LPDDR4_DQS0N_B": [
+                45.4,
+                13.84
+              ],
+              "LPDDR4_DQS0P_B": [
+                45.4,
+                14.64
+              ]
+            },
+            "dqs_order_changed_at": "U1",
+            "rail_hits": [],
+            "all_hits": [
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "095595b3-7212-404a-b7e4-d805665b8ee4",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    14.7
+                  ],
+                  [
+                    46.45,
+                    15.05
+                  ]
+                ],
+                "copper_gap_mm": 0.1775,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "147dd734-32b7-4b71-9047-2c5d10d9aaca",
+                "object_xy_mm": [
+                  [
+                    46.45,
+                    15.05
+                  ],
+                  [
+                    46.75,
+                    15.35
+                  ]
+                ],
+                "copper_gap_mm": 0.0639,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "5f59ad57-b7e5-4441-ba56-0662a521ee1c",
+                "object_xy_mm": [
+                  [
+                    46.825,
+                    15.55
+                  ],
+                  [
+                    46.825,
+                    16.0
+                  ]
+                ],
+                "copper_gap_mm": 0.05,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "26e646b3-b276-4aee-9374-c41ee994a6de",
+                "object_xy_mm": [
+                  [
+                    46.9,
+                    15.45
+                  ],
+                  [
+                    46.9,
+                    15.45
+                  ]
+                ],
+                "copper_gap_mm": 0.1599,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": 0.149,
+                "hole_gap_mm": 0.274,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_DQ1_B",
+                "uuid": "4e096641-af01-4f0c-9f20-f28a30abf226",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    13.5
+                  ],
+                  [
+                    45.5,
+                    13.5
+                  ]
+                ],
+                "copper_gap_mm": 0.0294,
+                "hole_gap_mm": 0.1544,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_DQ3_B",
+                "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac",
+                "object_xy_mm": [
+                  [
+                    46.0,
+                    14.65
+                  ],
+                  [
+                    46.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": -0.216,
+                "hole_gap_mm": -0.091,
+                "object_is_via": true
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "041f6ada-f466-4ca4-918b-6984e969b93e",
+                "object_xy_mm": [
+                  [
+                    45.525,
+                    16.2
+                  ],
+                  [
+                    45.525,
+                    16.65
+                  ]
+                ],
+                "copper_gap_mm": 0.0551,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "8e73cc7d-9601-4ff4-9023-e0df5fe57ba5",
+                "object_xy_mm": [
+                  [
+                    45.525,
+                    15.55
+                  ],
+                  [
+                    45.525,
+                    16.0
+                  ]
+                ],
+                "copper_gap_mm": -0.025,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "barrel_front",
+                "net": "GND",
+                "uuid": "27b03ea4-7315-40ba-87c1-14593e340f7b",
+                "object_xy_mm": [
+                  [
+                    45.6,
+                    16.1
+                  ],
+                  [
+                    45.6,
+                    16.1
+                  ]
+                ],
+                "copper_gap_mm": -0.0368,
+                "hole_gap_mm": null,
+                "object_is_via": false
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "GND",
+                "uuid": "97fdc90b-fff4-4713-938b-3a9b30e4159b",
+                "object_xy_mm": [
+                  [
+                    45.5,
+                    14.95
+                  ],
+                  [
+                    45.5,
+                    14.95
+                  ]
+                ],
+                "copper_gap_mm": -0.3133,
+                "hole_gap_mm": -0.1883,
+                "object_is_via": true
+              },
+              {
+                "test": "in3_raccordo",
+                "net": "LPDDR4_A2_B",
+                "uuid": "ad3dbc77-ef8c-4125-a251-f8758431c5ad",
+                "object_xy_mm": [
+                  [
+                    45.0,
+                    14.65
+                  ],
+                  [
+                    45.0,
+                    14.65
+                  ]
+                ],
+                "copper_gap_mm": 0.0751,
+                "hole_gap_mm": 0.2001,
+                "object_is_via": true
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
