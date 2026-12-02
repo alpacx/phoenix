@@ -1,0 +1,56 @@
+{
+  "checkpoint": "layout-eth-cfg-ext.json",
+  "board": "runs/eth-cfg-ext/phy-joint.kicad_pcb",
+  "kicad_version": "10.0.7",
+  "sha256": {
+    "original": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+    "corrected": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+    "normalized": "3ae424c65dab082c93488eccf7a47a525439ba3ea19fb17ba579bd661c5a8a37"
+  },
+  "patch_verified_on_copy_forward_and_reverse": true,
+  "field_changes": {
+    "U22": [
+      "C90627",
+      "C138714"
+    ],
+    "U26": [
+      "C81563",
+      "C43590"
+    ],
+    "U23": [
+      "C90627",
+      "C138714"
+    ]
+  },
+  "drc": {
+    "violations": {
+      "via_dangling": 121
+    },
+    "identical_signatures_including_archive": true,
+    "unconnected_items_each": 289,
+    "open_nets_from_checkpoint": 189,
+    "alternate_representatives_in_each_ratsnest": 56,
+    "same_open_join_counts_for_each_net": true,
+    "alternate_representatives_in_repeat_of_original": 49
+  },
+  "physical_connectivity": {
+    "footprints": 378,
+    "pad_instances": 2008,
+    "islands": 901,
+    "identical_pad_island_membership_and_nets": true,
+    "checkpoint_pairs_passed_on_both": 917
+  },
+  "identical_native_export_sha256": {
+    "test.d356": "2a30d8e4e2cddc8ddd30b4e8b2e123397f228a344a4889c291aadfe0939788e6",
+    "positions.csv": "51e82b939c61ad213dd7ed4599047c638b119c5929b42731379e48888e42be56"
+  },
+  "schematic_bom": {
+    "rows": 360,
+    "coded": 355,
+    "groups": 83,
+    "pcb_fields_populated": 26,
+    "pcb_field_conflicts_before": 3,
+    "pcb_field_conflicts_after": 0,
+    "all_coded_rows_match_review_bom": true
+  }
+}
