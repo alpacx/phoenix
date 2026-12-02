@@ -81,6 +81,16 @@ def main():
                      ((59900000, 60500000), (13200000, 14300000)))
     )
     pairs = [(math.dist(a, b), a, b) for a in codec for b in feedback]
+    pmu_rework = ("076dd4f1", "fc0ed385", "51fcd7f0", "2af2c852")
+    pmu_obstacles = [
+        item for item in obstacle_shapes(board, box((60500000, 12200000), (2300000, 2800000)), {"+3V3_PMU"})
+        if not item[0].startswith(pmu_rework)
+    ]
+    pmu_sites, sys_sites = (
+        [xy for xy, blockers in via_grid(board, pmu_obstacles, x, (13150000, 14300000)) if not blockers]
+        for x in ((61650000, 62100000), (60950000, 61400000))
+    )
+    pmu_pairs = [(math.dist(a, b), a, b) for a in pmu_sites for b in sys_sites]
     report = {
         "board_sha256": sha,
         "radial_toes_by_u4_pad": radial,
@@ -98,6 +108,11 @@ def main():
             "individual_codec_sites": len(codec), "individual_feedback_sites": len(feedback),
             "pairs_with_center_separation_at_least_650_um": sum(distance >= 650000 for distance, _, _ in pairs),
             "maximum_pair_separation_and_sites_nm": max(pairs),
+        },
+        "pmu_after_removing_sys_pin30_via_and_local_branches_in_screen": {
+            "individual_pmu_sites": len(pmu_sites), "individual_sys_sites": len(sys_sites),
+            "pairs_with_center_separation_at_least_650_um": sum(distance >= 650000 for distance, _, _ in pmu_pairs),
+            "maximum_pair_separation_and_sites_nm": max(pmu_pairs),
         },
         "scope": "Local geometry screen on F.Cu, In2, In3 and B.Cu. No actual routing, plane refill or PCB modification.",
     }
