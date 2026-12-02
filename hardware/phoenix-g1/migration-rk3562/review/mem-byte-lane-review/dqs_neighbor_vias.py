@@ -350,11 +350,12 @@ def configuration(inherited):
                  "selected_fanouts":{net:describe(net,row) for net,row in best.items()} if best else None},
     }
 
-json_result={
-    "board_sha256":base.digest,"dqs_detour_json_sha256":hashlib.sha256((review/"dqs-detour.json").read_bytes()).hexdigest(),
-    "step_mm":step,"xy_reach_per_axis_mm":reach,"removed_footprint_items":replaced,
-    "options":{"proposed_guards":configuration(False),
-               "no_regression_for_existing_pair_specific_clearance":configuration(True)},
-}
-assert hashlib.sha256(base.path.read_bytes()).hexdigest()==base.digest
-print(json.dumps(json_result,indent=2))
+if __name__ == "__main__":
+    json_result={
+        "board_sha256":base.digest,"dqs_detour_json_sha256":hashlib.sha256((review/"dqs-detour.json").read_bytes()).hexdigest(),
+        "step_mm":step,"xy_reach_per_axis_mm":reach,"removed_footprint_items":replaced,
+        "options":{"proposed_guards":configuration(False),
+                   "no_regression_for_existing_pair_specific_clearance":configuration(True)},
+    }
+    assert hashlib.sha256(base.path.read_bytes()).hexdigest()==base.digest
+    print(json.dumps(json_result,indent=2))

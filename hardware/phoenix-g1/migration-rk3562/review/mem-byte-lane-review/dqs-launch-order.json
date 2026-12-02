@@ -1,0 +1,2945 @@
+{
+  "board_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "prior_fanouts": {
+    "LPDDR4_DQS0N_B": {
+      "pad": "V3",
+      "pad_mm": [
+        27.2,
+        13.225
+      ],
+      "pad_uuid": "1d719a10-9c4f-4636-ae7d-2390911fd67b",
+      "via_uuid": "67e527b1-c50d-47ff-b694-44bf1ba8765a",
+      "via_mm": [
+        27.6,
+        12.9
+      ],
+      "stub_uuid": "361c3b2c-293b-4b85-87dc-3b616f2b6372"
+    },
+    "LPDDR4_DQ5_B": {
+      "pad": "V4",
+      "pad_mm": [
+        28.0,
+        13.225
+      ],
+      "pad_uuid": "bec2ad88-9bb3-460c-8947-fb19855ad4f7",
+      "via_uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+      "via_mm": [
+        28.4,
+        12.9
+      ],
+      "stub_uuid": "1746a195-848e-4f6a-aee8-28897db87153"
+    },
+    "LPDDR4_DQS0P_B": {
+      "pad": "W3",
+      "pad_mm": [
+        27.2,
+        13.875
+      ],
+      "pad_uuid": "a2109b0e-ff26-4f72-a454-8368bd5e87a5",
+      "via_uuid": "1b7af2fc-d411-4570-bd5e-70e92f48df68",
+      "via_mm": [
+        27.6,
+        13.55
+      ],
+      "stub_uuid": "7fe639cf-3869-485e-907c-49f48338d016"
+    },
+    "LPDDR4_DQ6_B": {
+      "pad": "Y4",
+      "pad_mm": [
+        28.0,
+        14.525
+      ],
+      "pad_uuid": "97308312-d638-413c-a125-ec4dc49ebe6c",
+      "via_uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+      "via_mm": [
+        28.4,
+        14.2
+      ],
+      "stub_uuid": "b222dc5a-1875-45f9-8836-a953655437cc"
+    }
+  },
+  "gate_x_mm": 28.4,
+  "gate_y_range_mm": [
+    12.95,
+    14.15
+  ],
+  "baseline_gate_span_mm": 0.25,
+  "baseline_intervals_mm": [
+    [
+      13.425,
+      13.675
+    ]
+  ],
+  "gate_threshold_mm": 0.4,
+  "minimum_ideal_tangential_expansion_mm": 0.15,
+  "one_via_ideal_lateral_mm": 0.367423,
+  "both_vias_ideal_equal_lateral_mm": 0.270416,
+  "options": {
+    "proposed_guards": {
+      "nets": {
+        "LPDDR4_DQ5_B": {
+          "metrics": {
+            "via_sites_examined": 14096,
+            "old_via_test_without_dqs": [
+              {
+                "kind": "via",
+                "obstacle_kind": "pad",
+                "layer": "F.Cu",
+                "uuid": "b316daed-f219-4407-910c-b37267c430a8",
+                "net": "+1V1_LPDDR4",
+                "object_start_mm": [
+                  28.8,
+                  12.575
+                ],
+                "object_end_mm": [
+                  28.8,
+                  12.575
+                ],
+                "required_center_distance_mm": 0.575,
+                "available_center_distance_mm": 0.515388,
+                "shortfall_mm": 0.059612
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "pad",
+                "layer": "F.Cu",
+                "uuid": "abb83db1-ddfe-46de-a9b2-17f6f6519293",
+                "net": "GND",
+                "object_start_mm": [
+                  28.8,
+                  13.225
+                ],
+                "object_end_mm": [
+                  28.8,
+                  13.225
+                ],
+                "required_center_distance_mm": 0.575,
+                "available_center_distance_mm": 0.515388,
+                "shortfall_mm": 0.059612
+              }
+            ],
+            "fanout_candidate_paths": 106,
+            "extra_multibend_paths": 0,
+            "independent_candidate_paths": 3,
+            "closest_blockers": {
+              "via": {
+                "xy_mm": [
+                  28.35,
+                  12.95
+                ],
+                "hits": [
+                  {
+                    "kind": "via",
+                    "obstacle_kind": "pad",
+                    "layer": "F.Cu",
+                    "uuid": "abb83db1-ddfe-46de-a9b2-17f6f6519293",
+                    "net": "GND",
+                    "object_start_mm": [
+                      28.8,
+                      13.225
+                    ],
+                    "object_end_mm": [
+                      28.8,
+                      13.225
+                    ],
+                    "required_center_distance_mm": 0.575,
+                    "available_center_distance_mm": 0.527376,
+                    "shortfall_mm": 0.047624
+                  }
+                ]
+              }
+            },
+            "via_sites_clear_fixed_copper": 36
+          },
+          "distinct_sites": 36,
+          "legal_via_bounds_mm": [
+            27.65,
+            12.95,
+            28.25,
+            13.4
+          ],
+          "closest": {
+            "via_xy_mm": [
+              28.25,
+              13.025
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                13.225
+              ],
+              [
+                28.25,
+                13.025
+              ]
+            ],
+            "shift_mm": 0.195256,
+            "front_length_mm": 0.320156,
+            "independent_fit": true
+          },
+          "site_examples": [
+            {
+              "via_xy_mm": [
+                28.25,
+                13.025
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.25,
+                  13.025
+                ]
+              ],
+              "shift_mm": 0.195256,
+              "front_length_mm": 0.320156,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.25,
+                13.025
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.05,
+                  13.225
+                ],
+                [
+                  28.25,
+                  13.025
+                ]
+              ],
+              "shift_mm": 0.195256,
+              "front_length_mm": 0.332843,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.25,
+                13.025
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.2,
+                  13.025
+                ],
+                [
+                  28.25,
+                  13.025
+                ]
+              ],
+              "shift_mm": 0.195256,
+              "front_length_mm": 0.332843,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.225,
+                13.025
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.225,
+                  13.025
+                ]
+              ],
+              "shift_mm": 0.215058,
+              "front_length_mm": 0.30104,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                28.225,
+                13.025
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.025,
+                  13.225
+                ],
+                [
+                  28.225,
+                  13.025
+                ]
+              ],
+              "shift_mm": 0.215058,
+              "front_length_mm": 0.307843,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                28.225,
+                13.025
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.2,
+                  13.025
+                ],
+                [
+                  28.225,
+                  13.025
+                ]
+              ],
+              "shift_mm": 0.215058,
+              "front_length_mm": 0.307843,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.775,
+                13.025
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  27.775,
+                  13.025
+                ]
+              ],
+              "shift_mm": 0.637377,
+              "front_length_mm": 0.30104,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.775,
+                13.025
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  27.8,
+                  13.025
+                ],
+                [
+                  27.775,
+                  13.025
+                ]
+              ],
+              "shift_mm": 0.637377,
+              "front_length_mm": 0.307843,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.775,
+                13.025
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  27.975,
+                  13.225
+                ],
+                [
+                  27.775,
+                  13.025
+                ]
+              ],
+              "shift_mm": 0.637377,
+              "front_length_mm": 0.307843,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.75,
+                13.025
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  27.75,
+                  13.025
+                ]
+              ],
+              "shift_mm": 0.66191,
+              "front_length_mm": 0.320156,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.75,
+                13.025
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  27.8,
+                  13.025
+                ],
+                [
+                  27.75,
+                  13.025
+                ]
+              ],
+              "shift_mm": 0.66191,
+              "front_length_mm": 0.332843,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.75,
+                13.025
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  27.95,
+                  13.225
+                ],
+                [
+                  27.75,
+                  13.025
+                ]
+              ],
+              "shift_mm": 0.66191,
+              "front_length_mm": 0.332843,
+              "independent_fit": false
+            }
+          ]
+        },
+        "LPDDR4_DQ6_B": {
+          "metrics": {
+            "via_sites_examined": 14096,
+            "old_via_test_without_dqs": [
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "133c7581-ad88-4253-9a0b-deadbdb4320e",
+                "net": "GND",
+                "object_start_mm": [
+                  28.175,
+                  13.8
+                ],
+                "object_end_mm": [
+                  28.2,
+                  13.775
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.458939,
+                "shortfall_mm": 0.066061
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "2e4f0418-b1c6-481e-9d6c-e9116195bf44",
+                "net": "GND",
+                "object_start_mm": [
+                  28.225,
+                  13.775
+                ],
+                "object_end_mm": [
+                  28.25,
+                  13.75
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.459619,
+                "shortfall_mm": 0.065381
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "618f85c5-c11b-47c3-a82c-c9429b06059b",
+                "net": "GND",
+                "object_start_mm": [
+                  28.275,
+                  13.75
+                ],
+                "object_end_mm": [
+                  28.55,
+                  13.475
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.467039,
+                "shortfall_mm": 0.057961
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "6ebe19be-2901-4245-9e11-6217bd634107",
+                "net": "GND",
+                "object_start_mm": [
+                  28.15,
+                  13.8
+                ],
+                "object_end_mm": [
+                  28.175,
+                  13.8
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.458939,
+                "shortfall_mm": 0.066061
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "890c7b6c-9e75-449d-9908-6265cefa9265",
+                "net": "GND",
+                "object_start_mm": [
+                  28.125,
+                  13.825
+                ],
+                "object_end_mm": [
+                  28.15,
+                  13.8
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.465027,
+                "shortfall_mm": 0.059973
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "a9abf3a2-af13-4d3e-9281-d22866d08a9f",
+                "net": "GND",
+                "object_start_mm": [
+                  28.25,
+                  13.75
+                ],
+                "object_end_mm": [
+                  28.275,
+                  13.75
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.467039,
+                "shortfall_mm": 0.057961
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "b44a786f-8395-4b1b-905e-ea54b28a57a5",
+                "net": "GND",
+                "object_start_mm": [
+                  28.2,
+                  13.775
+                ],
+                "object_end_mm": [
+                  28.225,
+                  13.775
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.459619,
+                "shortfall_mm": 0.065381
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "c5fb96d0-30e5-4e47-9826-b8cc5aa0e385",
+                "net": "GND",
+                "object_start_mm": [
+                  28.075,
+                  13.825
+                ],
+                "object_end_mm": [
+                  28.125,
+                  13.825
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.465027,
+                "shortfall_mm": 0.059973
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "pad",
+                "layer": "F.Cu",
+                "uuid": "49ad16bc-45fe-499e-ac35-fba1dec5d4ac",
+                "net": "GND",
+                "object_start_mm": [
+                  28.0,
+                  13.875
+                ],
+                "object_end_mm": [
+                  28.0,
+                  13.875
+                ],
+                "required_center_distance_mm": 0.575,
+                "available_center_distance_mm": 0.515388,
+                "shortfall_mm": 0.059612
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "pad",
+                "layer": "F.Cu",
+                "uuid": "2246bdd7-8918-4b3b-a0e0-944c08b10bc5",
+                "net": "+1V1_LPDDR4",
+                "object_start_mm": [
+                  28.8,
+                  13.875
+                ],
+                "object_end_mm": [
+                  28.8,
+                  13.875
+                ],
+                "required_center_distance_mm": 0.575,
+                "available_center_distance_mm": 0.515388,
+                "shortfall_mm": 0.059612
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "pad",
+                "layer": "F.Cu",
+                "uuid": "577d0e85-a5d9-4efc-a61a-cf0ba3bec826",
+                "net": "GND",
+                "object_start_mm": [
+                  28.8,
+                  14.525
+                ],
+                "object_end_mm": [
+                  28.8,
+                  14.525
+                ],
+                "required_center_distance_mm": 0.575,
+                "available_center_distance_mm": 0.515388,
+                "shortfall_mm": 0.059612
+              }
+            ],
+            "fanout_candidate_paths": 0,
+            "extra_multibend_paths": 0,
+            "independent_candidate_paths": 0,
+            "closest_blockers": {
+              "via": {
+                "xy_mm": [
+                  27.975,
+                  13.3
+                ],
+                "hits": [
+                  {
+                    "kind": "via",
+                    "obstacle_kind": "pad",
+                    "layer": "F.Cu",
+                    "uuid": "bec2ad88-9bb3-460c-8947-fb19855ad4f7",
+                    "net": "LPDDR4_DQ5_B",
+                    "object_start_mm": [
+                      28.0,
+                      13.225
+                    ],
+                    "object_end_mm": [
+                      28.0,
+                      13.225
+                    ],
+                    "required_center_distance_mm": 0.5,
+                    "available_center_distance_mm": 0.079057,
+                    "shortfall_mm": 0.420943
+                  }
+                ]
+              }
+            },
+            "via_sites_clear_fixed_copper": 0
+          },
+          "distinct_sites": 0,
+          "legal_via_bounds_mm": null,
+          "closest": null,
+          "site_examples": []
+        },
+        "LPDDR4_DQS0N_B": {
+          "metrics": {
+            "via_sites_examined": 14096,
+            "old_via_test_without_dqs": [
+              {
+                "kind": "via",
+                "obstacle_kind": "pad",
+                "layer": "F.Cu",
+                "uuid": "39cce7ea-2746-4a93-9dbb-cc9a9cbb52c1",
+                "net": "+1V1_LPDDR4",
+                "object_start_mm": [
+                  27.2,
+                  12.575
+                ],
+                "object_end_mm": [
+                  27.2,
+                  12.575
+                ],
+                "required_center_distance_mm": 0.575,
+                "available_center_distance_mm": 0.515388,
+                "shortfall_mm": 0.059612
+              }
+            ],
+            "fanout_candidate_paths": 100,
+            "extra_multibend_paths": 0,
+            "independent_candidate_paths": 0,
+            "closest_blockers": {
+              "via": {
+                "xy_mm": [
+                  27.6,
+                  12.9
+                ],
+                "hits": [
+                  {
+                    "kind": "via",
+                    "obstacle_kind": "pad",
+                    "layer": "F.Cu",
+                    "uuid": "39cce7ea-2746-4a93-9dbb-cc9a9cbb52c1",
+                    "net": "+1V1_LPDDR4",
+                    "object_start_mm": [
+                      27.2,
+                      12.575
+                    ],
+                    "object_end_mm": [
+                      27.2,
+                      12.575
+                    ],
+                    "required_center_distance_mm": 0.575,
+                    "available_center_distance_mm": 0.515388,
+                    "shortfall_mm": 0.059612
+                  }
+                ]
+              }
+            },
+            "via_sites_clear_fixed_copper": 34
+          },
+          "distinct_sites": 34,
+          "legal_via_bounds_mm": [
+            27.425,
+            13.05,
+            27.55,
+            13.5
+          ],
+          "closest": {
+            "via_xy_mm": [
+              27.525,
+              13.05
+            ],
+            "front_path_mm": [
+              [
+                27.2,
+                13.225
+              ],
+              [
+                27.525,
+                13.05
+              ]
+            ],
+            "shift_mm": 0.167705,
+            "front_length_mm": 0.369121,
+            "independent_fit": false
+          },
+          "site_examples": [
+            {
+              "via_xy_mm": [
+                27.525,
+                13.05
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.525,
+                  13.05
+                ]
+              ],
+              "shift_mm": 0.167705,
+              "front_length_mm": 0.369121,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.525,
+                13.05
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.35,
+                  13.225
+                ],
+                [
+                  27.525,
+                  13.05
+                ]
+              ],
+              "shift_mm": 0.167705,
+              "front_length_mm": 0.397487,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.525,
+                13.05
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.375,
+                  13.05
+                ],
+                [
+                  27.525,
+                  13.05
+                ]
+              ],
+              "shift_mm": 0.167705,
+              "front_length_mm": 0.397487,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.5,
+                13.075
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.5,
+                  13.075
+                ]
+              ],
+              "shift_mm": 0.201556,
+              "front_length_mm": 0.33541,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.5,
+                13.075
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.35,
+                  13.075
+                ],
+                [
+                  27.5,
+                  13.075
+                ]
+              ],
+              "shift_mm": 0.201556,
+              "front_length_mm": 0.362132,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.5,
+                13.075
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.35,
+                  13.225
+                ],
+                [
+                  27.5,
+                  13.075
+                ]
+              ],
+              "shift_mm": 0.201556,
+              "front_length_mm": 0.362132,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.5,
+                13.1
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.5,
+                  13.1
+                ]
+              ],
+              "shift_mm": 0.223607,
+              "front_length_mm": 0.325,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.5,
+                13.1
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.325,
+                  13.1
+                ],
+                [
+                  27.5,
+                  13.1
+                ]
+              ],
+              "shift_mm": 0.223607,
+              "front_length_mm": 0.351777,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.5,
+                13.1
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.375,
+                  13.225
+                ],
+                [
+                  27.5,
+                  13.1
+                ]
+              ],
+              "shift_mm": 0.223607,
+              "front_length_mm": 0.351777,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.475,
+                13.1
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.475,
+                  13.1
+                ]
+              ],
+              "shift_mm": 0.23585,
+              "front_length_mm": 0.302076,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.475,
+                13.1
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.325,
+                  13.1
+                ],
+                [
+                  27.475,
+                  13.1
+                ]
+              ],
+              "shift_mm": 0.23585,
+              "front_length_mm": 0.326777,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.475,
+                13.1
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.35,
+                  13.225
+                ],
+                [
+                  27.475,
+                  13.1
+                ]
+              ],
+              "shift_mm": 0.23585,
+              "front_length_mm": 0.326777,
+              "independent_fit": false
+            }
+          ]
+        },
+        "LPDDR4_DQS0P_B": {
+          "metrics": {
+            "via_sites_examined": 14097,
+            "old_via_test_without_dqs": [
+              {
+                "kind": "via",
+                "obstacle_kind": "pad",
+                "layer": "F.Cu",
+                "uuid": "49ad16bc-45fe-499e-ac35-fba1dec5d4ac",
+                "net": "GND",
+                "object_start_mm": [
+                  28.0,
+                  13.875
+                ],
+                "object_end_mm": [
+                  28.0,
+                  13.875
+                ],
+                "required_center_distance_mm": 0.575,
+                "available_center_distance_mm": 0.515388,
+                "shortfall_mm": 0.059612
+              }
+            ],
+            "fanout_candidate_paths": 0,
+            "extra_multibend_paths": 0,
+            "independent_candidate_paths": 0,
+            "closest_blockers": {
+              "via": {
+                "xy_mm": [
+                  27.6,
+                  13.55
+                ],
+                "hits": [
+                  {
+                    "kind": "via",
+                    "obstacle_kind": "pad",
+                    "layer": "F.Cu",
+                    "uuid": "49ad16bc-45fe-499e-ac35-fba1dec5d4ac",
+                    "net": "GND",
+                    "object_start_mm": [
+                      28.0,
+                      13.875
+                    ],
+                    "object_end_mm": [
+                      28.0,
+                      13.875
+                    ],
+                    "required_center_distance_mm": 0.575,
+                    "available_center_distance_mm": 0.515388,
+                    "shortfall_mm": 0.059612
+                  }
+                ]
+              }
+            },
+            "via_sites_clear_fixed_copper": 0
+          },
+          "distinct_sites": 0,
+          "legal_via_bounds_mm": null,
+          "closest": null,
+          "site_examples": []
+        }
+      },
+      "dq5_dq6_pair_compatible": 0,
+      "dq_pairs_with_0p4_gate": 0,
+      "all_four_front_compatible_distinct_via_layouts_checked": 0,
+      "all_four_front_compatible_distinct_via_layouts_with_0p4_gate": 0,
+      "widest_gate_with_all_four_front_compatible": null,
+      "least_blocked_front_with_0p4_gate": null,
+      "via_y_orders": {},
+      "y_order_examples": {},
+      "joint_gate": null
+    },
+    "no_regression_for_existing_pair_specific_clearance": {
+      "nets": {
+        "LPDDR4_DQ5_B": {
+          "metrics": {
+            "via_sites_examined": 14096,
+            "old_via_test_without_dqs": [
+              {
+                "kind": "via",
+                "obstacle_kind": "pad",
+                "layer": "F.Cu",
+                "uuid": "b316daed-f219-4407-910c-b37267c430a8",
+                "net": "+1V1_LPDDR4",
+                "object_start_mm": [
+                  28.8,
+                  12.575
+                ],
+                "object_end_mm": [
+                  28.8,
+                  12.575
+                ],
+                "required_center_distance_mm": 0.575,
+                "available_center_distance_mm": 0.515388,
+                "shortfall_mm": 0.059612
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "pad",
+                "layer": "F.Cu",
+                "uuid": "abb83db1-ddfe-46de-a9b2-17f6f6519293",
+                "net": "GND",
+                "object_start_mm": [
+                  28.8,
+                  13.225
+                ],
+                "object_end_mm": [
+                  28.8,
+                  13.225
+                ],
+                "required_center_distance_mm": 0.575,
+                "available_center_distance_mm": 0.515388,
+                "shortfall_mm": 0.059612
+              }
+            ],
+            "fanout_candidate_paths": 133,
+            "extra_multibend_paths": 0,
+            "independent_candidate_paths": 30,
+            "closest_blockers": {
+              "via": {
+                "xy_mm": [
+                  28.375,
+                  12.9
+                ],
+                "hits": [
+                  {
+                    "kind": "via",
+                    "obstacle_kind": "pad",
+                    "layer": "F.Cu",
+                    "uuid": "ab4c880e-d34e-433e-8a50-62890e5e6f1c",
+                    "net": "LPDDR4_DQ4_B",
+                    "object_start_mm": [
+                      28.0,
+                      12.575
+                    ],
+                    "object_end_mm": [
+                      28.0,
+                      12.575
+                    ],
+                    "required_center_distance_mm": 0.5,
+                    "available_center_distance_mm": 0.496236,
+                    "shortfall_mm": 0.003764
+                  }
+                ]
+              }
+            },
+            "via_sites_clear_fixed_copper": 45
+          },
+          "distinct_sites": 45,
+          "legal_via_bounds_mm": [
+            27.65,
+            12.9,
+            28.4,
+            13.4
+          ],
+          "closest": {
+            "via_xy_mm": [
+              28.4,
+              12.9
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                13.225
+              ],
+              [
+                28.4,
+                12.9
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "site_examples": [
+            {
+              "via_xy_mm": [
+                28.4,
+                12.9
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.4,
+                  12.9
+                ]
+              ],
+              "shift_mm": 0.0,
+              "front_length_mm": 0.515388,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.4,
+                12.9
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.075,
+                  13.225
+                ],
+                [
+                  28.4,
+                  12.9
+                ]
+              ],
+              "shift_mm": 0.0,
+              "front_length_mm": 0.534619,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.4,
+                12.9
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.325,
+                  12.9
+                ],
+                [
+                  28.4,
+                  12.9
+                ]
+              ],
+              "shift_mm": 0.0,
+              "front_length_mm": 0.534619,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.375,
+                12.925
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.375,
+                  12.925
+                ]
+              ],
+              "shift_mm": 0.035355,
+              "front_length_mm": 0.480234,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.375,
+                12.925
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.075,
+                  13.225
+                ],
+                [
+                  28.375,
+                  12.925
+                ]
+              ],
+              "shift_mm": 0.035355,
+              "front_length_mm": 0.499264,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.375,
+                12.925
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.3,
+                  12.925
+                ],
+                [
+                  28.375,
+                  12.925
+                ]
+              ],
+              "shift_mm": 0.035355,
+              "front_length_mm": 0.499264,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.35,
+                12.95
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.35,
+                  12.95
+                ]
+              ],
+              "shift_mm": 0.070711,
+              "front_length_mm": 0.445112,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.35,
+                12.95
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.075,
+                  13.225
+                ],
+                [
+                  28.35,
+                  12.95
+                ]
+              ],
+              "shift_mm": 0.070711,
+              "front_length_mm": 0.463909,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.35,
+                12.95
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.275,
+                  12.95
+                ],
+                [
+                  28.35,
+                  12.95
+                ]
+              ],
+              "shift_mm": 0.070711,
+              "front_length_mm": 0.463909,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.325,
+                12.975
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.325,
+                  12.975
+                ]
+              ],
+              "shift_mm": 0.106066,
+              "front_length_mm": 0.41003,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.325,
+                12.975
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.075,
+                  13.225
+                ],
+                [
+                  28.325,
+                  12.975
+                ]
+              ],
+              "shift_mm": 0.106066,
+              "front_length_mm": 0.428553,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.325,
+                12.975
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  13.225
+                ],
+                [
+                  28.25,
+                  12.975
+                ],
+                [
+                  28.325,
+                  12.975
+                ]
+              ],
+              "shift_mm": 0.106066,
+              "front_length_mm": 0.428553,
+              "independent_fit": true
+            }
+          ]
+        },
+        "LPDDR4_DQ6_B": {
+          "metrics": {
+            "via_sites_examined": 14096,
+            "old_via_test_without_dqs": [
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "133c7581-ad88-4253-9a0b-deadbdb4320e",
+                "net": "GND",
+                "object_start_mm": [
+                  28.175,
+                  13.8
+                ],
+                "object_end_mm": [
+                  28.2,
+                  13.775
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.458939,
+                "shortfall_mm": 0.066061
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "2e4f0418-b1c6-481e-9d6c-e9116195bf44",
+                "net": "GND",
+                "object_start_mm": [
+                  28.225,
+                  13.775
+                ],
+                "object_end_mm": [
+                  28.25,
+                  13.75
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.459619,
+                "shortfall_mm": 0.065381
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "618f85c5-c11b-47c3-a82c-c9429b06059b",
+                "net": "GND",
+                "object_start_mm": [
+                  28.275,
+                  13.75
+                ],
+                "object_end_mm": [
+                  28.55,
+                  13.475
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.467039,
+                "shortfall_mm": 0.057961
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "6ebe19be-2901-4245-9e11-6217bd634107",
+                "net": "GND",
+                "object_start_mm": [
+                  28.15,
+                  13.8
+                ],
+                "object_end_mm": [
+                  28.175,
+                  13.8
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.458939,
+                "shortfall_mm": 0.066061
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "890c7b6c-9e75-449d-9908-6265cefa9265",
+                "net": "GND",
+                "object_start_mm": [
+                  28.125,
+                  13.825
+                ],
+                "object_end_mm": [
+                  28.15,
+                  13.8
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.465027,
+                "shortfall_mm": 0.059973
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "a9abf3a2-af13-4d3e-9281-d22866d08a9f",
+                "net": "GND",
+                "object_start_mm": [
+                  28.25,
+                  13.75
+                ],
+                "object_end_mm": [
+                  28.275,
+                  13.75
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.467039,
+                "shortfall_mm": 0.057961
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "b44a786f-8395-4b1b-905e-ea54b28a57a5",
+                "net": "GND",
+                "object_start_mm": [
+                  28.2,
+                  13.775
+                ],
+                "object_end_mm": [
+                  28.225,
+                  13.775
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.459619,
+                "shortfall_mm": 0.065381
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "track",
+                "layer": "F.Cu",
+                "uuid": "c5fb96d0-30e5-4e47-9826-b8cc5aa0e385",
+                "net": "GND",
+                "object_start_mm": [
+                  28.075,
+                  13.825
+                ],
+                "object_end_mm": [
+                  28.125,
+                  13.825
+                ],
+                "required_center_distance_mm": 0.525,
+                "available_center_distance_mm": 0.465027,
+                "shortfall_mm": 0.059973
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "pad",
+                "layer": "F.Cu",
+                "uuid": "49ad16bc-45fe-499e-ac35-fba1dec5d4ac",
+                "net": "GND",
+                "object_start_mm": [
+                  28.0,
+                  13.875
+                ],
+                "object_end_mm": [
+                  28.0,
+                  13.875
+                ],
+                "required_center_distance_mm": 0.575,
+                "available_center_distance_mm": 0.515388,
+                "shortfall_mm": 0.059612
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "pad",
+                "layer": "F.Cu",
+                "uuid": "2246bdd7-8918-4b3b-a0e0-944c08b10bc5",
+                "net": "+1V1_LPDDR4",
+                "object_start_mm": [
+                  28.8,
+                  13.875
+                ],
+                "object_end_mm": [
+                  28.8,
+                  13.875
+                ],
+                "required_center_distance_mm": 0.575,
+                "available_center_distance_mm": 0.515388,
+                "shortfall_mm": 0.059612
+              },
+              {
+                "kind": "via",
+                "obstacle_kind": "pad",
+                "layer": "F.Cu",
+                "uuid": "577d0e85-a5d9-4efc-a61a-cf0ba3bec826",
+                "net": "GND",
+                "object_start_mm": [
+                  28.8,
+                  14.525
+                ],
+                "object_end_mm": [
+                  28.8,
+                  14.525
+                ],
+                "required_center_distance_mm": 0.575,
+                "available_center_distance_mm": 0.515388,
+                "shortfall_mm": 0.059612
+              }
+            ],
+            "fanout_candidate_paths": 3,
+            "extra_multibend_paths": 0,
+            "independent_candidate_paths": 3,
+            "closest_blockers": {
+              "via": {
+                "xy_mm": [
+                  28.0,
+                  13.35
+                ],
+                "hits": [
+                  {
+                    "kind": "via",
+                    "obstacle_kind": "pad",
+                    "layer": "F.Cu",
+                    "uuid": "bec2ad88-9bb3-460c-8947-fb19855ad4f7",
+                    "net": "LPDDR4_DQ5_B",
+                    "object_start_mm": [
+                      28.0,
+                      13.225
+                    ],
+                    "object_end_mm": [
+                      28.0,
+                      13.225
+                    ],
+                    "required_center_distance_mm": 0.5,
+                    "available_center_distance_mm": 0.125,
+                    "shortfall_mm": 0.375
+                  }
+                ]
+              },
+              "front": {
+                "xy_mm": [
+                  27.6,
+                  13.55
+                ],
+                "path_mm": [
+                  [
+                    28.0,
+                    14.525
+                  ],
+                  [
+                    27.6,
+                    13.55
+                  ]
+                ],
+                "hits": [
+                  {
+                    "kind": "front_stub",
+                    "obstacle_kind": "track",
+                    "layer": "F.Cu",
+                    "uuid": "c5fb96d0-30e5-4e47-9826-b8cc5aa0e385",
+                    "net": "GND",
+                    "object_start_mm": [
+                      28.075,
+                      13.825
+                    ],
+                    "object_end_mm": [
+                      28.125,
+                      13.825
+                    ],
+                    "required_center_distance_mm": 0.35,
+                    "available_center_distance_mm": 0.335077,
+                    "shortfall_mm": 0.014923
+                  },
+                  {
+                    "kind": "front_stub",
+                    "obstacle_kind": "via",
+                    "layer": "F.Cu",
+                    "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+                    "net": "LPDDR4_DM0_B",
+                    "object_start_mm": [
+                      27.6,
+                      14.2
+                    ],
+                    "object_end_mm": [
+                      27.6,
+                      14.2
+                    ],
+                    "required_center_distance_mm": 0.4,
+                    "available_center_distance_mm": 0.246712,
+                    "shortfall_mm": 0.153288
+                  },
+                  {
+                    "kind": "front_stub",
+                    "obstacle_kind": "pad",
+                    "layer": "F.Cu",
+                    "uuid": "49ad16bc-45fe-499e-ac35-fba1dec5d4ac",
+                    "net": "GND",
+                    "object_start_mm": [
+                      28.0,
+                      13.875
+                    ],
+                    "object_end_mm": [
+                      28.0,
+                      13.875
+                    ],
+                    "required_center_distance_mm": 0.4,
+                    "available_center_distance_mm": 0.246712,
+                    "shortfall_mm": 0.153288
+                  }
+                ]
+              }
+            },
+            "via_sites_clear_fixed_copper": 3
+          },
+          "distinct_sites": 1,
+          "legal_via_bounds_mm": [
+            28.4,
+            14.2,
+            28.4,
+            14.2
+          ],
+          "closest": {
+            "via_xy_mm": [
+              28.4,
+              14.2
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                14.525
+              ],
+              [
+                28.4,
+                14.2
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "site_examples": [
+            {
+              "via_xy_mm": [
+                28.4,
+                14.2
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  14.525
+                ],
+                [
+                  28.4,
+                  14.2
+                ]
+              ],
+              "shift_mm": 0.0,
+              "front_length_mm": 0.515388,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.4,
+                14.2
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  14.525
+                ],
+                [
+                  28.075,
+                  14.525
+                ],
+                [
+                  28.4,
+                  14.2
+                ]
+              ],
+              "shift_mm": 0.0,
+              "front_length_mm": 0.534619,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                28.4,
+                14.2
+              ],
+              "front_path_mm": [
+                [
+                  28.0,
+                  14.525
+                ],
+                [
+                  28.325,
+                  14.2
+                ],
+                [
+                  28.4,
+                  14.2
+                ]
+              ],
+              "shift_mm": 0.0,
+              "front_length_mm": 0.534619,
+              "independent_fit": true
+            }
+          ]
+        },
+        "LPDDR4_DQS0N_B": {
+          "metrics": {
+            "via_sites_examined": 14096,
+            "old_via_test_without_dqs": [
+              {
+                "kind": "via",
+                "obstacle_kind": "pad",
+                "layer": "F.Cu",
+                "uuid": "39cce7ea-2746-4a93-9dbb-cc9a9cbb52c1",
+                "net": "+1V1_LPDDR4",
+                "object_start_mm": [
+                  27.2,
+                  12.575
+                ],
+                "object_end_mm": [
+                  27.2,
+                  12.575
+                ],
+                "required_center_distance_mm": 0.575,
+                "available_center_distance_mm": 0.515388,
+                "shortfall_mm": 0.059612
+              }
+            ],
+            "fanout_candidate_paths": 145,
+            "extra_multibend_paths": 0,
+            "independent_candidate_paths": 3,
+            "closest_blockers": {
+              "via": {
+                "xy_mm": [
+                  27.575,
+                  12.9
+                ],
+                "hits": [
+                  {
+                    "kind": "via",
+                    "obstacle_kind": "pad",
+                    "layer": "F.Cu",
+                    "uuid": "39cce7ea-2746-4a93-9dbb-cc9a9cbb52c1",
+                    "net": "+1V1_LPDDR4",
+                    "object_start_mm": [
+                      27.2,
+                      12.575
+                    ],
+                    "object_end_mm": [
+                      27.2,
+                      12.575
+                    ],
+                    "required_center_distance_mm": 0.515388,
+                    "available_center_distance_mm": 0.496236,
+                    "shortfall_mm": 0.019152
+                  }
+                ]
+              }
+            },
+            "via_sites_clear_fixed_copper": 49
+          },
+          "distinct_sites": 49,
+          "legal_via_bounds_mm": [
+            27.425,
+            12.9,
+            27.6,
+            13.5
+          ],
+          "closest": {
+            "via_xy_mm": [
+              27.6,
+              12.9
+            ],
+            "front_path_mm": [
+              [
+                27.2,
+                13.225
+              ],
+              [
+                27.6,
+                12.9
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "site_examples": [
+            {
+              "via_xy_mm": [
+                27.6,
+                12.9
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.6,
+                  12.9
+                ]
+              ],
+              "shift_mm": 0.0,
+              "front_length_mm": 0.515388,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                27.6,
+                12.9
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.275,
+                  13.225
+                ],
+                [
+                  27.6,
+                  12.9
+                ]
+              ],
+              "shift_mm": 0.0,
+              "front_length_mm": 0.534619,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                27.6,
+                12.9
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.525,
+                  12.9
+                ],
+                [
+                  27.6,
+                  12.9
+                ]
+              ],
+              "shift_mm": 0.0,
+              "front_length_mm": 0.534619,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                27.6,
+                12.925
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.6,
+                  12.925
+                ]
+              ],
+              "shift_mm": 0.025,
+              "front_length_mm": 0.5,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.6,
+                12.925
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.3,
+                  13.225
+                ],
+                [
+                  27.6,
+                  12.925
+                ]
+              ],
+              "shift_mm": 0.025,
+              "front_length_mm": 0.524264,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.6,
+                12.925
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.5,
+                  12.925
+                ],
+                [
+                  27.6,
+                  12.925
+                ]
+              ],
+              "shift_mm": 0.025,
+              "front_length_mm": 0.524264,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.575,
+                12.95
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.575,
+                  12.95
+                ]
+              ],
+              "shift_mm": 0.055902,
+              "front_length_mm": 0.465027,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.575,
+                12.95
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.3,
+                  13.225
+                ],
+                [
+                  27.575,
+                  12.95
+                ]
+              ],
+              "shift_mm": 0.055902,
+              "front_length_mm": 0.488909,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.575,
+                12.95
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.475,
+                  12.95
+                ],
+                [
+                  27.575,
+                  12.95
+                ]
+              ],
+              "shift_mm": 0.055902,
+              "front_length_mm": 0.488909,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.55,
+                12.975
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.55,
+                  12.975
+                ]
+              ],
+              "shift_mm": 0.090139,
+              "front_length_mm": 0.430116,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.55,
+                12.975
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.3,
+                  13.225
+                ],
+                [
+                  27.55,
+                  12.975
+                ]
+              ],
+              "shift_mm": 0.090139,
+              "front_length_mm": 0.453553,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.55,
+                12.975
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.225
+                ],
+                [
+                  27.45,
+                  12.975
+                ],
+                [
+                  27.55,
+                  12.975
+                ]
+              ],
+              "shift_mm": 0.090139,
+              "front_length_mm": 0.453553,
+              "independent_fit": false
+            }
+          ]
+        },
+        "LPDDR4_DQS0P_B": {
+          "metrics": {
+            "via_sites_examined": 14097,
+            "old_via_test_without_dqs": [
+              {
+                "kind": "via",
+                "obstacle_kind": "pad",
+                "layer": "F.Cu",
+                "uuid": "49ad16bc-45fe-499e-ac35-fba1dec5d4ac",
+                "net": "GND",
+                "object_start_mm": [
+                  28.0,
+                  13.875
+                ],
+                "object_end_mm": [
+                  28.0,
+                  13.875
+                ],
+                "required_center_distance_mm": 0.575,
+                "available_center_distance_mm": 0.515388,
+                "shortfall_mm": 0.059612
+              }
+            ],
+            "fanout_candidate_paths": 6,
+            "extra_multibend_paths": 0,
+            "independent_candidate_paths": 3,
+            "closest_blockers": {
+              "via": {
+                "xy_mm": [
+                  27.575,
+                  13.55
+                ],
+                "hits": [
+                  {
+                    "kind": "via",
+                    "obstacle_kind": "pad",
+                    "layer": "F.Cu",
+                    "uuid": "1d719a10-9c4f-4636-ae7d-2390911fd67b",
+                    "net": "LPDDR4_DQS0N_B",
+                    "object_start_mm": [
+                      27.2,
+                      13.225
+                    ],
+                    "object_end_mm": [
+                      27.2,
+                      13.225
+                    ],
+                    "required_center_distance_mm": 0.5,
+                    "available_center_distance_mm": 0.496236,
+                    "shortfall_mm": 0.003764
+                  }
+                ]
+              }
+            },
+            "via_sites_clear_fixed_copper": 2
+          },
+          "distinct_sites": 2,
+          "legal_via_bounds_mm": [
+            27.6,
+            13.525,
+            27.6,
+            13.55
+          ],
+          "closest": {
+            "via_xy_mm": [
+              27.6,
+              13.55
+            ],
+            "front_path_mm": [
+              [
+                27.2,
+                13.875
+              ],
+              [
+                27.6,
+                13.55
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "site_examples": [
+            {
+              "via_xy_mm": [
+                27.6,
+                13.55
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.875
+                ],
+                [
+                  27.6,
+                  13.55
+                ]
+              ],
+              "shift_mm": 0.0,
+              "front_length_mm": 0.515388,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                27.6,
+                13.55
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.875
+                ],
+                [
+                  27.275,
+                  13.875
+                ],
+                [
+                  27.6,
+                  13.55
+                ]
+              ],
+              "shift_mm": 0.0,
+              "front_length_mm": 0.534619,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                27.6,
+                13.55
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.875
+                ],
+                [
+                  27.525,
+                  13.55
+                ],
+                [
+                  27.6,
+                  13.55
+                ]
+              ],
+              "shift_mm": 0.0,
+              "front_length_mm": 0.534619,
+              "independent_fit": true
+            },
+            {
+              "via_xy_mm": [
+                27.6,
+                13.525
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.875
+                ],
+                [
+                  27.6,
+                  13.525
+                ]
+              ],
+              "shift_mm": 0.025,
+              "front_length_mm": 0.531507,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.6,
+                13.525
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.875
+                ],
+                [
+                  27.25,
+                  13.875
+                ],
+                [
+                  27.6,
+                  13.525
+                ]
+              ],
+              "shift_mm": 0.025,
+              "front_length_mm": 0.544975,
+              "independent_fit": false
+            },
+            {
+              "via_xy_mm": [
+                27.6,
+                13.525
+              ],
+              "front_path_mm": [
+                [
+                  27.2,
+                  13.875
+                ],
+                [
+                  27.55,
+                  13.525
+                ],
+                [
+                  27.6,
+                  13.525
+                ]
+              ],
+              "shift_mm": 0.025,
+              "front_length_mm": 0.544975,
+              "independent_fit": false
+            }
+          ]
+        }
+      },
+      "dq5_dq6_pair_compatible": 399,
+      "dq_pairs_with_0p4_gate": 300,
+      "all_four_front_compatible_distinct_via_layouts_checked": 88,
+      "all_four_front_compatible_distinct_via_layouts_with_0p4_gate": 0,
+      "widest_gate_with_all_four_front_compatible": {
+        "widest_center_span_mm": 0.25,
+        "free_spans_mm": [
+          [
+            13.425,
+            13.675
+          ]
+        ],
+        "fanouts": {
+          "LPDDR4_DQ5_B": {
+            "via_xy_mm": [
+              28.4,
+              12.9
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                13.225
+              ],
+              [
+                28.4,
+                12.9
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "LPDDR4_DQ6_B": {
+            "via_xy_mm": [
+              28.4,
+              14.2
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                14.525
+              ],
+              [
+                28.4,
+                14.2
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "LPDDR4_DQS0N_B": {
+            "via_xy_mm": [
+              27.6,
+              12.9
+            ],
+            "front_path_mm": [
+              [
+                27.2,
+                13.225
+              ],
+              [
+                27.6,
+                12.9
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "LPDDR4_DQS0P_B": {
+            "via_xy_mm": [
+              27.6,
+              13.55
+            ],
+            "front_path_mm": [
+              [
+                27.2,
+                13.875
+              ],
+              [
+                27.6,
+                13.55
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          }
+        }
+      },
+      "least_blocked_front_with_0p4_gate": {
+        "conflicts": [
+          {
+            "nets": [
+              "LPDDR4_DQ5_B",
+              "LPDDR4_DQS0N_B"
+            ],
+            "rule": "via_a_to_via_b",
+            "distance_mm": 0.269258,
+            "needed_mm": 0.575,
+            "shortfall_mm": 0.305742
+          },
+          {
+            "nets": [
+              "LPDDR4_DQ5_B",
+              "LPDDR4_DQS0N_B"
+            ],
+            "rule": "via_b_to_stub_a",
+            "distance_mm": 0.269258,
+            "needed_mm": 0.4,
+            "shortfall_mm": 0.130742
+          },
+          {
+            "nets": [
+              "LPDDR4_DQ5_B",
+              "LPDDR4_DQS0N_B"
+            ],
+            "rule": "via_a_to_stub_b",
+            "distance_mm": 0.269258,
+            "needed_mm": 0.4,
+            "shortfall_mm": 0.130742
+          },
+          {
+            "nets": [
+              "LPDDR4_DQ5_B",
+              "LPDDR4_DQS0P_B"
+            ],
+            "rule": "via_a_to_via_b",
+            "distance_mm": 0.412311,
+            "needed_mm": 0.575,
+            "shortfall_mm": 0.162689
+          }
+        ],
+        "free_spans_mm": [
+          [
+            12.95,
+            13.675
+          ]
+        ],
+        "fanouts": {
+          "LPDDR4_DQ5_B": {
+            "via_xy_mm": [
+              27.7,
+              13.15
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                13.225
+              ],
+              [
+                27.7,
+                13.15
+              ]
+            ],
+            "shift_mm": 0.743303,
+            "front_length_mm": 0.309233,
+            "independent_fit": false
+          },
+          "LPDDR4_DQ6_B": {
+            "via_xy_mm": [
+              28.4,
+              14.2
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                14.525
+              ],
+              [
+                28.4,
+                14.2
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "LPDDR4_DQS0N_B": {
+            "via_xy_mm": [
+              27.6,
+              12.9
+            ],
+            "front_path_mm": [
+              [
+                27.2,
+                13.225
+              ],
+              [
+                27.525,
+                12.9
+              ],
+              [
+                27.6,
+                12.9
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.534619,
+            "independent_fit": true
+          },
+          "LPDDR4_DQS0P_B": {
+            "via_xy_mm": [
+              27.6,
+              13.55
+            ],
+            "front_path_mm": [
+              [
+                27.2,
+                13.875
+              ],
+              [
+                27.6,
+                13.55
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          }
+        }
+      },
+      "via_y_orders": {
+        "DQ5 < DQS0N < DQS0P < DQ6": 12,
+        "DQ5 = DQS0N < DQS0P < DQ6": 10,
+        "DQS0N < DQ5 < DQS0P < DQ6": 66
+      },
+      "y_order_examples": {
+        "DQ5 = DQS0N < DQS0P < DQ6": {
+          "LPDDR4_DQ5_B": {
+            "via_xy_mm": [
+              28.4,
+              12.9
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                13.225
+              ],
+              [
+                28.4,
+                12.9
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "LPDDR4_DQ6_B": {
+            "via_xy_mm": [
+              28.4,
+              14.2
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                14.525
+              ],
+              [
+                28.4,
+                14.2
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "LPDDR4_DQS0N_B": {
+            "via_xy_mm": [
+              27.6,
+              12.9
+            ],
+            "front_path_mm": [
+              [
+                27.2,
+                13.225
+              ],
+              [
+                27.6,
+                12.9
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "LPDDR4_DQS0P_B": {
+            "via_xy_mm": [
+              27.6,
+              13.55
+            ],
+            "front_path_mm": [
+              [
+                27.2,
+                13.875
+              ],
+              [
+                27.6,
+                13.55
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          }
+        },
+        "DQ5 < DQS0N < DQS0P < DQ6": {
+          "LPDDR4_DQ5_B": {
+            "via_xy_mm": [
+              28.4,
+              12.9
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                13.225
+              ],
+              [
+                28.4,
+                12.9
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "LPDDR4_DQ6_B": {
+            "via_xy_mm": [
+              28.4,
+              14.2
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                14.525
+              ],
+              [
+                28.4,
+                14.2
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "LPDDR4_DQS0N_B": {
+            "via_xy_mm": [
+              27.6,
+              12.925
+            ],
+            "front_path_mm": [
+              [
+                27.2,
+                13.225
+              ],
+              [
+                27.6,
+                12.925
+              ]
+            ],
+            "shift_mm": 0.025,
+            "front_length_mm": 0.5,
+            "independent_fit": false
+          },
+          "LPDDR4_DQS0P_B": {
+            "via_xy_mm": [
+              27.6,
+              13.55
+            ],
+            "front_path_mm": [
+              [
+                27.2,
+                13.875
+              ],
+              [
+                27.6,
+                13.55
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          }
+        },
+        "DQS0N < DQ5 < DQS0P < DQ6": {
+          "LPDDR4_DQ5_B": {
+            "via_xy_mm": [
+              28.375,
+              12.925
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                13.225
+              ],
+              [
+                28.375,
+                12.925
+              ]
+            ],
+            "shift_mm": 0.035355,
+            "front_length_mm": 0.480234,
+            "independent_fit": true
+          },
+          "LPDDR4_DQ6_B": {
+            "via_xy_mm": [
+              28.4,
+              14.2
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                14.525
+              ],
+              [
+                28.4,
+                14.2
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "LPDDR4_DQS0N_B": {
+            "via_xy_mm": [
+              27.6,
+              12.9
+            ],
+            "front_path_mm": [
+              [
+                27.2,
+                13.225
+              ],
+              [
+                27.6,
+                12.9
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          },
+          "LPDDR4_DQS0P_B": {
+            "via_xy_mm": [
+              27.6,
+              13.55
+            ],
+            "front_path_mm": [
+              [
+                27.2,
+                13.875
+              ],
+              [
+                27.6,
+                13.55
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          }
+        }
+      },
+      "joint_gate": null,
+      "best_dq5_dq6_gate": {
+        "widest_center_span_mm": 0.725,
+        "free_spans_mm": [
+          [
+            12.95,
+            13.675
+          ]
+        ],
+        "fanouts": {
+          "LPDDR4_DQ5_B": {
+            "via_xy_mm": [
+              27.775,
+              13.025
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                13.225
+              ],
+              [
+                27.775,
+                13.025
+              ]
+            ],
+            "shift_mm": 0.637377,
+            "front_length_mm": 0.30104,
+            "independent_fit": false
+          },
+          "LPDDR4_DQ6_B": {
+            "via_xy_mm": [
+              28.4,
+              14.2
+            ],
+            "front_path_mm": [
+              [
+                28.0,
+                14.525
+              ],
+              [
+                28.4,
+                14.2
+              ]
+            ],
+            "shift_mm": 0.0,
+            "front_length_mm": 0.515388,
+            "independent_fit": true
+          }
+        }
+      }
+    }
+  }
+}
