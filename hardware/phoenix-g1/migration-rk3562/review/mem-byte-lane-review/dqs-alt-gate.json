@@ -1,0 +1,3208 @@
+{
+  "board_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "bounds_mm": [
+    23.5,
+    7.0,
+    35.25,
+    18.0
+  ],
+  "grid_mm": 0.025,
+  "track_width_mm": 0.2,
+  "pair_min_center_spacing_mm": 0.4,
+  "rigid_pitch_mm": [
+    0.45,
+    0.55,
+    0.65,
+    0.8,
+    1.0
+  ],
+  "copper_clearance_mm": 0.2,
+  "drill_clearance_mm": 0.25,
+  "launches_mm": {
+    "LPDDR4_DQS0N_B": [
+      27.6,
+      12.9
+    ],
+    "LPDDR4_DQS0P_B": [
+      27.6,
+      13.55
+    ]
+  },
+  "fixed_interfering_vias": [
+    "273fe446-3ea5-456e-a9f7-64675513c199",
+    "55ea583d-0b7a-41fd-9bae-babd368ab1c4",
+    "80dc1f40-649a-45be-95b7-6d5afe8ea6b4",
+    "8965c486-2c6a-4514-8720-8f056b39cb2e",
+    "b1c08b49-54db-4267-b902-9c080b700536"
+  ],
+  "layers": {
+    "In3.Cu": {
+      "fixed_object_count": 146,
+      "rail_objects_in_window": {
+        "+1V1_LPDDR4": 25,
+        "+3V3_AON": 3,
+        "+3V3_IO": 1,
+        "VDD_NPU": 1
+      },
+      "domains": {
+        "LPDDR4_DQS0N_B": {
+          "nodes": 75547,
+          "extent_mm": [
+            23.5,
+            7.0,
+            35.25,
+            18.0
+          ]
+        },
+        "LPDDR4_DQS0P_B": {
+          "nodes": 75540,
+          "extent_mm": [
+            23.5,
+            7.0,
+            35.25,
+            18.0
+          ]
+        }
+      },
+      "gates_reachable_individually": {
+        "west": {
+          "LPDDR4_DQS0N_B": 219,
+          "LPDDR4_DQS0P_B": 219
+        },
+        "south": {
+          "LPDDR4_DQS0N_B": 225,
+          "LPDDR4_DQS0P_B": 225
+        },
+        "north": {
+          "LPDDR4_DQS0N_B": 48,
+          "LPDDR4_DQS0P_B": 48
+        },
+        "east_high_y": {
+          "LPDDR4_DQS0N_B": 114,
+          "LPDDR4_DQS0P_B": 114
+        },
+        "east_low_y": {
+          "LPDDR4_DQS0N_B": 0,
+          "LPDDR4_DQS0P_B": 0
+        }
+      },
+      "paired": {
+        "states": 2556,
+        "state_limit_reached": false,
+        "gates": {},
+        "midpoint_extent_mm": [
+          27.0,
+          12.925,
+          28.2,
+          13.475
+        ],
+        "states_by_pitch_mm": {
+          "0.45": 167,
+          "0.55": 359,
+          "0.65": 545,
+          "0.8": 711,
+          "1.0": 774
+        }
+      },
+      "sections": {
+        "just_after_fixed_via_column_x28p00": {
+          "slice": [
+            "x",
+            28.0,
+            11.75,
+            14.55
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  11.75,
+                  11.909963
+                ],
+                "center_span_mm": 0.159963,
+                "bounded_by": [
+                  null,
+                  [
+                    "b1c08b49-54db-4267-b902-9c080b700536",
+                    "LPDDR4_DQ4_B"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  13.240037,
+                  13.859963
+                ],
+                "center_span_mm": 0.619926,
+                "bounded_by": [
+                  [
+                    "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                    "LPDDR4_DQ5_B"
+                  ],
+                  [
+                    "42b6e615-4079-404d-96a8-e6e6508437d0",
+                    "LPDDR4_DM0_B"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.619926,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  11.909963,
+                  12.590037
+                ],
+                "uuid": "b1c08b49-54db-4267-b902-9c080b700536",
+                "net": "LPDDR4_DQ4_B"
+              },
+              {
+                "range_mm": [
+                  12.559963,
+                  13.240037
+                ],
+                "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                "net": "LPDDR4_DQ5_B"
+              },
+              {
+                "range_mm": [
+                  13.859963,
+                  14.540037
+                ],
+                "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+                "net": "LPDDR4_DM0_B"
+              },
+              {
+                "range_mm": [
+                  13.859963,
+                  14.540037
+                ],
+                "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                "net": "LPDDR4_DQ6_B"
+              },
+              {
+                "range_mm": [
+                  14.509963,
+                  14.55
+                ],
+                "uuid": "a003725a-eeb6-4f96-bfee-8b5d28e9ce78",
+                "net": "LPDDR4_DQ7_B"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  11.75,
+                  14.55
+                ],
+                "center_span_mm": 2.8,
+                "bounded_by": [
+                  null,
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 2.8,
+            "obstacle_shadows": []
+          }
+        },
+        "south_of_launches_y14p20": {
+          "slice": [
+            "y",
+            14.2,
+            26.4,
+            29.7
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  28.925,
+                  29.069158
+                ],
+                "center_span_mm": 0.144158,
+                "bounded_by": [
+                  [
+                    "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                    "LPDDR4_DQ6_B"
+                  ],
+                  [
+                    "147af999-50a5-478d-8973-8ad91b8bfe9a",
+                    "GND"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.144158,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  26.4,
+                  27.325
+                ],
+                "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                "net": "LPDDR4_DQ1_B"
+              },
+              {
+                "range_mm": [
+                  27.075,
+                  28.125
+                ],
+                "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+                "net": "LPDDR4_DM0_B"
+              },
+              {
+                "range_mm": [
+                  27.875,
+                  28.925
+                ],
+                "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                "net": "LPDDR4_DQ6_B"
+              },
+              {
+                "range_mm": [
+                  29.069158,
+                  29.7
+                ],
+                "uuid": "147af999-50a5-478d-8973-8ad91b8bfe9a",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  29.669158,
+                  29.7
+                ],
+                "uuid": "d8a4a34d-3918-48b6-ac2f-f0e5e6893572",
+                "net": "GND"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  26.4,
+                  29.7
+                ],
+                "center_span_mm": 3.3,
+                "bounded_by": [
+                  null,
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 3.3,
+            "obstacle_shadows": []
+          }
+        },
+        "west_of_launches_x27p00": {
+          "slice": [
+            "x",
+            27.0,
+            11.75,
+            14.55
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  11.75,
+                  11.764588
+                ],
+                "center_span_mm": 0.014588,
+                "bounded_by": [
+                  null,
+                  [
+                    "4df0707f-ab36-4828-9858-390a17d6953c",
+                    "LPDDR4_DQ3_B"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  13.385412,
+                  13.714588
+                ],
+                "center_span_mm": 0.329176,
+                "bounded_by": [
+                  [
+                    "ec504dc0-5033-40b1-be72-99bce42b1e94",
+                    "LPDDR4_DQ2_B"
+                  ],
+                  [
+                    "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                    "LPDDR4_DQ1_B"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.329176,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  11.764588,
+                  12.735412
+                ],
+                "uuid": "4df0707f-ab36-4828-9858-390a17d6953c",
+                "net": "LPDDR4_DQ3_B"
+              },
+              {
+                "range_mm": [
+                  12.414588,
+                  13.385412
+                ],
+                "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94",
+                "net": "LPDDR4_DQ2_B"
+              },
+              {
+                "range_mm": [
+                  13.714588,
+                  14.55
+                ],
+                "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                "net": "LPDDR4_DQ1_B"
+              },
+              {
+                "range_mm": [
+                  14.364588,
+                  14.55
+                ],
+                "uuid": "69cc9a27-0501-47e6-a249-e61b17299ba1",
+                "net": "LPDDR4_DQ0_B"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  11.75,
+                  14.55
+                ],
+                "center_span_mm": 2.8,
+                "bounded_by": [
+                  null,
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 2.8,
+            "obstacle_shadows": []
+          }
+        },
+        "near_previous_fixed_gate_x30p60": {
+          "slice": [
+            "x",
+            30.6,
+            8.75,
+            11.25
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  8.75,
+                  9.814588
+                ],
+                "center_span_mm": 1.064588,
+                "bounded_by": [
+                  null,
+                  [
+                    "55ea583d-0b7a-41fd-9bae-babd368ab1c4",
+                    "LPDDR4_CLKP_B"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  10.785412,
+                  11.25
+                ],
+                "center_span_mm": 0.464588,
+                "bounded_by": [
+                  [
+                    "55ea583d-0b7a-41fd-9bae-babd368ab1c4",
+                    "LPDDR4_CLKP_B"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 1.064588,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  9.814588,
+                  10.785412
+                ],
+                "uuid": "55ea583d-0b7a-41fd-9bae-babd368ab1c4",
+                "net": "LPDDR4_CLKP_B"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  8.75,
+                  11.25
+                ],
+                "center_span_mm": 2.5,
+                "bounded_by": [
+                  null,
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 2.5,
+            "obstacle_shadows": []
+          }
+        },
+        "crossing_dq4_dq5_x28p40": {
+          "slice": [
+            "x",
+            28.4,
+            11.75,
+            14.55
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  13.425,
+                  13.675
+                ],
+                "center_span_mm": 0.25,
+                "bounded_by": [
+                  [
+                    "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                    "LPDDR4_DQ5_B"
+                  ],
+                  [
+                    "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                    "LPDDR4_DQ6_B"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.25,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  11.75,
+                  12.775
+                ],
+                "uuid": "b1c08b49-54db-4267-b902-9c080b700536",
+                "net": "LPDDR4_DQ4_B"
+              },
+              {
+                "range_mm": [
+                  12.375,
+                  13.425
+                ],
+                "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                "net": "LPDDR4_DQ5_B"
+              },
+              {
+                "range_mm": [
+                  13.675,
+                  14.55
+                ],
+                "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                "net": "LPDDR4_DQ6_B"
+              },
+              {
+                "range_mm": [
+                  14.325,
+                  14.55
+                ],
+                "uuid": "a003725a-eeb6-4f96-bfee-8b5d28e9ce78",
+                "net": "LPDDR4_DQ7_B"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  11.75,
+                  14.55
+                ],
+                "center_span_mm": 2.8,
+                "bounded_by": [
+                  null,
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 2.8,
+            "obstacle_shadows": []
+          }
+        },
+        "crossing_initial_fanout_x27p80": {
+          "slice": [
+            "x",
+            27.8,
+            11.75,
+            14.55
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  11.75,
+                  13.714588
+                ],
+                "center_span_mm": 1.964588,
+                "bounded_by": [
+                  null,
+                  [
+                    "42b6e615-4079-404d-96a8-e6e6508437d0",
+                    "LPDDR4_DM0_B"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 1.964588,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  13.714588,
+                  14.55
+                ],
+                "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+                "net": "LPDDR4_DM0_B"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  11.75,
+                  14.55
+                ],
+                "center_span_mm": 2.8,
+                "bounded_by": [
+                  null,
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 2.8,
+            "obstacle_shadows": []
+          }
+        },
+        "north_of_launches_y12p20": {
+          "slice": [
+            "y",
+            12.2,
+            26.4,
+            29.7
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  27.322614,
+                  27.877386
+                ],
+                "center_span_mm": 0.554773,
+                "bounded_by": [
+                  [
+                    "4df0707f-ab36-4828-9858-390a17d6953c",
+                    "LPDDR4_DQ3_B"
+                  ],
+                  [
+                    "b1c08b49-54db-4267-b902-9c080b700536",
+                    "LPDDR4_DQ4_B"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  28.922614,
+                  29.7
+                ],
+                "center_span_mm": 0.777386,
+                "bounded_by": [
+                  [
+                    "b1c08b49-54db-4267-b902-9c080b700536",
+                    "LPDDR4_DQ4_B"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.777386,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  26.4,
+                  27.322614
+                ],
+                "uuid": "4df0707f-ab36-4828-9858-390a17d6953c",
+                "net": "LPDDR4_DQ3_B"
+              },
+              {
+                "range_mm": [
+                  27.877386,
+                  28.922614
+                ],
+                "uuid": "b1c08b49-54db-4267-b902-9c080b700536",
+                "net": "LPDDR4_DQ4_B"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  26.4,
+                  29.7
+                ],
+                "center_span_mm": 3.3,
+                "bounded_by": [
+                  null,
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 3.3,
+            "obstacle_shadows": []
+          }
+        },
+        "west": {
+          "slice": [
+            "x",
+            24.5,
+            9.0,
+            16.75
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  9.825441,
+                  12.378137
+                ],
+                "center_span_mm": 2.552696,
+                "bounded_by": [
+                  [
+                    "6af249fd-801a-4217-b088-87de45eba9c9",
+                    "+1V1_LPDDR4"
+                  ],
+                  [
+                    "efdd46ca-eab7-4020-87b4-f4f91a14335b",
+                    "GND"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  13.171863,
+                  13.943338
+                ],
+                "center_span_mm": 0.771475,
+                "bounded_by": [
+                  [
+                    "efdd46ca-eab7-4020-87b4-f4f91a14335b",
+                    "GND"
+                  ],
+                  [
+                    "d9669b3c-5ce6-4aa3-be5e-adf667955eb1",
+                    "GND"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  14.606662,
+                  16.75
+                ],
+                "center_span_mm": 2.143338,
+                "bounded_by": [
+                  [
+                    "d9669b3c-5ce6-4aa3-be5e-adf667955eb1",
+                    "GND"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 2.552696,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  9.0,
+                  9.825441
+                ],
+                "uuid": "6af249fd-801a-4217-b088-87de45eba9c9",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  12.378137,
+                  13.171863
+                ],
+                "uuid": "efdd46ca-eab7-4020-87b4-f4f91a14335b",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  13.943338,
+                  14.606662
+                ],
+                "uuid": "d9669b3c-5ce6-4aa3-be5e-adf667955eb1",
+                "net": "GND"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  9.825441,
+                  16.75
+                ],
+                "center_span_mm": 6.924559,
+                "bounded_by": [
+                  [
+                    "6af249fd-801a-4217-b088-87de45eba9c9",
+                    "+1V1_LPDDR4"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 6.924559,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  9.0,
+                  9.825441
+                ],
+                "uuid": "6af249fd-801a-4217-b088-87de45eba9c9",
+                "net": "+1V1_LPDDR4"
+              }
+            ]
+          }
+        },
+        "south": {
+          "slice": [
+            "y",
+            16.75,
+            24.5,
+            34.0
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  24.5,
+                  26.754564
+                ],
+                "center_span_mm": 2.254564,
+                "bounded_by": [
+                  null,
+                  [
+                    "49dbae96-04c3-42b2-aa74-2c5fb11e8a72",
+                    "GND"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  27.845436,
+                  29.322183
+                ],
+                "center_span_mm": 1.476747,
+                "bounded_by": [
+                  [
+                    "49dbae96-04c3-42b2-aa74-2c5fb11e8a72",
+                    "GND"
+                  ],
+                  [
+                    "ad908735-270e-475c-bd81-87b621ae4b31",
+                    "+1V1_LPDDR4"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  30.740833,
+                  31.404564
+                ],
+                "center_span_mm": 0.663732,
+                "bounded_by": [
+                  [
+                    "ad908735-270e-475c-bd81-87b621ae4b31",
+                    "+1V1_LPDDR4"
+                  ],
+                  [
+                    "29610abf-5bdf-4ce1-abf5-52f9809682e8",
+                    "GND"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  32.495436,
+                  33.696885
+                ],
+                "center_span_mm": 1.201449,
+                "bounded_by": [
+                  [
+                    "29610abf-5bdf-4ce1-abf5-52f9809682e8",
+                    "GND"
+                  ],
+                  [
+                    "d7baf347-468c-4a15-8a04-e4e06c162af4",
+                    "EMMC_D0"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 2.254564,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  26.754564,
+                  27.845436
+                ],
+                "uuid": "49dbae96-04c3-42b2-aa74-2c5fb11e8a72",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  29.322183,
+                  30.740833
+                ],
+                "uuid": "ad908735-270e-475c-bd81-87b621ae4b31",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  29.659167,
+                  30.740833
+                ],
+                "uuid": "7dba2aed-16e5-43a8-91de-9dffb3fa0490",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  31.404564,
+                  32.495436
+                ],
+                "uuid": "29610abf-5bdf-4ce1-abf5-52f9809682e8",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  33.696885,
+                  34.0
+                ],
+                "uuid": "d7baf347-468c-4a15-8a04-e4e06c162af4",
+                "net": "EMMC_D0"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  24.5,
+                  29.322183
+                ],
+                "center_span_mm": 4.822183,
+                "bounded_by": [
+                  null,
+                  [
+                    "ad908735-270e-475c-bd81-87b621ae4b31",
+                    "+1V1_LPDDR4"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  30.740833,
+                  34.0
+                ],
+                "center_span_mm": 3.259167,
+                "bounded_by": [
+                  [
+                    "ad908735-270e-475c-bd81-87b621ae4b31",
+                    "+1V1_LPDDR4"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 4.822183,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  29.322183,
+                  30.740833
+                ],
+                "uuid": "ad908735-270e-475c-bd81-87b621ae4b31",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  29.659167,
+                  30.740833
+                ],
+                "uuid": "7dba2aed-16e5-43a8-91de-9dffb3fa0490",
+                "net": "+1V1_LPDDR4"
+              }
+            ]
+          }
+        },
+        "north": {
+          "slice": [
+            "y",
+            8.0,
+            24.5,
+            34.0
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  25.911135,
+                  26.089922
+                ],
+                "center_span_mm": 0.178787,
+                "bounded_by": [
+                  [
+                    "3cd344e3-d0f1-42c7-8d88-9c7ccca6a20a",
+                    "+1V1_LPDDR4"
+                  ],
+                  [
+                    "92841e25-7e61-407b-8267-b6a2114f1356",
+                    "GND"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  27.264575,
+                  27.969158
+                ],
+                "center_span_mm": 0.704584,
+                "bounded_by": [
+                  [
+                    "37eaac56-6519-42ea-b0e9-aa3dff84d93b",
+                    "LPDDR4_A1_A"
+                  ],
+                  [
+                    "6dd809ab-eff2-41de-9c53-84164f8e5082",
+                    "LPDDR4_CKE0_A"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  28.830842,
+                  28.890098
+                ],
+                "center_span_mm": 0.059257,
+                "bounded_by": [
+                  [
+                    "6dd809ab-eff2-41de-9c53-84164f8e5082",
+                    "LPDDR4_CKE0_A"
+                  ],
+                  [
+                    "798a295b-2092-4ec3-bf7e-63bc94468b26",
+                    "+1V1_LPDDR4"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  29.909902,
+                  30.369158
+                ],
+                "center_span_mm": 0.459257,
+                "bounded_by": [
+                  [
+                    "798a295b-2092-4ec3-bf7e-63bc94468b26",
+                    "+1V1_LPDDR4"
+                  ],
+                  [
+                    "475b52ed-eae8-4004-b9a9-dd10401aedc3",
+                    "LPDDR4_CLKP_A"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  32.692423,
+                  32.769158
+                ],
+                "center_span_mm": 0.076735,
+                "bounded_by": [
+                  [
+                    "c8c34284-2c37-4efe-a84a-9d6e7b2b770f",
+                    "GND"
+                  ],
+                  [
+                    "b3e6a299-6989-42e8-98f3-6876ce823ef7",
+                    "LPDDR4_A5_A"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  33.760078,
+                  34.0
+                ],
+                "center_span_mm": 0.239922,
+                "bounded_by": [
+                  [
+                    "b52f9c15-2a1f-4fe9-a939-d7ea63f2d4c1",
+                    "GND"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.704584,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  24.5,
+                  24.98734
+                ],
+                "uuid": "2cbe57ef-992c-473e-8a0f-bb7fc6a0d07c",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  24.502739,
+                  25.9
+                ],
+                "uuid": "6af249fd-801a-4217-b088-87de45eba9c9",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  24.56927,
+                  25.408508
+                ],
+                "uuid": "10546b11-b3cc-4dc2-b293-74cf66f9ffab",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  24.622508,
+                  25.377492
+                ],
+                "uuid": "7765ab53-d322-4e00-8eda-a4ed59cd2457",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  24.7,
+                  25.911135
+                ],
+                "uuid": "3cd344e3-d0f1-42c7-8d88-9c7ccca6a20a",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  26.089922,
+                  26.410078
+                ],
+                "uuid": "92841e25-7e61-407b-8267-b6a2114f1356",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  26.359962,
+                  27.040038
+                ],
+                "uuid": "bac5c1c7-8e04-41e7-90f9-7b9e14ccbd1f",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  26.369158,
+                  27.230842
+                ],
+                "uuid": "35abb989-6ccf-4109-bed5-e214926e6b1c",
+                "net": "LPDDR4_A1_A"
+              },
+              {
+                "range_mm": [
+                  26.535426,
+                  27.264575
+                ],
+                "uuid": "37eaac56-6519-42ea-b0e9-aa3dff84d93b",
+                "net": "LPDDR4_A1_A"
+              },
+              {
+                "range_mm": [
+                  26.735427,
+                  27.264575
+                ],
+                "uuid": "4fe338e1-8be6-4136-877c-111be1ca012c",
+                "net": "LPDDR4_A1_A"
+              },
+              {
+                "range_mm": [
+                  27.969158,
+                  28.830842
+                ],
+                "uuid": "6dd809ab-eff2-41de-9c53-84164f8e5082",
+                "net": "LPDDR4_CKE0_A"
+              },
+              {
+                "range_mm": [
+                  28.890098,
+                  29.909902
+                ],
+                "uuid": "798a295b-2092-4ec3-bf7e-63bc94468b26",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  30.369158,
+                  31.230842
+                ],
+                "uuid": "475b52ed-eae8-4004-b9a9-dd10401aedc3",
+                "net": "LPDDR4_CLKP_A"
+              },
+              {
+                "range_mm": [
+                  31.169158,
+                  32.030842
+                ],
+                "uuid": "2e73e01c-3ebe-4516-a2df-25369402f97e",
+                "net": "LPDDR4_CLKN_A"
+              },
+              {
+                "range_mm": [
+                  31.957577,
+                  32.692423
+                ],
+                "uuid": "c8c34284-2c37-4efe-a84a-9d6e7b2b770f",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  32.769158,
+                  33.630842
+                ],
+                "uuid": "b3e6a299-6989-42e8-98f3-6876ce823ef7",
+                "net": "LPDDR4_A5_A"
+              },
+              {
+                "range_mm": [
+                  33.439922,
+                  33.760078
+                ],
+                "uuid": "b52f9c15-2a1f-4fe9-a939-d7ea63f2d4c1",
+                "net": "GND"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  24.5,
+                  24.502739
+                ],
+                "center_span_mm": 0.002739,
+                "bounded_by": [
+                  null,
+                  [
+                    "6af249fd-801a-4217-b088-87de45eba9c9",
+                    "+1V1_LPDDR4"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  25.911135,
+                  28.890098
+                ],
+                "center_span_mm": 2.978963,
+                "bounded_by": [
+                  [
+                    "3cd344e3-d0f1-42c7-8d88-9c7ccca6a20a",
+                    "+1V1_LPDDR4"
+                  ],
+                  [
+                    "798a295b-2092-4ec3-bf7e-63bc94468b26",
+                    "+1V1_LPDDR4"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  29.909902,
+                  34.0
+                ],
+                "center_span_mm": 4.090098,
+                "bounded_by": [
+                  [
+                    "798a295b-2092-4ec3-bf7e-63bc94468b26",
+                    "+1V1_LPDDR4"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 4.090098,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  24.502739,
+                  25.9
+                ],
+                "uuid": "6af249fd-801a-4217-b088-87de45eba9c9",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  24.56927,
+                  25.408508
+                ],
+                "uuid": "10546b11-b3cc-4dc2-b293-74cf66f9ffab",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  24.622508,
+                  25.377492
+                ],
+                "uuid": "7765ab53-d322-4e00-8eda-a4ed59cd2457",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  24.7,
+                  25.911135
+                ],
+                "uuid": "3cd344e3-d0f1-42c7-8d88-9c7ccca6a20a",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  28.890098,
+                  29.909902
+                ],
+                "uuid": "798a295b-2092-4ec3-bf7e-63bc94468b26",
+                "net": "+1V1_LPDDR4"
+              }
+            ]
+          }
+        },
+        "east_high_y": {
+          "slice": [
+            "x",
+            33.75,
+            13.5,
+            16.75
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  13.5,
+                  16.329584
+                ],
+                "center_span_mm": 2.829584,
+                "bounded_by": [
+                  null,
+                  [
+                    "d7baf347-468c-4a15-8a04-e4e06c162af4",
+                    "EMMC_D0"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 2.829584,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  16.329584,
+                  16.75
+                ],
+                "uuid": "d7baf347-468c-4a15-8a04-e4e06c162af4",
+                "net": "EMMC_D0"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  13.5,
+                  16.75
+                ],
+                "center_span_mm": 3.25,
+                "bounded_by": [
+                  null,
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 3.25,
+            "obstacle_shadows": []
+          }
+        },
+        "east_low_y": {
+          "slice": [
+            "x",
+            33.75,
+            8.25,
+            11.5
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  9.003115,
+                  9.008688
+                ],
+                "center_span_mm": 0.005573,
+                "bounded_by": [
+                  [
+                    "b52f9c15-2a1f-4fe9-a939-d7ea63f2d4c1",
+                    "GND"
+                  ],
+                  [
+                    "7bdb8e93-eae5-4f24-a619-b530c8f8a07d",
+                    "+1V1_LPDDR4"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  9.991312,
+                  11.484316
+                ],
+                "center_span_mm": 1.493004,
+                "bounded_by": [
+                  [
+                    "f7b8a71e-b1d9-42e4-a9e3-688a397fe0f8",
+                    "+1V1_LPDDR4"
+                  ],
+                  [
+                    "2a50c4a1-7cab-4b79-a897-a163af17a692",
+                    "LPDDR4_RESETN"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 1.493004,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  8.25,
+                  9.003115
+                ],
+                "uuid": "b52f9c15-2a1f-4fe9-a939-d7ea63f2d4c1",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  9.008688,
+                  9.791312
+                ],
+                "uuid": "7bdb8e93-eae5-4f24-a619-b530c8f8a07d",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  9.208688,
+                  9.991312
+                ],
+                "uuid": "f7b8a71e-b1d9-42e4-a9e3-688a397fe0f8",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  11.484316,
+                  11.5
+                ],
+                "uuid": "2a50c4a1-7cab-4b79-a897-a163af17a692",
+                "net": "LPDDR4_RESETN"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  8.25,
+                  9.008688
+                ],
+                "center_span_mm": 0.758688,
+                "bounded_by": [
+                  null,
+                  [
+                    "7bdb8e93-eae5-4f24-a619-b530c8f8a07d",
+                    "+1V1_LPDDR4"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  9.991312,
+                  11.5
+                ],
+                "center_span_mm": 1.508688,
+                "bounded_by": [
+                  [
+                    "f7b8a71e-b1d9-42e4-a9e3-688a397fe0f8",
+                    "+1V1_LPDDR4"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 1.508688,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  9.008688,
+                  9.791312
+                ],
+                "uuid": "7bdb8e93-eae5-4f24-a619-b530c8f8a07d",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  9.208688,
+                  9.991312
+                ],
+                "uuid": "f7b8a71e-b1d9-42e4-a9e3-688a397fe0f8",
+                "net": "+1V1_LPDDR4"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "In2.Cu": {
+      "fixed_object_count": 165,
+      "rail_objects_in_window": {
+        "+1V1_LPDDR4": 22,
+        "+3V3_AON": 1,
+        "+3V3_IO": 24,
+        "VDD_NPU": 3
+      },
+      "domains": {
+        "LPDDR4_DQS0N_B": {
+          "nodes": 34799,
+          "extent_mm": [
+            25.6,
+            7.0,
+            32.9,
+            18.0
+          ]
+        },
+        "LPDDR4_DQS0P_B": {
+          "nodes": 35206,
+          "extent_mm": [
+            25.6,
+            7.0,
+            32.9,
+            18.0
+          ]
+        }
+      },
+      "gates_reachable_individually": {
+        "west": {
+          "LPDDR4_DQS0N_B": 0,
+          "LPDDR4_DQS0P_B": 0
+        },
+        "south": {
+          "LPDDR4_DQS0N_B": 118,
+          "LPDDR4_DQS0P_B": 118
+        },
+        "north": {
+          "LPDDR4_DQS0N_B": 30,
+          "LPDDR4_DQS0P_B": 30
+        },
+        "east_high_y": {
+          "LPDDR4_DQS0N_B": 0,
+          "LPDDR4_DQS0P_B": 0
+        },
+        "east_low_y": {
+          "LPDDR4_DQS0N_B": 0,
+          "LPDDR4_DQS0P_B": 0
+        }
+      },
+      "paired": {
+        "states": 2556,
+        "state_limit_reached": false,
+        "gates": {},
+        "midpoint_extent_mm": [
+          27.0,
+          12.925,
+          28.2,
+          13.475
+        ],
+        "states_by_pitch_mm": {
+          "0.45": 167,
+          "0.55": 359,
+          "0.65": 545,
+          "0.8": 711,
+          "1.0": 774
+        }
+      },
+      "sections": {
+        "just_after_fixed_via_column_x28p00": {
+          "slice": [
+            "x",
+            28.0,
+            11.75,
+            14.55
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  11.75,
+                  11.909963
+                ],
+                "center_span_mm": 0.159963,
+                "bounded_by": [
+                  null,
+                  [
+                    "b1c08b49-54db-4267-b902-9c080b700536",
+                    "LPDDR4_DQ4_B"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  13.240037,
+                  13.859963
+                ],
+                "center_span_mm": 0.619926,
+                "bounded_by": [
+                  [
+                    "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                    "LPDDR4_DQ5_B"
+                  ],
+                  [
+                    "42b6e615-4079-404d-96a8-e6e6508437d0",
+                    "LPDDR4_DM0_B"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.619926,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  11.909963,
+                  12.590037
+                ],
+                "uuid": "b1c08b49-54db-4267-b902-9c080b700536",
+                "net": "LPDDR4_DQ4_B"
+              },
+              {
+                "range_mm": [
+                  12.559963,
+                  13.240037
+                ],
+                "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                "net": "LPDDR4_DQ5_B"
+              },
+              {
+                "range_mm": [
+                  13.859963,
+                  14.540037
+                ],
+                "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+                "net": "LPDDR4_DM0_B"
+              },
+              {
+                "range_mm": [
+                  13.859963,
+                  14.540037
+                ],
+                "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                "net": "LPDDR4_DQ6_B"
+              },
+              {
+                "range_mm": [
+                  14.509963,
+                  14.55
+                ],
+                "uuid": "a003725a-eeb6-4f96-bfee-8b5d28e9ce78",
+                "net": "LPDDR4_DQ7_B"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  11.75,
+                  14.55
+                ],
+                "center_span_mm": 2.8,
+                "bounded_by": [
+                  null,
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 2.8,
+            "obstacle_shadows": []
+          }
+        },
+        "south_of_launches_y14p20": {
+          "slice": [
+            "y",
+            14.2,
+            26.4,
+            29.7
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  28.925,
+                  29.069158
+                ],
+                "center_span_mm": 0.144158,
+                "bounded_by": [
+                  [
+                    "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                    "LPDDR4_DQ6_B"
+                  ],
+                  [
+                    "147af999-50a5-478d-8973-8ad91b8bfe9a",
+                    "GND"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.144158,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  26.4,
+                  26.52379
+                ],
+                "uuid": "1e0a52fb-c9ec-4709-98fc-3b37abe2ebe7",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  26.4,
+                  27.325
+                ],
+                "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                "net": "LPDDR4_DQ1_B"
+              },
+              {
+                "range_mm": [
+                  27.075,
+                  28.125
+                ],
+                "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+                "net": "LPDDR4_DM0_B"
+              },
+              {
+                "range_mm": [
+                  27.875,
+                  28.925
+                ],
+                "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                "net": "LPDDR4_DQ6_B"
+              },
+              {
+                "range_mm": [
+                  29.069158,
+                  29.7
+                ],
+                "uuid": "147af999-50a5-478d-8973-8ad91b8bfe9a",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  29.669158,
+                  29.7
+                ],
+                "uuid": "d8a4a34d-3918-48b6-ac2f-f0e5e6893572",
+                "net": "GND"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  26.52379,
+                  29.7
+                ],
+                "center_span_mm": 3.17621,
+                "bounded_by": [
+                  [
+                    "1e0a52fb-c9ec-4709-98fc-3b37abe2ebe7",
+                    "+3V3_IO"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 3.17621,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  26.4,
+                  26.52379
+                ],
+                "uuid": "1e0a52fb-c9ec-4709-98fc-3b37abe2ebe7",
+                "net": "+3V3_IO"
+              }
+            ]
+          }
+        },
+        "west_of_launches_x27p00": {
+          "slice": [
+            "x",
+            27.0,
+            11.75,
+            14.55
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  11.75,
+                  11.764588
+                ],
+                "center_span_mm": 0.014588,
+                "bounded_by": [
+                  null,
+                  [
+                    "4df0707f-ab36-4828-9858-390a17d6953c",
+                    "LPDDR4_DQ3_B"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  13.385412,
+                  13.714588
+                ],
+                "center_span_mm": 0.329176,
+                "bounded_by": [
+                  [
+                    "ec504dc0-5033-40b1-be72-99bce42b1e94",
+                    "LPDDR4_DQ2_B"
+                  ],
+                  [
+                    "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                    "LPDDR4_DQ1_B"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.329176,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  11.764588,
+                  12.735412
+                ],
+                "uuid": "4df0707f-ab36-4828-9858-390a17d6953c",
+                "net": "LPDDR4_DQ3_B"
+              },
+              {
+                "range_mm": [
+                  12.414588,
+                  13.385412
+                ],
+                "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94",
+                "net": "LPDDR4_DQ2_B"
+              },
+              {
+                "range_mm": [
+                  13.714588,
+                  14.55
+                ],
+                "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                "net": "LPDDR4_DQ1_B"
+              },
+              {
+                "range_mm": [
+                  14.364588,
+                  14.55
+                ],
+                "uuid": "69cc9a27-0501-47e6-a249-e61b17299ba1",
+                "net": "LPDDR4_DQ0_B"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  11.75,
+                  14.55
+                ],
+                "center_span_mm": 2.8,
+                "bounded_by": [
+                  null,
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 2.8,
+            "obstacle_shadows": []
+          }
+        },
+        "near_previous_fixed_gate_x30p60": {
+          "slice": [
+            "x",
+            30.6,
+            8.75,
+            11.25
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  9.729129,
+                  9.814588
+                ],
+                "center_span_mm": 0.085459,
+                "bounded_by": [
+                  [
+                    "b638ef53-5a07-436c-ac4a-932f14e55ecf",
+                    "+1V1_LPDDR4"
+                  ],
+                  [
+                    "55ea583d-0b7a-41fd-9bae-babd368ab1c4",
+                    "LPDDR4_CLKP_B"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  10.785412,
+                  11.25
+                ],
+                "center_span_mm": 0.464588,
+                "bounded_by": [
+                  [
+                    "55ea583d-0b7a-41fd-9bae-babd368ab1c4",
+                    "LPDDR4_CLKP_B"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.464588,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  8.75,
+                  9.729129
+                ],
+                "uuid": "2fbaaffa-b387-4259-b056-aa44e8b0b3a1",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  9.270871,
+                  9.729129
+                ],
+                "uuid": "b638ef53-5a07-436c-ac4a-932f14e55ecf",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  9.814588,
+                  10.785412
+                ],
+                "uuid": "55ea583d-0b7a-41fd-9bae-babd368ab1c4",
+                "net": "LPDDR4_CLKP_B"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  9.729129,
+                  11.25
+                ],
+                "center_span_mm": 1.520871,
+                "bounded_by": [
+                  [
+                    "b638ef53-5a07-436c-ac4a-932f14e55ecf",
+                    "+1V1_LPDDR4"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 1.520871,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  8.75,
+                  9.729129
+                ],
+                "uuid": "2fbaaffa-b387-4259-b056-aa44e8b0b3a1",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  9.270871,
+                  9.729129
+                ],
+                "uuid": "b638ef53-5a07-436c-ac4a-932f14e55ecf",
+                "net": "+1V1_LPDDR4"
+              }
+            ]
+          }
+        },
+        "crossing_dq4_dq5_x28p40": {
+          "slice": [
+            "x",
+            28.4,
+            11.75,
+            14.55
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  13.425,
+                  13.675
+                ],
+                "center_span_mm": 0.25,
+                "bounded_by": [
+                  [
+                    "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                    "LPDDR4_DQ5_B"
+                  ],
+                  [
+                    "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                    "LPDDR4_DQ6_B"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.25,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  11.75,
+                  12.775
+                ],
+                "uuid": "b1c08b49-54db-4267-b902-9c080b700536",
+                "net": "LPDDR4_DQ4_B"
+              },
+              {
+                "range_mm": [
+                  12.375,
+                  13.425
+                ],
+                "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                "net": "LPDDR4_DQ5_B"
+              },
+              {
+                "range_mm": [
+                  13.675,
+                  14.55
+                ],
+                "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                "net": "LPDDR4_DQ6_B"
+              },
+              {
+                "range_mm": [
+                  14.325,
+                  14.55
+                ],
+                "uuid": "a003725a-eeb6-4f96-bfee-8b5d28e9ce78",
+                "net": "LPDDR4_DQ7_B"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  11.75,
+                  14.55
+                ],
+                "center_span_mm": 2.8,
+                "bounded_by": [
+                  null,
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 2.8,
+            "obstacle_shadows": []
+          }
+        },
+        "crossing_initial_fanout_x27p80": {
+          "slice": [
+            "x",
+            27.8,
+            11.75,
+            14.55
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  11.75,
+                  13.714588
+                ],
+                "center_span_mm": 1.964588,
+                "bounded_by": [
+                  null,
+                  [
+                    "42b6e615-4079-404d-96a8-e6e6508437d0",
+                    "LPDDR4_DM0_B"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 1.964588,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  13.714588,
+                  14.55
+                ],
+                "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+                "net": "LPDDR4_DM0_B"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  11.75,
+                  14.55
+                ],
+                "center_span_mm": 2.8,
+                "bounded_by": [
+                  null,
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 2.8,
+            "obstacle_shadows": []
+          }
+        },
+        "north_of_launches_y12p20": {
+          "slice": [
+            "y",
+            12.2,
+            26.4,
+            29.7
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  27.322614,
+                  27.877386
+                ],
+                "center_span_mm": 0.554773,
+                "bounded_by": [
+                  [
+                    "4df0707f-ab36-4828-9858-390a17d6953c",
+                    "LPDDR4_DQ3_B"
+                  ],
+                  [
+                    "b1c08b49-54db-4267-b902-9c080b700536",
+                    "LPDDR4_DQ4_B"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  28.922614,
+                  29.7
+                ],
+                "center_span_mm": 0.777386,
+                "bounded_by": [
+                  [
+                    "b1c08b49-54db-4267-b902-9c080b700536",
+                    "LPDDR4_DQ4_B"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.777386,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  26.4,
+                  27.322614
+                ],
+                "uuid": "4df0707f-ab36-4828-9858-390a17d6953c",
+                "net": "LPDDR4_DQ3_B"
+              },
+              {
+                "range_mm": [
+                  27.877386,
+                  28.922614
+                ],
+                "uuid": "b1c08b49-54db-4267-b902-9c080b700536",
+                "net": "LPDDR4_DQ4_B"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  26.4,
+                  29.7
+                ],
+                "center_span_mm": 3.3,
+                "bounded_by": [
+                  null,
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 3.3,
+            "obstacle_shadows": []
+          }
+        },
+        "west": {
+          "slice": [
+            "x",
+            24.5,
+            9.0,
+            16.75
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  9.0,
+                  12.378137
+                ],
+                "center_span_mm": 3.378137,
+                "bounded_by": [
+                  null,
+                  [
+                    "efdd46ca-eab7-4020-87b4-f4f91a14335b",
+                    "GND"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  13.171863,
+                  13.943338
+                ],
+                "center_span_mm": 0.771475,
+                "bounded_by": [
+                  [
+                    "efdd46ca-eab7-4020-87b4-f4f91a14335b",
+                    "GND"
+                  ],
+                  [
+                    "d9669b3c-5ce6-4aa3-be5e-adf667955eb1",
+                    "GND"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  14.606662,
+                  16.329865
+                ],
+                "center_span_mm": 1.723203,
+                "bounded_by": [
+                  [
+                    "d9669b3c-5ce6-4aa3-be5e-adf667955eb1",
+                    "GND"
+                  ],
+                  [
+                    "ff065075-d4ec-4ed8-b81c-5ef0e7b4cbdb",
+                    "RESET_N"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 3.378137,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  12.378137,
+                  13.171863
+                ],
+                "uuid": "efdd46ca-eab7-4020-87b4-f4f91a14335b",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  13.943338,
+                  14.606662
+                ],
+                "uuid": "d9669b3c-5ce6-4aa3-be5e-adf667955eb1",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  16.329865,
+                  16.75
+                ],
+                "uuid": "ff065075-d4ec-4ed8-b81c-5ef0e7b4cbdb",
+                "net": "RESET_N"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  9.0,
+                  16.75
+                ],
+                "center_span_mm": 7.75,
+                "bounded_by": [
+                  null,
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 7.75,
+            "obstacle_shadows": []
+          }
+        },
+        "south": {
+          "slice": [
+            "y",
+            16.75,
+            24.5,
+            34.0
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  24.996523,
+                  26.754564
+                ],
+                "center_span_mm": 1.758041,
+                "bounded_by": [
+                  [
+                    "ff065075-d4ec-4ed8-b81c-5ef0e7b4cbdb",
+                    "RESET_N"
+                  ],
+                  [
+                    "49dbae96-04c3-42b2-aa74-2c5fb11e8a72",
+                    "GND"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  28.461559,
+                  31.404564
+                ],
+                "center_span_mm": 2.943005,
+                "bounded_by": [
+                  [
+                    "40946a14-8166-43a6-a40a-746de92aaada",
+                    "+3V3_IO"
+                  ],
+                  [
+                    "29610abf-5bdf-4ce1-abf5-52f9809682e8",
+                    "GND"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  33.35,
+                  33.696885
+                ],
+                "center_span_mm": 0.346885,
+                "bounded_by": [
+                  [
+                    "16fd0037-ea84-41db-b37f-49a738cc791d",
+                    "+3V3_IO"
+                  ],
+                  [
+                    "d7baf347-468c-4a15-8a04-e4e06c162af4",
+                    "EMMC_D0"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 2.943005,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  24.5,
+                  24.996523
+                ],
+                "uuid": "ff065075-d4ec-4ed8-b81c-5ef0e7b4cbdb",
+                "net": "RESET_N"
+              },
+              {
+                "range_mm": [
+                  26.754564,
+                  27.845436
+                ],
+                "uuid": "49dbae96-04c3-42b2-aa74-2c5fb11e8a72",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  27.344645,
+                  28.043693
+                ],
+                "uuid": "d10af55e-89fd-4ed0-b8f8-cbe86659946e",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  27.356307,
+                  28.461559
+                ],
+                "uuid": "40946a14-8166-43a6-a40a-746de92aaada",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  31.404564,
+                  32.495436
+                ],
+                "uuid": "29610abf-5bdf-4ce1-abf5-52f9809682e8",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  32.25,
+                  33.35
+                ],
+                "uuid": "16fd0037-ea84-41db-b37f-49a738cc791d",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  32.275736,
+                  33.124264
+                ],
+                "uuid": "a411afed-b767-461b-97f7-440fd59035f1",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  32.275736,
+                  33.289898
+                ],
+                "uuid": "3de93f15-ec99-4702-bfa9-f3f98e903a25",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  33.696885,
+                  34.0
+                ],
+                "uuid": "d7baf347-468c-4a15-8a04-e4e06c162af4",
+                "net": "EMMC_D0"
+              },
+              {
+                "range_mm": [
+                  33.82919,
+                  34.0
+                ],
+                "uuid": "77b081d0-83f8-431d-8176-1eb988f066b3",
+                "net": "EMMC_D0"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  24.5,
+                  27.344645
+                ],
+                "center_span_mm": 2.844645,
+                "bounded_by": [
+                  null,
+                  [
+                    "d10af55e-89fd-4ed0-b8f8-cbe86659946e",
+                    "+3V3_IO"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  28.461559,
+                  32.25
+                ],
+                "center_span_mm": 3.788441,
+                "bounded_by": [
+                  [
+                    "40946a14-8166-43a6-a40a-746de92aaada",
+                    "+3V3_IO"
+                  ],
+                  [
+                    "16fd0037-ea84-41db-b37f-49a738cc791d",
+                    "+3V3_IO"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  33.35,
+                  34.0
+                ],
+                "center_span_mm": 0.65,
+                "bounded_by": [
+                  [
+                    "16fd0037-ea84-41db-b37f-49a738cc791d",
+                    "+3V3_IO"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 3.788441,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  27.344645,
+                  28.043693
+                ],
+                "uuid": "d10af55e-89fd-4ed0-b8f8-cbe86659946e",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  27.356307,
+                  28.461559
+                ],
+                "uuid": "40946a14-8166-43a6-a40a-746de92aaada",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  32.25,
+                  33.35
+                ],
+                "uuid": "16fd0037-ea84-41db-b37f-49a738cc791d",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  32.275736,
+                  33.124264
+                ],
+                "uuid": "a411afed-b767-461b-97f7-440fd59035f1",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  32.275736,
+                  33.289898
+                ],
+                "uuid": "3de93f15-ec99-4702-bfa9-f3f98e903a25",
+                "net": "+3V3_IO"
+              }
+            ]
+          }
+        },
+        "north": {
+          "slice": [
+            "y",
+            8.0,
+            24.5,
+            34.0
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  24.98734,
+                  26.089922
+                ],
+                "center_span_mm": 1.102582,
+                "bounded_by": [
+                  [
+                    "2cbe57ef-992c-473e-8a0f-bb7fc6a0d07c",
+                    "GND"
+                  ],
+                  [
+                    "92841e25-7e61-407b-8267-b6a2114f1356",
+                    "GND"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  27.230842,
+                  27.969158
+                ],
+                "center_span_mm": 0.738317,
+                "bounded_by": [
+                  [
+                    "35abb989-6ccf-4109-bed5-e214926e6b1c",
+                    "LPDDR4_A1_A"
+                  ],
+                  [
+                    "6dd809ab-eff2-41de-9c53-84164f8e5082",
+                    "LPDDR4_CKE0_A"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  28.830842,
+                  28.859167
+                ],
+                "center_span_mm": 0.028326,
+                "bounded_by": [
+                  [
+                    "6dd809ab-eff2-41de-9c53-84164f8e5082",
+                    "LPDDR4_CKE0_A"
+                  ],
+                  [
+                    "79eb04da-320c-49c5-8509-9e27724f5703",
+                    "+1V1_LPDDR4"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  32.692423,
+                  32.769158
+                ],
+                "center_span_mm": 0.076735,
+                "bounded_by": [
+                  [
+                    "c8c34284-2c37-4efe-a84a-9d6e7b2b770f",
+                    "GND"
+                  ],
+                  [
+                    "b3e6a299-6989-42e8-98f3-6876ce823ef7",
+                    "LPDDR4_A5_A"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  33.760078,
+                  34.0
+                ],
+                "center_span_mm": 0.239922,
+                "bounded_by": [
+                  [
+                    "b52f9c15-2a1f-4fe9-a939-d7ea63f2d4c1",
+                    "GND"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 1.102582,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  24.5,
+                  24.98734
+                ],
+                "uuid": "2cbe57ef-992c-473e-8a0f-bb7fc6a0d07c",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  26.089922,
+                  26.410078
+                ],
+                "uuid": "92841e25-7e61-407b-8267-b6a2114f1356",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  26.359962,
+                  27.040038
+                ],
+                "uuid": "bac5c1c7-8e04-41e7-90f9-7b9e14ccbd1f",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  26.369158,
+                  27.230842
+                ],
+                "uuid": "35abb989-6ccf-4109-bed5-e214926e6b1c",
+                "net": "LPDDR4_A1_A"
+              },
+              {
+                "range_mm": [
+                  27.969158,
+                  28.830842
+                ],
+                "uuid": "6dd809ab-eff2-41de-9c53-84164f8e5082",
+                "net": "LPDDR4_CKE0_A"
+              },
+              {
+                "range_mm": [
+                  28.859167,
+                  30.040833
+                ],
+                "uuid": "79eb04da-320c-49c5-8509-9e27724f5703",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  28.859167,
+                  29.940833
+                ],
+                "uuid": "aa42ce7e-0978-4c66-97dc-07e9bf990a39",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  28.890098,
+                  29.909902
+                ],
+                "uuid": "798a295b-2092-4ec3-bf7e-63bc94468b26",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  28.959167,
+                  30.112348
+                ],
+                "uuid": "7e5172d7-f0be-48a9-b747-bf6fa54a66ff",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  29.087652,
+                  30.212348
+                ],
+                "uuid": "5d22a890-3c42-49bb-9085-08cc9cd826dc",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  29.187652,
+                  30.277817
+                ],
+                "uuid": "3775da3c-a88f-4c4b-bc9d-21429aa650ee",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  29.55,
+                  30.65
+                ],
+                "uuid": "2fbaaffa-b387-4259-b056-aa44e8b0b3a1",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  30.369158,
+                  31.230842
+                ],
+                "uuid": "475b52ed-eae8-4004-b9a9-dd10401aedc3",
+                "net": "LPDDR4_CLKP_A"
+              },
+              {
+                "range_mm": [
+                  31.169158,
+                  32.030842
+                ],
+                "uuid": "2e73e01c-3ebe-4516-a2df-25369402f97e",
+                "net": "LPDDR4_CLKN_A"
+              },
+              {
+                "range_mm": [
+                  31.957577,
+                  32.692423
+                ],
+                "uuid": "c8c34284-2c37-4efe-a84a-9d6e7b2b770f",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  32.769158,
+                  33.630842
+                ],
+                "uuid": "b3e6a299-6989-42e8-98f3-6876ce823ef7",
+                "net": "LPDDR4_A5_A"
+              },
+              {
+                "range_mm": [
+                  33.439922,
+                  33.760078
+                ],
+                "uuid": "b52f9c15-2a1f-4fe9-a939-d7ea63f2d4c1",
+                "net": "GND"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  24.5,
+                  28.859167
+                ],
+                "center_span_mm": 4.359167,
+                "bounded_by": [
+                  null,
+                  [
+                    "79eb04da-320c-49c5-8509-9e27724f5703",
+                    "+1V1_LPDDR4"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  30.65,
+                  34.0
+                ],
+                "center_span_mm": 3.35,
+                "bounded_by": [
+                  [
+                    "2fbaaffa-b387-4259-b056-aa44e8b0b3a1",
+                    "+1V1_LPDDR4"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 4.359167,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  28.859167,
+                  30.040833
+                ],
+                "uuid": "79eb04da-320c-49c5-8509-9e27724f5703",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  28.859167,
+                  29.940833
+                ],
+                "uuid": "aa42ce7e-0978-4c66-97dc-07e9bf990a39",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  28.890098,
+                  29.909902
+                ],
+                "uuid": "798a295b-2092-4ec3-bf7e-63bc94468b26",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  28.959167,
+                  30.112348
+                ],
+                "uuid": "7e5172d7-f0be-48a9-b747-bf6fa54a66ff",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  29.087652,
+                  30.212348
+                ],
+                "uuid": "5d22a890-3c42-49bb-9085-08cc9cd826dc",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  29.187652,
+                  30.277817
+                ],
+                "uuid": "3775da3c-a88f-4c4b-bc9d-21429aa650ee",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  29.55,
+                  30.65
+                ],
+                "uuid": "2fbaaffa-b387-4259-b056-aa44e8b0b3a1",
+                "net": "+1V1_LPDDR4"
+              }
+            ]
+          }
+        },
+        "east_high_y": {
+          "slice": [
+            "x",
+            33.75,
+            13.5,
+            16.75
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  16.027817,
+                  16.329584
+                ],
+                "center_span_mm": 0.301766,
+                "bounded_by": [
+                  [
+                    "6b15f2ed-5481-4bf4-aa8d-f1cda5cac7e8",
+                    "+3V3_IO"
+                  ],
+                  [
+                    "d7baf347-468c-4a15-8a04-e4e06c162af4",
+                    "EMMC_D0"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.301766,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  13.5,
+                  14.089898
+                ],
+                "uuid": "b7c237d7-548d-491a-b855-043fcb836fb3",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  13.5,
+                  14.22915
+                ],
+                "uuid": "0c1cd438-1687-4953-8399-436b8884ea93",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  13.5,
+                  15.32915
+                ],
+                "uuid": "ab470e00-eadd-4402-a9ba-3ab8ad95954b",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  14.27085,
+                  15.447723
+                ],
+                "uuid": "fa6416b2-e238-485f-b153-96ebadf9c663",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  14.352277,
+                  15.647723
+                ],
+                "uuid": "3d523cf3-b4a0-41ae-987f-6f2fd9dcb48d",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  14.552277,
+                  15.747723
+                ],
+                "uuid": "7c43434d-f234-405e-84e9-006d6cef2875",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  14.652277,
+                  15.847723
+                ],
+                "uuid": "0161b52e-7d8d-4366-87f5-b84c8ba3a7ff",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  14.752277,
+                  16.027817
+                ],
+                "uuid": "6b15f2ed-5481-4bf4-aa8d-f1cda5cac7e8",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  16.329584,
+                  16.75
+                ],
+                "uuid": "d7baf347-468c-4a15-8a04-e4e06c162af4",
+                "net": "EMMC_D0"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  16.027817,
+                  16.75
+                ],
+                "center_span_mm": 0.722183,
+                "bounded_by": [
+                  [
+                    "6b15f2ed-5481-4bf4-aa8d-f1cda5cac7e8",
+                    "+3V3_IO"
+                  ],
+                  null
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.722183,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  13.5,
+                  14.089898
+                ],
+                "uuid": "b7c237d7-548d-491a-b855-043fcb836fb3",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  13.5,
+                  14.22915
+                ],
+                "uuid": "0c1cd438-1687-4953-8399-436b8884ea93",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  13.5,
+                  15.32915
+                ],
+                "uuid": "ab470e00-eadd-4402-a9ba-3ab8ad95954b",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  14.27085,
+                  15.447723
+                ],
+                "uuid": "fa6416b2-e238-485f-b153-96ebadf9c663",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  14.352277,
+                  15.647723
+                ],
+                "uuid": "3d523cf3-b4a0-41ae-987f-6f2fd9dcb48d",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  14.552277,
+                  15.747723
+                ],
+                "uuid": "7c43434d-f234-405e-84e9-006d6cef2875",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  14.652277,
+                  15.847723
+                ],
+                "uuid": "0161b52e-7d8d-4366-87f5-b84c8ba3a7ff",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  14.752277,
+                  16.027817
+                ],
+                "uuid": "6b15f2ed-5481-4bf4-aa8d-f1cda5cac7e8",
+                "net": "+3V3_IO"
+              }
+            ]
+          }
+        },
+        "east_low_y": {
+          "slice": [
+            "x",
+            33.75,
+            8.25,
+            11.5
+          ],
+          "all": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  9.003115,
+                  9.008688
+                ],
+                "center_span_mm": 0.005573,
+                "bounded_by": [
+                  [
+                    "b52f9c15-2a1f-4fe9-a939-d7ea63f2d4c1",
+                    "GND"
+                  ],
+                  [
+                    "7bdb8e93-eae5-4f24-a619-b530c8f8a07d",
+                    "+1V1_LPDDR4"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  9.991312,
+                  10.172183
+                ],
+                "center_span_mm": 0.180871,
+                "bounded_by": [
+                  [
+                    "f7b8a71e-b1d9-42e4-a9e3-688a397fe0f8",
+                    "+1V1_LPDDR4"
+                  ],
+                  [
+                    "a2072636-08a9-4e74-8978-40f57eac3333",
+                    "+3V3_IO"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.180871,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  8.25,
+                  9.003115
+                ],
+                "uuid": "b52f9c15-2a1f-4fe9-a939-d7ea63f2d4c1",
+                "net": "GND"
+              },
+              {
+                "range_mm": [
+                  9.008688,
+                  9.791312
+                ],
+                "uuid": "7bdb8e93-eae5-4f24-a619-b530c8f8a07d",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  9.208688,
+                  9.991312
+                ],
+                "uuid": "f7b8a71e-b1d9-42e4-a9e3-688a397fe0f8",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  10.172183,
+                  11.189898
+                ],
+                "uuid": "a2072636-08a9-4e74-8978-40f57eac3333",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  10.210102,
+                  11.5
+                ],
+                "uuid": "b7c237d7-548d-491a-b855-043fcb836fb3",
+                "net": "+3V3_IO"
+              }
+            ]
+          },
+          "rails_only": {
+            "free_intervals": [
+              {
+                "range_mm": [
+                  8.25,
+                  9.008688
+                ],
+                "center_span_mm": 0.758688,
+                "bounded_by": [
+                  null,
+                  [
+                    "7bdb8e93-eae5-4f24-a619-b530c8f8a07d",
+                    "+1V1_LPDDR4"
+                  ]
+                ]
+              },
+              {
+                "range_mm": [
+                  9.991312,
+                  10.172183
+                ],
+                "center_span_mm": 0.180871,
+                "bounded_by": [
+                  [
+                    "f7b8a71e-b1d9-42e4-a9e3-688a397fe0f8",
+                    "+1V1_LPDDR4"
+                  ],
+                  [
+                    "a2072636-08a9-4e74-8978-40f57eac3333",
+                    "+3V3_IO"
+                  ]
+                ]
+              }
+            ],
+            "widest_center_span_mm": 0.758688,
+            "obstacle_shadows": [
+              {
+                "range_mm": [
+                  9.008688,
+                  9.791312
+                ],
+                "uuid": "7bdb8e93-eae5-4f24-a619-b530c8f8a07d",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  9.208688,
+                  9.991312
+                ],
+                "uuid": "f7b8a71e-b1d9-42e4-a9e3-688a397fe0f8",
+                "net": "+1V1_LPDDR4"
+              },
+              {
+                "range_mm": [
+                  10.172183,
+                  11.189898
+                ],
+                "uuid": "a2072636-08a9-4e74-8978-40f57eac3333",
+                "net": "+3V3_IO"
+              },
+              {
+                "range_mm": [
+                  10.210102,
+                  11.5
+                ],
+                "uuid": "b7c237d7-548d-491a-b855-043fcb836fb3",
+                "net": "+3V3_IO"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
