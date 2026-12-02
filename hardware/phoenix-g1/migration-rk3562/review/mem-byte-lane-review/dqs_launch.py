@@ -209,18 +209,19 @@ def try_order(side, positive_first, spacing):
         "grid_results":{key:value[1] for key,value in best.items()},
     }
 
-result = {
-    "board_sha256":digest,"pads":pads,"original_vias":positions,"gate_centers":gates,
-    "geometry_only_lower_bounds_mm": {
-        "same_column_max_shift": .65, "same_column_sum_shift": 1.3,
-        "max_shift_infimum_unrestricted_x": round(math.hypot(.65, .65) / 2, 6),
-        "max_shift_with_0p3_each_x": round(math.hypot(.6, .9) / 2, 6),
-    },
-    "options": {
-        name: {str(spacing): try_order(side, order, spacing) for spacing in (.4, .8)}
-        for name, side, order in (("A_reverse_U2_keep_U1_order", "U2", True),
-                                   ("B_reverse_U1_keep_U2_order", "U1", False))
-    },
-}
-assert hashlib.sha256(path.read_bytes()).hexdigest() == digest
-print(json.dumps(result, indent=2))
+if __name__ == "__main__":
+    result = {
+        "board_sha256":digest,"pads":pads,"original_vias":positions,"gate_centers":gates,
+        "geometry_only_lower_bounds_mm": {
+            "same_column_max_shift": .65, "same_column_sum_shift": 1.3,
+            "max_shift_infimum_unrestricted_x": round(math.hypot(.65, .65) / 2, 6),
+            "max_shift_with_0p3_each_x": round(math.hypot(.6, .9) / 2, 6),
+        },
+        "options": {
+            name: {str(spacing): try_order(side, order, spacing) for spacing in (.4, .8)}
+            for name, side, order in (("A_reverse_U2_keep_U1_order", "U2", True),
+                                       ("B_reverse_U1_keep_U2_order", "U1", False))
+        },
+    }
+    assert hashlib.sha256(path.read_bytes()).hexdigest() == digest
+    print(json.dumps(result, indent=2))
