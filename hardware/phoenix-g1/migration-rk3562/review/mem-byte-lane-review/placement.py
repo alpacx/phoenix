@@ -2,6 +2,7 @@
 import hashlib
 import json
 import math
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -47,7 +48,10 @@ relative_bounds = [(bounds[0] - origin[0], bounds[1] - origin[1]),
 pads = list(u2.Pads())
 lane_nets = {f"LPDDR4_DQ{i}_B" for i in range(8)} | {
     "LPDDR4_DM0_B", "LPDDR4_DQS0N_B", "LPDDR4_DQS0P_B"}
-u1_lane = {pad.GetNetname(): xy(pad) for pad in u1.Pads() if pad.GetNetname() in lane_nets}
+signal_pattern = re.compile(r"LPDDR4_(DQ\d+|DM\d+|DQS\d+[NP]|CLK[NP]|A\d+|CS0N|CKE0)_([AB])")
+u1_signals = {pad.GetNetname(): xy(pad) for pad in u1.Pads() if signal_pattern.fullmatch(pad.GetNetname())}
+u1_lane = {net: pos for net, pos in u1_signals.items() if net in lane_nets}
+memory_signals = {pad.GetNetname(): pad for pad in pads if pad.GetNetname() in u1_signals}
 lane = {pad.GetNetname(): pad for pad in pads if pad.GetNetname() in lane_nets}
 rail = [pad for pad in pads if pad.GetNetname() == "+1V1_LPDDR4"]
 back_caps = {fp.GetReference(): courtyard(fp) for fp in board.GetFootprints()
@@ -55,6 +59,16 @@ back_caps = {fp.GetReference(): courtyard(fp) for fp in board.GetFootprints()
                  pad.GetNetname() == "+1V1_LPDDR4" for pad in fp.Pads())}
 vias = [item for item in board.GetTracks() if isinstance(item, p.PCB_VIA)]
 rail_vias = [v for v in vias if v.GetNetname() == "+1V1_LPDDR4"]
+board.BuildConnectivity()
+connectivity = board.GetConnectivity()
+source = board.FindFootprintByReference("L403").FindPadByNumber("2")
+source_group = {uid(item) for item in connectivity.GetConnectedItems(source)}
+rail_present = {pad.GetNumber() for pad in rail if uid(pad) in source_group}
+assert source.GetNetname() == "+1V1_LPDDR4"
+board_tracks = [item for item in board.GetTracks()
+                if not isinstance(item, p.PCB_VIA) and item.GetLayer() == p.F_Cu]
+rail_front = [item for item in board_tracks if item.GetNetname() == "+1V1_LPDDR4"
+              and uid(item) in source_group]
 all_vias = [v for v in vias if 18 <= xy(v)[0] <= 40 and xy(v)[1] <= 24]
 
 def transform(relative, center, degrees):
@@ -87,16 +101,41 @@ def details(row):
     center, angle = row["center_mm"], row["angle_deg"]
     rect = row["courtyard_mm"]
     row["caps_projected_below"] = sorted(ref for ref, box in back_caps.items() if overlap(rect, box))
+    families = {}
+    for net, pad in sorted(memory_signals.items()):
+        signal, channel = signal_pattern.fullmatch(net).groups()
+        if signal.startswith("DQ") and not signal.startswith("DQS"):
+            family = "byte-" + str(int(signal[2:]) // 8)
+        elif signal.startswith(("DQS", "DM")):
+            family = "byte-" + signal[-2 if signal.startswith("DQS") else -1]
+        else:
+            family = "CK/CA"
+        families.setdefault(f"{family}-{channel}", []).append(
+            math.dist(moved_pad(pad, center, angle), u1_signals[net]))
+    row["signal_chord_summary_mm"] = {
+        group: {"count": len(values), "average": round(sum(values) / len(values), 3),
+                "maximum": round(max(values), 3)}
+        for group, values in sorted(families.items())
+    }
     rail_ends = {}
     for pad in sorted(rail, key=lambda item: item.GetNumber()):
         pos = moved_pad(pad, center, angle)
         nearest = min(rail_vias, key=lambda via: math.dist(pos, xy(via)))
+        point = p.VECTOR2I(*(round(p.FromMM(x)) for x in pos))
+        retained_copper = any(item.GetEffectiveShape(p.F_Cu).Collide(
+            point, min(tuple(pad.GetSize())) // 2) for item in rail_front)
         rail_ends[pad.GetNumber()] = {
+            "source_connected_on_checkpoint": pad.GetNumber() in rail_present,
+            "projected_contact_with_source_front_track": retained_copper,
             "xy_mm": pos, "offset_from_existing_pad_mm": round(math.dist(pos, xy(pad)), 3),
             "nearest_rail_via_mm": xy(nearest),
             "nearest_rail_via_distance_mm": round(math.dist(pos, xy(nearest)), 3),
         }
     row["rail_pads"] = rail_ends
+    row["source_connected_rail_pads"] = len(rail_present)
+    row["source_connected_pads_moved_off_existing_front_rail_track"] = sorted(
+        name for name, pad in rail_ends.items() if pad["source_connected_on_checkpoint"]
+        and not pad["projected_contact_with_source_front_track"])
     row["lane_pads"] = {net: {"pad": pad.GetNumber(), "xy_mm": moved_pad(pad, center, angle)}
                         for net, pad in sorted(lane.items())}
     conflicts = []
@@ -127,7 +166,9 @@ for angle in (0, 90, 180, 270):
     feasible = [row for row in trial if row["edge_mm"] >= .2 and row["nearest_front"][0][0] >= .2]
     best = min(feasible, key=rank) if feasible else None
     least_flash = min(feasible, key=lambda row: (row["projected_flash_overlap_mm2"], *rank(row))) if feasible else None
+    best_clearance = max(trial, key=lambda row: min(row["edge_mm"], row["nearest_front"][0][0]))
     rows[angle] = {"screened": len(trial), "feasible_bbox": len(feasible),
+                   "best_static_clearance": best_clearance,
                    "best_pad_distance": details(best) if best else None,
                    "least_flash_projection": details(least_flash) if least_flash else None}
 result = {"board_sha256": digest, "u1_courtyard_mm": front["U1"],
