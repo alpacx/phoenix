@@ -57,3 +57,9 @@ SOURCE="$H/migration-rk3562/experiments/phy-power-parallel/runs/pwr-1v8a-contact
 ```
 
 Per riprodurre la copia sfalsata seguire la procedura del coupon VDC e chiamare `probe_pmu_stagger_geometry.py` con il PCB contact e la destinazione.
+
+## Margine U4.44 e passaggio VREF ad altro strato
+
+Spostare l’inizio della pista U4.44 di 2,25 µm verso l’interno porta l’area conservativa a 0,003004 mm², rispetto a 0,002761 mm². Il contatto resta nominalmente positivo con 20 µm di erosione simulata per contorno. Il margine di clearance modellato verso U4.43/U4.45 scende da 0,200857 a 0,200043 mm. Il coupon mantiene il minimo nominale da 0,20 mm e passa DRC differenziale, 918 coppie più quattro USB e il confronto poligonale dei piani GND. Rimane escluso perché perde 0,814 µm di distanza geometrica rispetto a contact. L’erosione è un confronto CAD, senza tolleranza di processo assegnata. [Misure](u4-contact-fine-geometry.json) · [USB](u4-contact-fine-usb.json) · [Replay](probe_u4_contact_fine.py)
+
+Per VREF la ricerca di un passaggio ad altro strato valuta 2.695 siti per una via passante da 0,45 mm a est di U4.46. Il modello esclude i raccordi frontali SYS che andrebbero riscritti, conserva il tronco in In4 e verifica anche In2, In3 e retro. Nessun sito è libero. I siti migliori, incluso (64,125; 7,880) mm, interferiscono con EXP_I2C_SCL in In3 e con il tronco SYS in In4. [Schermo](followup-screen.json)

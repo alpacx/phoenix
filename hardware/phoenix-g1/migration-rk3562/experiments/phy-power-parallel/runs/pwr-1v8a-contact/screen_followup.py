@@ -99,6 +99,14 @@ def main():
     ext_a = [xy for xy, blockers in pmu_extended if not blockers]
     ext_b = [xy for xy, blockers in sys_extended if not blockers]
     extended_pairs = [(math.dist(a, b), a, b) for a in ext_a for b in ext_b]
+    vref_rework = ("eb5f23b3", "ffe27362", "390d7407", "d9b002d0", "2db43995",
+                   "60fd3415", "42613239", "032c214e", "3978b4e7")
+    vref_obstacles = [
+        item for item in obstacle_shapes(board, box((62800000, 6450000), (4150000, 2800000)),
+                                         {"PMIC_VREF"}, LAYERS + (pcb.In4_Cu,))
+        if not item[0].startswith(vref_rework)
+    ]
+    vref_sites = list(via_grid(board, vref_obstacles, (64050000, 65950000), (7380000, 8230000)))
     report = {
         "board_sha256": sha,
         "radial_toes_by_u4_pad": radial,
@@ -127,6 +135,11 @@ def main():
             "individual_pmu_sites": len(ext_a), "individual_sys_sites": len(ext_b),
             "pairs_with_center_separation_at_least_650_um": sum(distance >= 650000 for distance, _, _ in extended_pairs),
             "maximum_pair_separation_and_sites_nm": max(extended_pairs, default=None),
+        },
+        "vref_other_layer_transition": {
+            "tested_centers": len(vref_sites),
+            "histogram_layer_object_collisions": Counter(len(items) for _, items in vref_sites),
+            "best_centers_and_blockers": sorted(vref_sites, key=lambda row: len(row[1]))[:10],
         },
         "scope": "Local geometry screen on F.Cu, In2, In3 and B.Cu. No actual routing, plane refill or PCB modification.",
     }
