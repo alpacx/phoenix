@@ -1,0 +1,3240 @@
+{
+  "board_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "u1_locked_and_read_only": true,
+  "u1_b8": {
+    "pad": "B8",
+    "pad_uuid": "7bdb94d8-cb18-4122-bc1a-8b6929fd640b",
+    "pad_mm": [
+      40.0,
+      14.0
+    ],
+    "via_uuid": null,
+    "stub_uuid": null,
+    "via_mm": [
+      40.0,
+      14.0
+    ]
+  },
+  "dq2_and_dm_existing_front_fanouts": {
+    "A8": {
+      "net": "LPDDR4_DQ2_A",
+      "pad": "A8",
+      "pad_uuid": "181e2e1b-8e45-47eb-b7bb-3333f69c94ec",
+      "pad_mm": [
+        40.0,
+        13.5
+      ],
+      "via_uuid": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6",
+      "via_mm": [
+        39.9,
+        13.35
+      ],
+      "stub_uuid": "752d56b9-6219-4c47-8f02-097ff86854cd",
+      "baseline_path_mm": [
+        [
+          40.0,
+          13.5
+        ],
+        [
+          39.9,
+          13.35
+        ]
+      ],
+      "original_f_length_mm": 0.180278
+    },
+    "B7": {
+      "net": "LPDDR4_DM0_A",
+      "pad": "B7",
+      "pad_uuid": "bba66681-d0d0-4275-b8ea-4329c51cd9f1",
+      "pad_mm": [
+        39.5,
+        14.0
+      ],
+      "via_uuid": "16e15de3-48a3-4595-9dc8-ee3f5b10897d",
+      "via_mm": [
+        39.5,
+        13.85
+      ],
+      "stub_uuid": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81",
+      "baseline_path_mm": [
+        [
+          39.5,
+          14.0
+        ],
+        [
+          39.5,
+          13.85
+        ]
+      ],
+      "original_f_length_mm": 0.15
+    }
+  },
+  "omission_counts_for_bare_trace": {
+    "0.4": 1,
+    "0.6": 1,
+    "0.85": 1,
+    "1.1": 1
+  },
+  "all_selective_omissions": [
+    {
+      "removed_objects": {
+        "dq2_stub": "752d56b9-6219-4c47-8f02-097ff86854cd"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "0.6": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "0.85": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "1.1": {
+          "nodes": 0,
+          "shortest": null
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_via": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "0.6": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "0.85": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "1.1": {
+          "nodes": 0,
+          "shortest": null
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dm_stub": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "0.6": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "0.85": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "1.1": {
+          "nodes": 0,
+          "shortest": null
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dm_via": "16e15de3-48a3-4595-9dc8-ee3f5b10897d"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 6,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.875,
+                14.0
+              ],
+              [
+                39.6,
+                13.725
+              ]
+            ],
+            "length_mm": 0.513909,
+            "end_mm": [
+              39.6,
+              13.725
+            ]
+          }
+        },
+        "0.6": {
+          "nodes": 7,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.875,
+                14.0
+              ],
+              [
+                39.575,
+                13.7
+              ],
+              [
+                39.55,
+                13.7
+              ],
+              [
+                39.525,
+                13.675
+              ],
+              [
+                39.4,
+                13.675
+              ]
+            ],
+            "length_mm": 0.734619,
+            "end_mm": [
+              39.4,
+              13.675
+            ]
+          }
+        },
+        "0.85": {
+          "nodes": 21,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.875,
+                14.0
+              ],
+              [
+                39.575,
+                13.7
+              ],
+              [
+                39.55,
+                13.7
+              ],
+              [
+                39.525,
+                13.675
+              ],
+              [
+                39.325,
+                13.675
+              ],
+              [
+                39.3,
+                13.7
+              ],
+              [
+                39.275,
+                13.7
+              ],
+              [
+                39.25,
+                13.725
+              ],
+              [
+                39.2,
+                13.725
+              ],
+              [
+                39.175,
+                13.75
+              ],
+              [
+                39.15,
+                13.75
+              ]
+            ],
+            "length_mm": 1.015685,
+            "end_mm": [
+              39.15,
+              13.75
+            ]
+          }
+        },
+        "1.1": {
+          "nodes": 84,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.55,
+                13.55
+              ],
+              [
+                39.55,
+                13.525
+              ],
+              [
+                39.525,
+                13.5
+              ],
+              [
+                39.525,
+                13.45
+              ],
+              [
+                39.5,
+                13.425
+              ],
+              [
+                39.5,
+                12.9
+              ]
+            ],
+            "length_mm": 1.307107,
+            "end_mm": [
+              39.5,
+              12.9
+            ]
+          }
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_stub": "752d56b9-6219-4c47-8f02-097ff86854cd",
+        "dq2_via": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "0.6": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "0.85": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "1.1": {
+          "nodes": 0,
+          "shortest": null
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_stub": "752d56b9-6219-4c47-8f02-097ff86854cd",
+        "dm_stub": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "0.6": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "0.85": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "1.1": {
+          "nodes": 0,
+          "shortest": null
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_stub": "752d56b9-6219-4c47-8f02-097ff86854cd",
+        "dm_via": "16e15de3-48a3-4595-9dc8-ee3f5b10897d"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 6,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.875,
+                14.0
+              ],
+              [
+                39.6,
+                13.725
+              ]
+            ],
+            "length_mm": 0.513909,
+            "end_mm": [
+              39.6,
+              13.725
+            ]
+          }
+        },
+        "0.6": {
+          "nodes": 7,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.875,
+                14.0
+              ],
+              [
+                39.575,
+                13.7
+              ],
+              [
+                39.55,
+                13.7
+              ],
+              [
+                39.525,
+                13.675
+              ],
+              [
+                39.4,
+                13.675
+              ]
+            ],
+            "length_mm": 0.734619,
+            "end_mm": [
+              39.4,
+              13.675
+            ]
+          }
+        },
+        "0.85": {
+          "nodes": 21,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.875,
+                14.0
+              ],
+              [
+                39.575,
+                13.7
+              ],
+              [
+                39.55,
+                13.7
+              ],
+              [
+                39.525,
+                13.675
+              ],
+              [
+                39.325,
+                13.675
+              ],
+              [
+                39.3,
+                13.7
+              ],
+              [
+                39.275,
+                13.7
+              ],
+              [
+                39.25,
+                13.725
+              ],
+              [
+                39.2,
+                13.725
+              ],
+              [
+                39.175,
+                13.75
+              ],
+              [
+                39.15,
+                13.75
+              ]
+            ],
+            "length_mm": 1.015685,
+            "end_mm": [
+              39.15,
+              13.75
+            ]
+          }
+        },
+        "1.1": {
+          "nodes": 84,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.55,
+                13.55
+              ],
+              [
+                39.55,
+                13.525
+              ],
+              [
+                39.525,
+                13.5
+              ],
+              [
+                39.525,
+                13.45
+              ],
+              [
+                39.5,
+                13.425
+              ],
+              [
+                39.5,
+                12.9
+              ]
+            ],
+            "length_mm": 1.307107,
+            "end_mm": [
+              39.5,
+              12.9
+            ]
+          }
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_via": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6",
+        "dm_stub": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "0.6": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "0.85": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "1.1": {
+          "nodes": 0,
+          "shortest": null
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_via": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6",
+        "dm_via": "16e15de3-48a3-4595-9dc8-ee3f5b10897d"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 13,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                40.0,
+                13.85
+              ],
+              [
+                39.775,
+                13.625
+              ],
+              [
+                39.775,
+                13.6
+              ]
+            ],
+            "length_mm": 0.493198,
+            "end_mm": [
+              39.775,
+              13.6
+            ]
+          }
+        },
+        "0.6": {
+          "nodes": 17,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                40.0,
+                13.85
+              ],
+              [
+                39.775,
+                13.625
+              ],
+              [
+                39.775,
+                13.6
+              ],
+              [
+                39.75,
+                13.575
+              ],
+              [
+                39.75,
+                13.4
+              ]
+            ],
+            "length_mm": 0.703553,
+            "end_mm": [
+              39.75,
+              13.4
+            ]
+          }
+        },
+        "0.85": {
+          "nodes": 48,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                40.0,
+                13.85
+              ],
+              [
+                39.775,
+                13.625
+              ],
+              [
+                39.775,
+                13.6
+              ],
+              [
+                39.75,
+                13.575
+              ],
+              [
+                39.75,
+                13.4
+              ],
+              [
+                39.725,
+                13.375
+              ],
+              [
+                39.725,
+                13.15
+              ]
+            ],
+            "length_mm": 0.963909,
+            "end_mm": [
+              39.725,
+              13.15
+            ]
+          }
+        },
+        "1.1": {
+          "nodes": 84,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                40.0,
+                13.85
+              ],
+              [
+                39.775,
+                13.625
+              ],
+              [
+                39.775,
+                13.6
+              ],
+              [
+                39.75,
+                13.575
+              ],
+              [
+                39.75,
+                13.4
+              ],
+              [
+                39.725,
+                13.375
+              ],
+              [
+                39.725,
+                12.9
+              ]
+            ],
+            "length_mm": 1.213909,
+            "end_mm": [
+              39.725,
+              12.9
+            ]
+          }
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dm_stub": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81",
+        "dm_via": "16e15de3-48a3-4595-9dc8-ee3f5b10897d"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 8,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.85,
+                14.0
+              ],
+              [
+                39.625,
+                13.775
+              ],
+              [
+                39.6,
+                13.775
+              ]
+            ],
+            "length_mm": 0.493198,
+            "end_mm": [
+              39.6,
+              13.775
+            ]
+          }
+        },
+        "0.6": {
+          "nodes": 9,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.85,
+                14.0
+              ],
+              [
+                39.625,
+                13.775
+              ],
+              [
+                39.6,
+                13.775
+              ],
+              [
+                39.575,
+                13.75
+              ],
+              [
+                39.4,
+                13.75
+              ]
+            ],
+            "length_mm": 0.703553,
+            "end_mm": [
+              39.4,
+              13.75
+            ]
+          }
+        },
+        "0.85": {
+          "nodes": 21,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.85,
+                14.0
+              ],
+              [
+                39.625,
+                13.775
+              ],
+              [
+                39.6,
+                13.775
+              ],
+              [
+                39.575,
+                13.75
+              ],
+              [
+                39.15,
+                13.75
+              ]
+            ],
+            "length_mm": 0.953553,
+            "end_mm": [
+              39.15,
+              13.75
+            ]
+          }
+        },
+        "1.1": {
+          "nodes": 84,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.55,
+                13.55
+              ],
+              [
+                39.55,
+                13.525
+              ],
+              [
+                39.525,
+                13.5
+              ],
+              [
+                39.525,
+                13.45
+              ],
+              [
+                39.5,
+                13.425
+              ],
+              [
+                39.5,
+                12.9
+              ]
+            ],
+            "length_mm": 1.307107,
+            "end_mm": [
+              39.5,
+              12.9
+            ]
+          }
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_stub": "752d56b9-6219-4c47-8f02-097ff86854cd",
+        "dq2_via": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6",
+        "dm_stub": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "0.6": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "0.85": {
+          "nodes": 0,
+          "shortest": null
+        },
+        "1.1": {
+          "nodes": 0,
+          "shortest": null
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_stub": "752d56b9-6219-4c47-8f02-097ff86854cd",
+        "dq2_via": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6",
+        "dm_via": "16e15de3-48a3-4595-9dc8-ee3f5b10897d"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 13,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                40.0,
+                13.85
+              ],
+              [
+                39.775,
+                13.625
+              ],
+              [
+                39.775,
+                13.6
+              ]
+            ],
+            "length_mm": 0.493198,
+            "end_mm": [
+              39.775,
+              13.6
+            ]
+          }
+        },
+        "0.6": {
+          "nodes": 18,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                40.0,
+                13.85
+              ],
+              [
+                39.775,
+                13.625
+              ],
+              [
+                39.775,
+                13.6
+              ],
+              [
+                39.75,
+                13.575
+              ],
+              [
+                39.75,
+                13.4
+              ]
+            ],
+            "length_mm": 0.703553,
+            "end_mm": [
+              39.75,
+              13.4
+            ]
+          }
+        },
+        "0.85": {
+          "nodes": 48,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                40.0,
+                13.85
+              ],
+              [
+                39.775,
+                13.625
+              ],
+              [
+                39.775,
+                13.6
+              ],
+              [
+                39.75,
+                13.575
+              ],
+              [
+                39.75,
+                13.15
+              ]
+            ],
+            "length_mm": 0.953553,
+            "end_mm": [
+              39.75,
+              13.15
+            ]
+          }
+        },
+        "1.1": {
+          "nodes": 84,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                40.0,
+                13.85
+              ],
+              [
+                39.775,
+                13.625
+              ],
+              [
+                39.775,
+                13.6
+              ],
+              [
+                39.75,
+                13.575
+              ],
+              [
+                39.75,
+                12.9
+              ]
+            ],
+            "length_mm": 1.203553,
+            "end_mm": [
+              39.75,
+              12.9
+            ]
+          }
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_stub": "752d56b9-6219-4c47-8f02-097ff86854cd",
+        "dm_stub": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81",
+        "dm_via": "16e15de3-48a3-4595-9dc8-ee3f5b10897d"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 8,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.85,
+                14.0
+              ],
+              [
+                39.625,
+                13.775
+              ],
+              [
+                39.6,
+                13.775
+              ]
+            ],
+            "length_mm": 0.493198,
+            "end_mm": [
+              39.6,
+              13.775
+            ]
+          }
+        },
+        "0.6": {
+          "nodes": 9,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.85,
+                14.0
+              ],
+              [
+                39.625,
+                13.775
+              ],
+              [
+                39.6,
+                13.775
+              ],
+              [
+                39.575,
+                13.75
+              ],
+              [
+                39.4,
+                13.75
+              ]
+            ],
+            "length_mm": 0.703553,
+            "end_mm": [
+              39.4,
+              13.75
+            ]
+          }
+        },
+        "0.85": {
+          "nodes": 21,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.85,
+                14.0
+              ],
+              [
+                39.625,
+                13.775
+              ],
+              [
+                39.6,
+                13.775
+              ],
+              [
+                39.575,
+                13.75
+              ],
+              [
+                39.15,
+                13.75
+              ]
+            ],
+            "length_mm": 0.953553,
+            "end_mm": [
+              39.15,
+              13.75
+            ]
+          }
+        },
+        "1.1": {
+          "nodes": 84,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.55,
+                13.55
+              ],
+              [
+                39.55,
+                13.525
+              ],
+              [
+                39.525,
+                13.5
+              ],
+              [
+                39.525,
+                13.45
+              ],
+              [
+                39.5,
+                13.425
+              ],
+              [
+                39.5,
+                12.9
+              ]
+            ],
+            "length_mm": 1.307107,
+            "end_mm": [
+              39.5,
+              12.9
+            ]
+          }
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_via": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6",
+        "dm_stub": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81",
+        "dm_via": "16e15de3-48a3-4595-9dc8-ee3f5b10897d"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 15,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.85,
+                14.0
+              ],
+              [
+                39.625,
+                13.775
+              ],
+              [
+                39.6,
+                13.775
+              ]
+            ],
+            "length_mm": 0.493198,
+            "end_mm": [
+              39.6,
+              13.775
+            ]
+          }
+        },
+        "0.6": {
+          "nodes": 19,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.85,
+                14.0
+              ],
+              [
+                39.625,
+                13.775
+              ],
+              [
+                39.6,
+                13.775
+              ],
+              [
+                39.575,
+                13.75
+              ],
+              [
+                39.4,
+                13.75
+              ]
+            ],
+            "length_mm": 0.703553,
+            "end_mm": [
+              39.4,
+              13.75
+            ]
+          }
+        },
+        "0.85": {
+          "nodes": 48,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.85,
+                14.0
+              ],
+              [
+                39.625,
+                13.775
+              ],
+              [
+                39.6,
+                13.775
+              ],
+              [
+                39.575,
+                13.75
+              ],
+              [
+                39.15,
+                13.75
+              ]
+            ],
+            "length_mm": 0.953553,
+            "end_mm": [
+              39.15,
+              13.75
+            ]
+          }
+        },
+        "1.1": {
+          "nodes": 84,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                40.0,
+                13.85
+              ],
+              [
+                39.775,
+                13.625
+              ],
+              [
+                39.775,
+                13.6
+              ],
+              [
+                39.75,
+                13.575
+              ],
+              [
+                39.75,
+                13.4
+              ],
+              [
+                39.725,
+                13.375
+              ],
+              [
+                39.725,
+                12.9
+              ]
+            ],
+            "length_mm": 1.213909,
+            "end_mm": [
+              39.725,
+              12.9
+            ]
+          }
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_stub": "752d56b9-6219-4c47-8f02-097ff86854cd",
+        "dq2_via": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6",
+        "dm_stub": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81",
+        "dm_via": "16e15de3-48a3-4595-9dc8-ee3f5b10897d"
+      },
+      "bare_front_access": {
+        "0.4": {
+          "nodes": 15,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.85,
+                14.0
+              ],
+              [
+                39.625,
+                13.775
+              ],
+              [
+                39.6,
+                13.775
+              ]
+            ],
+            "length_mm": 0.493198,
+            "end_mm": [
+              39.6,
+              13.775
+            ]
+          }
+        },
+        "0.6": {
+          "nodes": 20,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.85,
+                14.0
+              ],
+              [
+                39.625,
+                13.775
+              ],
+              [
+                39.6,
+                13.775
+              ],
+              [
+                39.575,
+                13.75
+              ],
+              [
+                39.4,
+                13.75
+              ]
+            ],
+            "length_mm": 0.703553,
+            "end_mm": [
+              39.4,
+              13.75
+            ]
+          }
+        },
+        "0.85": {
+          "nodes": 48,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                39.85,
+                14.0
+              ],
+              [
+                39.625,
+                13.775
+              ],
+              [
+                39.6,
+                13.775
+              ],
+              [
+                39.575,
+                13.75
+              ],
+              [
+                39.15,
+                13.75
+              ]
+            ],
+            "length_mm": 0.953553,
+            "end_mm": [
+              39.15,
+              13.75
+            ]
+          }
+        },
+        "1.1": {
+          "nodes": 84,
+          "shortest": {
+            "xy_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                40.0,
+                13.85
+              ],
+              [
+                39.775,
+                13.625
+              ],
+              [
+                39.775,
+                13.6
+              ],
+              [
+                39.75,
+                13.575
+              ],
+              [
+                39.75,
+                12.9
+              ]
+            ],
+            "length_mm": 1.203553,
+            "end_mm": [
+              39.75,
+              12.9
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "standard_via_opening_trials_in_minimum_cardinality_order": [
+    {
+      "removed_objects": {
+        "dq2_stub": "752d56b9-6219-4c47-8f02-097ff86854cd"
+      },
+      "sites_examined": 20406,
+      "all_layer_via_sites": 0,
+      "via_sites_with_connected_front": 0,
+      "examples": [],
+      "closest_blockers": {
+        "via": {
+          "xy_mm": [
+            39.5,
+            12.825
+          ],
+          "hits": [
+            {
+              "kind": "via",
+              "obstacle_kind": "track",
+              "layer": "In2.Cu",
+              "uuid": "58877b57-bd40-4857-90e0-ca1e703fd44f",
+              "net": "EXP_GPIO1",
+              "object_start_mm": [
+                38.875,
+                12.45
+              ],
+              "object_end_mm": [
+                47.7,
+                12.45
+              ],
+              "required_center_distance_mm": 0.525,
+              "available_center_distance_mm": 0.375,
+              "shortfall_mm": 0.15
+            }
+          ]
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_via": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6"
+      },
+      "sites_examined": 20406,
+      "all_layer_via_sites": 12,
+      "via_sites_with_connected_front": 0,
+      "examples": [],
+      "closest_blockers": {
+        "via": {
+          "xy_mm": [
+            39.725,
+            13.1
+          ],
+          "hits": [
+            {
+              "kind": "via",
+              "obstacle_kind": "track",
+              "layer": "F.Cu",
+              "uuid": "752d56b9-6219-4c47-8f02-097ff86854cd",
+              "net": "LPDDR4_DQ2_A",
+              "object_start_mm": [
+                40.0,
+                13.5
+              ],
+              "object_end_mm": [
+                39.9,
+                13.35
+              ],
+              "required_center_distance_mm": 0.3881,
+              "available_center_distance_mm": 0.305164,
+              "shortfall_mm": 0.082936
+            }
+          ]
+        },
+        "front": {
+          "xy_mm": [
+            39.675,
+            13.025
+          ],
+          "path_mm": [
+            [
+              40.0,
+              14.0
+            ],
+            [
+              39.675,
+              13.025
+            ]
+          ],
+          "hits": [
+            {
+              "kind": "front_stub",
+              "obstacle_kind": "track",
+              "layer": "F.Cu",
+              "uuid": "752d56b9-6219-4c47-8f02-097ff86854cd",
+              "net": "LPDDR4_DQ2_A",
+              "object_start_mm": [
+                40.0,
+                13.5
+              ],
+              "object_end_mm": [
+                39.9,
+                13.35
+              ],
+              "required_center_distance_mm": 0.1524,
+              "available_center_distance_mm": 0.11068,
+              "shortfall_mm": 0.04172
+            },
+            {
+              "kind": "front_stub",
+              "obstacle_kind": "pad",
+              "layer": "F.Cu",
+              "uuid": "181e2e1b-8e45-47eb-b7bb-3333f69c94ec",
+              "net": "LPDDR4_DQ2_A",
+              "object_start_mm": [
+                40.0,
+                13.5
+              ],
+              "object_end_mm": [
+                40.0,
+                13.5
+              ],
+              "required_center_distance_mm": 0.2393,
+              "available_center_distance_mm": 0.158114,
+              "shortfall_mm": 0.081186
+            }
+          ]
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dm_stub": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81"
+      },
+      "sites_examined": 20406,
+      "all_layer_via_sites": 0,
+      "via_sites_with_connected_front": 0,
+      "examples": [],
+      "closest_blockers": {
+        "via": {
+          "xy_mm": [
+            39.5,
+            12.825
+          ],
+          "hits": [
+            {
+              "kind": "via",
+              "obstacle_kind": "track",
+              "layer": "In2.Cu",
+              "uuid": "58877b57-bd40-4857-90e0-ca1e703fd44f",
+              "net": "EXP_GPIO1",
+              "object_start_mm": [
+                38.875,
+                12.45
+              ],
+              "object_end_mm": [
+                47.7,
+                12.45
+              ],
+              "required_center_distance_mm": 0.525,
+              "available_center_distance_mm": 0.375,
+              "shortfall_mm": 0.15
+            }
+          ]
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dm_via": "16e15de3-48a3-4595-9dc8-ee3f5b10897d"
+      },
+      "sites_examined": 20406,
+      "all_layer_via_sites": 0,
+      "via_sites_with_connected_front": 0,
+      "examples": [],
+      "closest_blockers": {
+        "via": {
+          "xy_mm": [
+            39.5,
+            12.825
+          ],
+          "hits": [
+            {
+              "kind": "via",
+              "obstacle_kind": "track",
+              "layer": "In2.Cu",
+              "uuid": "58877b57-bd40-4857-90e0-ca1e703fd44f",
+              "net": "EXP_GPIO1",
+              "object_start_mm": [
+                38.875,
+                12.45
+              ],
+              "object_end_mm": [
+                47.7,
+                12.45
+              ],
+              "required_center_distance_mm": 0.525,
+              "available_center_distance_mm": 0.375,
+              "shortfall_mm": 0.15
+            }
+          ]
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_stub": "752d56b9-6219-4c47-8f02-097ff86854cd",
+        "dq2_via": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6"
+      },
+      "sites_examined": 20406,
+      "all_layer_via_sites": 56,
+      "via_sites_with_connected_front": 0,
+      "examples": [],
+      "closest_blockers": {
+        "via": {
+          "xy_mm": [
+            39.875,
+            13.3
+          ],
+          "hits": [
+            {
+              "kind": "via",
+              "obstacle_kind": "pad",
+              "layer": "F.Cu",
+              "uuid": "181e2e1b-8e45-47eb-b7bb-3333f69c94ec",
+              "net": "LPDDR4_DQ2_A",
+              "object_start_mm": [
+                40.0,
+                13.5
+              ],
+              "object_end_mm": [
+                40.0,
+                13.5
+              ],
+              "required_center_distance_mm": 0.475,
+              "available_center_distance_mm": 0.23585,
+              "shortfall_mm": 0.23915
+            }
+          ]
+        },
+        "front": {
+          "xy_mm": [
+            39.725,
+            13.1
+          ],
+          "path_mm": [
+            [
+              40.0,
+              14.0
+            ],
+            [
+              39.725,
+              13.1
+            ]
+          ],
+          "hits": [
+            {
+              "kind": "front_stub",
+              "obstacle_kind": "pad",
+              "layer": "F.Cu",
+              "uuid": "181e2e1b-8e45-47eb-b7bb-3333f69c94ec",
+              "net": "LPDDR4_DQ2_A",
+              "object_start_mm": [
+                40.0,
+                13.5
+              ],
+              "object_end_mm": [
+                40.0,
+                13.5
+              ],
+              "required_center_distance_mm": 0.2393,
+              "available_center_distance_mm": 0.146109,
+              "shortfall_mm": 0.093191
+            }
+          ]
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_stub": "752d56b9-6219-4c47-8f02-097ff86854cd",
+        "dm_stub": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81"
+      },
+      "sites_examined": 20406,
+      "all_layer_via_sites": 0,
+      "via_sites_with_connected_front": 0,
+      "examples": [],
+      "closest_blockers": {
+        "via": {
+          "xy_mm": [
+            39.5,
+            12.825
+          ],
+          "hits": [
+            {
+              "kind": "via",
+              "obstacle_kind": "track",
+              "layer": "In2.Cu",
+              "uuid": "58877b57-bd40-4857-90e0-ca1e703fd44f",
+              "net": "EXP_GPIO1",
+              "object_start_mm": [
+                38.875,
+                12.45
+              ],
+              "object_end_mm": [
+                47.7,
+                12.45
+              ],
+              "required_center_distance_mm": 0.525,
+              "available_center_distance_mm": 0.375,
+              "shortfall_mm": 0.15
+            }
+          ]
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_stub": "752d56b9-6219-4c47-8f02-097ff86854cd",
+        "dm_via": "16e15de3-48a3-4595-9dc8-ee3f5b10897d"
+      },
+      "sites_examined": 20406,
+      "all_layer_via_sites": 0,
+      "via_sites_with_connected_front": 0,
+      "examples": [],
+      "closest_blockers": {
+        "via": {
+          "xy_mm": [
+            39.5,
+            12.825
+          ],
+          "hits": [
+            {
+              "kind": "via",
+              "obstacle_kind": "track",
+              "layer": "In2.Cu",
+              "uuid": "58877b57-bd40-4857-90e0-ca1e703fd44f",
+              "net": "EXP_GPIO1",
+              "object_start_mm": [
+                38.875,
+                12.45
+              ],
+              "object_end_mm": [
+                47.7,
+                12.45
+              ],
+              "required_center_distance_mm": 0.525,
+              "available_center_distance_mm": 0.375,
+              "shortfall_mm": 0.15
+            }
+          ]
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_via": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6",
+        "dm_stub": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81"
+      },
+      "sites_examined": 20406,
+      "all_layer_via_sites": 12,
+      "via_sites_with_connected_front": 0,
+      "examples": [],
+      "closest_blockers": {
+        "via": {
+          "xy_mm": [
+            39.725,
+            13.1
+          ],
+          "hits": [
+            {
+              "kind": "via",
+              "obstacle_kind": "track",
+              "layer": "F.Cu",
+              "uuid": "752d56b9-6219-4c47-8f02-097ff86854cd",
+              "net": "LPDDR4_DQ2_A",
+              "object_start_mm": [
+                40.0,
+                13.5
+              ],
+              "object_end_mm": [
+                39.9,
+                13.35
+              ],
+              "required_center_distance_mm": 0.3881,
+              "available_center_distance_mm": 0.305164,
+              "shortfall_mm": 0.082936
+            }
+          ]
+        },
+        "front": {
+          "xy_mm": [
+            39.675,
+            13.025
+          ],
+          "path_mm": [
+            [
+              40.0,
+              14.0
+            ],
+            [
+              39.675,
+              13.025
+            ]
+          ],
+          "hits": [
+            {
+              "kind": "front_stub",
+              "obstacle_kind": "track",
+              "layer": "F.Cu",
+              "uuid": "752d56b9-6219-4c47-8f02-097ff86854cd",
+              "net": "LPDDR4_DQ2_A",
+              "object_start_mm": [
+                40.0,
+                13.5
+              ],
+              "object_end_mm": [
+                39.9,
+                13.35
+              ],
+              "required_center_distance_mm": 0.1524,
+              "available_center_distance_mm": 0.11068,
+              "shortfall_mm": 0.04172
+            },
+            {
+              "kind": "front_stub",
+              "obstacle_kind": "pad",
+              "layer": "F.Cu",
+              "uuid": "181e2e1b-8e45-47eb-b7bb-3333f69c94ec",
+              "net": "LPDDR4_DQ2_A",
+              "object_start_mm": [
+                40.0,
+                13.5
+              ],
+              "object_end_mm": [
+                40.0,
+                13.5
+              ],
+              "required_center_distance_mm": 0.2393,
+              "available_center_distance_mm": 0.158114,
+              "shortfall_mm": 0.081186
+            }
+          ]
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dq2_via": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6",
+        "dm_via": "16e15de3-48a3-4595-9dc8-ee3f5b10897d"
+      },
+      "sites_examined": 20406,
+      "all_layer_via_sites": 12,
+      "via_sites_with_connected_front": 12,
+      "examples": [
+        {
+          "cost": [
+            1.02774,
+            1.109619,
+            3,
+            [
+              39.675,
+              13.025
+            ]
+          ],
+          "via_xy_mm": [
+            39.675,
+            13.025
+          ],
+          "path_mm": [
+            [
+              40.0,
+              14.0
+            ],
+            [
+              39.675,
+              13.675
+            ],
+            [
+              39.675,
+              13.025
+            ]
+          ],
+          "legal_with_other_four_fixed": true,
+          "nearest_existing_gnd_via": {
+            "xy_mm": [
+              38.675,
+              12.95
+            ],
+            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+            "distance_mm": 1.002809
+          }
+        },
+        {
+          "cost": [
+            1.02774,
+            1.109619,
+            9,
+            [
+              39.675,
+              13.025
+            ]
+          ],
+          "via_xy_mm": [
+            39.675,
+            13.025
+          ],
+          "path_mm": [
+            [
+              40.0,
+              14.0
+            ],
+            [
+              40.0,
+              13.85
+            ],
+            [
+              39.775,
+              13.625
+            ],
+            [
+              39.775,
+              13.6
+            ],
+            [
+              39.75,
+              13.575
+            ],
+            [
+              39.75,
+              13.4
+            ],
+            [
+              39.725,
+              13.375
+            ],
+            [
+              39.725,
+              13.075
+            ],
+            [
+              39.675,
+              13.025
+            ]
+          ],
+          "legal_with_other_four_fixed": true,
+          "nearest_existing_gnd_via": {
+            "xy_mm": [
+              38.675,
+              12.95
+            ],
+            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+            "distance_mm": 1.002809
+          }
+        },
+        {
+          "cost": [
+            1.037123,
+            1.113909,
+            3,
+            [
+              39.725,
+              13.0
+            ]
+          ],
+          "via_xy_mm": [
+            39.725,
+            13.0
+          ],
+          "path_mm": [
+            [
+              40.0,
+              14.0
+            ],
+            [
+              39.725,
+              13.725
+            ],
+            [
+              39.725,
+              13.0
+            ]
+          ],
+          "legal_with_other_four_fixed": true,
+          "nearest_existing_gnd_via": {
+            "xy_mm": [
+              38.675,
+              12.95
+            ],
+            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+            "distance_mm": 1.05119
+          }
+        },
+        {
+          "cost": [
+            1.037123,
+            1.113909,
+            8,
+            [
+              39.725,
+              13.0
+            ]
+          ],
+          "via_xy_mm": [
+            39.725,
+            13.0
+          ],
+          "path_mm": [
+            [
+              40.0,
+              14.0
+            ],
+            [
+              40.0,
+              13.85
+            ],
+            [
+              39.775,
+              13.625
+            ],
+            [
+              39.775,
+              13.6
+            ],
+            [
+              39.75,
+              13.575
+            ],
+            [
+              39.75,
+              13.4
+            ],
+            [
+              39.725,
+              13.375
+            ],
+            [
+              39.725,
+              13.0
+            ]
+          ],
+          "legal_with_other_four_fixed": true,
+          "nearest_existing_gnd_via": {
+            "xy_mm": [
+              38.675,
+              12.95
+            ],
+            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+            "distance_mm": 1.05119
+          }
+        }
+      ],
+      "closest_blockers": {
+        "via": {
+          "xy_mm": [
+            39.725,
+            13.1
+          ],
+          "hits": [
+            {
+              "kind": "via",
+              "obstacle_kind": "track",
+              "layer": "F.Cu",
+              "uuid": "752d56b9-6219-4c47-8f02-097ff86854cd",
+              "net": "LPDDR4_DQ2_A",
+              "object_start_mm": [
+                40.0,
+                13.5
+              ],
+              "object_end_mm": [
+                39.9,
+                13.35
+              ],
+              "required_center_distance_mm": 0.3881,
+              "available_center_distance_mm": 0.305164,
+              "shortfall_mm": 0.082936
+            }
+          ]
+        },
+        "front": {
+          "xy_mm": [
+            39.75,
+            12.975
+          ],
+          "path_mm": [
+            [
+              40.0,
+              14.0
+            ],
+            [
+              39.75,
+              13.75
+            ],
+            [
+              39.75,
+              12.975
+            ]
+          ],
+          "hits": [
+            {
+              "kind": "front_stub",
+              "obstacle_kind": "track",
+              "layer": "F.Cu",
+              "uuid": "752d56b9-6219-4c47-8f02-097ff86854cd",
+              "net": "LPDDR4_DQ2_A",
+              "object_start_mm": [
+                40.0,
+                13.5
+              ],
+              "object_end_mm": [
+                39.9,
+                13.35
+              ],
+              "required_center_distance_mm": 0.1524,
+              "available_center_distance_mm": 0.15,
+              "shortfall_mm": 0.0024
+            }
+          ]
+        }
+      }
+    },
+    {
+      "removed_objects": {
+        "dm_stub": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81",
+        "dm_via": "16e15de3-48a3-4595-9dc8-ee3f5b10897d"
+      },
+      "sites_examined": 20406,
+      "all_layer_via_sites": 0,
+      "via_sites_with_connected_front": 0,
+      "examples": [],
+      "closest_blockers": {
+        "via": {
+          "xy_mm": [
+            39.7,
+            13.975
+          ],
+          "hits": [
+            {
+              "kind": "via",
+              "obstacle_kind": "pad",
+              "layer": "F.Cu",
+              "uuid": "bba66681-d0d0-4275-b8ea-4329c51cd9f1",
+              "net": "LPDDR4_DM0_A",
+              "object_start_mm": [
+                39.5,
+                14.0
+              ],
+              "object_end_mm": [
+                39.5,
+                14.0
+              ],
+              "required_center_distance_mm": 0.475,
+              "available_center_distance_mm": 0.201556,
+              "shortfall_mm": 0.273444
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "minimum_usable_opening_object_count": 2,
+  "via_centers_after_all_four_omissions": {
+    "removed_objects": {
+      "dq2_stub": "752d56b9-6219-4c47-8f02-097ff86854cd",
+      "dq2_via": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6",
+      "dm_stub": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81",
+      "dm_via": "16e15de3-48a3-4595-9dc8-ee3f5b10897d"
+    },
+    "sites_examined": 20406,
+    "all_layer_via_sites": 56,
+    "via_sites_with_connected_front": 56,
+    "examples": [
+      {
+        "cost": [
+          0.941077,
+          1.013909,
+          3,
+          [
+            39.725,
+            13.1
+          ]
+        ],
+        "via_xy_mm": [
+          39.725,
+          13.1
+        ],
+        "path_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            39.725,
+            13.725
+          ],
+          [
+            39.725,
+            13.1
+          ]
+        ],
+        "legal_with_other_four_fixed": true,
+        "nearest_existing_gnd_via": {
+          "xy_mm": [
+            38.675,
+            12.95
+          ],
+          "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+          "distance_mm": 1.06066
+        }
+      },
+      {
+        "cost": [
+          0.941077,
+          1.013909,
+          7,
+          [
+            39.725,
+            13.1
+          ]
+        ],
+        "via_xy_mm": [
+          39.725,
+          13.1
+        ],
+        "path_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            40.0,
+            13.85
+          ],
+          [
+            39.775,
+            13.625
+          ],
+          [
+            39.775,
+            13.6
+          ],
+          [
+            39.75,
+            13.575
+          ],
+          [
+            39.75,
+            13.125
+          ],
+          [
+            39.725,
+            13.1
+          ]
+        ],
+        "legal_with_other_four_fixed": true,
+        "nearest_existing_gnd_via": {
+          "xy_mm": [
+            38.675,
+            12.95
+          ],
+          "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+          "distance_mm": 1.06066
+        }
+      },
+      {
+        "cost": [
+          0.948683,
+          1.024264,
+          3,
+          [
+            39.7,
+            13.1
+          ]
+        ],
+        "via_xy_mm": [
+          39.7,
+          13.1
+        ],
+        "path_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            39.7,
+            13.7
+          ],
+          [
+            39.7,
+            13.1
+          ]
+        ],
+        "legal_with_other_four_fixed": true,
+        "nearest_existing_gnd_via": {
+          "xy_mm": [
+            38.675,
+            12.95
+          ],
+          "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+          "distance_mm": 1.035917
+        }
+      },
+      {
+        "cost": [
+          0.948683,
+          1.024264,
+          7,
+          [
+            39.7,
+            13.1
+          ]
+        ],
+        "via_xy_mm": [
+          39.7,
+          13.1
+        ],
+        "path_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            40.0,
+            13.85
+          ],
+          [
+            39.775,
+            13.625
+          ],
+          [
+            39.775,
+            13.6
+          ],
+          [
+            39.75,
+            13.575
+          ],
+          [
+            39.75,
+            13.15
+          ],
+          [
+            39.7,
+            13.1
+          ]
+        ],
+        "legal_with_other_four_fixed": true,
+        "nearest_existing_gnd_via": {
+          "xy_mm": [
+            38.675,
+            12.95
+          ],
+          "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+          "distance_mm": 1.035917
+        }
+      }
+    ],
+    "closest_blockers": {
+      "via": {
+        "xy_mm": [
+          39.7,
+          13.975
+        ],
+        "hits": [
+          {
+            "kind": "via",
+            "obstacle_kind": "pad",
+            "layer": "F.Cu",
+            "uuid": "bba66681-d0d0-4275-b8ea-4329c51cd9f1",
+            "net": "LPDDR4_DM0_A",
+            "object_start_mm": [
+              39.5,
+              14.0
+            ],
+            "object_end_mm": [
+              39.5,
+              14.0
+            ],
+            "required_center_distance_mm": 0.475,
+            "available_center_distance_mm": 0.201556,
+            "shortfall_mm": 0.273444
+          }
+        ]
+      },
+      "front": {
+        "xy_mm": [
+          39.725,
+          13.1
+        ],
+        "path_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            39.725,
+            13.1
+          ]
+        ],
+        "hits": [
+          {
+            "kind": "front_stub",
+            "obstacle_kind": "pad",
+            "layer": "F.Cu",
+            "uuid": "181e2e1b-8e45-47eb-b7bb-3333f69c94ec",
+            "net": "LPDDR4_DQ2_A",
+            "object_start_mm": [
+              40.0,
+              13.5
+            ],
+            "object_end_mm": [
+              40.0,
+              13.5
+            ],
+            "required_center_distance_mm": 0.2393,
+            "available_center_distance_mm": 0.146109,
+            "shortfall_mm": 0.093191
+          }
+        ]
+      }
+    }
+  },
+  "joint_three_front_fanout_restoration": {
+    "standalone_restoration_via_centers": {
+      "A8": 208,
+      "B7": 62
+    },
+    "standalone_restoration_cases": {
+      "A8": 596,
+      "B7": 145
+    },
+    "partial_pairings": {
+      "A8": {
+        "dq1_distinct_via_centers": 0,
+        "instances": 0
+      },
+      "B7": {
+        "dq1_distinct_via_centers": 0,
+        "instances": 0
+      }
+    },
+    "partial_examples": {},
+    "least_conflicting_examples_by_peak_clearance_shortfall": {
+      "A8": {
+        "dq1_fanout": {
+          "cost": [
+            1.083109,
+            1.169975,
+            3,
+            [
+              39.65,
+              12.975
+            ]
+          ],
+          "via_xy_mm": [
+            39.65,
+            12.975
+          ],
+          "path_mm": [
+            [
+              40.0,
+              14.0
+            ],
+            [
+              39.65,
+              13.65
+            ],
+            [
+              39.65,
+              12.975
+            ]
+          ],
+          "legal_with_other_four_fixed": true,
+          "nearest_existing_gnd_via": {
+            "xy_mm": [
+              38.675,
+              12.95
+            ],
+            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+            "distance_mm": 0.97532
+          }
+        },
+        "neighbor_fanout": {
+          "cost": [
+            0.0,
+            0.180278,
+            2,
+            [
+              39.9,
+              13.35
+            ]
+          ],
+          "via_xy_mm": [
+            39.9,
+            13.35
+          ],
+          "path_mm": [
+            [
+              40.0,
+              13.5
+            ],
+            [
+              39.9,
+              13.35
+            ]
+          ],
+          "legal_with_other_four_fixed": true,
+          "nearest_existing_gnd_via": {
+            "xy_mm": [
+              38.675,
+              12.95
+            ],
+            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+            "distance_mm": 1.288652
+          }
+        },
+        "mutual": {
+          "via_centers_mm": 0.450694,
+          "via_a_to_trace_b_center_mm": 0.450694,
+          "via_b_to_trace_a_center_mm": 0.25,
+          "front_trace_center_separation_mm": 0.25
+        },
+        "shortfall_mm": {
+          "via_centers_mm": 0.124306,
+          "via_b_to_trace_a_center_mm": 0.1381
+        }
+      },
+      "B7": {
+        "dq1_fanout": {
+          "cost": [
+            0.941077,
+            1.013909,
+            7,
+            [
+              39.725,
+              13.1
+            ]
+          ],
+          "via_xy_mm": [
+            39.725,
+            13.1
+          ],
+          "path_mm": [
+            [
+              40.0,
+              14.0
+            ],
+            [
+              40.0,
+              13.85
+            ],
+            [
+              39.775,
+              13.625
+            ],
+            [
+              39.775,
+              13.6
+            ],
+            [
+              39.75,
+              13.575
+            ],
+            [
+              39.75,
+              13.125
+            ],
+            [
+              39.725,
+              13.1
+            ]
+          ],
+          "legal_with_other_four_fixed": true,
+          "nearest_existing_gnd_via": {
+            "xy_mm": [
+              38.675,
+              12.95
+            ],
+            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+            "distance_mm": 1.06066
+          }
+        },
+        "neighbor_fanout": {
+          "cost": [
+            0.0,
+            0.15,
+            2,
+            [
+              39.5,
+              13.85
+            ]
+          ],
+          "via_xy_mm": [
+            39.5,
+            13.85
+          ],
+          "path_mm": [
+            [
+              39.5,
+              14.0
+            ],
+            [
+              39.5,
+              13.85
+            ]
+          ],
+          "legal_with_other_four_fixed": true,
+          "nearest_existing_gnd_via": {
+            "xy_mm": [
+              38.675,
+              12.95
+            ],
+            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+            "distance_mm": 1.220912
+          }
+        },
+        "mutual": {
+          "via_centers_mm": 0.783023,
+          "via_a_to_trace_b_center_mm": 0.783023,
+          "via_b_to_trace_a_center_mm": 0.355317,
+          "front_trace_center_separation_mm": 0.355317
+        },
+        "shortfall_mm": {
+          "via_b_to_trace_a_center_mm": 0.032783
+        }
+      }
+    },
+    "all_three_distinct_standard_via_layouts": 0,
+    "best_three": null
+  },
+  "original_fanout_restoration": [
+    {
+      "group": "A8",
+      "original_net": "LPDDR4_DQ2_A",
+      "omission_escape": null
+    },
+    {
+      "group": "B7",
+      "original_net": "LPDDR4_DM0_A",
+      "omission_escape": {
+        "xy_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            39.55,
+            13.55
+          ],
+          [
+            39.55,
+            13.525
+          ],
+          [
+            39.525,
+            13.5
+          ],
+          [
+            39.525,
+            13.45
+          ],
+          [
+            39.5,
+            13.425
+          ],
+          [
+            39.5,
+            12.9
+          ]
+        ],
+        "length_mm": 1.307107,
+        "end_mm": [
+          39.5,
+          12.9
+        ]
+      },
+      "replacement_moved_site": null,
+      "candidate_count": 0,
+      "closest_blockers": {
+        "via": {
+          "xy_mm": [
+            39.5,
+            14.15
+          ],
+          "hits": [
+            {
+              "kind": "via",
+              "obstacle_kind": "pad",
+              "layer": "F.Cu",
+              "uuid": "563c52a8-9ad2-4a3c-be3f-5fcee713ded2",
+              "net": "GND",
+              "object_start_mm": [
+                39.5,
+                14.5
+              ],
+              "object_end_mm": [
+                39.5,
+                14.5
+              ],
+              "required_center_distance_mm": 0.55,
+              "available_center_distance_mm": 0.35,
+              "shortfall_mm": 0.2
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "pad_only_upper_bound_screen": {
+    "0.4": {
+      "nodes": 25,
+      "shortest": {
+        "xy_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            39.85,
+            14.0
+          ],
+          [
+            39.625,
+            13.775
+          ],
+          [
+            39.6,
+            13.775
+          ]
+        ],
+        "length_mm": 0.493198,
+        "end_mm": [
+          39.6,
+          13.775
+        ]
+      }
+    },
+    "0.6": {
+      "nodes": 57,
+      "shortest": {
+        "xy_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            39.85,
+            14.0
+          ],
+          [
+            39.625,
+            13.775
+          ],
+          [
+            39.6,
+            13.775
+          ],
+          [
+            39.575,
+            13.75
+          ],
+          [
+            39.4,
+            13.75
+          ]
+        ],
+        "length_mm": 0.703553,
+        "end_mm": [
+          39.4,
+          13.75
+        ]
+      }
+    },
+    "0.85": {
+      "nodes": 130,
+      "shortest": {
+        "xy_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            39.85,
+            14.0
+          ],
+          [
+            39.625,
+            13.775
+          ],
+          [
+            39.6,
+            13.775
+          ],
+          [
+            39.575,
+            13.75
+          ],
+          [
+            39.15,
+            13.75
+          ]
+        ],
+        "length_mm": 0.953553,
+        "end_mm": [
+          39.15,
+          13.75
+        ]
+      }
+    },
+    "1.1": {
+      "nodes": 176,
+      "shortest": {
+        "xy_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            39.85,
+            14.0
+          ],
+          [
+            39.625,
+            13.775
+          ],
+          [
+            39.6,
+            13.775
+          ],
+          [
+            39.575,
+            13.75
+          ],
+          [
+            38.9,
+            13.75
+          ]
+        ],
+        "length_mm": 1.203553,
+        "end_mm": [
+          38.9,
+          13.75
+        ]
+      }
+    }
+  },
+  "pads_and_power_ground_untouched_upper_bound_screen": {
+    "0.4": {
+      "nodes": 25,
+      "shortest": {
+        "xy_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            39.85,
+            14.0
+          ],
+          [
+            39.625,
+            13.775
+          ],
+          [
+            39.6,
+            13.775
+          ]
+        ],
+        "length_mm": 0.493198,
+        "end_mm": [
+          39.6,
+          13.775
+        ]
+      }
+    },
+    "0.6": {
+      "nodes": 57,
+      "shortest": {
+        "xy_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            39.85,
+            14.0
+          ],
+          [
+            39.625,
+            13.775
+          ],
+          [
+            39.6,
+            13.775
+          ],
+          [
+            39.575,
+            13.75
+          ],
+          [
+            39.4,
+            13.75
+          ]
+        ],
+        "length_mm": 0.703553,
+        "end_mm": [
+          39.4,
+          13.75
+        ]
+      }
+    },
+    "0.85": {
+      "nodes": 111,
+      "shortest": {
+        "xy_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            39.85,
+            14.0
+          ],
+          [
+            39.625,
+            13.775
+          ],
+          [
+            39.6,
+            13.775
+          ],
+          [
+            39.575,
+            13.75
+          ],
+          [
+            39.15,
+            13.75
+          ]
+        ],
+        "length_mm": 0.953553,
+        "end_mm": [
+          39.15,
+          13.75
+        ]
+      }
+    },
+    "1.1": {
+      "nodes": 133,
+      "shortest": {
+        "xy_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            39.85,
+            14.0
+          ],
+          [
+            39.625,
+            13.775
+          ],
+          [
+            39.6,
+            13.775
+          ],
+          [
+            39.575,
+            13.75
+          ],
+          [
+            38.9,
+            13.75
+          ]
+        ],
+        "length_mm": 1.203553,
+        "end_mm": [
+          38.9,
+          13.75
+        ]
+      }
+    }
+  },
+  "bga_pad_fence": {
+    "quadrants": [
+      {
+        "axes": [
+          -1,
+          -1
+        ],
+        "foreign_corner_pads": [
+          {
+            "pad": "B7",
+            "xy_mm": [
+              39.5,
+              14.0
+            ],
+            "uuid": "bba66681-d0d0-4275-b8ea-4329c51cd9f1",
+            "size_mm": [
+              0.25,
+              0.25
+            ],
+            "net": "LPDDR4_DM0_A"
+          },
+          {
+            "pad": "A8",
+            "xy_mm": [
+              40.0,
+              13.5
+            ],
+            "uuid": "181e2e1b-8e45-47eb-b7bb-3333f69c94ec",
+            "size_mm": [
+              0.25,
+              0.25
+            ],
+            "net": "LPDDR4_DQ2_A"
+          }
+        ],
+        "complete": false
+      },
+      {
+        "axes": [
+          -1,
+          1
+        ],
+        "foreign_corner_pads": [
+          {
+            "pad": "B7",
+            "xy_mm": [
+              39.5,
+              14.0
+            ],
+            "uuid": "bba66681-d0d0-4275-b8ea-4329c51cd9f1",
+            "size_mm": [
+              0.25,
+              0.25
+            ],
+            "net": "LPDDR4_DM0_A"
+          },
+          {
+            "pad": "C8",
+            "xy_mm": [
+              40.0,
+              14.5
+            ],
+            "uuid": "6c215ef7-be39-447f-998a-1c8064778a18",
+            "size_mm": [
+              0.25,
+              0.25
+            ],
+            "net": "LPDDR4_DQ3_A"
+          },
+          {
+            "pad": "C7",
+            "xy_mm": [
+              39.5,
+              14.5
+            ],
+            "uuid": "563c52a8-9ad2-4a3c-be3f-5fcee713ded2",
+            "size_mm": [
+              0.25,
+              0.25
+            ],
+            "net": "GND"
+          }
+        ],
+        "complete": true
+      },
+      {
+        "axes": [
+          1,
+          -1
+        ],
+        "foreign_corner_pads": [
+          {
+            "pad": "B9",
+            "xy_mm": [
+              40.5,
+              14.0
+            ],
+            "uuid": "324100a6-d600-43b4-a9ef-a6b9992e58cd",
+            "size_mm": [
+              0.25,
+              0.25
+            ],
+            "net": ""
+          },
+          {
+            "pad": "A8",
+            "xy_mm": [
+              40.0,
+              13.5
+            ],
+            "uuid": "181e2e1b-8e45-47eb-b7bb-3333f69c94ec",
+            "size_mm": [
+              0.25,
+              0.25
+            ],
+            "net": "LPDDR4_DQ2_A"
+          }
+        ],
+        "complete": false
+      },
+      {
+        "axes": [
+          1,
+          1
+        ],
+        "foreign_corner_pads": [
+          {
+            "pad": "B9",
+            "xy_mm": [
+              40.5,
+              14.0
+            ],
+            "uuid": "324100a6-d600-43b4-a9ef-a6b9992e58cd",
+            "size_mm": [
+              0.25,
+              0.25
+            ],
+            "net": ""
+          },
+          {
+            "pad": "C8",
+            "xy_mm": [
+              40.0,
+              14.5
+            ],
+            "uuid": "6c215ef7-be39-447f-998a-1c8064778a18",
+            "size_mm": [
+              0.25,
+              0.25
+            ],
+            "net": "LPDDR4_DQ3_A"
+          },
+          {
+            "pad": "C9",
+            "xy_mm": [
+              40.5,
+              14.5
+            ],
+            "uuid": "321bb04d-e41b-4b45-81c5-90b5322a53a5",
+            "size_mm": [
+              0.25,
+              0.25
+            ],
+            "net": "GND"
+          }
+        ],
+        "complete": true
+      }
+    ],
+    "through_via_center_limit": {
+      "required_drill_center_to_foreign_pad_mm": 0.475,
+      "optimistic_best_center_distance_mm": 0.357586,
+      "minimum_shortfall_mm": 0.117414
+    }
+  }
+}
