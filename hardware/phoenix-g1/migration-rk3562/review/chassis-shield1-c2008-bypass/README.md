@@ -2,7 +2,7 @@
 
 Nel PCB triplo `caa47a4070fc4df3a657b366643086547f7de85ae94e68b13e292a3d28040ffc`, la sezione stretta fra J2.P4 e C2008.2 può essere evitata. La ricerca estende la finestra all'inviluppo locale di J2 e impone di passare a est di x 75,55 mm fra y 21,25 e 22,75 mm. C2008, le reti MDI, i piani e le riserve restano fissi.
 
-Il percorso posteriore con obiettivo 0,225 mm, pista da 0,20 mm e attacchi centrati misura 17,362 mm. Sul PCB ricaricato, SHA-256 `305cef7a18803ea3c5426d2e1ee4224d7077e14dacdaf282bedbc6984885e468`, la distanza minima è **0,225001 mm**, quindi 25,001 µm sopra il minimo nominale. I punti limitanti includono J2.P5 ETH_MDI2_P, rame GND e un oggetto senza net. Il fronte non offre un percorso nella finestra. Sul retro, con passo 25 µm, non emergono percorsi a 0,230, 0,235 o 0,250 mm. Il coupon evita il passaggio stretto originale e mantiene margini da riesaminare insieme al futuro instradamento MDI.
+Il percorso posteriore con obiettivo 0,225 mm, pista da 0,20 mm e attacchi centrati misura 17,362 mm. Sul PCB ricaricato, SHA-256 `305cef7a18803ea3c5426d2e1ee4224d7077e14dacdaf282bedbc6984885e468`, la distanza minima è **0,225001 mm**, quindi 25,001 µm sopra il minimo nominale. I punti limitanti includono U23.1 ETH_MDI2_P, rame GND e un oggetto senza net. Il fronte non offre un percorso nella finestra. Sul retro, con passo 25 µm, non emergono percorsi a 0,230, 0,235 o 0,250 mm. Il coupon evita il passaggio stretto originale e mantiene margini da riesaminare insieme al futuro instradamento MDI.
 
 | Grandezza | Coupon 0,212163 mm | Aggiramento est |
 | --- | ---: | ---: |

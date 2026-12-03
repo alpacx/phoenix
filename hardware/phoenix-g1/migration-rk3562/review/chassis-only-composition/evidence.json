@@ -1,0 +1,206 @@
+{
+  "source_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "sha256": "289144f62925a658cb694f06023cf12078276be524cb3eaf2df07bd666ff5bc4",
+  "native_drc_per_signature": true,
+  "drc_counts": {
+    "via_dangling": 121
+  },
+  "open_joins": 287,
+  "open_nets": 188,
+  "retained_copper": 8895,
+  "added_copper": {
+    "SHIELD0": 1,
+    "SHIELD1": 57
+  },
+  "pairs": 919,
+  "preservation": {
+    "existing_pad_instances_preserved": 2008,
+    "existing_tracks_vias_preserved": 8895,
+    "explicitly_replaced_copper": {},
+    "added_tracks_vias": 58,
+    "existing_connected_pad_groups_preserved": 141
+  },
+  "planes": {
+    "In1.Cu": {
+      "delta_mm2": 0,
+      "projections_mm2": {
+        "SHIELD0": 0.6510012716265,
+        "SHIELD1": 3.011560512177
+      }
+    },
+    "In4.Cu": {
+      "delta_mm2": 0,
+      "projections_mm2": {
+        "SHIELD0": 0.6510012716265,
+        "SHIELD1": 3.011560512177
+      }
+    }
+  },
+  "cuts": {
+    "SHIELD0": {
+      "removed": 1,
+      "branch_reopened": true,
+      "other_branch_preserved": true,
+      "inherited_pairs_preserved": 917
+    },
+    "SHIELD1": {
+      "removed": 57,
+      "branch_reopened": true,
+      "other_branch_preserved": true,
+      "inherited_pairs_preserved": 917
+    }
+  },
+  "usb": {
+    "layout_sha256": "289144f62925a658cb694f06023cf12078276be524cb3eaf2df07bd666ff5bc4",
+    "selector_sha256": "3b39cf42dd30dd5c18a20fcce554d182d98656b10774aeb05a910601d339f05f",
+    "shared_parent_sha256": "02a1533baeddff4eacdbcbc8b6e6ea209aa1dd280f7ff08d73bccf7d0e228c8d",
+    "changed_footprint_poses": [
+      "C1011",
+      "C1305",
+      "C1602",
+      "C1610",
+      "C1614",
+      "C1618",
+      "C1619",
+      "C1622",
+      "C1625",
+      "C1626",
+      "C1629",
+      "C1632",
+      "C1633",
+      "C1645",
+      "C1681",
+      "C1682",
+      "C1683",
+      "C415",
+      "C424",
+      "C433",
+      "C443",
+      "C454",
+      "C512",
+      "C514",
+      "C517",
+      "C8003",
+      "L501",
+      "R1507",
+      "R1602",
+      "R2011",
+      "R2103",
+      "R2104",
+      "R424",
+      "R507",
+      "R508",
+      "R509",
+      "R514",
+      "R521",
+      "R524",
+      "R525",
+      "R526",
+      "R527",
+      "R528",
+      "TP11"
+    ],
+    "validated_layout_pairs": 919,
+    "validated_selector_pairs": 4,
+    "remaining_minimum_joins": 287,
+    "introduced_drc": [],
+    "scope": "Reloaded temporary combined PCB; source boards retained."
+  },
+  "clearances": {
+    "SHIELD0": {
+      "layer": "F.Cu",
+      "width_mm": 0.4,
+      "length_mm": 3.8606346628501385,
+      "closest": [
+        {
+          "label": "e2f50664-92e5-4511-ac18-e5e2bc5ac1bd",
+          "net": "EXP_I2C_SDA",
+          "gap_mm": 0.680052
+        }
+      ],
+      "annular_contact_mm2": {
+        "P10": 0.125118404292,
+        "SHIELD0": 0.0922830952585
+      }
+    },
+    "SHIELD1": {
+      "layer": "B.Cu",
+      "width_mm": 0.2,
+      "length_mm": 17.361561792229338,
+      "closest": [
+        {
+          "label": "0d31f15d-18bb-4a15-9112-c8fb686ece83",
+          "net": "GND",
+          "gap_mm": 0.225001
+        },
+        {
+          "label": "d6ef764c-bd62-4ab4-82c6-22aa1604987c",
+          "net": "GND",
+          "gap_mm": 0.225001
+        },
+        {
+          "label": "U23.1",
+          "net": "ETH_MDI2_P",
+          "gap_mm": 0.225001
+        },
+        {
+          "label": "U23.10",
+          "net": "",
+          "gap_mm": 0.225001
+        },
+        {
+          "label": "J2.P8",
+          "net": "ETH_MDI3_P",
+          "gap_mm": 0.230543
+        },
+        {
+          "label": "J2.P6",
+          "net": "ETH_MDI2_N",
+          "gap_mm": 0.232806
+        },
+        {
+          "label": "C2008.1",
+          "net": "WIFI_XIN",
+          "gap_mm": 0.233208
+        },
+        {
+          "label": "9d52d413-cf47-48cd-b307-1294385ded6e",
+          "net": "GND",
+          "gap_mm": 0.466206
+        }
+      ],
+      "annular_contact_mm2": {
+        "P10": 0.061609379558,
+        "SHIELD1": 0.045884633054
+      }
+    }
+  },
+  "pad_partition": {
+    "nets_before_after": [
+      285,
+      285
+    ],
+    "changed": {
+      "CHASSIS": {
+        "before_only": [
+          [
+            "1aa0b31e-3491-44dd-b766-2d682bec9e76"
+          ],
+          [
+            "4ca2842a-500c-40c7-bda0-e18920f251ae"
+          ],
+          [
+            "bf8f7714-7a15-4061-b382-88289b61002c"
+          ]
+        ],
+        "after_only": [
+          [
+            "1aa0b31e-3491-44dd-b766-2d682bec9e76",
+            "4ca2842a-500c-40c7-bda0-e18920f251ae",
+            "bf8f7714-7a15-4061-b382-88289b61002c"
+          ]
+        ]
+      }
+    }
+  }
+}
