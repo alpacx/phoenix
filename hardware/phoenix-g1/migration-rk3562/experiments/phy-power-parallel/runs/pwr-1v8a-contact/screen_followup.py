@@ -17,7 +17,7 @@ LAYERS = (pcb.F_Cu, pcb.In2_Cu, pcb.In3_Cu, pcb.B_Cu)
 CLEARANCE_NM = 199999
 
 
-def obstacle_shapes(board, area, omitted_nets):
+def obstacle_shapes(board, area, omitted_nets, layers=LAYERS):
     objects = [*board.GetTracks(), *(a for f in board.GetFootprints() for a in f.Pads())]
     for item in objects:
         if not area.Intersects(item.GetBoundingBox()) or item.GetNetname() in omitted_nets:
@@ -25,7 +25,7 @@ def obstacle_shapes(board, area, omitted_nets):
         label = item.m_Uuid.AsString()
         if isinstance(item, pcb.PAD):
             label = item.GetParentFootprint().GetReference() + "." + item.GetNumber()
-        for layer in LAYERS:
+        for layer in layers:
             if item.IsOnLayer(layer):
                 yield (label, item.GetNetname(), board.GetLayerName(layer), item.GetEffectiveShape(layer))
 
@@ -91,6 +91,14 @@ def main():
         for x in ((61650000, 62100000), (60950000, 61400000))
     )
     pmu_pairs = [(math.dist(a, b), a, b) for a in pmu_sites for b in sys_sites]
+    extended_area = box((59750000, 11750000), (5250000, 5900000))
+    extended = [entry for entry in obstacle_shapes(board, extended_area, {"+3V3_PMU"}, LAYERS + (pcb.In4_Cu,))
+                if not entry[0].startswith(pmu_rework)]
+    pmu_extended = list(via_grid(board, extended, (61650000, 63900000), (13150000, 16300000)))
+    sys_extended = list(via_grid(board, extended, (60500000, 61400000), (12950000, 15050000)))
+    ext_a = [xy for xy, blockers in pmu_extended if not blockers]
+    ext_b = [xy for xy, blockers in sys_extended if not blockers]
+    extended_pairs = [(math.dist(a, b), a, b) for a in ext_a for b in ext_b]
     report = {
         "board_sha256": sha,
         "radial_toes_by_u4_pad": radial,
@@ -113,6 +121,12 @@ def main():
             "individual_pmu_sites": len(pmu_sites), "individual_sys_sites": len(sys_sites),
             "pairs_with_center_separation_at_least_650_um": sum(distance >= 650000 for distance, _, _ in pmu_pairs),
             "maximum_pair_separation_and_sites_nm": max(pmu_pairs),
+        },
+        "pmu_extended_with_in4_sys_trunk": {
+            "tested_pmu_sites": len(pmu_extended), "tested_sys_sites": len(sys_extended),
+            "individual_pmu_sites": len(ext_a), "individual_sys_sites": len(ext_b),
+            "pairs_with_center_separation_at_least_650_um": sum(distance >= 650000 for distance, _, _ in extended_pairs),
+            "maximum_pair_separation_and_sites_nm": max(extended_pairs, default=None),
         },
         "scope": "Local geometry screen on F.Cu, In2, In3 and B.Cu. No actual routing, plane refill or PCB modification.",
     }

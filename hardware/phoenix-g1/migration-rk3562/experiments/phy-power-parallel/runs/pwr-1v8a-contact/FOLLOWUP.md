@@ -36,3 +36,24 @@ Il coupon SW2 porta L402 a (54,150; 9,150) mm, lo ruota di 180° e sposta C421 a
 Sul ramo indipendente +3V3_PMU, lo schermo riposiziona la via di +3V3_SYS di U4.30 per cercare spazio accanto a U4.31. Su griglia da 25 µm risultano validi singolarmente 56 siti PMU e 46 SYS. La massima separazione dei centri è 0,601 mm contro i 0,650 mm richiesti per due vie da 0,45 mm con 0,20 mm di distanza. Nessuna coppia della finestra passa il controllo congiunto. [Schermo](followup-screen.json)
 
 I coupon SW1 e SW2 sono respinti prima delle verifiche complete di resistenza, ritorni e USB. Il checkpoint contact conserva il PCB verificato. Per riprodurre le copie usare la procedura del coupon VDC e invocare lo script corrispondente con il PCB contact e la destinazione.
+
+## +3V3_PMU/SYS con due vie sfalsate
+
+La ricerca estesa a passo 25 µm raggiunge x = 63,900 mm e y = 16,300 mm sul lato PMU, e x = 60,500 mm e y = 15,050 mm sul lato SYS. Inserendo nello schermo anche il tronco SYS in In4, il modello trova zero siti singoli sui 11.557 PMU e 3.145 SYS. Lo schermo rimuove soltanto la via SYS di U4.30 e i raccordi locali F/B. Conserva il tronco esistente e le altre reti. [Risultati](followup-screen.json)
+
+La copia geometrica verifica su KiCad i siti (61,800; 13,150) mm per PMU e (61,225; 13,325) mm per SYS con nuovi rami SYS su F.Cu, B.Cu e In4. Il PCB ricaricato rimane a 288 unioni aperte. Il DRC aggiunge 17 violazioni, fra cui la distanza fra le vie e due corti PMU con il tronco SYS in In4. La copia si ferma prima dei test USB e dei ritorni. [Geometria](probe_pmu_stagger_geometry.py) · [DRC nativo](pmu-stagger-drc.json)
+
+Il percorso senza nuove vie da U4.31 a una transizione esistente del gruppo PMU sulla faccia frontale è stato cercato con il router del progetto. Anche il ramo indipendente U4.26 verso il tronco +1V1_LPDDR4 su In3 si blocca in partenza nel modello. I due esiti sono riproducibili dal repository con il Python di KiCad e le opzioni seguenti, usando le netclass correnti.
+
+```sh
+H=hardware/phoenix-g1
+SOURCE="$H/migration-rk3562/experiments/phy-power-parallel/runs/pwr-1v8a-contact/phy-joint.kicad_pcb"
+"$PY" "$H/tools/route_open_join.py" "$SOURCE" /tmp/pmu-check.kicad_pcb \
+  --a U4.31 --b c599e01f-6b78-4d4d-9cc3-f161a181cad6 --layers F \
+  --width .2 --clearance .2 --grid .025 --margin 2 --guard .45 --dry
+"$PY" "$H/tools/route_open_join.py" "$SOURCE" /tmp/ddr-check.kicad_pcb \
+  --a U4.26 --b 80047388-aa26-4b9e-af09-eeeb404b9632 --layers F,In2,In3,B \
+  --width .2 --clearance .2 --grid .025 --margin 2 --guard .45 --dry
+```
+
+Per riprodurre la copia sfalsata seguire la procedura del coupon VDC e chiamare `probe_pmu_stagger_geometry.py` con il PCB contact e la destinazione.
