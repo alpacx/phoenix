@@ -1,0 +1,563 @@
+{
+  "board_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "net": "LPDDR4_DQ1_A",
+  "u1_land": {
+    "xy_mm": [
+      40.0,
+      14.0
+    ],
+    "uuid": "7bdb94d8-cb18-4122-bc1a-8b6929fd640b",
+    "pad_only": true
+  },
+  "u2_connected_via": {
+    "xy_mm": [
+      26.8,
+      3.8
+    ],
+    "uuid": "32cd8aa3-c7b4-490c-bd92-6b1ace5f1e00"
+  },
+  "grid_mm": 0.025,
+  "span_per_axis_mm": 1.8,
+  "front_width_mm": 0.0762,
+  "proposed_via_land_and_drill_mm": [
+    0.45,
+    0.2
+  ],
+  "existing_object_guards": {
+    "ddr_front_copper_mm": 0.0762,
+    "non_ddr_and_internal_copper_mm": 0.2,
+    "holes_mm": 0.25
+  },
+  "full_layer_screen": {
+    "via_sites_examined": 20406,
+    "fanout_candidate_paths": 0,
+    "extra_multibend_paths": 0,
+    "closest_blockers": {
+      "via": {
+        "xy_mm": [
+          39.5,
+          12.825
+        ],
+        "hits": [
+          {
+            "kind": "via",
+            "obstacle_kind": "track",
+            "layer": "In2.Cu",
+            "uuid": "58877b57-bd40-4857-90e0-ca1e703fd44f",
+            "net": "EXP_GPIO1",
+            "object_start_mm": [
+              38.875,
+              12.45
+            ],
+            "object_end_mm": [
+              47.7,
+              12.45
+            ],
+            "required_center_distance_mm": 0.525,
+            "available_center_distance_mm": 0.375,
+            "shortfall_mm": 0.15
+          }
+        ]
+      }
+    },
+    "via_centers_clear_of_obstacles": 0,
+    "vias_with_front_fanout": 0,
+    "valid_site_examples": []
+  },
+  "front_only_screen": {
+    "via_sites_examined": 20406,
+    "fanout_candidate_paths": 0,
+    "extra_multibend_paths": 0,
+    "closest_blockers": {
+      "front": {
+        "xy_mm": [
+          40.6,
+          12.925
+        ],
+        "path_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            40.6,
+            12.925
+          ]
+        ],
+        "hits": [
+          {
+            "kind": "front_stub",
+            "obstacle_kind": "via",
+            "layer": "F.Cu",
+            "uuid": "e8e760e8-7d0d-46d1-9b51-54267f50433b",
+            "net": "LPDDR4_A0_A",
+            "object_start_mm": [
+              40.5,
+              13.5
+            ],
+            "object_end_mm": [
+              40.5,
+              13.5
+            ],
+            "required_center_distance_mm": 0.3881,
+            "available_center_distance_mm": 0.192916,
+            "shortfall_mm": 0.195184
+          }
+        ]
+      },
+      "via": {
+        "xy_mm": [
+          40.125,
+          13.025
+        ],
+        "hits": [
+          {
+            "kind": "via",
+            "obstacle_kind": "via",
+            "layer": "F.Cu",
+            "uuid": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6",
+            "net": "LPDDR4_DQ2_A",
+            "object_start_mm": [
+              39.9,
+              13.35
+            ],
+            "object_end_mm": [
+              39.9,
+              13.35
+            ],
+            "required_center_distance_mm": 0.575,
+            "available_center_distance_mm": 0.395285,
+            "shortfall_mm": 0.179715
+          }
+        ]
+      }
+    },
+    "via_centers_clear_of_obstacles": 2499,
+    "vias_with_front_fanout": 0,
+    "valid_site_examples": []
+  },
+  "other_layer_blockers_of_front_complete_sites": [],
+  "bare_front_crown_screen": {
+    "north": {
+      "count": 0,
+      "shortest": null
+    },
+    "south": {
+      "count": 0,
+      "shortest": null
+    },
+    "west": {
+      "count": 0,
+      "shortest": null
+    },
+    "east": {
+      "count": 0,
+      "shortest": null
+    }
+  },
+  "bare_front_local_screen": {
+    "number_of_reached_points_in_1p2mm_square": 303,
+    "reached_extent_mm": [
+      39.725,
+      13.7,
+      40.225,
+      14.3
+    ],
+    "farthest_points_with_paths": [
+      {
+        "xy_mm": [
+          39.825,
+          14.3
+        ],
+        "path_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            40.0,
+            14.125
+          ],
+          [
+            39.825,
+            14.3
+          ]
+        ],
+        "chord_mm": 0.347311
+      },
+      {
+        "xy_mm": [
+          39.8,
+          14.275
+        ],
+        "path_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            40.0,
+            14.075
+          ],
+          [
+            39.8,
+            14.275
+          ]
+        ],
+        "chord_mm": 0.340037
+      },
+      {
+        "xy_mm": [
+          40.2,
+          14.275
+        ],
+        "path_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            40.0,
+            14.075
+          ],
+          [
+            40.2,
+            14.275
+          ]
+        ],
+        "chord_mm": 0.340037
+      },
+      {
+        "xy_mm": [
+          39.725,
+          14.2
+        ],
+        "path_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            39.925,
+            14.0
+          ],
+          [
+            39.725,
+            14.2
+          ]
+        ],
+        "chord_mm": 0.340037
+      },
+      {
+        "xy_mm": [
+          39.775,
+          14.25
+        ],
+        "path_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            40.0,
+            14.025
+          ],
+          [
+            39.775,
+            14.25
+          ]
+        ],
+        "chord_mm": 0.336341
+      },
+      {
+        "xy_mm": [
+          40.225,
+          14.25
+        ],
+        "path_mm": [
+          [
+            40.0,
+            14.0
+          ],
+          [
+            40.0,
+            14.025
+          ],
+          [
+            40.225,
+            14.25
+          ]
+        ],
+        "chord_mm": 0.336341
+      }
+    ],
+    "straight_probe_by_direction": {
+      "north": {
+        "last_clear_mm": [
+          40.0,
+          13.75
+        ],
+        "first_blocked_mm": [
+          40.0,
+          13.725
+        ],
+        "distance_clear_mm": 0.25,
+        "first_blockers": [
+          {
+            "kind": "front_stub",
+            "obstacle_kind": "pad",
+            "layer": "F.Cu",
+            "uuid": "181e2e1b-8e45-47eb-b7bb-3333f69c94ec",
+            "net": "LPDDR4_DQ2_A",
+            "object_start_mm": [
+              40.0,
+              13.5
+            ],
+            "object_end_mm": [
+              40.0,
+              13.5
+            ],
+            "required_center_distance_mm": 0.2393,
+            "available_center_distance_mm": 0.225,
+            "shortfall_mm": 0.0143
+          }
+        ]
+      },
+      "south": {
+        "last_clear_mm": [
+          40.0,
+          14.25
+        ],
+        "first_blocked_mm": [
+          40.0,
+          14.275
+        ],
+        "distance_clear_mm": 0.25,
+        "first_blockers": [
+          {
+            "kind": "front_stub",
+            "obstacle_kind": "via",
+            "layer": "F.Cu",
+            "uuid": "5bbc61c5-9bf8-475e-9c74-ffa76a832d7d",
+            "net": "LPDDR4_DQ3_A",
+            "object_start_mm": [
+              40.03,
+              14.646969
+            ],
+            "object_end_mm": [
+              40.03,
+              14.646969
+            ],
+            "required_center_distance_mm": 0.3881,
+            "available_center_distance_mm": 0.373177,
+            "shortfall_mm": 0.014923
+          },
+          {
+            "kind": "front_stub",
+            "obstacle_kind": "pad",
+            "layer": "F.Cu",
+            "uuid": "6c215ef7-be39-447f-998a-1c8064778a18",
+            "net": "LPDDR4_DQ3_A",
+            "object_start_mm": [
+              40.0,
+              14.5
+            ],
+            "object_end_mm": [
+              40.0,
+              14.5
+            ],
+            "required_center_distance_mm": 0.2393,
+            "available_center_distance_mm": 0.225,
+            "shortfall_mm": 0.0143
+          }
+        ]
+      },
+      "west": {
+        "last_clear_mm": [
+          39.875,
+          14.0
+        ],
+        "first_blocked_mm": [
+          39.85,
+          14.0
+        ],
+        "distance_clear_mm": 0.125,
+        "first_blockers": [
+          {
+            "kind": "front_stub",
+            "obstacle_kind": "via",
+            "layer": "F.Cu",
+            "uuid": "16e15de3-48a3-4595-9dc8-ee3f5b10897d",
+            "net": "LPDDR4_DM0_A",
+            "object_start_mm": [
+              39.5,
+              13.85
+            ],
+            "object_end_mm": [
+              39.5,
+              13.85
+            ],
+            "required_center_distance_mm": 0.3881,
+            "available_center_distance_mm": 0.380789,
+            "shortfall_mm": 0.007311
+          }
+        ]
+      },
+      "east": {
+        "last_clear_mm": [
+          40.125,
+          14.0
+        ],
+        "first_blocked_mm": [
+          40.15,
+          14.0
+        ],
+        "distance_clear_mm": 0.125,
+        "first_blockers": [
+          {
+            "kind": "front_stub",
+            "obstacle_kind": "pad",
+            "layer": "F.Cu",
+            "uuid": "324100a6-d600-43b4-a9ef-a6b9992e58cd",
+            "net": "",
+            "object_start_mm": [
+              40.5,
+              14.0
+            ],
+            "object_end_mm": [
+              40.5,
+              14.0
+            ],
+            "required_center_distance_mm": 0.3631,
+            "available_center_distance_mm": 0.35,
+            "shortfall_mm": 0.0131
+          }
+        ]
+      },
+      "northwest": {
+        "last_clear_mm": [
+          39.9,
+          13.9
+        ],
+        "first_blocked_mm": [
+          39.875,
+          13.875
+        ],
+        "distance_clear_mm": 0.141421,
+        "first_blockers": [
+          {
+            "kind": "front_stub",
+            "obstacle_kind": "via",
+            "layer": "F.Cu",
+            "uuid": "16e15de3-48a3-4595-9dc8-ee3f5b10897d",
+            "net": "LPDDR4_DM0_A",
+            "object_start_mm": [
+              39.5,
+              13.85
+            ],
+            "object_end_mm": [
+              39.5,
+              13.85
+            ],
+            "required_center_distance_mm": 0.3881,
+            "available_center_distance_mm": 0.375832,
+            "shortfall_mm": 0.012268
+          }
+        ]
+      },
+      "northeast": {
+        "last_clear_mm": [
+          40.175,
+          13.825
+        ],
+        "first_blocked_mm": [
+          40.2,
+          13.8
+        ],
+        "distance_clear_mm": 0.247487,
+        "first_blockers": [
+          {
+            "kind": "front_stub",
+            "obstacle_kind": "pad",
+            "layer": "F.Cu",
+            "uuid": "324100a6-d600-43b4-a9ef-a6b9992e58cd",
+            "net": "",
+            "object_start_mm": [
+              40.5,
+              14.0
+            ],
+            "object_end_mm": [
+              40.5,
+              14.0
+            ],
+            "required_center_distance_mm": 0.3631,
+            "available_center_distance_mm": 0.360555,
+            "shortfall_mm": 0.002545
+          }
+        ]
+      },
+      "southwest": {
+        "last_clear_mm": [
+          39.775,
+          14.225
+        ],
+        "first_blocked_mm": [
+          39.75,
+          14.25
+        ],
+        "distance_clear_mm": 0.318198,
+        "first_blockers": [
+          {
+            "kind": "front_stub",
+            "obstacle_kind": "pad",
+            "layer": "F.Cu",
+            "uuid": "563c52a8-9ad2-4a3c-be3f-5fcee713ded2",
+            "net": "GND",
+            "object_start_mm": [
+              39.5,
+              14.5
+            ],
+            "object_end_mm": [
+              39.5,
+              14.5
+            ],
+            "required_center_distance_mm": 0.3631,
+            "available_center_distance_mm": 0.353553,
+            "shortfall_mm": 0.009547
+          }
+        ]
+      },
+      "southeast": {
+        "last_clear_mm": [
+          40.175,
+          14.175
+        ],
+        "first_blocked_mm": [
+          40.2,
+          14.2
+        ],
+        "distance_clear_mm": 0.247487,
+        "first_blockers": [
+          {
+            "kind": "front_stub",
+            "obstacle_kind": "pad",
+            "layer": "F.Cu",
+            "uuid": "324100a6-d600-43b4-a9ef-a6b9992e58cd",
+            "net": "",
+            "object_start_mm": [
+              40.5,
+              14.0
+            ],
+            "object_end_mm": [
+              40.5,
+              14.0
+            ],
+            "required_center_distance_mm": 0.3631,
+            "available_center_distance_mm": 0.360555,
+            "shortfall_mm": 0.002545
+          }
+        ]
+      }
+    }
+  }
+}
