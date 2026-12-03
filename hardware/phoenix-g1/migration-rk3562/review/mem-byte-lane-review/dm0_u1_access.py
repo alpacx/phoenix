@@ -189,147 +189,152 @@ def measure(path):
     return {"xy_mm":path,"length_mm":round(total,6),"old_in4_uncovered_mm":round(void,6),
             "old_in4_maximum_gap_mm":round(longest,6)}
 
-cases={}
-for label,removed in (("fixed",()),
-                      ("only_dq12_omitted",(old_dq_vias[targets[0]],)),
-                      ("only_dq15_omitted",(old_dq_vias[targets[1]],)),
-                      ("both_omitted",tuple(old_dq_vias.values()))):
-    path,diagnostics=find(start,gate,collect_in3(removed),bounds)
-    cases[label]={"route":measure(path),"diagnostics":diagnostics}
-original_obstacles=collect_in3()
-opposite,opposite_diagnostics=find(memory_via,far_gate,original_obstacles,bounds)
-def relocate(removed,scenario):
-    dm=cases[scenario]["route"]
-    assert dm
-    dm_path=dm["xy_mm"]
-    prior.net_names=list(removed)
-    prior.replaced={name:original[name] for name in removed}
-    prior.fixed={layer:prior.obstacles(layer) for layer in prior.active_layers}
-    prior.removed_by_net={key:released[key] for key in removed}
-    prior.removed_all=set.union(*prior.removed_by_net.values())
-    for a,b in zip(dm_path,dm_path[1:]):
-        row=prior.obstacle(None,a,b,.1,0,inner,"proposed_dm0")
-        row["net"]=net
-        prior.fixed[inner].append(row)
-    data=prior.configuration(True)
-    for row in data["individual"].values():
-        row["via_sites_clear_before_dm"]=row.pop("via_sites_clear_without_dqs_only")
-        row["via_sites_clear_with_dm"]=row.pop("via_sites_clear_with_dqs")
-        row["nearest_sites_before_dm"]=row.pop("nearest_sites_before_dqs")
-        row["old_via_test_without_dm"]=row.pop("old_via_test_without_dqs")
-        row["best_with_moved_old_fanouts_removed"]=row.pop("best_with_all_five_old_fanouts_removed")
-    solution=data["joint"]["selected_fanouts"]
-    recomputed=None
-    if solution:
-        extra=[]
-        for name,row in solution.items():
-            a=row["via_xy_mm"]
-            extra.append(("candidate:"+name,name,a,a,.525,.225,.1))
-        obs=collect_in3(tuple(old_dq_vias[name] for name in removed),extra)
-        recomputed,_=find(start,gate,obs,bounds)
-        assert recomputed
-    return {"moved_group_names":removed,"search":data,"recomputed_dm_route":measure(recomputed)}
+def main():
+    cases={}
+    for label,removed in (("fixed",()),
+                          ("only_dq12_omitted",(old_dq_vias[targets[0]],)),
+                          ("only_dq15_omitted",(old_dq_vias[targets[1]],)),
+                          ("both_omitted",tuple(old_dq_vias.values()))):
+        path,diagnostics=find(start,gate,collect_in3(removed),bounds)
+        cases[label]={"route":measure(path),"diagnostics":diagnostics}
+    original_obstacles=collect_in3()
+    opposite,opposite_diagnostics=find(memory_via,far_gate,original_obstacles,bounds)
+    def relocate(removed,scenario):
+        dm=cases[scenario]["route"]
+        assert dm
+        dm_path=dm["xy_mm"]
+        prior.net_names=list(removed)
+        prior.replaced={name:original[name] for name in removed}
+        prior.fixed={layer:prior.obstacles(layer) for layer in prior.active_layers}
+        prior.removed_by_net={key:released[key] for key in removed}
+        prior.removed_all=set.union(*prior.removed_by_net.values())
+        for a,b in zip(dm_path,dm_path[1:]):
+            row=prior.obstacle(None,a,b,.1,0,inner,"proposed_dm0")
+            row["net"]=net
+            prior.fixed[inner].append(row)
+        data=prior.configuration(True)
+        for row in data["individual"].values():
+            row["via_sites_clear_before_dm"]=row.pop("via_sites_clear_without_dqs_only")
+            row["via_sites_clear_with_dm"]=row.pop("via_sites_clear_with_dqs")
+            row["nearest_sites_before_dm"]=row.pop("nearest_sites_before_dqs")
+            row["old_via_test_without_dm"]=row.pop("old_via_test_without_dqs")
+            row["best_with_moved_old_fanouts_removed"]=row.pop("best_with_all_five_old_fanouts_removed")
+        solution=data["joint"]["selected_fanouts"]
+        recomputed=None
+        if solution:
+            extra=[]
+            for name,row in solution.items():
+                a=row["via_xy_mm"]
+                extra.append(("candidate:"+name,name,a,a,.525,.225,.1))
+            obs=collect_in3(tuple(old_dq_vias[name] for name in removed),extra)
+            recomputed,_=find(start,gate,obs,bounds)
+            assert recomputed
+        return {"moved_group_names":removed,"search":data,"recomputed_dm_route":measure(recomputed)}
 
-def jointly_design():
-    prior.net_names=list(targets)
-    prior.replaced={name:original[name] for name in targets}
-    prior.fixed={layer:prior.obstacles(layer) for layer in prior.active_layers}
-    prior.removed_by_net=released
-    prior.removed_all=set.union(*released.values())
-    sites={}
-    for name in targets:
-        options,_=prior.assess(name,True)
-        sites[name]={}
-        for option in options:
-            sites[name].setdefault(option["via_xy_mm"],[]).append(option)
-    attempts=[]
-    candidates=[]
-    for a,b in product(*(sites[name] for name in targets)):
-        front_choice=next(((x,y) for x,y in product(sites[targets[0]][a],sites[targets[1]][b])
-                            if prior.paths_fit((a,x["path_mm"]),(b,y["path_mm"]))),None)
-        if front_choice is None:
-            continue
-        extra=[("replacement:"+name,name,xy,xy,.525,.225,.1)
-               for name,xy in zip(targets,(a,b))]
-        dm,fail=find(start,gate,collect_in3(old_dq_vias.values(),extra),bounds)
-        attempt={"sites_mm":dict(zip(targets,(a,b))),"success":bool(dm),"failure":fail}
-        attempts.append(attempt)
-        if dm:
-            data={"front_fanouts":{name:prior.describe(name,row)
-                                  for name,row in zip(targets,front_choice)},
-                  "dm_route":measure(dm)}
-            score=sum(row["cost"][0] for row in front_choice),data["dm_route"]["length_mm"]
-            candidates.append((score,data))
-    return {"front_sites_per_net":{name:len(options) for name,options in sites.items()},
-            "checked_front_compatible_distinct_via_layouts":len(attempts),
-            "widest_center_spacing_among_compatible_dq_vias_mm":round(max(
-                (math.dist(*row["sites_mm"].values()) for row in attempts),default=0),6),
-            "required_center_spacing_for_a_clear_direct_pass_between_dq_vias_mm":1.05,
-            "layouts_with_dm_access":len(candidates),"attempts":attempts,
-            "best":min(candidates,key=lambda row:row[0])[1] if candidates else None}
+    def jointly_design():
+        prior.net_names=list(targets)
+        prior.replaced={name:original[name] for name in targets}
+        prior.fixed={layer:prior.obstacles(layer) for layer in prior.active_layers}
+        prior.removed_by_net=released
+        prior.removed_all=set.union(*released.values())
+        sites={}
+        for name in targets:
+            options,_=prior.assess(name,True)
+            sites[name]={}
+            for option in options:
+                sites[name].setdefault(option["via_xy_mm"],[]).append(option)
+        attempts=[]
+        candidates=[]
+        for a,b in product(*(sites[name] for name in targets)):
+            front_choice=next(((x,y) for x,y in product(sites[targets[0]][a],sites[targets[1]][b])
+                                if prior.paths_fit((a,x["path_mm"]),(b,y["path_mm"]))),None)
+            if front_choice is None:
+                continue
+            extra=[("replacement:"+name,name,xy,xy,.525,.225,.1)
+                   for name,xy in zip(targets,(a,b))]
+            dm,fail=find(start,gate,collect_in3(old_dq_vias.values(),extra),bounds)
+            attempt={"sites_mm":dict(zip(targets,(a,b))),"success":bool(dm),"failure":fail}
+            attempts.append(attempt)
+            if dm:
+                data={"front_fanouts":{name:prior.describe(name,row)
+                                      for name,row in zip(targets,front_choice)},
+                      "dm_route":measure(dm)}
+                score=sum(row["cost"][0] for row in front_choice),data["dm_route"]["length_mm"]
+                candidates.append((score,data))
+        return {"front_sites_per_net":{name:len(options) for name,options in sites.items()},
+                "checked_front_compatible_distinct_via_layouts":len(attempts),
+                "widest_center_spacing_among_compatible_dq_vias_mm":round(max(
+                    (math.dist(*row["sites_mm"].values()) for row in attempts),default=0),6),
+                "required_center_spacing_for_a_clear_direct_pass_between_dq_vias_mm":1.05,
+                "layouts_with_dm_access":len(candidates),"attempts":attempts,
+                "best":min(candidates,key=lambda row:row[0])[1] if candidates else None}
 
-def clearance_summary(path):
-    records={}
-    for a,b in zip(path,path[1:]):
-        for uid,name,c,d,_,cu,dr in original_obstacles:
-            dist=base.segment_distance(a,b,c,d)
-            kind=("ddr" if name.startswith("LPDDR4_") else "ground" if name=="GND"
-                  else "power" if name.startswith(("+","VDD")) else "other")
-            for key,gap in [(kind+"_copper",dist-cu-.1)] if cu else []:
-                if key not in records or gap<records[key]["edge_gap_mm"]:
-                    records[key]={"net":name,"uuid":uid,"edge_gap_mm":round(gap,6)}
-            if dr:
-                gap=dist-dr-.1
-                if "drill" not in records or gap<records["drill"]["edge_gap_mm"]:
-                    records["drill"]={"net":name,"uuid":uid,"edge_gap_mm":round(gap,6)}
-    return records
+    def clearance_summary(path):
+        records={}
+        for a,b in zip(path,path[1:]):
+            for uid,name,c,d,_,cu,dr in original_obstacles:
+                dist=base.segment_distance(a,b,c,d)
+                kind=("ddr" if name.startswith("LPDDR4_") else "ground" if name=="GND"
+                      else "power" if name.startswith(("+","VDD")) else "other")
+                for key,gap in [(kind+"_copper",dist-cu-.1)] if cu else []:
+                    if key not in records or gap<records[key]["edge_gap_mm"]:
+                        records[key]={"net":name,"uuid":uid,"edge_gap_mm":round(gap,6)}
+                if dr:
+                    gap=dist-dr-.1
+                    if "drill" not in records or gap<records["drill"]["edge_gap_mm"]:
+                        records["drill"]={"net":name,"uuid":uid,"edge_gap_mm":round(gap,6)}
+        return records
 
-reserved_pair=[
-    ("reserved_dqs_p","LPDDR4_DQS0P_A",(34.2,11.25),(37.5,11.25),.4,.1,0),
-    ("reserved_dqs_n","LPDDR4_DQS0N_A",(34.2,11.65),(37.5,11.65),.4,.1,0),
-]
-experimental_obs=collect_in3(extra=reserved_pair,ddr_copper=.0762)
+    reserved_pair=[
+        ("reserved_dqs_p","LPDDR4_DQS0P_A",(34.2,11.25),(37.5,11.25),.4,.1,0),
+        ("reserved_dqs_n","LPDDR4_DQS0N_A",(34.2,11.65),(37.5,11.65),.4,.1,0),
+    ]
+    experimental_obs=collect_in3(extra=reserved_pair,ddr_copper=.0762)
 
-def trial_merge(x_value):
-    dest=x_value,gate[1]
-    path,diagnostics=find(start,dest,experimental_obs,bounds)
-    if path is None:
-        return {"join_mm":dest,"route":None,"diagnostics":diagnostics}
-    a,b=path[-2:]
-    dx,dy=b[0]-a[0],b[1]-a[1]
-    angle=math.degrees(math.acos(max(-1.,min(1.,-dx/math.hypot(dx,dy)))))
-    combined=[*path,far_gate] if dest!=far_gate else path
-    crossings=any(base.segment_distance(a,b,c,d)<1e-8 for i,(a,b) in enumerate(zip(combined,combined[1:]))
-                  for c,d in list(zip(combined,combined[1:]))[i+2:])
-    dqs_gap=min(base.segment_distance(a,b,c,d)-.2
-                for a,b in zip(combined,combined[1:]) for _,_,c,d,_,_,_ in reserved_pair)
-    return {"join_mm":dest,"route":measure(path),"approach_turn_to_body_deg":round(angle,6),
-            "demonstrated_to_west_end":measure(combined),"centerline_self_crosses":crossings,
-            "clearance_to_reserved_dqs_edge_mm":round(dqs_gap,6),
-            "original_object_clearance":clearance_summary(combined),
-            "strict_clearance_violations_along_route":[hit for a,b in zip(path,path[1:])
-                                                       for hit in hits((a,b),original_obstacles)]}
+    def trial_merge(x_value):
+        dest=x_value,gate[1]
+        path,diagnostics=find(start,dest,experimental_obs,bounds)
+        if path is None:
+            return {"join_mm":dest,"route":None,"diagnostics":diagnostics}
+        a,b=path[-2:]
+        dx,dy=b[0]-a[0],b[1]-a[1]
+        angle=math.degrees(math.acos(max(-1.,min(1.,-dx/math.hypot(dx,dy)))))
+        combined=[*path,far_gate] if dest!=far_gate else path
+        crossings=any(base.segment_distance(a,b,c,d)<1e-8 for i,(a,b) in enumerate(zip(combined,combined[1:]))
+                      for c,d in list(zip(combined,combined[1:]))[i+2:])
+        dqs_gap=min(base.segment_distance(a,b,c,d)-.2
+                    for a,b in zip(combined,combined[1:]) for _,_,c,d,_,_,_ in reserved_pair)
+        return {"join_mm":dest,"route":measure(path),"approach_turn_to_body_deg":round(angle,6),
+                "demonstrated_to_west_end":measure(combined),"centerline_self_crosses":crossings,
+                "clearance_to_reserved_dqs_edge_mm":round(dqs_gap,6),
+                "original_object_clearance":clearance_summary(combined),
+                "strict_clearance_violations_along_route":[hit for a,b in zip(path,path[1:])
+                                                           for hit in hits((a,b),original_obstacles)]}
 
-merge_trials=[trial_merge(x_value) for x_value in (34.2,34.8,35.4,36.,36.2,36.4,36.6,36.8,37.,37.25,37.5)]
-admissible=[row for row in merge_trials if row["route"] and not row["centerline_self_crosses"]
-            and (row["join_mm"]==far_gate or row["approach_turn_to_body_deg"]<=90+1e-8)]
+    merge_trials=[trial_merge(x_value) for x_value in (34.2,34.8,35.4,36.,36.2,36.4,36.6,36.8,37.,37.25,37.5)]
+    admissible=[row for row in merge_trials if row["route"] and not row["centerline_self_crosses"]
+                and (row["join_mm"]==far_gate or row["approach_turn_to_body_deg"]<=90+1e-8)]
 
-result={"board_sha256":base.digest,"locked_u1_read_only":True,"window_mm":bounds,"grid_mm":step,
-        "endpoint_mm":{"u1_via":start,"u1_trunk":gate,"u2_via":memory_via,"u2_trunk":far_gate},
-        "fanouts":original,"dm_existing_and_omissions":cases,
-        "u2_access_to_other_end":{"route":measure(opposite),"diagnostics":opposite_diagnostics},
-        "existing_stubs_ddr_copper_floor_sensitivity":{
-            "ddr_copper_clearance_mm":.0762,"power_ground_clearance_mm":.20,"all_hole_clearance_mm":.25,
-            "reserved_dqs_path_edges_mm":[(a,b) for _,_,a,b,_,_,_ in reserved_pair],
-            "merge_trials":merge_trials,
-            "best_by_length_without_reverse_join":min(admissible,key=lambda row:
-                row["demonstrated_to_west_end"]["length_mm"]) if admissible else None,
-        },
-        "relocations_with_old_object_margins_preserved":{
-            "dq12_only":relocate((targets[0],),"only_dq12_omitted"),
-            "dq15_only":relocate((targets[1],),"only_dq15_omitted"),
-            "both":relocate(targets,"both_omitted"),
-        },
-        "joint_design_with_dm_recomputed_for_each_via_layout":jointly_design()}
-assert hashlib.sha256(base.path.read_bytes()).hexdigest()==base.digest
-print(json.dumps(result,indent=2))
+    result={"board_sha256":base.digest,"locked_u1_read_only":True,"window_mm":bounds,"grid_mm":step,
+            "endpoint_mm":{"u1_via":start,"u1_trunk":gate,"u2_via":memory_via,"u2_trunk":far_gate},
+            "fanouts":original,"dm_existing_and_omissions":cases,
+            "u2_access_to_other_end":{"route":measure(opposite),"diagnostics":opposite_diagnostics},
+            "existing_stubs_ddr_copper_floor_sensitivity":{
+                "ddr_copper_clearance_mm":.0762,"power_ground_clearance_mm":.20,"all_hole_clearance_mm":.25,
+                "reserved_dqs_path_edges_mm":[(a,b) for _,_,a,b,_,_,_ in reserved_pair],
+                "merge_trials":merge_trials,
+                "best_by_length_without_reverse_join":min(admissible,key=lambda row:
+                    row["demonstrated_to_west_end"]["length_mm"]) if admissible else None,
+            },
+            "relocations_with_old_object_margins_preserved":{
+                "dq12_only":relocate((targets[0],),"only_dq12_omitted"),
+                "dq15_only":relocate((targets[1],),"only_dq15_omitted"),
+                "both":relocate(targets,"both_omitted"),
+            },
+            "joint_design_with_dm_recomputed_for_each_via_layout":jointly_design()}
+    assert hashlib.sha256(base.path.read_bytes()).hexdigest()==base.digest
+    print(json.dumps(result,indent=2))
+
+
+if __name__ == "__main__":
+    main()
