@@ -69,3 +69,14 @@ Per VREF la ricerca di un passaggio ad altro strato valuta 2.695 siti per una vi
 A 90° e 270°, C413 richiede un cortile di 1,010 × 1,910 mm. Nessuna delle 11.466 pose per orientamento, campionate su passo da 25 µm nella fascia x = 64,500–67,400 mm e y = 6,450–8,875 mm, conserva tutti i cortili. Il canale fra U4 e L403 è largo 1,050 mm. Nello stesso canale, C415 e C414 lasciano 1,670 mm in verticale, 0,240 mm meno del necessario. Il varco orizzontale fra C415 e C424 è di 0,010 mm. La verifica si ferma prima dei raccordi elettrici e non riposiziona C424. [Schermo di piazzamento](screen_vref_contiguous.py) · [Misure](vref-contiguous-screen.json)
 
 Come ramo indipendente è stato provato VCCA_1V8 da U4.3 verso R1504.2. Le 321 uscite frontali campionate per una pista da 0,20 mm sono tutte bloccate da PMIC_SDA e +3V3_SYS. Il router su quattro strati esce con `blocked_endpoint` e zero celle di uscita valide. Riprodurre con il Python KiCad usando `tools/route_open_join.py` sul PCB contact e una destinazione temporanea, con `--a U4.3 --b R1504.2 --layers F,In2,In3,B --width .2 --clearance .2 --grid .025 --margin 2 --guard .45 --dry`. Il PCB contact resta invariato.
+
+## C413 lungo U4 con C414 traslato
+
+Le due copie spostano C414 di +0,290 e +0,340 mm in Y, lasciando in posizione tutti gli altri componenti salvo C413. C413 entra nel varco a (64,630; 8,110) mm con il terminale VREF a nord e a (64,640; 8,150) mm con il terminale VREF a sud. Il DRC nativo conferma l'assenza di nuove sovrapposizioni di cortile. Entrambe le copie verificano 918 coppie di layout oltre al ritorno C414.2–U4.40 e ai due terminali di C413. Restano 287 unioni topologiche aperte in ciascuna copia. [Geometrie](probe_vref_two_positions.py) · [Misure e DRC](vref-two-positions-drc.json)
+
+- **VREF a nord.** Il ramo SYS esistente attraversa C413.1. La copia aggiunge 23 violazioni, tra cui quattro corti con SYS. La clearance geometrica della pista U4.44 scende da 0,200857 a 0,170000 mm.
+- **VREF a sud.** VREF e ritorno attraversano SYS. La copia aggiunge 21 violazioni, tra cui quattro corti con SYS. La clearance geometrica della pista U4.44 scende a 0,040416 mm.
+
+Il varco di rame fra le due piazzole del C413 ruotato è nominalmente 0,400 mm. Una sola pista SYS da 0,127 mm con 0,20 mm di distanza per lato richiederebbe 0,527 mm. Il rame non può passare fra i terminali senza variare la topologia. Le due copie restano respinte prima della verifica USB e dei piani di ritorno. Il PCB contact conserva il suo hash.
+
+Per riprodurre le copie usare la procedura del coupon VDC e chiamare `probe_vref_two_positions.py` con `ref-north` oppure `ref-south`, il PCB contact e la destinazione.
