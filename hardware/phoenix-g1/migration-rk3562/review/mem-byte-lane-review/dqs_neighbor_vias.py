@@ -16,6 +16,7 @@ net_names = [f"LPDDR4_{signal}_B" for signal in ("DQ4","DQ5","CS0N","CKE0","CLKP
 f = p.F_Cu
 active_layers = [f,p.In2_Cu,p.In3_Cu,p.B_Cu]
 width = .100
+ddr_pad_copper_clearance = .10
 via_copper = .225
 via_drill = .100
 hole_clearance = .25
@@ -93,7 +94,7 @@ def copper_spacing(obj, layer):
     if layer != f or not obj["net"] or not obj["net"].startswith("LPDDR4_"):
         return .20
     # Documentary screening guard: preserve 0.1 mm at memory lands.
-    return .10 if obj["kind"]=="pad" else .0762
+    return ddr_pad_copper_clearance if obj["kind"]=="pad" else .0762
 
 def rules(kind, layer, obj):
     spacing=copper_spacing(obj,layer)
@@ -164,17 +165,19 @@ def paths_fit(first,second):
     b,path_b=second
     if math.dist(a,b)<.575-1e-8:
         return False
-    if any(base.point_segment(b,x,y)<.4-1e-8 for x,y in zip(path_a,path_a[1:])):
+    if any(base.point_segment(b,x,y)<(.35+width/2)-1e-8 for x,y in zip(path_a,path_a[1:])):
         return False
-    if any(base.point_segment(a,x,y)<.4-1e-8 for x,y in zip(path_b,path_b[1:])):
+    if any(base.point_segment(a,x,y)<(.35+width/2)-1e-8 for x,y in zip(path_b,path_b[1:])):
         return False
-    return all(base.segment_distance(x,y,i,j)>=.1762-1e-8
+    return all(base.segment_distance(x,y,i,j)>=width+.0762-1e-8
                for x,y in zip(path_a,path_a[1:]) for i,j in zip(path_b,path_b[1:]))
 
 def baseline_limits(net, nearby):
     row=replaced[net]
     via=row["via_mm"]
     pad=row["pad_mm"]
+    original_path=row.get("baseline_path_mm",(pad,via))
+    original_segments=tuple(zip(original_path,original_path[1:]))
     caps={}
     for layer in active_layers:
         for h in nearby[layer]:
@@ -184,7 +187,7 @@ def baseline_limits(net, nearby):
             if distance < rules("via",layer,h):
                 caps["via",layer,h["uuid"]]=distance
             if layer==f:
-                distance=base.segment_distance(pad,via,h["a"],h["b"])
+                distance=min(base.segment_distance(a,b,h["a"],h["b"]) for a,b in original_segments)
                 if distance < rules("front_stub",layer,h):
                     caps["front_stub",layer,h["uuid"]]=distance
     return caps
@@ -243,10 +246,13 @@ def assess(net, inherited):
     nearest_fail={}
     clear_without_dqs=[]
     n=round(reach/step)
+    original_path=row.get("baseline_path_mm")
+    min_pad_distance=min(.30,math.dist(pad,pos_old)) if original_path else .30
     for i in range(-n,n+1):
         for j in range(-n,n+1):
             pos=round(pos_old[0]+step*i,6),round(pos_old[1]+step*j,6)
-            if not (.30<=math.dist(pad,pos)<=2.40):
+            site_distance=math.dist(pad,pos)
+            if not ((min_pad_distance-1e-8 if original_path else .30)<=site_distance<=2.40):
                 continue
             all_anchors+=1
             errors=[error for layer in active_layers for error in
@@ -261,7 +267,12 @@ def assess(net, inherited):
                 continue
             legal_vias+=1
             via_sites.append(pos)
-            for path in sorted(path_options(pad,pos)):
+            options=set(path_options(pad,pos))
+            if original_path:
+                for cut in range(1,min(3,len(original_path)-1)+1):
+                    prefix=tuple(original_path[:-cut])
+                    options.update(prefix[:-1]+tail for tail in path_options(prefix[-1],pos))
+            for path in sorted(options):
                 front=[error for a,b in zip(path,path[1:])
                        for error in violations(a,b,f,"front_stub",tests[f],ignored,caps)]
                 if front:
