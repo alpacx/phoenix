@@ -45,6 +45,19 @@ La ricerca massimizza il minore dei tre gap foro–piazzola posteriore fra le te
 
 Il limite riguarda questa famiglia di lanci, con PCB e geometria dei pad fissi. Una nuova prova su una geometria diversa richiede DRC nativo per rame, fori e maschera, più connettività e continuità dei riferimenti dopo il refill. Il replay ETH ha già rilevato una perdita locale di riferimento In4 sotto il precedente raccordo DM0.
 
+## Alternativa fuori dalla finestra nord
+
+La proiezione delle piazzole rame B.Cu della eMMC U8001 occupa x = 34,625–41,375 mm e y = 5,625–12,375 mm. Il reticolo DQ2 si arresta a x = 38,100 mm. Dal centro della sfera A8 a x = 40,000 mm, raggiungere il bordo ovest della proiezione richiederebbe almeno 5,375 mm, contro il limite sfera–via di 2,400 mm. Il settore ovest della ricerca è pertanto una variante a sud-ovest della via DQ2 originale, lungo il bordo sud della proiezione, con x < 39,750 mm. Il settore sud complementare usa x ≥ 39,750 mm. Entrambi usano y > 13,100 mm e contano tutte le combinazioni dei raccordi frontali DQ2/DQ1/DM0 generati.
+
+| Settore e profilo EXP | Siti DQ2 | Coppie DQ2/DQ1 | Terne DQ2/DQ1/DM0 |
+| --- | ---: | ---: | ---: |
+| Sud, EXP originale | 116 | 0 | 0 |
+| Sud, EXP omessa | 116 | 212 | 0 |
+| Sud, EXP omessa e riserva B.Cu di 0,025 mm | 116 | 166 | 0 |
+| Sud-ovest, ciascuno dei tre profili | 4 | 0 | 0 |
+
+La coppia sud con spostamento minimo usa DQ2 a (39,900; 13,350) mm e DQ1 a (39,500; 12,825) mm. Il sito sud-ovest più vicino alla via DQ2 originale è (39,725; 13,550) mm. Nessuna delle 212 coppie a sud conserva il lancio frontale originale di DM0. Anche prima di applicare il filtro posteriore, l'enumerazione con EXP omessa trova zero terne in entrambi i settori. Il blocco fuori nord si manifesta già nella convivenza dei fanout generati, a distanza minima 0,5750 mm fra i centri via, 0,3881 mm fra via e mezzeria della pista opposta e 0,0762 mm fra bordi delle piste frontali. Il filtro B.Cu rimane applicato alla ricerca nominale.
+
 ## Riproduzione
 
 Dalla root del worktree, KiCad 10.0.7 su macOS con NumPy nel Python di KiCad.

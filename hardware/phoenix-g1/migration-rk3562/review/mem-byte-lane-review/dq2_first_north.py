@@ -70,8 +70,8 @@ original_dm={"via_xy_mm":old["B7"]["via_mm"],
 def preserves_original_dm(fans):
     return all(compatible(row,original_dm) for row in fans.values())
 
-def estimate(proposals):
-    north=[entry for entry in proposals[dq2] if entry["via_xy_mm"][1]<=13.10+1e-8]
+def estimate(proposals,gate=lambda point: point[1]<=13.10+1e-8):
+    north=[entry for entry in proposals[dq2] if gate(entry["via_xy_mm"])]
     dqpairs={}
     retained_dm_pairs=set()
     dq1_retains_dm=[compatible(row,original_dm) for row in proposals[dq1]]
@@ -254,10 +254,9 @@ without,pairs,triples=estimate(open_sites)
 with_exp,_,_=estimate(native_sites)
 with_margin,margin_pairs,margin_triples=estimate(margin_sites)
 
-def joint_hole_limit(pool):
+def joint_hole_limit(pool,gate=lambda point: point[1]<=13.10+1e-8,minimum=.10):
     # A descending DM list bounds the best possible bottleneck for each pair.
     # Start below the native rule, independently of the filtered pair sample.
-    minimum=.10
     def gap(row):
         return rear_clearance(row["via_xy_mm"])[0]-.1
     ranked={name:sorted((row for row in choices if gap(row)>=minimum),
@@ -269,7 +268,7 @@ def joint_hole_limit(pool):
     for earlier,space in ranked[dq2]:
         if space<=best:
             break
-        if earlier["via_xy_mm"][1]>13.10+1e-8:
+        if not gate(earlier["via_xy_mm"]):
             continue
         reachable=[(row,margin) for row,margin in ranked[dm]
                    if margin>best and compatible(earlier,row)]
@@ -289,8 +288,33 @@ def joint_hole_limit(pool):
                     witness={name:{"front":prior.describe(name,row),"rear":rear_gaps(row["via_xy_mm"])}
                              for name,row in zip((dq2,dq1,dm),(earlier,newer,mask))}
                     break
-    return {"upper_bound_mm":round(best,9),"required_mm":.25,
+    return {"upper_bound_mm":round(best,9) if math.isfinite(best) else None,"required_mm":.25,
             "achieved_in_grid":witness}
+
+alternate_gates={
+    "south":lambda point: point[1]>13.10+1e-8 and point[0]>=39.75,
+    "west":lambda point: point[1]>13.10+1e-8 and point[0]<39.75,
+}
+alternate={}
+emmc_boxes=[bounds for name,_,_,_,_,bounds in rear_pads if name.startswith("U8001.")]
+emmc_projected_copper_box=(min(box[0] for box in emmc_boxes),min(box[1] for box in emmc_boxes),
+                           max(box[2] for box in emmc_boxes),max(box[3] for box in emmc_boxes))
+dq2_projection={
+    "emmc_back_pad_bounds_mm":emmc_projected_copper_box,
+    "dq2_window_x_min_mm":round(rows[dq2]["via_mm"][0]-prior.reach,6),
+    "filter_box_x_min_mm":prior.local_boxes[0],
+}
+alternate_triples={}
+for gate_name,gate in alternate_gates.items():
+    alternate[gate_name]={"joint_hole_limit":joint_hole_limit(raw_sites,gate,minimum=-math.inf)}
+    for profile,pool in (("exp_fixed",native_sites),("exp_omitted",open_sites),
+                         ("exp_omitted_rear_reserve",margin_sites)):
+        data,_,found=estimate(pool,gate)
+        data["dq2_gate_via_centers"]=data.pop("dq2_north_via_centers")
+        if "nearest_dq2_north" in data:
+            data["nearest_dq2_gate"]=data.pop("nearest_dq2_north")
+        alternate[gate_name][profile]=data
+        alternate_triples[gate_name,profile]=found
 
 def select_restoration_examples():
     held=[]
@@ -309,6 +333,18 @@ def select_restoration_examples():
             seen.add(centers)
             used_dq2.add(centers[0])
             if len(used_dq2)==6:
+                break
+    for (gate_name,profile),options in alternate_triples.items():
+        used_dq2=set()
+        for row in sorted(options.values(),key=lambda item:item[0]):
+            centers=tuple(item["via_xy_mm"] for item in row[1:])
+            if centers in seen or centers[0] in used_dq2:
+                continue
+            held.append((f"joint_triple_{gate_name}_{profile}_{len(used_dq2)}",
+                         dict(zip((dq2,dq1,dm),row[1:]))))
+            seen.add(centers)
+            used_dq2.add(centers[0])
+            if len(used_dq2)==4:
                 break
     return held
 
@@ -419,7 +455,7 @@ def corroborate_restored_triples():
     return {"published_dm_u1_sha256":hashlib.sha256(published_file.read_bytes()).hexdigest(),
             "published_dm_reference":published,"checked":output}
 
-result={"rear_pad_model":{"pad_count":len(rear_pads),"reserve_mm":.025,
+result={"alternate_gates_outside_north":alternate,"dq2_emmc_projection":dq2_projection,"rear_pad_model":{"pad_count":len(rear_pads),"reserve_mm":.025,
         "copper_clearance_mm":.0762,"hole_clearance_mm":.25,
         "raw_centers":{n:len({r["via_xy_mm"] for r in variants}) for n,variants in raw_sites.items()},
         "historic_native_controls":native_replay_control(),
