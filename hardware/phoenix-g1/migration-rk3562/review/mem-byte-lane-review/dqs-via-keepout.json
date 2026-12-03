@@ -1,0 +1,2590 @@
+{
+  "board_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "layer": "In3.Cu",
+  "rule_values": {
+    "min_via_diameter": 0.45,
+    "min_through_hole_diameter": 0.2,
+    "min_microvia_diameter": 0.2,
+    "min_microvia_drill": 0.1,
+    "min_hole_clearance": 0.25,
+    "min_hole_to_hole": 0.25
+  },
+  "actual_via_layer_span_counts": {
+    "F.Cu\u2013B.Cu": 714
+  },
+  "stack_layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "In3.Cu",
+    "In4.Cu",
+    "B.Cu"
+  ],
+  "dqs_through_launches_unchanged_mm": {
+    "LPDDR4_DQS0N_B": [
+      27.6,
+      12.9
+    ],
+    "LPDDR4_DQS0P_B": [
+      27.6,
+      13.55
+    ]
+  },
+  "gate_definitions": {
+    "east_col_dq5_dq6": [
+      "x",
+      28.4,
+      13.05,
+      14.05
+    ],
+    "east_after_col": [
+      "x",
+      29.25,
+      12.25,
+      15.1
+    ],
+    "west_col_dq2_dq1": [
+      "x",
+      27.0,
+      11.75,
+      14.55
+    ],
+    "west_after_col": [
+      "x",
+      26.35,
+      11.75,
+      14.55
+    ]
+  },
+  "center_window_mm": [
+    25.95,
+    11.15,
+    29.7,
+    15.35
+  ],
+  "grid_mm": 0.025,
+  "graph_pitch_mm": [
+    0.4,
+    0.425,
+    0.45,
+    0.55,
+    0.65,
+    0.8,
+    1.0
+  ],
+  "east_vias": {
+    "via_rows": [
+      [
+        "8965c486-2c6a-4514-8720-8f056b39cb2e",
+        "LPDDR4_DQ5_B",
+        [
+          28.4,
+          12.9
+        ],
+        [
+          28.4,
+          12.9
+        ],
+        0.525,
+        0.225,
+        0.1
+      ],
+      [
+        "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+        "LPDDR4_DQ6_B",
+        [
+          28.4,
+          14.2
+        ],
+        [
+          28.4,
+          14.2
+        ],
+        0.525,
+        0.225,
+        0.1
+      ]
+    ],
+    "center_distance_mm": 1.3
+  },
+  "critical_gate": {
+    "track_width_mm": 0.2,
+    "pair_center_separation_mm": 0.4,
+    "max_symmetric_keepout_radius_mm": 0.45,
+    "max_symmetric_keepout_diameter_mm": 0.9,
+    "max_symmetric_land_diameter_mm": 0.3,
+    "max_symmetric_drill_diameter_mm": 0.2,
+    "max_land_diameter_if_only_one_changes_mm": 0.15,
+    "max_drill_diameter_if_only_one_changes_mm": 0.05,
+    "max_copper_clearance_preserving_both_current_diameters_mm": 0.125,
+    "west_symmetric_max_land_diameter_for_offset_0p2_mm": 0.384886
+  },
+  "cases": [
+    {
+      "name": "unchanged",
+      "paired_tested_gates": [
+        "east_col_dq5_dq6",
+        "east_after_col"
+      ],
+      "modified_via_uuids": [],
+      "land_diameter_mm": 0.45,
+      "drill_diameter_mm": 0.2,
+      "copper_clearance_mm": 0.2,
+      "single_via_center_keepout_radius_mm": 0.525,
+      "section": {
+        "east_col_dq5_dq6": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                13.425,
+                13.675
+              ],
+              "center_span_mm": 0.25,
+              "bounded_by": [
+                [
+                  "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                  "LPDDR4_DQ5_B"
+                ],
+                [
+                  "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                  "LPDDR4_DQ6_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.25,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                13.05,
+                13.425
+              ],
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "net": "LPDDR4_DQ5_B"
+            },
+            {
+              "range_mm": [
+                13.675,
+                14.05
+              ],
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "net": "LPDDR4_DQ6_B"
+            }
+          ]
+        },
+        "west_col_dq2_dq1": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                11.75,
+                11.764588
+              ],
+              "center_span_mm": 0.014588,
+              "bounded_by": [
+                null,
+                [
+                  "4df0707f-ab36-4828-9858-390a17d6953c",
+                  "LPDDR4_DQ3_B"
+                ]
+              ]
+            },
+            {
+              "range_mm": [
+                13.385412,
+                13.714588
+              ],
+              "center_span_mm": 0.329176,
+              "bounded_by": [
+                [
+                  "ec504dc0-5033-40b1-be72-99bce42b1e94",
+                  "LPDDR4_DQ2_B"
+                ],
+                [
+                  "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                  "LPDDR4_DQ1_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.329176,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                11.764588,
+                12.735412
+              ],
+              "uuid": "4df0707f-ab36-4828-9858-390a17d6953c",
+              "net": "LPDDR4_DQ3_B"
+            },
+            {
+              "range_mm": [
+                12.414588,
+                13.385412
+              ],
+              "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94",
+              "net": "LPDDR4_DQ2_B"
+            },
+            {
+              "range_mm": [
+                13.714588,
+                14.55
+              ],
+              "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+              "net": "LPDDR4_DQ1_B"
+            },
+            {
+              "range_mm": [
+                14.364588,
+                14.55
+              ],
+              "uuid": "69cc9a27-0501-47e6-a249-e61b17299ba1",
+              "net": "LPDDR4_DQ0_B"
+            }
+          ]
+        }
+      },
+      "paired_graph": {
+        "states": 2750,
+        "state_limit_reached": false,
+        "gates": {},
+        "midpoint_extent_mm": [
+          27.0,
+          12.925,
+          28.2,
+          13.475
+        ],
+        "states_by_pitch_mm": {
+          "0.4": 65,
+          "0.425": 129,
+          "0.45": 167,
+          "0.55": 359,
+          "0.65": 545,
+          "0.8": 711,
+          "1.0": 774
+        }
+      }
+    },
+    {
+      "name": "east_pair_0p30_through_drill",
+      "paired_tested_gates": [
+        "east_col_dq5_dq6",
+        "east_after_col"
+      ],
+      "modified_via_uuids": [
+        "8965c486-2c6a-4514-8720-8f056b39cb2e",
+        "ebd15138-8aec-41d1-b09e-d1e5ce876f36"
+      ],
+      "land_diameter_mm": 0.3,
+      "drill_diameter_mm": 0.2,
+      "copper_clearance_mm": 0.2,
+      "single_via_center_keepout_radius_mm": 0.45,
+      "section": {
+        "east_col_dq5_dq6": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                13.35,
+                13.75
+              ],
+              "center_span_mm": 0.4,
+              "bounded_by": [
+                [
+                  "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                  "LPDDR4_DQ5_B"
+                ],
+                [
+                  "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                  "LPDDR4_DQ6_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.4,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                13.05,
+                13.35
+              ],
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "net": "LPDDR4_DQ5_B"
+            },
+            {
+              "range_mm": [
+                13.75,
+                14.05
+              ],
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "net": "LPDDR4_DQ6_B"
+            }
+          ]
+        },
+        "west_col_dq2_dq1": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                11.75,
+                11.764588
+              ],
+              "center_span_mm": 0.014588,
+              "bounded_by": [
+                null,
+                [
+                  "4df0707f-ab36-4828-9858-390a17d6953c",
+                  "LPDDR4_DQ3_B"
+                ]
+              ]
+            },
+            {
+              "range_mm": [
+                13.385412,
+                13.714588
+              ],
+              "center_span_mm": 0.329176,
+              "bounded_by": [
+                [
+                  "ec504dc0-5033-40b1-be72-99bce42b1e94",
+                  "LPDDR4_DQ2_B"
+                ],
+                [
+                  "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                  "LPDDR4_DQ1_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.329176,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                11.764588,
+                12.735412
+              ],
+              "uuid": "4df0707f-ab36-4828-9858-390a17d6953c",
+              "net": "LPDDR4_DQ3_B"
+            },
+            {
+              "range_mm": [
+                12.414588,
+                13.385412
+              ],
+              "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94",
+              "net": "LPDDR4_DQ2_B"
+            },
+            {
+              "range_mm": [
+                13.714588,
+                14.55
+              ],
+              "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+              "net": "LPDDR4_DQ1_B"
+            },
+            {
+              "range_mm": [
+                14.364588,
+                14.55
+              ],
+              "uuid": "69cc9a27-0501-47e6-a249-e61b17299ba1",
+              "net": "LPDDR4_DQ0_B"
+            }
+          ]
+        }
+      },
+      "paired_graph": {
+        "states": 22000,
+        "state_limit_reached": true,
+        "gates": {},
+        "midpoint_extent_mm": [
+          27.0,
+          12.475,
+          29.0,
+          13.95
+        ],
+        "states_by_pitch_mm": {
+          "0.4": 1913,
+          "0.425": 3674,
+          "0.45": 3595,
+          "0.55": 3411,
+          "0.65": 3280,
+          "0.8": 3085,
+          "1.0": 3042
+        }
+      }
+    },
+    {
+      "name": "east_pair_0p30_smaller_drill",
+      "paired_tested_gates": [
+        "east_col_dq5_dq6",
+        "east_after_col"
+      ],
+      "modified_via_uuids": [
+        "8965c486-2c6a-4514-8720-8f056b39cb2e",
+        "ebd15138-8aec-41d1-b09e-d1e5ce876f36"
+      ],
+      "land_diameter_mm": 0.3,
+      "drill_diameter_mm": 0.1,
+      "copper_clearance_mm": 0.2,
+      "single_via_center_keepout_radius_mm": 0.45,
+      "section": {
+        "east_col_dq5_dq6": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                13.35,
+                13.75
+              ],
+              "center_span_mm": 0.4,
+              "bounded_by": [
+                [
+                  "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                  "LPDDR4_DQ5_B"
+                ],
+                [
+                  "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                  "LPDDR4_DQ6_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.4,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                13.05,
+                13.35
+              ],
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "net": "LPDDR4_DQ5_B"
+            },
+            {
+              "range_mm": [
+                13.75,
+                14.05
+              ],
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "net": "LPDDR4_DQ6_B"
+            }
+          ]
+        },
+        "west_col_dq2_dq1": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                11.75,
+                11.764588
+              ],
+              "center_span_mm": 0.014588,
+              "bounded_by": [
+                null,
+                [
+                  "4df0707f-ab36-4828-9858-390a17d6953c",
+                  "LPDDR4_DQ3_B"
+                ]
+              ]
+            },
+            {
+              "range_mm": [
+                13.385412,
+                13.714588
+              ],
+              "center_span_mm": 0.329176,
+              "bounded_by": [
+                [
+                  "ec504dc0-5033-40b1-be72-99bce42b1e94",
+                  "LPDDR4_DQ2_B"
+                ],
+                [
+                  "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                  "LPDDR4_DQ1_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.329176,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                11.764588,
+                12.735412
+              ],
+              "uuid": "4df0707f-ab36-4828-9858-390a17d6953c",
+              "net": "LPDDR4_DQ3_B"
+            },
+            {
+              "range_mm": [
+                12.414588,
+                13.385412
+              ],
+              "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94",
+              "net": "LPDDR4_DQ2_B"
+            },
+            {
+              "range_mm": [
+                13.714588,
+                14.55
+              ],
+              "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+              "net": "LPDDR4_DQ1_B"
+            },
+            {
+              "range_mm": [
+                14.364588,
+                14.55
+              ],
+              "uuid": "69cc9a27-0501-47e6-a249-e61b17299ba1",
+              "net": "LPDDR4_DQ0_B"
+            }
+          ]
+        }
+      },
+      "paired_graph": {
+        "states": 22000,
+        "state_limit_reached": true,
+        "gates": {},
+        "midpoint_extent_mm": [
+          27.0,
+          12.475,
+          29.0,
+          13.95
+        ],
+        "states_by_pitch_mm": {
+          "0.4": 1913,
+          "0.425": 3674,
+          "0.45": 3595,
+          "0.55": 3411,
+          "0.65": 3280,
+          "0.8": 3085,
+          "1.0": 3042
+        }
+      }
+    },
+    {
+      "name": "east_pair_0p25_smaller_drill",
+      "paired_tested_gates": [
+        "east_col_dq5_dq6",
+        "east_after_col"
+      ],
+      "modified_via_uuids": [
+        "8965c486-2c6a-4514-8720-8f056b39cb2e",
+        "ebd15138-8aec-41d1-b09e-d1e5ce876f36"
+      ],
+      "land_diameter_mm": 0.25,
+      "drill_diameter_mm": 0.1,
+      "copper_clearance_mm": 0.2,
+      "single_via_center_keepout_radius_mm": 0.425,
+      "section": {
+        "east_col_dq5_dq6": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                13.325,
+                13.775
+              ],
+              "center_span_mm": 0.45,
+              "bounded_by": [
+                [
+                  "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                  "LPDDR4_DQ5_B"
+                ],
+                [
+                  "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                  "LPDDR4_DQ6_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.45,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                13.05,
+                13.325
+              ],
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "net": "LPDDR4_DQ5_B"
+            },
+            {
+              "range_mm": [
+                13.775,
+                14.05
+              ],
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "net": "LPDDR4_DQ6_B"
+            }
+          ]
+        },
+        "west_col_dq2_dq1": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                11.75,
+                11.764588
+              ],
+              "center_span_mm": 0.014588,
+              "bounded_by": [
+                null,
+                [
+                  "4df0707f-ab36-4828-9858-390a17d6953c",
+                  "LPDDR4_DQ3_B"
+                ]
+              ]
+            },
+            {
+              "range_mm": [
+                13.385412,
+                13.714588
+              ],
+              "center_span_mm": 0.329176,
+              "bounded_by": [
+                [
+                  "ec504dc0-5033-40b1-be72-99bce42b1e94",
+                  "LPDDR4_DQ2_B"
+                ],
+                [
+                  "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                  "LPDDR4_DQ1_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.329176,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                11.764588,
+                12.735412
+              ],
+              "uuid": "4df0707f-ab36-4828-9858-390a17d6953c",
+              "net": "LPDDR4_DQ3_B"
+            },
+            {
+              "range_mm": [
+                12.414588,
+                13.385412
+              ],
+              "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94",
+              "net": "LPDDR4_DQ2_B"
+            },
+            {
+              "range_mm": [
+                13.714588,
+                14.55
+              ],
+              "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+              "net": "LPDDR4_DQ1_B"
+            },
+            {
+              "range_mm": [
+                14.364588,
+                14.55
+              ],
+              "uuid": "69cc9a27-0501-47e6-a249-e61b17299ba1",
+              "net": "LPDDR4_DQ0_B"
+            }
+          ]
+        }
+      },
+      "paired_graph": {
+        "states": 22001,
+        "state_limit_reached": true,
+        "gates": {},
+        "midpoint_extent_mm": [
+          27.0,
+          12.475,
+          28.925,
+          13.95
+        ],
+        "states_by_pitch_mm": {
+          "0.4": 1878,
+          "0.425": 3577,
+          "0.45": 3518,
+          "0.55": 3360,
+          "0.65": 3265,
+          "0.8": 3165,
+          "1.0": 3238
+        }
+      }
+    },
+    {
+      "name": "east_pair_0p20_smaller_drill",
+      "paired_tested_gates": [
+        "east_col_dq5_dq6",
+        "east_after_col"
+      ],
+      "modified_via_uuids": [
+        "8965c486-2c6a-4514-8720-8f056b39cb2e",
+        "ebd15138-8aec-41d1-b09e-d1e5ce876f36"
+      ],
+      "land_diameter_mm": 0.2,
+      "drill_diameter_mm": 0.1,
+      "copper_clearance_mm": 0.2,
+      "single_via_center_keepout_radius_mm": 0.4,
+      "section": {
+        "east_col_dq5_dq6": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                13.3,
+                13.8
+              ],
+              "center_span_mm": 0.5,
+              "bounded_by": [
+                [
+                  "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                  "LPDDR4_DQ5_B"
+                ],
+                [
+                  "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                  "LPDDR4_DQ6_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.5,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                13.05,
+                13.3
+              ],
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "net": "LPDDR4_DQ5_B"
+            },
+            {
+              "range_mm": [
+                13.8,
+                14.05
+              ],
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "net": "LPDDR4_DQ6_B"
+            }
+          ]
+        },
+        "west_col_dq2_dq1": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                11.75,
+                11.764588
+              ],
+              "center_span_mm": 0.014588,
+              "bounded_by": [
+                null,
+                [
+                  "4df0707f-ab36-4828-9858-390a17d6953c",
+                  "LPDDR4_DQ3_B"
+                ]
+              ]
+            },
+            {
+              "range_mm": [
+                13.385412,
+                13.714588
+              ],
+              "center_span_mm": 0.329176,
+              "bounded_by": [
+                [
+                  "ec504dc0-5033-40b1-be72-99bce42b1e94",
+                  "LPDDR4_DQ2_B"
+                ],
+                [
+                  "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                  "LPDDR4_DQ1_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.329176,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                11.764588,
+                12.735412
+              ],
+              "uuid": "4df0707f-ab36-4828-9858-390a17d6953c",
+              "net": "LPDDR4_DQ3_B"
+            },
+            {
+              "range_mm": [
+                12.414588,
+                13.385412
+              ],
+              "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94",
+              "net": "LPDDR4_DQ2_B"
+            },
+            {
+              "range_mm": [
+                13.714588,
+                14.55
+              ],
+              "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+              "net": "LPDDR4_DQ1_B"
+            },
+            {
+              "range_mm": [
+                14.364588,
+                14.55
+              ],
+              "uuid": "69cc9a27-0501-47e6-a249-e61b17299ba1",
+              "net": "LPDDR4_DQ0_B"
+            }
+          ]
+        }
+      },
+      "paired_graph": {
+        "states": 22005,
+        "state_limit_reached": true,
+        "gates": {},
+        "midpoint_extent_mm": [
+          27.0,
+          12.475,
+          28.85,
+          14.0
+        ],
+        "states_by_pitch_mm": {
+          "0.4": 1860,
+          "0.425": 3590,
+          "0.45": 3513,
+          "0.55": 3361,
+          "0.65": 3268,
+          "0.8": 3194,
+          "1.0": 3219
+        }
+      }
+    },
+    {
+      "name": "east_pair_absent_on_in3",
+      "paired_tested_gates": [
+        "east_col_dq5_dq6",
+        "east_after_col"
+      ],
+      "modified_via_uuids": [
+        "8965c486-2c6a-4514-8720-8f056b39cb2e",
+        "ebd15138-8aec-41d1-b09e-d1e5ce876f36"
+      ],
+      "land_diameter_mm": 0.0,
+      "drill_diameter_mm": 0.0,
+      "copper_clearance_mm": 0.2,
+      "single_via_center_keepout_radius_mm": 0,
+      "section": {
+        "east_col_dq5_dq6": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                13.05,
+                14.05
+              ],
+              "center_span_mm": 1.0,
+              "bounded_by": [
+                null,
+                null
+              ]
+            }
+          ],
+          "widest_center_span_mm": 1.0,
+          "obstacle_shadows": []
+        },
+        "west_col_dq2_dq1": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                11.75,
+                11.764588
+              ],
+              "center_span_mm": 0.014588,
+              "bounded_by": [
+                null,
+                [
+                  "4df0707f-ab36-4828-9858-390a17d6953c",
+                  "LPDDR4_DQ3_B"
+                ]
+              ]
+            },
+            {
+              "range_mm": [
+                13.385412,
+                13.714588
+              ],
+              "center_span_mm": 0.329176,
+              "bounded_by": [
+                [
+                  "ec504dc0-5033-40b1-be72-99bce42b1e94",
+                  "LPDDR4_DQ2_B"
+                ],
+                [
+                  "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                  "LPDDR4_DQ1_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.329176,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                11.764588,
+                12.735412
+              ],
+              "uuid": "4df0707f-ab36-4828-9858-390a17d6953c",
+              "net": "LPDDR4_DQ3_B"
+            },
+            {
+              "range_mm": [
+                12.414588,
+                13.385412
+              ],
+              "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94",
+              "net": "LPDDR4_DQ2_B"
+            },
+            {
+              "range_mm": [
+                13.714588,
+                14.55
+              ],
+              "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+              "net": "LPDDR4_DQ1_B"
+            },
+            {
+              "range_mm": [
+                14.364588,
+                14.55
+              ],
+              "uuid": "69cc9a27-0501-47e6-a249-e61b17299ba1",
+              "net": "LPDDR4_DQ0_B"
+            }
+          ]
+        }
+      },
+      "paired_graph": {
+        "states": 22005,
+        "state_limit_reached": true,
+        "gates": {},
+        "midpoint_extent_mm": [
+          27.0,
+          12.45,
+          28.375,
+          13.925
+        ],
+        "states_by_pitch_mm": {
+          "0.4": 1671,
+          "0.425": 3382,
+          "0.45": 3359,
+          "0.55": 3382,
+          "0.65": 3425,
+          "0.8": 3414,
+          "1.0": 3372
+        }
+      }
+    },
+    {
+      "name": "west_pair_0p30_smaller_drill",
+      "paired_tested_gates": [
+        "west_col_dq2_dq1",
+        "west_after_col"
+      ],
+      "modified_via_uuids": [
+        "ec504dc0-5033-40b1-be72-99bce42b1e94",
+        "34c47fed-acae-410b-a697-dfdfbdfb08cc"
+      ],
+      "land_diameter_mm": 0.3,
+      "drill_diameter_mm": 0.1,
+      "copper_clearance_mm": 0.2,
+      "single_via_center_keepout_radius_mm": 0.45,
+      "section": {
+        "east_col_dq5_dq6": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                13.425,
+                13.675
+              ],
+              "center_span_mm": 0.25,
+              "bounded_by": [
+                [
+                  "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                  "LPDDR4_DQ5_B"
+                ],
+                [
+                  "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                  "LPDDR4_DQ6_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.25,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                13.05,
+                13.425
+              ],
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "net": "LPDDR4_DQ5_B"
+            },
+            {
+              "range_mm": [
+                13.675,
+                14.05
+              ],
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "net": "LPDDR4_DQ6_B"
+            }
+          ]
+        },
+        "west_col_dq2_dq1": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                11.75,
+                11.764588
+              ],
+              "center_span_mm": 0.014588,
+              "bounded_by": [
+                null,
+                [
+                  "4df0707f-ab36-4828-9858-390a17d6953c",
+                  "LPDDR4_DQ3_B"
+                ]
+              ]
+            },
+            {
+              "range_mm": [
+                13.303113,
+                13.796887
+              ],
+              "center_span_mm": 0.493774,
+              "bounded_by": [
+                [
+                  "ec504dc0-5033-40b1-be72-99bce42b1e94",
+                  "LPDDR4_DQ2_B"
+                ],
+                [
+                  "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                  "LPDDR4_DQ1_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.493774,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                11.764588,
+                12.735412
+              ],
+              "uuid": "4df0707f-ab36-4828-9858-390a17d6953c",
+              "net": "LPDDR4_DQ3_B"
+            },
+            {
+              "range_mm": [
+                12.496887,
+                13.303113
+              ],
+              "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94",
+              "net": "LPDDR4_DQ2_B"
+            },
+            {
+              "range_mm": [
+                13.796887,
+                14.55
+              ],
+              "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+              "net": "LPDDR4_DQ1_B"
+            },
+            {
+              "range_mm": [
+                14.364588,
+                14.55
+              ],
+              "uuid": "69cc9a27-0501-47e6-a249-e61b17299ba1",
+              "net": "LPDDR4_DQ0_B"
+            }
+          ]
+        }
+      },
+      "paired_graph": {
+        "states": 22002,
+        "state_limit_reached": true,
+        "gates": {},
+        "midpoint_extent_mm": [
+          26.225,
+          12.475,
+          28.2,
+          13.95
+        ],
+        "states_by_pitch_mm": {
+          "0.4": 1880,
+          "0.425": 3615,
+          "0.45": 3538,
+          "0.55": 3357,
+          "0.65": 3254,
+          "0.8": 3141,
+          "1.0": 3217
+        }
+      }
+    },
+    {
+      "name": "nearby_signal_vias_0p30_smaller_drill",
+      "paired_tested_gates": [
+        "east_col_dq5_dq6",
+        "east_after_col"
+      ],
+      "modified_via_uuids": [
+        "8965c486-2c6a-4514-8720-8f056b39cb2e",
+        "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+        "ec504dc0-5033-40b1-be72-99bce42b1e94",
+        "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+        "b1c08b49-54db-4267-b902-9c080b700536",
+        "42b6e615-4079-404d-96a8-e6e6508437d0"
+      ],
+      "land_diameter_mm": 0.3,
+      "drill_diameter_mm": 0.1,
+      "copper_clearance_mm": 0.2,
+      "single_via_center_keepout_radius_mm": 0.45,
+      "section": {
+        "east_col_dq5_dq6": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                13.35,
+                13.75
+              ],
+              "center_span_mm": 0.4,
+              "bounded_by": [
+                [
+                  "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                  "LPDDR4_DQ5_B"
+                ],
+                [
+                  "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                  "LPDDR4_DQ6_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.4,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                13.05,
+                13.35
+              ],
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "net": "LPDDR4_DQ5_B"
+            },
+            {
+              "range_mm": [
+                13.75,
+                14.05
+              ],
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "net": "LPDDR4_DQ6_B"
+            }
+          ]
+        },
+        "west_col_dq2_dq1": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                11.75,
+                11.764588
+              ],
+              "center_span_mm": 0.014588,
+              "bounded_by": [
+                null,
+                [
+                  "4df0707f-ab36-4828-9858-390a17d6953c",
+                  "LPDDR4_DQ3_B"
+                ]
+              ]
+            },
+            {
+              "range_mm": [
+                13.303113,
+                13.796887
+              ],
+              "center_span_mm": 0.493774,
+              "bounded_by": [
+                [
+                  "ec504dc0-5033-40b1-be72-99bce42b1e94",
+                  "LPDDR4_DQ2_B"
+                ],
+                [
+                  "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                  "LPDDR4_DQ1_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.493774,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                11.764588,
+                12.735412
+              ],
+              "uuid": "4df0707f-ab36-4828-9858-390a17d6953c",
+              "net": "LPDDR4_DQ3_B"
+            },
+            {
+              "range_mm": [
+                12.496887,
+                13.303113
+              ],
+              "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94",
+              "net": "LPDDR4_DQ2_B"
+            },
+            {
+              "range_mm": [
+                13.796887,
+                14.55
+              ],
+              "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+              "net": "LPDDR4_DQ1_B"
+            },
+            {
+              "range_mm": [
+                14.364588,
+                14.55
+              ],
+              "uuid": "69cc9a27-0501-47e6-a249-e61b17299ba1",
+              "net": "LPDDR4_DQ0_B"
+            }
+          ]
+        }
+      },
+      "paired_graph": {
+        "states": 22001,
+        "state_limit_reached": true,
+        "gates": {},
+        "midpoint_extent_mm": [
+          26.475,
+          12.6,
+          28.7,
+          13.95
+        ],
+        "states_by_pitch_mm": {
+          "0.4": 1909,
+          "0.425": 3568,
+          "0.45": 3472,
+          "0.55": 3270,
+          "0.65": 3149,
+          "0.8": 3172,
+          "1.0": 3461
+        }
+      }
+    },
+    {
+      "name": "nearby_signal_vias_0p25_smaller_drill",
+      "paired_tested_gates": [
+        "east_col_dq5_dq6",
+        "east_after_col"
+      ],
+      "modified_via_uuids": [
+        "8965c486-2c6a-4514-8720-8f056b39cb2e",
+        "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+        "ec504dc0-5033-40b1-be72-99bce42b1e94",
+        "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+        "b1c08b49-54db-4267-b902-9c080b700536",
+        "42b6e615-4079-404d-96a8-e6e6508437d0"
+      ],
+      "land_diameter_mm": 0.25,
+      "drill_diameter_mm": 0.1,
+      "copper_clearance_mm": 0.2,
+      "single_via_center_keepout_radius_mm": 0.425,
+      "section": {
+        "east_col_dq5_dq6": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                13.325,
+                13.775
+              ],
+              "center_span_mm": 0.45,
+              "bounded_by": [
+                [
+                  "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                  "LPDDR4_DQ5_B"
+                ],
+                [
+                  "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                  "LPDDR4_DQ6_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.45,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                13.05,
+                13.325
+              ],
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "net": "LPDDR4_DQ5_B"
+            },
+            {
+              "range_mm": [
+                13.775,
+                14.05
+              ],
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "net": "LPDDR4_DQ6_B"
+            }
+          ]
+        },
+        "west_col_dq2_dq1": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                11.75,
+                11.764588
+              ],
+              "center_span_mm": 0.014588,
+              "bounded_by": [
+                null,
+                [
+                  "4df0707f-ab36-4828-9858-390a17d6953c",
+                  "LPDDR4_DQ3_B"
+                ]
+              ]
+            },
+            {
+              "range_mm": [
+                13.275,
+                13.825
+              ],
+              "center_span_mm": 0.55,
+              "bounded_by": [
+                [
+                  "ec504dc0-5033-40b1-be72-99bce42b1e94",
+                  "LPDDR4_DQ2_B"
+                ],
+                [
+                  "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                  "LPDDR4_DQ1_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.55,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                11.764588,
+                12.735412
+              ],
+              "uuid": "4df0707f-ab36-4828-9858-390a17d6953c",
+              "net": "LPDDR4_DQ3_B"
+            },
+            {
+              "range_mm": [
+                12.525,
+                13.275
+              ],
+              "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94",
+              "net": "LPDDR4_DQ2_B"
+            },
+            {
+              "range_mm": [
+                13.825,
+                14.55
+              ],
+              "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+              "net": "LPDDR4_DQ1_B"
+            },
+            {
+              "range_mm": [
+                14.364588,
+                14.55
+              ],
+              "uuid": "69cc9a27-0501-47e6-a249-e61b17299ba1",
+              "net": "LPDDR4_DQ0_B"
+            }
+          ]
+        }
+      },
+      "paired_graph": {
+        "states": 22004,
+        "state_limit_reached": true,
+        "gates": {},
+        "midpoint_extent_mm": [
+          26.625,
+          12.675,
+          28.575,
+          14.0
+        ],
+        "states_by_pitch_mm": {
+          "0.4": 1805,
+          "0.425": 3455,
+          "0.45": 3399,
+          "0.55": 3233,
+          "0.65": 3143,
+          "0.8": 3252,
+          "1.0": 3717
+        }
+      }
+    },
+    {
+      "name": "east_pair_current_land_hypothetical_clearance",
+      "paired_tested_gates": [
+        "east_col_dq5_dq6",
+        "east_after_col"
+      ],
+      "modified_via_uuids": [
+        "8965c486-2c6a-4514-8720-8f056b39cb2e",
+        "ebd15138-8aec-41d1-b09e-d1e5ce876f36"
+      ],
+      "land_diameter_mm": 0.45,
+      "drill_diameter_mm": 0.2,
+      "copper_clearance_mm": 0.125,
+      "single_via_center_keepout_radius_mm": 0.45,
+      "section": {
+        "east_col_dq5_dq6": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                13.35,
+                13.75
+              ],
+              "center_span_mm": 0.4,
+              "bounded_by": [
+                [
+                  "8965c486-2c6a-4514-8720-8f056b39cb2e",
+                  "LPDDR4_DQ5_B"
+                ],
+                [
+                  "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+                  "LPDDR4_DQ6_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.4,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                13.05,
+                13.35
+              ],
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "net": "LPDDR4_DQ5_B"
+            },
+            {
+              "range_mm": [
+                13.75,
+                14.05
+              ],
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "net": "LPDDR4_DQ6_B"
+            }
+          ]
+        },
+        "west_col_dq2_dq1": {
+          "free_intervals": [
+            {
+              "range_mm": [
+                11.75,
+                11.764588
+              ],
+              "center_span_mm": 0.014588,
+              "bounded_by": [
+                null,
+                [
+                  "4df0707f-ab36-4828-9858-390a17d6953c",
+                  "LPDDR4_DQ3_B"
+                ]
+              ]
+            },
+            {
+              "range_mm": [
+                13.385412,
+                13.714588
+              ],
+              "center_span_mm": 0.329176,
+              "bounded_by": [
+                [
+                  "ec504dc0-5033-40b1-be72-99bce42b1e94",
+                  "LPDDR4_DQ2_B"
+                ],
+                [
+                  "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+                  "LPDDR4_DQ1_B"
+                ]
+              ]
+            }
+          ],
+          "widest_center_span_mm": 0.329176,
+          "obstacle_shadows": [
+            {
+              "range_mm": [
+                11.764588,
+                12.735412
+              ],
+              "uuid": "4df0707f-ab36-4828-9858-390a17d6953c",
+              "net": "LPDDR4_DQ3_B"
+            },
+            {
+              "range_mm": [
+                12.414588,
+                13.385412
+              ],
+              "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94",
+              "net": "LPDDR4_DQ2_B"
+            },
+            {
+              "range_mm": [
+                13.714588,
+                14.55
+              ],
+              "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc",
+              "net": "LPDDR4_DQ1_B"
+            },
+            {
+              "range_mm": [
+                14.364588,
+                14.55
+              ],
+              "uuid": "69cc9a27-0501-47e6-a249-e61b17299ba1",
+              "net": "LPDDR4_DQ0_B"
+            }
+          ]
+        }
+      },
+      "paired_graph": {
+        "states": 22000,
+        "state_limit_reached": true,
+        "gates": {},
+        "midpoint_extent_mm": [
+          27.0,
+          12.475,
+          29.0,
+          13.95
+        ],
+        "states_by_pitch_mm": {
+          "0.4": 1913,
+          "0.425": 3674,
+          "0.45": 3595,
+          "0.55": 3411,
+          "0.65": 3280,
+          "0.8": 3085,
+          "1.0": 3042
+        }
+      }
+    }
+  ],
+  "staggered_fixed_launch_paths": [
+    {
+      "projected_land_diameter_mm": 0.45,
+      "projected_drill_diameter_mm": 0.2,
+      "nets": {
+        "LPDDR4_DQS0N_B": {
+          "polyline_mm": [
+            [
+              27.6,
+              12.9
+            ],
+            [
+              27.95,
+              13.1
+            ],
+            [
+              28.1,
+              13.35
+            ],
+            [
+              29.25,
+              13.35
+            ]
+          ],
+          "nearest_guard": {
+            "net": "LPDDR4_DQ5_B",
+            "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+            "obstacle_start_mm": [
+              28.4,
+              12.9
+            ],
+            "clearance_larger_than_guard_mm": -0.075,
+            "copper_gap_mm": 0.125,
+            "drill_gap_mm": 0.25
+          },
+          "closest_other_obstacles": [
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": -0.075,
+              "copper_gap_mm": 0.125,
+              "drill_gap_mm": 0.25
+            },
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": -0.036229,
+              "copper_gap_mm": 0.163771,
+              "drill_gap_mm": 0.288771
+            },
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": -0.032557,
+              "copper_gap_mm": 0.167443,
+              "drill_gap_mm": 0.292443
+            },
+            {
+              "net": "LPDDR4_DQS0P_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                13.55
+              ],
+              "clearance_larger_than_guard_mm": 0.006646,
+              "copper_gap_mm": 0.206646,
+              "drill_gap_mm": 0.331646
+            },
+            {
+              "net": "LPDDR4_DQS0P_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                13.55
+              ],
+              "clearance_larger_than_guard_mm": 0.013516,
+              "copper_gap_mm": 0.213516,
+              "drill_gap_mm": 0.338516
+            },
+            {
+              "net": "LPDDR4_DQS0P_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                13.55
+              ],
+              "clearance_larger_than_guard_mm": 0.039358,
+              "copper_gap_mm": 0.239358,
+              "drill_gap_mm": 0.364358
+            },
+            {
+              "net": "GND",
+              "uuid": "57673257-422f-4a4e-a1ab-ec7655fdd0a1",
+              "obstacle_start_mm": [
+                29.5,
+                12.75
+              ],
+              "clearance_larger_than_guard_mm": 0.125,
+              "copper_gap_mm": 0.325,
+              "drill_gap_mm": 0.45
+            },
+            {
+              "net": "GND",
+              "uuid": "f45dfdb0-0e94-4e7d-8db7-19d1564d7670",
+              "obstacle_start_mm": [
+                29.865,
+                13.015
+              ],
+              "clearance_larger_than_guard_mm": 0.175321,
+              "copper_gap_mm": 0.375321,
+              "drill_gap_mm": 0.500321
+            }
+          ],
+          "length_mm": 1.84466,
+          "old_in4_uncovered_mm": 0.345525,
+          "old_in4_maximum_uncovered_run_mm": 0.345525
+        },
+        "LPDDR4_DQS0P_B": {
+          "polyline_mm": [
+            [
+              27.6,
+              13.55
+            ],
+            [
+              27.925,
+              13.75
+            ],
+            [
+              29.25,
+              13.75
+            ]
+          ],
+          "nearest_guard": {
+            "net": "LPDDR4_DQ6_B",
+            "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+            "obstacle_start_mm": [
+              28.4,
+              14.2
+            ],
+            "clearance_larger_than_guard_mm": -0.075,
+            "copper_gap_mm": 0.125,
+            "drill_gap_mm": 0.25
+          },
+          "closest_other_obstacles": [
+            {
+              "net": "LPDDR4_DQ6_B",
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "obstacle_start_mm": [
+                28.4,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": -0.075,
+              "copper_gap_mm": 0.125,
+              "drill_gap_mm": 0.25
+            },
+            {
+              "net": "LPDDR4_DM0_B",
+              "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+              "obstacle_start_mm": [
+                27.6,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": 0.028578,
+              "copper_gap_mm": 0.228578,
+              "drill_gap_mm": 0.353578
+            },
+            {
+              "net": "LPDDR4_DM0_B",
+              "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+              "obstacle_start_mm": [
+                27.6,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": 0.03009,
+              "copper_gap_mm": 0.23009,
+              "drill_gap_mm": 0.35509
+            },
+            {
+              "net": "LPDDR4_DQS0N_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.125,
+              "copper_gap_mm": 0.325,
+              "drill_gap_mm": 0.45
+            },
+            {
+              "net": "LPDDR4_DQ6_B",
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "obstacle_start_mm": [
+                28.4,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": 0.129313,
+              "copper_gap_mm": 0.329313,
+              "drill_gap_mm": 0.454313
+            },
+            {
+              "net": "GND",
+              "uuid": "147af999-50a5-478d-8973-8ad91b8bfe9a",
+              "obstacle_start_mm": [
+                29.5,
+                14.5
+              ],
+              "clearance_larger_than_guard_mm": 0.265569,
+              "copper_gap_mm": 0.465569,
+              "drill_gap_mm": 0.590569
+            },
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.325,
+              "copper_gap_mm": 0.525,
+              "drill_gap_mm": 0.65
+            },
+            {
+              "net": "LPDDR4_DQS0N_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.385014,
+              "copper_gap_mm": 0.585014,
+              "drill_gap_mm": 0.710014
+            }
+          ],
+          "length_mm": 1.706608,
+          "old_in4_uncovered_mm": 0.343448,
+          "old_in4_maximum_uncovered_run_mm": 0.343448
+        }
+      },
+      "minimum_pair_edge_gap_mm": 0.2,
+      "length_difference_mm": 0.138052,
+      "passes_obstacle_and_pair_guards": false
+    },
+    {
+      "projected_land_diameter_mm": 0.3,
+      "projected_drill_diameter_mm": 0.2,
+      "nets": {
+        "LPDDR4_DQS0N_B": {
+          "polyline_mm": [
+            [
+              27.6,
+              12.9
+            ],
+            [
+              27.95,
+              13.1
+            ],
+            [
+              28.1,
+              13.35
+            ],
+            [
+              29.25,
+              13.35
+            ]
+          ],
+          "nearest_guard": {
+            "net": "LPDDR4_DQ5_B",
+            "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+            "obstacle_start_mm": [
+              28.4,
+              12.9
+            ],
+            "clearance_larger_than_guard_mm": -0.0,
+            "copper_gap_mm": 0.2,
+            "drill_gap_mm": 0.25
+          },
+          "closest_other_obstacles": [
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": -0.0,
+              "copper_gap_mm": 0.2,
+              "drill_gap_mm": 0.25
+            },
+            {
+              "net": "LPDDR4_DQS0P_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                13.55
+              ],
+              "clearance_larger_than_guard_mm": 0.006646,
+              "copper_gap_mm": 0.206646,
+              "drill_gap_mm": 0.331646
+            },
+            {
+              "net": "LPDDR4_DQS0P_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                13.55
+              ],
+              "clearance_larger_than_guard_mm": 0.013516,
+              "copper_gap_mm": 0.213516,
+              "drill_gap_mm": 0.338516
+            },
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.038771,
+              "copper_gap_mm": 0.238771,
+              "drill_gap_mm": 0.288771
+            },
+            {
+              "net": "LPDDR4_DQS0P_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                13.55
+              ],
+              "clearance_larger_than_guard_mm": 0.039358,
+              "copper_gap_mm": 0.239358,
+              "drill_gap_mm": 0.364358
+            },
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.042443,
+              "copper_gap_mm": 0.242443,
+              "drill_gap_mm": 0.292443
+            },
+            {
+              "net": "GND",
+              "uuid": "57673257-422f-4a4e-a1ab-ec7655fdd0a1",
+              "obstacle_start_mm": [
+                29.5,
+                12.75
+              ],
+              "clearance_larger_than_guard_mm": 0.125,
+              "copper_gap_mm": 0.325,
+              "drill_gap_mm": 0.45
+            },
+            {
+              "net": "GND",
+              "uuid": "f45dfdb0-0e94-4e7d-8db7-19d1564d7670",
+              "obstacle_start_mm": [
+                29.865,
+                13.015
+              ],
+              "clearance_larger_than_guard_mm": 0.175321,
+              "copper_gap_mm": 0.375321,
+              "drill_gap_mm": 0.500321
+            }
+          ],
+          "length_mm": 1.84466,
+          "old_in4_uncovered_mm": 0.345525,
+          "old_in4_maximum_uncovered_run_mm": 0.345525
+        },
+        "LPDDR4_DQS0P_B": {
+          "polyline_mm": [
+            [
+              27.6,
+              13.55
+            ],
+            [
+              27.925,
+              13.75
+            ],
+            [
+              29.25,
+              13.75
+            ]
+          ],
+          "nearest_guard": {
+            "net": "LPDDR4_DQ6_B",
+            "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+            "obstacle_start_mm": [
+              28.4,
+              14.2
+            ],
+            "clearance_larger_than_guard_mm": -0.0,
+            "copper_gap_mm": 0.2,
+            "drill_gap_mm": 0.25
+          },
+          "closest_other_obstacles": [
+            {
+              "net": "LPDDR4_DQ6_B",
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "obstacle_start_mm": [
+                28.4,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": -0.0,
+              "copper_gap_mm": 0.2,
+              "drill_gap_mm": 0.25
+            },
+            {
+              "net": "LPDDR4_DM0_B",
+              "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+              "obstacle_start_mm": [
+                27.6,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": 0.028578,
+              "copper_gap_mm": 0.228578,
+              "drill_gap_mm": 0.353578
+            },
+            {
+              "net": "LPDDR4_DM0_B",
+              "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+              "obstacle_start_mm": [
+                27.6,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": 0.03009,
+              "copper_gap_mm": 0.23009,
+              "drill_gap_mm": 0.35509
+            },
+            {
+              "net": "LPDDR4_DQS0N_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.125,
+              "copper_gap_mm": 0.325,
+              "drill_gap_mm": 0.45
+            },
+            {
+              "net": "LPDDR4_DQ6_B",
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "obstacle_start_mm": [
+                28.4,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": 0.204313,
+              "copper_gap_mm": 0.404313,
+              "drill_gap_mm": 0.454313
+            },
+            {
+              "net": "GND",
+              "uuid": "147af999-50a5-478d-8973-8ad91b8bfe9a",
+              "obstacle_start_mm": [
+                29.5,
+                14.5
+              ],
+              "clearance_larger_than_guard_mm": 0.265569,
+              "copper_gap_mm": 0.465569,
+              "drill_gap_mm": 0.590569
+            },
+            {
+              "net": "LPDDR4_DQS0N_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.385014,
+              "copper_gap_mm": 0.585014,
+              "drill_gap_mm": 0.710014
+            },
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.4,
+              "copper_gap_mm": 0.6,
+              "drill_gap_mm": 0.65
+            }
+          ],
+          "length_mm": 1.706608,
+          "old_in4_uncovered_mm": 0.343448,
+          "old_in4_maximum_uncovered_run_mm": 0.343448
+        }
+      },
+      "minimum_pair_edge_gap_mm": 0.2,
+      "length_difference_mm": 0.138052,
+      "passes_obstacle_and_pair_guards": true
+    },
+    {
+      "projected_land_diameter_mm": 0.3,
+      "projected_drill_diameter_mm": 0.1,
+      "nets": {
+        "LPDDR4_DQS0N_B": {
+          "polyline_mm": [
+            [
+              27.6,
+              12.9
+            ],
+            [
+              27.95,
+              13.1
+            ],
+            [
+              28.1,
+              13.35
+            ],
+            [
+              29.25,
+              13.35
+            ]
+          ],
+          "nearest_guard": {
+            "net": "LPDDR4_DQ5_B",
+            "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+            "obstacle_start_mm": [
+              28.4,
+              12.9
+            ],
+            "clearance_larger_than_guard_mm": -0.0,
+            "copper_gap_mm": 0.2,
+            "drill_gap_mm": 0.3
+          },
+          "closest_other_obstacles": [
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": -0.0,
+              "copper_gap_mm": 0.2,
+              "drill_gap_mm": 0.3
+            },
+            {
+              "net": "LPDDR4_DQS0P_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                13.55
+              ],
+              "clearance_larger_than_guard_mm": 0.006646,
+              "copper_gap_mm": 0.206646,
+              "drill_gap_mm": 0.331646
+            },
+            {
+              "net": "LPDDR4_DQS0P_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                13.55
+              ],
+              "clearance_larger_than_guard_mm": 0.013516,
+              "copper_gap_mm": 0.213516,
+              "drill_gap_mm": 0.338516
+            },
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.038771,
+              "copper_gap_mm": 0.238771,
+              "drill_gap_mm": 0.338771
+            },
+            {
+              "net": "LPDDR4_DQS0P_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                13.55
+              ],
+              "clearance_larger_than_guard_mm": 0.039358,
+              "copper_gap_mm": 0.239358,
+              "drill_gap_mm": 0.364358
+            },
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.042443,
+              "copper_gap_mm": 0.242443,
+              "drill_gap_mm": 0.342443
+            },
+            {
+              "net": "GND",
+              "uuid": "57673257-422f-4a4e-a1ab-ec7655fdd0a1",
+              "obstacle_start_mm": [
+                29.5,
+                12.75
+              ],
+              "clearance_larger_than_guard_mm": 0.125,
+              "copper_gap_mm": 0.325,
+              "drill_gap_mm": 0.45
+            },
+            {
+              "net": "GND",
+              "uuid": "f45dfdb0-0e94-4e7d-8db7-19d1564d7670",
+              "obstacle_start_mm": [
+                29.865,
+                13.015
+              ],
+              "clearance_larger_than_guard_mm": 0.175321,
+              "copper_gap_mm": 0.375321,
+              "drill_gap_mm": 0.500321
+            }
+          ],
+          "length_mm": 1.84466,
+          "old_in4_uncovered_mm": 0.345525,
+          "old_in4_maximum_uncovered_run_mm": 0.345525
+        },
+        "LPDDR4_DQS0P_B": {
+          "polyline_mm": [
+            [
+              27.6,
+              13.55
+            ],
+            [
+              27.925,
+              13.75
+            ],
+            [
+              29.25,
+              13.75
+            ]
+          ],
+          "nearest_guard": {
+            "net": "LPDDR4_DQ6_B",
+            "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+            "obstacle_start_mm": [
+              28.4,
+              14.2
+            ],
+            "clearance_larger_than_guard_mm": -0.0,
+            "copper_gap_mm": 0.2,
+            "drill_gap_mm": 0.3
+          },
+          "closest_other_obstacles": [
+            {
+              "net": "LPDDR4_DQ6_B",
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "obstacle_start_mm": [
+                28.4,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": -0.0,
+              "copper_gap_mm": 0.2,
+              "drill_gap_mm": 0.3
+            },
+            {
+              "net": "LPDDR4_DM0_B",
+              "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+              "obstacle_start_mm": [
+                27.6,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": 0.028578,
+              "copper_gap_mm": 0.228578,
+              "drill_gap_mm": 0.353578
+            },
+            {
+              "net": "LPDDR4_DM0_B",
+              "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+              "obstacle_start_mm": [
+                27.6,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": 0.03009,
+              "copper_gap_mm": 0.23009,
+              "drill_gap_mm": 0.35509
+            },
+            {
+              "net": "LPDDR4_DQS0N_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.125,
+              "copper_gap_mm": 0.325,
+              "drill_gap_mm": 0.45
+            },
+            {
+              "net": "LPDDR4_DQ6_B",
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "obstacle_start_mm": [
+                28.4,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": 0.204313,
+              "copper_gap_mm": 0.404313,
+              "drill_gap_mm": 0.504313
+            },
+            {
+              "net": "GND",
+              "uuid": "147af999-50a5-478d-8973-8ad91b8bfe9a",
+              "obstacle_start_mm": [
+                29.5,
+                14.5
+              ],
+              "clearance_larger_than_guard_mm": 0.265569,
+              "copper_gap_mm": 0.465569,
+              "drill_gap_mm": 0.590569
+            },
+            {
+              "net": "LPDDR4_DQS0N_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.385014,
+              "copper_gap_mm": 0.585014,
+              "drill_gap_mm": 0.710014
+            },
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.4,
+              "copper_gap_mm": 0.6,
+              "drill_gap_mm": 0.7
+            }
+          ],
+          "length_mm": 1.706608,
+          "old_in4_uncovered_mm": 0.343448,
+          "old_in4_maximum_uncovered_run_mm": 0.343448
+        }
+      },
+      "minimum_pair_edge_gap_mm": 0.2,
+      "length_difference_mm": 0.138052,
+      "passes_obstacle_and_pair_guards": true
+    },
+    {
+      "projected_land_diameter_mm": 0.25,
+      "projected_drill_diameter_mm": 0.1,
+      "nets": {
+        "LPDDR4_DQS0N_B": {
+          "polyline_mm": [
+            [
+              27.6,
+              12.9
+            ],
+            [
+              27.95,
+              13.1
+            ],
+            [
+              28.1,
+              13.3375
+            ],
+            [
+              29.25,
+              13.3375
+            ]
+          ],
+          "nearest_guard": {
+            "net": "LPDDR4_DQS0P_B",
+            "uuid": "opposite-launch",
+            "obstacle_start_mm": [
+              27.6,
+              13.55
+            ],
+            "clearance_larger_than_guard_mm": 0.011218,
+            "copper_gap_mm": 0.211218,
+            "drill_gap_mm": 0.336218
+          },
+          "closest_other_obstacles": [
+            {
+              "net": "LPDDR4_DQS0P_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                13.55
+              ],
+              "clearance_larger_than_guard_mm": 0.011218,
+              "copper_gap_mm": 0.211218,
+              "drill_gap_mm": 0.336218
+            },
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.0125,
+              "copper_gap_mm": 0.2125,
+              "drill_gap_mm": 0.2875
+            },
+            {
+              "net": "LPDDR4_DQS0P_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                13.55
+              ],
+              "clearance_larger_than_guard_mm": 0.018283,
+              "copper_gap_mm": 0.218283,
+              "drill_gap_mm": 0.343283
+            },
+            {
+              "net": "LPDDR4_DQS0P_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                13.55
+              ],
+              "clearance_larger_than_guard_mm": 0.039358,
+              "copper_gap_mm": 0.239358,
+              "drill_gap_mm": 0.364358
+            },
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.062269,
+              "copper_gap_mm": 0.262269,
+              "drill_gap_mm": 0.337269
+            },
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.067443,
+              "copper_gap_mm": 0.267443,
+              "drill_gap_mm": 0.342443
+            },
+            {
+              "net": "GND",
+              "uuid": "57673257-422f-4a4e-a1ab-ec7655fdd0a1",
+              "obstacle_start_mm": [
+                29.5,
+                12.75
+              ],
+              "clearance_larger_than_guard_mm": 0.11348,
+              "copper_gap_mm": 0.31348,
+              "drill_gap_mm": 0.43848
+            },
+            {
+              "net": "GND",
+              "uuid": "f45dfdb0-0e94-4e7d-8db7-19d1564d7670",
+              "obstacle_start_mm": [
+                29.865,
+                13.015
+              ],
+              "clearance_larger_than_guard_mm": 0.169429,
+              "copper_gap_mm": 0.369429,
+              "drill_gap_mm": 0.494429
+            }
+          ],
+          "length_mm": 1.834015,
+          "old_in4_uncovered_mm": 0.345525,
+          "old_in4_maximum_uncovered_run_mm": 0.345525
+        },
+        "LPDDR4_DQS0P_B": {
+          "polyline_mm": [
+            [
+              27.6,
+              13.55
+            ],
+            [
+              27.925,
+              13.7625
+            ],
+            [
+              29.25,
+              13.7625
+            ]
+          ],
+          "nearest_guard": {
+            "net": "LPDDR4_DQ6_B",
+            "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+            "obstacle_start_mm": [
+              28.4,
+              14.2
+            ],
+            "clearance_larger_than_guard_mm": 0.0125,
+            "copper_gap_mm": 0.2125,
+            "drill_gap_mm": 0.2875
+          },
+          "closest_other_obstacles": [
+            {
+              "net": "LPDDR4_DQ6_B",
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "obstacle_start_mm": [
+                28.4,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": 0.0125,
+              "copper_gap_mm": 0.2125,
+              "drill_gap_mm": 0.2875
+            },
+            {
+              "net": "LPDDR4_DM0_B",
+              "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+              "obstacle_start_mm": [
+                27.6,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": 0.01903,
+              "copper_gap_mm": 0.21903,
+              "drill_gap_mm": 0.34403
+            },
+            {
+              "net": "LPDDR4_DM0_B",
+              "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0",
+              "obstacle_start_mm": [
+                27.6,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": 0.020006,
+              "copper_gap_mm": 0.220006,
+              "drill_gap_mm": 0.345006
+            },
+            {
+              "net": "LPDDR4_DQS0N_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.125,
+              "copper_gap_mm": 0.325,
+              "drill_gap_mm": 0.45
+            },
+            {
+              "net": "LPDDR4_DQ6_B",
+              "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36",
+              "obstacle_start_mm": [
+                28.4,
+                14.2
+              ],
+              "clearance_larger_than_guard_mm": 0.22078,
+              "copper_gap_mm": 0.42078,
+              "drill_gap_mm": 0.49578
+            },
+            {
+              "net": "GND",
+              "uuid": "147af999-50a5-478d-8973-8ad91b8bfe9a",
+              "obstacle_start_mm": [
+                29.5,
+                14.5
+              ],
+              "clearance_larger_than_guard_mm": 0.253721,
+              "copper_gap_mm": 0.453721,
+              "drill_gap_mm": 0.578721
+            },
+            {
+              "net": "LPDDR4_DQS0N_B",
+              "uuid": "opposite-launch",
+              "obstacle_start_mm": [
+                27.6,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.3967,
+              "copper_gap_mm": 0.5967,
+              "drill_gap_mm": 0.7217
+            },
+            {
+              "net": "LPDDR4_DQ5_B",
+              "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e",
+              "obstacle_start_mm": [
+                28.4,
+                12.9
+              ],
+              "clearance_larger_than_guard_mm": 0.4375,
+              "copper_gap_mm": 0.6375,
+              "drill_gap_mm": 0.7125
+            }
+          ],
+          "length_mm": 1.713306,
+          "old_in4_uncovered_mm": 0.349475,
+          "old_in4_maximum_uncovered_run_mm": 0.349475
+        }
+      },
+      "minimum_pair_edge_gap_mm": 0.225,
+      "length_difference_mm": 0.120709,
+      "passes_obstacle_and_pair_guards": true
+    }
+  ]
+}

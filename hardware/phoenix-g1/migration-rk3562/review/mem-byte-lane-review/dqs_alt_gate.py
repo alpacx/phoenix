@@ -11,7 +11,7 @@ import pcbnew as p
 
 import dqs_launch as base
 
-STEP = float(sys.argv[1]) if len(sys.argv)>1 else .025
+STEP = float(sys.argv[1]) if __name__ == "__main__" and len(sys.argv)>1 else .025
 LIMITS = (23.50, 7.00, 35.25, 18.00)
 WIDTH = .20
 COPPER = .20
@@ -173,7 +173,7 @@ def section(gate, obstacles):
 orientations=((1,0),(1,1),(0,1),(-1,1),(-1,0),(-1,-1),(0,-1),(1,-1))
 pitches=(.45,.55,.65,.80,1.00)
 
-def pair_search(obstacles, to_test):
+def pair_search(obstacles, to_test, center_bounds=None, state_limit=200000):
     if not to_test:
         return {"states":0,"gates":{}}
     launch=((starts[nets[0]][0]),sum(pt[1] for pt in starts.values())/2)
@@ -200,6 +200,7 @@ def pair_search(obstacles, to_test):
         gap=pitches[pitch]/(2*h)
         return tuple((round(a-sign*dy*gap,6),round(b+sign*dx*gap,6)) for sign in (-1,1))
 
+    @lru_cache(maxsize=200000)
     def line_clear(net,a,b):
         x0,x1=sorted((a[0],b[0]))
         y0,y1=sorted((a[1],b[1]))
@@ -213,7 +214,7 @@ def pair_search(obstacles, to_test):
     reached={}
     todo=deque([start])
     previous={start:None}
-    limit=200000
+    limit=state_limit
     while todo and len(reached)<len(to_test) and len(previous)<limit:
         state=todo.popleft()
         loc,turn,pitch=state
@@ -246,6 +247,11 @@ def pair_search(obstacles, to_test):
                 loc2=loc[0]+sign*vx,loc[1]+sign*vy
                 if not (0<=loc2[0]<xcount and 0<=loc2[1]<ycount):
                     continue
+                if center_bounds is not None:
+                    ax,ay=to_xy(loc2)
+                    a0,b0,a1,b1=center_bounds
+                    if not (a0<=ax<=a1 and b0<=ay<=b1):
+                        continue
                 for after_pitch in range(len(pitches)):
                     new=(loc2,after_turn,after_pitch)
                     if new in previous:
@@ -291,9 +297,10 @@ def explore(layer):
             "gates_reachable_individually":passing,
             "paired":pair_search(obs,list(gates)),"sections":metrics}
 
-result={"board_sha256":base.digest,"bounds_mm":LIMITS,"grid_mm":STEP,"track_width_mm":WIDTH,
-        "pair_min_center_spacing_mm":SPACING,"rigid_pitch_mm":pitches,"copper_clearance_mm":COPPER,
-        "drill_clearance_mm":HOLE,"launches_mm":starts,"fixed_interfering_vias":sorted(protected),
-        "layers":{base.board.GetLayerName(layer):explore(layer) for layer in (p.In3_Cu,p.In2_Cu)}}
-assert hashlib.sha256(base.path.read_bytes()).hexdigest()==base.digest
-print(json.dumps(result,indent=2))
+if __name__ == "__main__":
+    result={"board_sha256":base.digest,"bounds_mm":LIMITS,"grid_mm":STEP,"track_width_mm":WIDTH,
+            "pair_min_center_spacing_mm":SPACING,"rigid_pitch_mm":pitches,"copper_clearance_mm":COPPER,
+            "drill_clearance_mm":HOLE,"launches_mm":starts,"fixed_interfering_vias":sorted(protected),
+            "layers":{base.board.GetLayerName(layer):explore(layer) for layer in (p.In3_Cu,p.In2_Cu)}}
+    assert hashlib.sha256(base.path.read_bytes()).hexdigest()==base.digest
+    print(json.dumps(result,indent=2))
