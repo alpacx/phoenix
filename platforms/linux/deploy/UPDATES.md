@@ -55,6 +55,14 @@ Formato 2: ZIP solo STORED con `manifest.json`, `bin/phoenix` e `deploy/<unità>
 la release firmata contiene `release.json`, `payload.zip` e `signature.bin`.
 Le release formato 1 (Python) sono rifiutate.
 
+Voce facoltativa `bin/rosenpass` (0755) per il post-quantum: costruire prima il
+binario con `tools/rosenpass-build.sh`, poi aggiungere `--rosenpass` a
+`tools/linux-bundle.sh`. Le release installate prima di questa voce (fino
+alla sequenza 15 sulla ROCK) rifiutano i percorsi sconosciuti, quindi servono
+due passi: (1) una release senza `--rosenpass`, che porta il nuovo elenco;
+(2) la release con `--rosenpass` e sequenza successiva. Il binario aggiunge
+circa 3,3 MB al payload (statico, senza simboli), entro il limite di 16 MiB.
+
 Lo staging richiede spazio per il payload espanso più 64 MiB liberi di riserva.
 Incrementare sequence per ogni distribuzione, anche dopo un rollback. Non viene
 usata la comparazione lessicografica di version. Il pacchetto interno unsigned

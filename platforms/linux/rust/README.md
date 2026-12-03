@@ -31,8 +31,17 @@ tools/rust-linux.sh build --release      # target/release/phoenix (~2,9 MB)
 tools/linux-bundle.sh OUT.zip            # bundle formato 2
 tools/linux-bundle.sh OUT.phx --sign KEY.pem --version V --sequence N
 tools/rust-kernel-tests.sh               # test kernel_* + systemd-analyze verify
+tools/rosenpass-build.sh                 # Rosenpass v0.2.3 statico (aarch64 musl)
+tools/rust-systemd-tests.sh              # test systemd_* con systemd reale (PID 1)
+tools/linux-bundle.sh OUT.phx --rosenpass …   # bundle con bin/rosenpass
 python3 platforms/linux/tests/integration/rust_blackbox.py [--soak SECONDI] [--keep]
 ```
+
+`tools/rosenpass-build.sh` compila il tag v0.2.3 (commit verificato
+`512fe426…`) in un'immagine Alpine 3.23 con Rust di sistema, binario statico
+musl senza simboli in `target/rosenpass/rosenpass` (+ `COMMIT`). Non scarica
+binari precompilati; i sorgenti e il registro cargo restano nei volumi Docker
+`phoenix-rosenpass-src` e `phoenix-rosenpass-cargo`.
 
 - `tests/parity/fixtures.json`: output dell'implementazione Python originale
   su un corpus deterministico (policy, nftables, WireGuard, hostapd/dnsmasq,
@@ -42,6 +51,13 @@ python3 platforms/linux/tests/integration/rust_blackbox.py [--soak SECONDI] [--k
   profili che il Python rifiutava solo nelle categorie elencate in
   `wireguard_relaxation` (vedi [API_STATUS.md](../API_STATUS.md)); i profili
   già accettati restano identici e senza note.
+- `tools/rust-systemd-tests.sh`: avvia `phoenix-linux-test:local` con systemd
+  come PID 1 (privilegiato, cgroup namespace privato, mai rete dell'host) ed
+  esegue i test `#[ignore]` `systemd_*`: il daemon Rosenpass reale
+  nell'unità transitoria `phoenix-pq.service` (`pq.rs`) scambia una chiave
+  con un secondo Rosenpass su 127.0.0.1 e il test verifica stessa chiave,
+  UID dinamico non root, `CapEff` 0, `NoNewPrivs` 1. Richiede
+  `tools/rosenpass-build.sh`.
 - `tools/rust-kernel-tests.sh`: compila i test nel container di build ed
   esegue i test `#[ignore]` `kernel_*` in `phoenix-linux-test:local`
   (NET_ADMIN, SYS_ADMIN solo per `ip netns`, mai rete dell'host): transizioni
@@ -63,7 +79,11 @@ python3 platforms/linux/tests/integration/rust_blackbox.py [--soak SECONDI] [--k
   maiuscole, IPv6 e PostUp ignorati e mai eseguiti, PresharedKey, MTU,
   codici di rifiuto, AllowedIPs parziali senza uscita fuori tunnel e avviso
   DNS), più `[Peer]` (failover da un membro morto a un'alternativa, uscita e
-  sito su un quarto container usati insieme), arresto con forwarding spento. `--soak`
+  sito su un quarto container usati insieme), post-quantum rigoroso con
+  Rosenpass se `target/rosenpass/rosenpass` esiste (altrimenti SKIPPED:
+  rifiuti, nessun handshake senza il daemon del server, stessa PSK sui due
+  lati, perdita del daemon bloccata e recuperata, `forget`), arresto con
+  forwarding spento. `--soak`
   (30–1200 s) ripete connessione/perdita/disconnessione/diretto e verifica
   RSS (crescita < 2 MiB) e descrittori del worker.
 - `tests/vm/`: VM QEMU aarch64 con systemd reale (solo host ARM64, fuori CI):
@@ -78,7 +98,10 @@ python3 platforms/linux/tests/integration/rust_blackbox.py [--soak SECONDI] [--k
 ZIP solo STORED (lettore proprio: rifiuta nomi duplicati, zip64, compressione,
 cifratura, CRC errati, dati in coda): `manifest.json`
 (`{"format":2,"signed":false,"files":{nome:sha256}}`), `bin/phoenix`,
-`deploy/<unità>`. Release firmata: `release.json` canonico (`format: 2`),
+`deploy/<unità>`, facoltativo `bin/rosenpass` (0755; `--rosenpass`). Le release
+installate prima di questa voce rifiutano i percorsi sconosciuti: serve prima
+una release senza Rosenpass con il nuovo elenco, poi quella con `--rosenpass`
+([deploy/UPDATES.md](../deploy/UPDATES.md)). Release firmata: `release.json` canonico (`format: 2`),
 `payload.zip`, `signature.bin` Ed25519 (ring). I bundle/release formato 1
 (Python) sono rifiutati.
 

@@ -1,6 +1,7 @@
 //! Allowlisted application bundle, format 2 (Rust): STORED zip with
 //!   manifest.json  {"format": 2, "signed": false, "files": {name: sha256}}
 //!   bin/phoenix    the static binary (mode 0755 once installed)
+//!   bin/rosenpass  optional: upstream Rosenpass daemon (pq.rs), mode 0755
 //!   deploy/<name>  for every name in DEPLOY (and OPTIONAL when present)
 //! SHA-256 detects corruption, not authenticity (that is updates.rs).
 //!
@@ -17,6 +18,8 @@ use std::os::unix::fs::{OpenOptionsExt, PermissionsExt};
 use std::path::Path;
 
 pub const BINARY: &str = "bin/phoenix";
+/// Optional static Rosenpass daemon for strict post-quantum WireGuard.
+pub const ROSENPASS: &str = "bin/rosenpass";
 pub const DEPLOY: [&str; 6] = [
     "phoenix-usb-gadget.service",
     "phoenix.service",
@@ -40,7 +43,7 @@ const MANIFEST: &str = "manifest.json";
 const REQUIRED: [&str; 3] = [BINARY, "deploy/phoenix.service", "deploy/phoenix-control.service"];
 
 pub fn permitted(name: &str) -> bool {
-    name == BINARY || name.strip_prefix("deploy/").map(|n| DEPLOY.contains(&n) || OPTIONAL.contains(&n)).unwrap_or(false)
+    name == BINARY || name == ROSENPASS || name.strip_prefix("deploy/").map(|n| DEPLOY.contains(&n) || OPTIONAL.contains(&n)).unwrap_or(false)
 }
 
 pub fn sha256_hex(data: &[u8]) -> String {
@@ -235,7 +238,15 @@ fn read_source(path: &Path) -> Result<Vec<u8>> {
 
 /// Build `output` (must not exist) from `binary` and `deploy_dir`.
 pub fn build(output: &Path, binary: &Path, deploy_dir: &Path) -> Result<Value> {
+    build_with(output, binary, None, deploy_dir)
+}
+
+/// `build`, optionally adding the Rosenpass daemon as `bin/rosenpass`.
+pub fn build_with(output: &Path, binary: &Path, rosenpass: Option<&Path>, deploy_dir: &Path) -> Result<Value> {
     let mut files: Vec<(String, Vec<u8>, u32)> = vec![(BINARY.to_string(), read_source(binary)?, 0o755)];
+    if let Some(rosenpass) = rosenpass {
+        files.push((ROSENPASS.to_string(), read_source(rosenpass)?, 0o755));
+    }
     for name in DEPLOY {
         files.push((format!("deploy/{name}"), read_source(&deploy_dir.join(name))?, 0o644));
     }
@@ -309,7 +320,8 @@ pub fn verify(bundle: &Path) -> Result<Value> {
 }
 
 /// Write the members of a verified bundle under `destination` (created by the
-/// caller): files 0644, bin/phoenix 0755, directories 0755, everything fsynced.
+/// caller): files 0644, bin/phoenix and bin/rosenpass 0755, directories 0755,
+/// everything fsynced.
 pub fn extract(data: &[u8], destination: &Path) -> Result<()> {
     for entry in zip_read(data)? {
         if entry.name != MANIFEST && !permitted(&entry.name) {
@@ -319,7 +331,7 @@ pub fn extract(data: &[u8], destination: &Path) -> Result<()> {
         if let Some(parent) = path.parent() {
             fs::create_dir_all(parent)?;
         }
-        let mode = if entry.name == BINARY { 0o755 } else { 0o644 };
+        let mode = if entry.name == BINARY || entry.name == ROSENPASS { 0o755 } else { 0o644 };
         let mut file = OpenOptions::new().write(true).create_new(true).mode(0o600).custom_flags(libc::O_NOFOLLOW).open(&path)?;
         file.write_all(entry.data)?;
         file.sync_all()?;
@@ -344,9 +356,9 @@ pub fn extract(data: &[u8], destination: &Path) -> Result<()> {
     Ok(())
 }
 
-/// `phoenix package build <bundle> --binary F --deploy-dir D` | `phoenix package verify <bundle>`
+/// `phoenix package build <bundle> --binary F --deploy-dir D [--rosenpass R]` | `phoenix package verify <bundle>`
 pub fn main(args: &[String]) -> i32 {
-    let parsed = match Args::parse(args, &["binary", "deploy-dir"], &[]) {
+    let parsed = match Args::parse(args, &["binary", "deploy-dir", "rosenpass"], &[]) {
         Ok(p) => p,
         Err(e) => return usage_error(&e),
     };
@@ -365,7 +377,7 @@ pub fn main(args: &[String]) -> i32 {
                     Err(_) => return usage_error("--binary is required"),
                 },
             };
-            build(Path::new(bundle), &binary, Path::new(deploy))
+            build_with(Path::new(bundle), &binary, parsed.get("rosenpass").map(Path::new), Path::new(deploy))
         }
         "verify" => verify(Path::new(bundle)),
         _ => return usage_error("action must be build or verify"),
@@ -481,6 +493,26 @@ pub mod tests {
         assert_eq!(fs::metadata(target.join("bin")).unwrap().mode() & 0o777, 0o755);
         assert!(target.join(MANIFEST).exists());
         assert_eq!(crc32(b"123456789"), 0xCBF4_3926);
+    }
+
+    #[test]
+    fn optional_rosenpass_daemon() {
+        use std::os::unix::fs::MetadataExt;
+        let dir = TempDir::new();
+        let (binary, deploy) = sources(dir.path());
+        let rosenpass = dir.path().join("rosenpass");
+        fs::write(&rosenpass, b"\x7fELF fake rosenpass").unwrap();
+        let output = dir.path().join("pq.zip");
+        let manifest = build_with(&output, &binary, Some(&rosenpass), &deploy).unwrap();
+        assert_eq!(manifest["files"][ROSENPASS], json::json!(sha256_hex(b"\x7fELF fake rosenpass")));
+        let target = dir.path().join("release");
+        fs::create_dir(&target).unwrap();
+        extract(&fs::read(&output).unwrap(), &target).unwrap();
+        assert_eq!(fs::metadata(target.join(ROSENPASS)).unwrap().mode() & 0o777, 0o755);
+        // Still optional, and only under its own name.
+        let plain = fs::read(bundle(dir.path(), "a.zip")).unwrap();
+        assert!(verify_bytes(&plain).unwrap()["files"].get(ROSENPASS).is_none());
+        assert!(verify_bytes(&rebuild(&plain, |_, _| None, &[("bin/other", b"x", 0o755)])).is_err());
     }
 }
 

@@ -8,7 +8,10 @@ without direct fallback, disconnect, imported wg-quick profiles: IPv6 parts and
 PostUp ignored, PresharedKey, rejection codes, split AllowedIPs without direct
 fallback and DNS warning; multiple peers: a failover group whose dead first
 member is replaced by a live alternate, and a second site peer used together
-with the exit) and reports RSS. With --soak SECONDS it
+with the exit; strict post-quantum WireGuard with the real Rosenpass daemon on
+both sides when tools/rosenpass-build.sh has run; the gateway as a WireGuard
+server for a remote device: LAN access, exit per mode, restart, per-device
+post-quantum) and reports RSS. With --soak SECONDS it
 then cycles connect/loss/reconnect/disconnect/direct through the API and
 checks that the worker's RSS and file descriptors stay flat. Never uses host
 networking; removes only its own resources.
@@ -24,11 +27,13 @@ import argparse
 import json
 from pathlib import Path
 import subprocess
+import tempfile
 import time
 import uuid
 
 ROOT = Path(__file__).resolve().parents[4]
 BINARY = ROOT / 'platforms/linux/rust/target/release/phoenix'
+ROSENPASS = 'platforms/linux/rust/target/rosenpass/rosenpass'
 IMAGE = 'phoenix-linux-test:local'
 MODEL = 'Phoenix Blackbox Test'
 prefix = 'phoenix-rust-' + uuid.uuid4().hex[:8]
@@ -112,6 +117,10 @@ openssl req -x509 -newkey rsa:2048 -nodes -days 1 -subj /CN=Phoenix -addext subj
   -addext basicConstraints=critical,CA:FALSE -keyout /etc/phoenix/admin-key.pem -out /etc/phoenix/admin-cert.pem 2>/dev/null
 ''')
     target = {'expected_model': MODEL, 'interfaces': names}
+    if (ROOT / ROSENPASS).exists():
+        # No systemd in these containers: the daemon runs as the worker's child.
+        sh(gateway, f'install -m 0755 /workspace/{ROSENPASS} /opt/phoenix-releases/test/bin/rosenpass')
+        target['rosenpass'] = {'binary': '/opt/phoenix-releases/test/bin/rosenpass', 'launcher': 'direct'}
     execute(gateway, 'sh', '-c', 'cat > /etc/phoenix/target.json && chmod 0600 /etc/phoenix/target.json', data=json.dumps(target))
 
 
@@ -120,15 +129,9 @@ def start(gateway, implementation='rust'):
     if implementation != 'rust':
         raise ValueError('only the Rust services exist')
     sh(gateway, 'rm -rf /var/lib/phoenix/* /run/phoenix-control/* && ip link delete phwg0 2>/dev/null || true')
-    worker = '/opt/phoenix-releases/test/bin/phoenix control'
+    launch_worker(gateway)
     frontend = '/opt/phoenix-releases/test/bin/phoenix frontend'
     sh(gateway, f'''umask 077
-# Group=phoenix-web as in phoenix-control.service: the socket must be group-accessible.
-nohup setpriv --regid phoenix-web --clear-groups {worker} --state-dir /var/lib/phoenix --target-config /etc/phoenix/target.json \
-  --worker-socket /run/phoenix-control/control.sock >/tmp/worker.log 2>&1 &
-echo $! > /tmp/worker.pid
-for i in $(seq 1 100); do [ -S /run/phoenix-control/control.sock ] && break; sleep 0.1; done
-[ -S /run/phoenix-control/control.sock ] || {{ cat /tmp/worker.log; exit 1; }}
 for f in admin-token:/var/lib/phoenix/admin-token tls-key:/etc/phoenix/admin-key.pem tls-cert:/etc/phoenix/admin-cert.pem; do
   install -o phoenix-web -g phoenix-web -m 0400 "${{f#*:}}" "/run/creds/${{f%%:*}}"; done
 nohup setpriv --reuid phoenix-web --regid phoenix-web --init-groups {frontend} \
@@ -137,6 +140,27 @@ echo $! > /tmp/frontend.pid
 for i in $(seq 1 100); do curl -sk -o /dev/null https://127.0.0.1:8443/healthz && break; sleep 0.1; done
 ''')
     return Api(gateway, execute(gateway, 'cat', '/var/lib/phoenix/admin-token').stdout.strip())
+
+
+def launch_worker(gateway):
+    """The worker as phoenix-control.service runs it (root, Group=phoenix-web)."""
+    sh(gateway, '''umask 077
+# Group=phoenix-web as in phoenix-control.service: the socket must be group-accessible.
+nohup setpriv --regid phoenix-web --clear-groups /opt/phoenix-releases/test/bin/phoenix control --state-dir /var/lib/phoenix \
+  --target-config /etc/phoenix/target.json --worker-socket /run/phoenix-control/control.sock >>/tmp/worker.log 2>&1 &
+echo $! > /tmp/worker.pid
+for i in $(seq 1 100); do [ -S /run/phoenix-control/control.sock ] && break; sleep 0.1; done
+[ -S /run/phoenix-control/control.sock ] || { cat /tmp/worker.log; exit 1; }
+''')
+
+
+def restart_worker(gateway):
+    """Worker restart on its saved state; the frontend keeps running."""
+    sh(gateway, '''pid=$(cat /tmp/worker.pid); kill -TERM "$pid"
+for i in $(seq 1 100); do [ -d /proc/$pid ] || break; sleep 0.1; done
+[ ! -d /proc/$pid ] || { echo "worker did not stop"; exit 1; }
+rm -f /run/phoenix-control/control.sock''')
+    launch_worker(gateway)
 
 
 def stop(gateway):
@@ -244,6 +268,105 @@ def scenario(gateway, client, peer, api, names, full, peer2=None):
     imported_profiles(gateway, client, peer, api)
     if peer2:
         multiple_peers(gateway, client, peer, peer2, api)
+    if (ROOT / ROSENPASS).exists():
+        post_quantum(gateway, client, peer, api)
+    else:
+        print('Post-quantum: SKIPPED (run tools/rosenpass-build.sh first)')
+    if peer2:
+        remote_access(gateway, client, peer, peer2, api)
+
+
+def rosenpass_pids(container):
+    """PIDs of `rosenpass exchange-config` processes (no procps in the image)."""
+    script = ('for p in /proc/[0-9]*; do tr "\\0" " " < $p/cmdline 2>/dev/null | grep -q "^/[^ ]*/rosenpass exchange-config " '
+              '&& echo ${p#/proc/}; done; true')
+    return execute(container, 'sh', '-c', script).stdout.split()
+
+
+def copy_file(source, target):
+    """docker cp between containers through a private local directory."""
+    with tempfile.TemporaryDirectory() as local:
+        docker('cp', source, local + '/file')
+        docker('cp', local + '/file', target)
+
+
+def post_quantum(gateway, client, peer, api):
+    """Strict post-quantum mode: the tunnel exists only with a Rosenpass key."""
+    capabilities = api('GET', '/api/v1/capabilities', expect=200)[1]
+    assert capabilities['pq_rosenpass'] is True, capabilities
+    profile, private_gateway = wireguard_peer(gateway, peer)
+    public_gateway = execute(gateway, 'wg', 'pubkey', data=private_gateway).stdout.strip()
+    pq = {'endpoint': '192.0.2.20:9999'}
+    code, body = api('POST', '/api/v1/vpn', {'action': 'wireguard', 'profile': profile, 'pq': pq})
+    assert (code, body) == (400, {'error': 'pq_peer_key_missing'}), (code, body)
+    static = profile.replace('[Peer]\n', '[Peer]\nPresharedKey=' + execute(gateway, 'wg', 'genpsk').stdout.strip() + '\n')
+    code, body = api('POST', '/api/v1/vpn', {'action': 'wireguard', 'profile': static, 'pq': pq})
+    assert (code, body) == (400, {'error': 'pq_peer_key_missing'}) or body == {'error': 'pq_static_psk_unsupported'}, (code, body)
+    curl = ['curl', '-sk', '--noproxy', '*', '--max-time', '20', '-H', 'Authorization: Bearer ' + api.token]
+    upload = curl + ['-o', '/dev/null', '-w', '%{http_code}', '-H', 'Origin: https://127.0.0.1:8443',
+                     '-H', 'Content-Type: application/octet-stream', '--data-binary']
+    sh(gateway, 'head -c 1000 /dev/zero > /tmp/short.pk')
+    assert execute(gateway, *upload, '@/tmp/short.pk', 'https://127.0.0.1:8443/api/v1/vpn/pq/peer-key').stdout == '400'
+    # Key exchange of public keys: the gateway's via the API, the server's uploaded.
+    execute(gateway, *curl, '-o', '/tmp/gateway.pk', '-D', '/tmp/pk-headers', 'https://127.0.0.1:8443/api/v1/vpn/pq/public-key')
+    assert execute(gateway, 'stat', '-c', '%s', '/tmp/gateway.pk').stdout.strip() == '524160'
+    assert 'attachment; filename="phoenix-rosenpass.pk"' in execute(gateway, 'cat', '/tmp/pk-headers').stdout
+    sh(peer, f'mkdir -p /tmp/rp && /workspace/{ROSENPASS} gen-keys --secret-key /tmp/rp/sk --public-key /tmp/rp/pk')
+    copy_file(f'{gateway}:/tmp/gateway.pk', f'{peer}:/tmp/rp/gateway.pk')
+    copy_file(f'{peer}:/tmp/rp/pk', f'{gateway}:/tmp/server.pk')
+    assert execute(gateway, *upload, '@/tmp/server.pk', 'https://127.0.0.1:8443/api/v1/vpn/pq/peer-key').stdout == '200'
+    code, body = api('POST', '/api/v1/vpn', {'action': 'wireguard', 'profile': static, 'pq': pq})
+    assert (code, body) == (400, {'error': 'pq_static_psk_unsupported'}), (code, body)
+    print('Post-quantum: capability, key upload/download, rejection codes PASS')
+    # Server WireGuard without Rosenpass yet: strict mode never handshakes.
+    api('POST', '/api/v1/vpn', {'action': 'wireguard', 'profile': profile, 'pq': pq}, expect=202)
+    wait_for(lambda: api('GET', '/api/v1/vpn')[1]['pq']['state'] == 'waiting', 10, 'Rosenpass not started')
+    time.sleep(8)
+    status = api('GET', '/api/v1/vpn')[1]
+    assert status['state'] == 'connecting' and status['pq']['exchanges'] == 0, status
+    assert execute(gateway, 'wg', 'show', 'phwg0', 'latest-handshakes').stdout.split()[1] == '0', 'handshake without a Rosenpass key'
+    assert not reachable(client, 'http://10.77.0.1:8000'), 'traffic without a post-quantum key'
+    print('Post-quantum: no handshake and no traffic before a Rosenpass key (strict) PASS')
+    # Rosenpass on the server, feeding its WireGuard peer.
+    execute(peer, 'sh', '-c', 'cat > /tmp/rp/server.toml', data=(
+        'public_key = "/tmp/rp/pk"\nsecret_key = "/tmp/rp/sk"\nlisten = ["0.0.0.0:9999"]\nverbosity = "Quiet"\n\n'
+        f'[[peers]]\npublic_key = "/tmp/rp/gateway.pk"\ndevice = "wgtest"\npeer = "{public_gateway}"\n'))
+    docker('exec', '-d', peer, 'sh', '-c', f'exec /workspace/{ROSENPASS} exchange-config /tmp/rp/server.toml >/tmp/rp/log 2>&1')
+    wait_for(lambda: vpn_state(api) == 'connected', 40, 'strict PQ tunnel not connected after the Rosenpass exchange')
+    status = api('GET', '/api/v1/vpn')[1]
+    assert status['pq']['state'] == 'exchanged' and status['pq']['exchanges'] >= 1, status
+    fingerprint = api('GET', '/api/v1/vpn')[1]['pq']['gateway_key_fingerprint']
+    assert fingerprint and len(fingerprint) == 16, status
+    assert reachable(client, 'http://10.77.0.1:8000'), 'strict PQ tunnel traffic failed'
+    gateway_psk = execute(gateway, 'wg', 'show', 'phwg0', 'preshared-keys').stdout.split()[1]
+    server_psk = execute(peer, 'wg', 'show', 'wgtest', 'preshared-keys').stdout.split()[1]
+    assert gateway_psk == server_psk and gateway_psk != '(none)', 'peers hold different preshared keys'
+    text = json.dumps(status)
+    assert gateway_psk not in text and private_gateway not in text, 'secret in the API'
+    print('Post-quantum: Rosenpass exchange, same PSK on both ends, tunnel traffic PASS')
+    # Daemon loss on the gateway: blocked, then a fresh session reconnects.
+    pids = rosenpass_pids(gateway)
+    assert len(pids) == 1, pids
+    sh(gateway, 'kill ' + pids[0])
+    wait_for(lambda: api('GET', '/api/v1/vpn')[1]['error'] == 'pq_daemon_stopped', 10, 'daemon loss not reported')
+    assert not reachable(client, 'http://10.77.0.1:8000'), 'traffic while the Rosenpass daemon was down'
+    wait_for(lambda: vpn_state(api) == 'connected', 60, 'no reconnect after the daemon loss')
+    assert reachable(client, 'http://10.77.0.1:8000'), 'traffic after reconnect failed'
+    print('Post-quantum: daemon loss blocks, reconnect with a new exchange PASS')
+    api('POST', '/api/v1/vpn', {'action': 'disconnect'}, expect=202)
+    wait_for(lambda: vpn_state(api) == 'blocked', 10, 'disconnect did not block')
+    assert api('GET', '/api/v1/vpn')[1]['pq']['state'] == 'stopped'
+    assert rosenpass_pids(gateway) == [], 'daemon left running'
+    print('Post-quantum: disconnect stops the daemon PASS')
+    # forget drops the server pairing but keeps the gateway's identity.
+    api('POST', '/api/v1/vpn', {'action': 'forget'}, expect=202)
+    wait_for(lambda: api('GET', '/api/v1/vpn')[1].get('pq') is None, 10, 'forget kept the post-quantum settings')
+    assert execute(gateway, 'ls', '/var/lib/phoenix/pq').stdout.split() == ['self.pk', 'self.sk'], 'forget must drop only the server key'
+    status, body = api('POST', '/api/v1/vpn', {'action': 'wireguard', 'profile': profile, 'pq': pq})
+    assert status == 400 and body['error'] == 'pq_peer_key_missing', (status, body)
+    for pid in rosenpass_pids(peer):
+        sh(peer, 'kill ' + pid)
+    print('Post-quantum: forget removes the server key, keeps the gateway key PASS')
 
 
 def imported_profiles(gateway, client, peer, api):
@@ -409,6 +532,168 @@ def soak(gateway, client, peer, api, seconds):
     assert report['fds_max'] - report['fds_min'] <= 2, report
     print('SOAK PASS ' + json.dumps(report), flush=True)
 
+
+def remote_device(remote, config, private=None):
+    """The API's client configuration on `wgremote` (wg-quick fields applied by
+    hand). Only the test destinations are routed into the tunnel: the endpoint
+    stays on-link."""
+    values = {}
+    for line in config.splitlines():
+        if '=' in line and not line.startswith('#'):
+            key, value = (x.strip() for x in line.split('=', 1))
+            values[key] = value
+    sh(remote, 'ip link delete wgremote 2>/dev/null || true')
+    execute(remote, 'ip', 'link', 'add', 'wgremote', 'type', 'wireguard')
+    execute(remote, 'wg', 'setconf', 'wgremote', '/dev/stdin', data=(
+        f'[Interface]\nPrivateKey={private or values["PrivateKey"]}\n[Peer]\nPublicKey={values["PublicKey"]}\n'
+        f'Endpoint={values["Endpoint"]}\nAllowedIPs={values["AllowedIPs"]}\nPersistentKeepalive=1\n'))
+    execute(remote, 'ip', 'address', 'add', values['Address'], 'dev', 'wgremote')
+    execute(remote, 'ip', 'link', 'set', 'wgremote', 'up')
+    for route in ('192.168.9.0/24', '192.0.2.20/32', '10.77.0.1/32'):
+        execute(remote, 'ip', 'route', 'replace', route, 'dev', 'wgremote')
+
+
+def server_peer(api, name):
+    return next(p for p in api('GET', '/api/v1/server', expect=200)[1]['peers'] if p['name'] == name)
+
+
+def remote_access(gateway, client, peer, remote, api):
+    """The gateway as a WireGuard server (phsrv0): a remote device on the uplink
+    side reaches the LANs in every mode and exits only as the gateway does."""
+    assert api('GET', '/api/v1/capabilities', expect=200)[1]['vpn_server'] is True
+    status = api('GET', '/api/v1/server', expect=200)[1]
+    assert (status['enabled'], status['up'], status['peers']) == (False, False, []), status
+    for body, error in [({'action': 'configure', 'port': 8443}, 'invalid_server_port'),
+                        ({'action': 'configure', 'port': 9999}, 'server_ports_conflict'),
+                        ({'action': 'configure', 'dns': '1.1.1'}, 'invalid_server_dns'),
+                        ({'action': 'add_peer', 'name': 'x', 'extra': 1}, 'invalid_server_request'),
+                        ({'action': 'add_peer', 'name': ''}, 'invalid_peer_name'),
+                        ({'action': 'remove_peer', 'id': 9}, 'invalid_server_peer'),
+                        ({'action': 'reboot'}, 'invalid_server_action')]:
+        assert api('POST', '/api/v1/server', body) == (400, {'error': error}), (body, error)
+    status = api('POST', '/api/v1/server', {'action': 'configure', 'enabled': True}, expect=200)[1]
+    assert status['up'] is True and status['error'] is None, status
+    assert execute(gateway, 'wg', 'show', 'phsrv0', 'listen-port').stdout.strip() == '51820'
+    assert 'lookup 17720' in execute(gateway, 'ip', 'rule').stdout
+    added = api('POST', '/api/v1/server', {'action': 'add_peer', 'name': 'Remote', 'exit': True}, expect=200)[1]
+    config = added['config']
+    for line in ('Address = 10.97.0.2/32', f'PublicKey = {status["public_key"]}', 'Endpoint = 192.0.2.10:51820', 'AllowedIPs = 0.0.0.0/0'):
+        assert line in config, line
+    private = next(l.split('=', 1)[1].strip() for l in config.splitlines() if l.startswith('PrivateKey'))
+    server_private = json.loads(execute(gateway, 'cat', '/var/lib/phoenix/server-private.json').stdout)['private_key']
+    remote_device(remote, config)
+    wait_for(lambda: server_peer(api, 'Remote')['connected'], 15, 'no handshake from the remote device')
+    print('Remote access: validation codes, server up on phsrv0, client configuration, handshake PASS')
+    # Blocked gateway: the LANs are reachable, Internet is not; nothing from the LANs inward.
+    assert vpn_state(api) == 'blocked'
+    assert reachable(remote, 'http://192.168.9.20:9000'), 'remote device cannot reach the LAN'
+    assert not reachable(remote, 'http://192.0.2.20:8000'), 'remote device exits while the gateway is blocked'
+    assert not reachable(client, 'http://10.97.0.2:8000'), 'LAN opened a connection to the remote device'
+    api('POST', '/api/v1/vpn', {'action': 'direct'}, expect=202)
+    wait_for(lambda: api('GET', '/api/v1/status')[1]['direct'], 10, 'direct mode not active')
+    assert reachable(remote, 'http://192.0.2.20:8000'), 'remote device exit (NAT) failed in direct mode'
+    api('POST', '/api/v1/server', {'action': 'update_peer', 'id': 1, 'exit': False}, expect=200)
+    assert not reachable(remote, 'http://192.0.2.20:8000'), 'exit kept after it was turned off'
+    assert reachable(remote, 'http://192.168.9.20:9000'), 'LAN lost with the exit turned off'
+    api('POST', '/api/v1/server', {'action': 'update_peer', 'id': 1, 'lan': False}, expect=200)
+    assert not reachable(remote, 'http://192.168.9.20:9000'), 'LAN kept after it was turned off'
+    api('POST', '/api/v1/server', {'action': 'update_peer', 'id': 1, 'lan': True, 'exit': True}, expect=200)
+    print('Remote access: LAN in blocked mode, exit only in direct mode with NAT, per-device switches PASS')
+    # VPN mode: the device exits through the gateway's tunnel, never directly.
+    profile, private_gateway = wireguard_peer(gateway, peer)
+    api('POST', '/api/v1/vpn', {'action': 'wireguard', 'profile': profile}, expect=202)
+    wait_for(lambda: vpn_state(api) == 'connected', 30, 'gateway tunnel not connected')
+    assert 'iif phsrv0 lookup 17700' in execute(gateway, 'ip', 'rule').stdout
+    assert reachable(remote, 'http://10.77.0.1:8000'), 'remote device exit through the gateway tunnel failed'
+    lose_tunnel(gateway, peer)
+    assert not reachable(remote, 'http://192.0.2.20:8000'), 'remote device fell back to direct on tunnel loss'
+    assert reachable(remote, 'http://192.168.9.20:9000'), 'LAN lost with the gateway tunnel'
+    api('POST', '/api/v1/vpn', {'action': 'disconnect'}, expect=202)
+    wait_for(lambda: vpn_state(api) == 'blocked', 10, 'disconnect did not block')
+    status = api('GET', '/api/v1/server', expect=200)[1]
+    device = status['peers'][0]
+    assert device['rx_bytes'] > 0 and device['tx_bytes'] > 0 and device['endpoint'].startswith('192.0.2.21:'), device
+    text = json.dumps(status)
+    for secret in (private, server_private, private_gateway):
+        assert secret not in text, 'private key in the server status'
+    print('Remote access: exit through the VPN, no direct fallback on tunnel loss, traffic counters, no keys in the API PASS')
+    # Restart: the saved server comes back with its devices.
+    restart_worker(gateway)
+    wait_for(lambda: api('GET', '/api/v1/server')[1].get('up') is True, 15, 'server not restored after a worker restart')
+    wait_for(lambda: reachable(remote, 'http://192.168.9.20:9000'), 20, 'remote device lost after a worker restart')
+    api('POST', '/api/v1/server', {'action': 'remove_peer', 'id': 1}, expect=200)
+    assert execute(gateway, 'wg', 'show', 'phsrv0', 'peers').stdout.strip() == ''
+    assert not reachable(remote, 'http://192.168.9.20:9000'), 'removed device still reaches the LAN'
+    print('Remote access: restored after a worker restart, removed device locked out PASS')
+    if (ROOT / ROSENPASS).exists():
+        remote_post_quantum(gateway, remote, api, status['public_key'])
+    else:
+        print('Remote access post-quantum: SKIPPED (run tools/rosenpass-build.sh first)')
+    status = api('POST', '/api/v1/server', {'action': 'configure', 'enabled': False}, expect=200)[1]
+    assert status['up'] is False
+    assert execute(gateway, 'ip', 'link', 'show', 'phsrv0', check=False).returncode != 0, 'phsrv0 left after disabling'
+    rules = execute(gateway, 'ip', 'rule').stdout
+    assert 'lookup 17720' not in rules and 'iif phsrv0' not in rules, rules
+    assert 'phsrv0' not in execute(gateway, 'nft', 'list', 'ruleset').stdout, 'server rules left in the firewall'
+    sh(remote, 'ip link delete wgremote')
+    print('Remote access: disabling removes interface, routes and firewall rules PASS')
+
+
+def remote_post_quantum(gateway, remote, api, server_public):
+    """Per-device strict post-quantum: the device's WireGuard handshake needs
+    the Rosenpass key exchanged with the gateway's responder."""
+    private = execute(remote, 'wg', 'genkey').stdout.strip()
+    public = execute(remote, 'wg', 'pubkey', data=private).stdout.strip()
+    added = api('POST', '/api/v1/server', {'action': 'add_peer', 'name': 'Phoenix 2', 'pq': True, 'public_key': public}, expect=200)[1]
+    peer_id, config = added['peer']['id'], added['config']
+    assert '# PrivateKey = ' in config and 'Rosenpass verso 192.0.2.10:9999' in config, config
+    assert server_peer(api, 'Phoenix 2')['pq_status']['state'] == 'waiting'
+    curl = ['curl', '-sk', '--noproxy', '*', '--max-time', '20', '-H', 'Authorization: Bearer ' + api.token]
+    upload = curl + ['-o', '/dev/null', '-w', '%{http_code}', '-H', 'Origin: https://127.0.0.1:8443',
+                     '-H', 'Content-Type: application/octet-stream', '--data-binary']
+    sh(gateway, 'head -c 1000 /dev/zero > /tmp/short.pk')
+    url = f'https://127.0.0.1:8443/api/v1/server/pq-key?peer={peer_id}'
+    assert execute(gateway, *upload, '@/tmp/short.pk', url).stdout == '400'
+    execute(gateway, *curl, '-o', '/tmp/gateway.pk', 'https://127.0.0.1:8443/api/v1/vpn/pq/public-key')
+    sh(remote, f'rm -rf /tmp/rr && mkdir /tmp/rr && /workspace/{ROSENPASS} gen-keys --secret-key /tmp/rr/sk --public-key /tmp/rr/pk')
+    copy_file(f'{gateway}:/tmp/gateway.pk', f'{remote}:/tmp/rr/gateway.pk')
+    copy_file(f'{remote}:/tmp/rr/pk', f'{gateway}:/tmp/remote.pk')
+    assert execute(gateway, *upload, '@/tmp/remote.pk', url).stdout == '200'
+    remote_device(remote, config, private)
+    wait_for(lambda: len(rosenpass_pids(gateway)) == 1, 15, 'server Rosenpass responder not started')
+    time.sleep(6)
+    assert execute(remote, 'wg', 'show', 'wgremote', 'latest-handshakes').stdout.split()[1] == '0', 'handshake without a Rosenpass key'
+    assert not reachable(remote, 'http://192.168.9.20:9000'), 'post-quantum device reached the LAN without a Rosenpass key'
+    print('Remote access post-quantum: key upload, responder up, no handshake before the exchange PASS')
+    execute(remote, 'sh', '-c', 'cat > /tmp/rr/client.toml', data=(
+        'public_key = "/tmp/rr/pk"\nsecret_key = "/tmp/rr/sk"\nlisten = []\nverbosity = "Quiet"\n\n'
+        f'[[peers]]\npublic_key = "/tmp/rr/gateway.pk"\nendpoint = "192.0.2.10:9999"\ndevice = "wgremote"\npeer = "{server_public}"\n'))
+    docker('exec', '-d', remote, 'sh', '-c', f'exec /workspace/{ROSENPASS} exchange-config /tmp/rr/client.toml >/tmp/rr/log 2>&1')
+    wait_for(lambda: server_peer(api, 'Phoenix 2')['pq_status']['state'] == 'exchanged', 40, 'no Rosenpass exchange with the server')
+    wait_for(lambda: reachable(remote, 'http://192.168.9.20:9000'), 20, 'post-quantum device cannot reach the LAN')
+    server_psk = dict(l.split('\t') for l in execute(gateway, 'wg', 'show', 'phsrv0', 'preshared-keys').stdout.split('\n') if l)[public]
+    remote_psk = execute(remote, 'wg', 'show', 'wgremote', 'preshared-keys').stdout.split()[1]
+    assert server_psk == remote_psk and server_psk != '(none)', 'server and device hold different preshared keys'
+    assert server_psk not in json.dumps(api('GET', '/api/v1/server')[1]), 'preshared key in the server status'
+    print('Remote access post-quantum: Rosenpass exchange, same PSK on both ends, LAN traffic PASS')
+    # Responder loss: the exchanged key stays until its lifetime ends, the
+    # responder restarts and the device re-exchanges at its next rekey.
+    pids = rosenpass_pids(gateway)
+    sh(gateway, 'kill ' + pids[0])
+    wait_for(lambda: api('GET', '/api/v1/server')[1]['error'] == 'pq_daemon_stopped', 10, 'responder loss not reported')
+    assert reachable(remote, 'http://192.168.9.20:9000'), 'outage while the exchanged key was still valid'
+    wait_for(lambda: api('GET', '/api/v1/server')[1]['error'] is None and rosenpass_pids(gateway) not in ([], pids), 20, 'responder not restarted')
+    started = time.monotonic()
+    wait_for(lambda: server_peer(api, 'Phoenix 2')['pq_status']['exchanges'] >= 1, 150, 'no exchange with the restarted responder')
+    assert server_peer(api, 'Phoenix 2')['pq_status']['state'] == 'exchanged'
+    assert reachable(remote, 'http://192.168.9.20:9000'), 'LAN lost after the new exchange'
+    print(f'Remote access post-quantum: responder loss reported, restarted, new exchange after {time.monotonic() - started:.0f} s, no outage PASS')
+    api('POST', '/api/v1/server', {'action': 'remove_peer', 'id': peer_id}, expect=200)
+    wait_for(lambda: rosenpass_pids(gateway) == [], 10, 'responder left running without post-quantum devices')
+    assert not any(n.startswith('server-peer') for n in execute(gateway, 'ls', '/var/lib/phoenix/pq').stdout.split()), 'device key left'
+    for pid in rosenpass_pids(remote):
+        sh(remote, 'kill ' + pid)
+    print('Remote access post-quantum: removal stops the responder and drops the device key PASS')
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])

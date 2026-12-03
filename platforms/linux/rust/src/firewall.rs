@@ -93,7 +93,22 @@ fn flag(map: &crate::json::Map<String, Value>, key: &str) -> Result<bool> {
     field(map, key)?.as_bool().ok_or_else(|| Error::Invalid("invalid_policy".into()))
 }
 
+/// Forwarding of the gateway's own WireGuard server (`phsrv0`, server.rs):
+/// peer addresses allowed to reach the AP/USB LANs and to exit.
+#[derive(Debug, Clone, Default, PartialEq, Eq)]
+pub struct ServerRules {
+    pub interface: String,
+    pub subnet: String,
+    pub lan: Vec<String>,
+    pub exit: Vec<String>,
+}
+
 pub fn compile_rules(policy: &Value, names: &Names, mode: Mode, existing: bool) -> Result<String> {
+    compile_rules_with(policy, names, mode, existing, None)
+}
+
+/// Without a server the output is exactly `compile_rules`'s (parity).
+pub fn compile_rules_with(policy: &Value, names: &Names, mode: Mode, existing: bool, server: Option<&ServerRules>) -> Result<String> {
     let p = validate(policy)?;
     for role in ["ap", "usb", "uplink", "vpn"] {
         interface(names.get(role))?;
@@ -113,6 +128,21 @@ pub fn compile_rules(policy: &Value, names: &Names, mode: Mode, existing: bool) 
     }
     let vpn_mode = mode == Mode::Vpn;
     let exit_if = names.get(if vpn_mode { "vpn" } else { "uplink" });
+    if let Some(server) = server {
+        let srv = interface(&server.interface)?;
+        let lans = format!("{{ \"{}\", \"{}\" }}", names.ap, names.usb);
+        lines.push(format!("  iifname \"{srv}\" ip saddr != {} counter drop", server.subnet));
+        // Remote access to the LANs holds in every mode: it never leaves the gateway.
+        if !server.lan.is_empty() {
+            lines.push(format!("  iifname {lans} oifname \"{srv}\" ct state established,related counter accept"));
+            lines.push(format!("  iifname \"{srv}\" oifname {lans} ip saddr {{ {} }} counter accept", server.lan.join(", ")));
+        }
+        // Internet exit follows the gateway's own mode: tunnel, direct or nothing.
+        if mode != Mode::Blocked && !server.exit.is_empty() {
+            lines.push(format!("  iifname \"{exit_if}\" oifname \"{srv}\" ct state established,related counter accept"));
+            lines.push(format!("  iifname \"{srv}\" oifname \"{exit_if}\" ip saddr {{ {} }} ip protocol {{ tcp, udp, icmp }} counter accept", server.exit.join(", ")));
+        }
+    }
     if mode != Mode::Blocked {
         for (role, cidr) in [("ap", "192.168.9.0/24"), ("usb", "192.168.7.0/24")] {
             let src = names.get(role);
@@ -182,6 +212,9 @@ pub fn compile_rules(policy: &Value, names: &Names, mode: Mode, existing: bool) 
     }
     if mode != Mode::Blocked {
         lines.push(format!("  oifname \"{exit_if}\" ip saddr {{ 192.168.7.0/24, 192.168.9.0/24 }} masquerade"));
+        if let Some(server) = server.filter(|s| !s.exit.is_empty()) {
+            lines.push(format!("  oifname \"{exit_if}\" ip saddr {{ {} }} masquerade", server.exit.join(", ")));
+        }
     }
     lines.push(" }".into());
     lines.push("}".into());
@@ -229,5 +262,29 @@ pub mod tests {
         let mut same = names();
         same.usb = "phap0".into();
         assert!(compile_rules(&policy, &same, Mode::Vpn, false).is_err());
+    }
+
+    #[test]
+    fn server_rules_per_mode() {
+        let policy = crate::policy::tests::policy();
+        let server = ServerRules { interface: "phsrv0".into(), subnet: "10.97.0.0/24".into(), lan: vec!["10.97.0.2".into(), "10.97.0.3".into()], exit: vec!["10.97.0.3".into()] };
+        for mode in [Mode::Blocked, Mode::Vpn, Mode::Direct] {
+            assert_eq!(compile_rules_with(&policy, &names(), mode, false, None).unwrap(), compile_rules(&policy, &names(), mode, false).unwrap());
+        }
+        let blocked = compile_rules_with(&policy, &names(), Mode::Blocked, false, Some(&server)).unwrap();
+        assert!(blocked.contains("  iifname \"phsrv0\" ip saddr != 10.97.0.0/24 counter drop\n"));
+        assert!(blocked.contains("  iifname \"phsrv0\" oifname { \"phap0\", \"phusb0\" } ip saddr { 10.97.0.2, 10.97.0.3 } counter accept\n"));
+        assert!(blocked.contains("  iifname { \"phap0\", \"phusb0\" } oifname \"phsrv0\" ct state established,related counter accept\n"));
+        assert!(!blocked.contains("oifname \"eth0\"") && !blocked.contains("oifname \"phwg0\"") && !blocked.contains("masquerade"), "blocked: no exit");
+        let vpn = compile_rules_with(&policy, &names(), Mode::Vpn, false, Some(&server)).unwrap();
+        assert!(vpn.contains("  iifname \"phsrv0\" oifname \"phwg0\" ip saddr { 10.97.0.3 } ip protocol { tcp, udp, icmp } counter accept\n"));
+        assert!(vpn.contains("  oifname \"phwg0\" ip saddr { 10.97.0.3 } masquerade\n"));
+        assert!(!vpn.contains("oifname \"eth0\""), "VPN mode never exits through the uplink");
+        let direct = compile_rules_with(&policy, &names(), Mode::Direct, false, Some(&server)).unwrap();
+        assert!(direct.contains("  iifname \"phsrv0\" oifname \"eth0\" ip saddr { 10.97.0.3 } ip protocol { tcp, udp, icmp } counter accept\n"));
+        let lan_only = ServerRules { exit: vec![], ..server.clone() };
+        assert!(!compile_rules_with(&policy, &names(), Mode::Direct, false, Some(&lan_only)).unwrap().contains("oifname \"eth0\" ip saddr { 10"));
+        let bad = ServerRules { interface: "bad name".into(), ..server };
+        assert!(compile_rules_with(&policy, &names(), Mode::Vpn, false, Some(&bad)).is_err());
     }
 }

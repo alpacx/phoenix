@@ -15,8 +15,10 @@ Il kernel deve supportare WireGuard, nftables e policy routing. Il supporto
 [USB Ethernet](USB_ETHERNET.md) è opzionale e disattivato finché non viene
 configurato esplicitamente; cablaggio e VBUS richiedono verifica sul target.
 
-Le risorse possedute sono `inet phoenix`, `inet phoenix_stop`, `phwg0`, tabelle
-routing 17700/17710, mark 0x5048, priorità 17690, 17700–17702, 17710–17711.
+Le risorse possedute sono `inet phoenix`, `inet phoenix_stop`, `phwg0`, `phsrv0`,
+la rete 10.97.0.0/24, tabelle routing 17700/17710/17720, mark 0x5048, priorità
+17689–17693, 17700–17703, 17710–17712, le unità transitorie `phoenix-pq.service`
+e `phoenix-pq-server.service` e `/run/phoenix/rosenpass`.
 Devono essere riservate a Phoenix. Gateway dedicato: non un host Docker o router
 con configurazione preesistente da sovrascrivere. Le transizioni puliscono
 conntrack per 192.168.7.0/24 e 192.168.9.0/24.
@@ -124,3 +126,63 @@ possedute e rimuove lo stop guard solo dopo aver installato la nuova barriera.
 - [NetworkManager nmcli](https://manpages.debian.org/bookworm/network-manager/nmcli.1.en.html)
 - [Credenziali systemd](https://www.freedesktop.org/software/systemd/man/latest/systemd.exec)
 - [Cloudflare DoH JSON](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/make-api-requests/dns-json/)
+
+## Post-quantum (Rosenpass)
+
+Facoltativo: solo con un bundle costruito con `--rosenpass`
+([UPDATES.md](UPDATES.md)), che installa `/opt/phoenix/bin/rosenpass` (v0.2.3,
+statico). Nessun pacchetto di sistema aggiuntivo; servono systemd in esecuzione
+e `systemd-run`. API e comportamento: [API_STATUS.md](../API_STATUS.md).
+
+- Chiavi in `/var/lib/phoenix/pq` (0700): `self.sk` (0600, segreta),
+  `self.pk`, `peer.pk` (pubbliche, 524160 byte). La coppia del gateway viene
+  generata al primo download della chiave pubblica e resta finché non si
+  cancella la directory; `forget` rimuove solo `peer.pk`. Includerla nei
+  backup solo se cifrati.
+- Il worker avvia `phoenix-pq.service` con `systemd-run` (unità transitoria,
+  rimossa all'arresto): DynamicUser, nessuna capability, NoNewPrivileges,
+  ProtectSystem=strict, solo AF_INET verso l'IP dell'endpoint Rosenpass
+  (IPAddressAllow), @system-service, MemoryMax 64M, TasksMax 8. Il daemon
+  vede soltanto `/run/phoenix-pq`, bind mount di `/run/phoenix/rosenpass/unit`
+  (0711, padre 0700): configurazione, copia della chiave segreta (0604,
+  rimossa all'arresto) e file della chiave scambiata (`osk`, 0602 root).
+  LoadCredential non viene usato perché fallisce nei container di test.
+- Rosenpass usa UDP dall'IP dell'uplink scelto verso l'endpoint configurato;
+  la regola di sorgente 17692 lo instrada sull'uplink selezionato. Come client
+  il gateway inizia sempre lo scambio; una porta in ascolto esiste solo con il
+  server di accesso remoto e dispositivi post-quantum (sezione seguente).
+- Se il worker termina, `phoenix-pq.service` si ferma al successivo avvio
+  della sessione (systemctl stop + reset-failed) oppure quando la pipe verso
+  il worker si chiude; senza il worker WireGuard non ha comunque una PSK
+  valida.
+
+## Accesso remoto (server WireGuard)
+
+Facoltativo, spento finché non viene attivato dal pannello (VPN → Accesso
+remoto). API e comportamento: [API_STATUS.md](../API_STATUS.md).
+
+- Interfaccia `phsrv0` (10.97.0.1/24), porta UDP predefinita 51820 su tutti gli
+  indirizzi; tabella 17720 con 10.97.0.0/24 e regola 17689 (prima delle regole
+  LAN→tunnel), regole 17703 (`iif phsrv0` → tabella VPN 17700) e 17712
+  (`iif phsrv0` → uplink 17710), fwmark 0x5048 sul socket di `phsrv0` quando
+  l'uplink è selezionato esplicitamente. Forwarding in `inet phoenix`:
+  antispoof sulla sorgente, verso le LAN per i dispositivi con `lan`, verso
+  l'uscita della modalità corrente con NAT per quelli con `exit`.
+- Phoenix non aggiunge filtri in ingresso: la porta UDP (e `pq_port` con
+  dispositivi post-quantum) deve essere raggiungibile sull'uplink. Da Internet
+  serve l'inoltro UDP sul router a monte verso l'IP dell'uplink; in questo caso
+  indicare nel pannello il nome o l'IP pubblico come indirizzo per i client.
+  Servizi dell'host in ascolto su tutti gli indirizzi (SSH) sono raggiungibili
+  dai dispositivi collegati.
+- Stato in `/var/lib/phoenix/server-private.json` (0600: chiave privata del
+  server e dispositivi); chiavi Rosenpass dei dispositivi in
+  `/var/lib/phoenix/pq/server-peer-ID.pk` (pubbliche). La chiave privata dei
+  dispositivi generata da Phoenix non viene salvata.
+- Responder Rosenpass: `phoenix-pq-server.service` (stessa sandbox di
+  `phoenix-pq.service`, senza IPAddressAllow perché i dispositivi arrivano da
+  indirizzi qualunque), in ascolto su `IP uplink:pq_port`, regola di sorgente
+  17693 con uplink selezionato; vede soltanto `/run/phoenix-pq-server`, bind
+  mount di `/run/phoenix/rosenpass/server`. Parte solo se almeno un
+  dispositivo post-quantum ha una chiave caricata.
+- All'arresto del worker `phsrv0`, le regole e il responder vengono rimossi;
+  al riavvio il server salvato torna attivo.

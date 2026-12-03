@@ -38,3 +38,54 @@ Il server iperf3 si lega all’indirizzo Ethernet del Mac e il client alla USB o
 Usare un socket SSH autenticato e una cartella nuova. La suite assume le reti USB 192.168.7.0/24 e hotspot 192.168.9.0/24, canale 36. Esegue sweep da 15 s per gradino, upload e download, selezione del numero di flussi entro il 5% dal massimo osservato nella somma dei due sensi, confronto anche bidirezionale e simultaneo a pari budget, quindi 30 minuti costanti nella configurazione con CPU media più elevata e 60 s di recupero. La selezione è esplorativa e usa una prova per gradino. Il CSV registra le medie ricevute e gli intervalli JSON conservano la dinamica iperf. I ping vincolati misurano la latenza durante il carico. La telemetria viene scritta anche in locale sulla scheda. Per lavoro disconnesso usare un job macOS locale e mantenere il computer acceso.
 
 Il peer VPN in wg-peer usa un container dedicato con NET_ADMIN solo nel proprio namespace, UDP 51873 sulla porta Ethernet del Mac e iperf3 su 10.77.51.1 (porte 25192–25193 interne). La prova check-path richiede la chiave effimera client in /run/phoenix-bench-wg sulla ROCK e il relativo peer già registrato nel container. Verifica l’handshake da un namespace temporaneo senza cambiare il percorso dei client della suite diretta.
+
+### Post-quantum (Rosenpass) con wg-peer
+
+Modalità rigorosa: la ROCK apre il tunnel solo con una chiave Rosenpass. Serve
+una release con `bin/rosenpass` (capability `pq_rosenpass`, vedere
+platforms/linux/deploy/UPDATES.md) e il binario statico sul Mac
+(`tools/rosenpass-build.sh`). Il container pubblica anche UDP 9999 per
+Rosenpass; la ROCK inizia lo scambio, quindi sulla ROCK non si apre alcuna
+porta. Solo chiavi pubbliche attraversano la cartella dei segnali.
+
+Sul Mac, dalla root (IP del Mac raggiunto dall'uplink della ROCK: 192.168.8.124
+sul banco Ethernet, altrimenti per esempio quello Wi-Fi sulla stessa LAN; usare
+lo stesso valore in `--endpoint=`):
+
+    docker build -t phoenix-wg-peer:local benchmarks/linux/wg-peer
+    docker run -d --name phoenix-wg-peer --cap-add NET_ADMIN \
+      -p 192.168.8.124:51873:51873/udp -p 192.168.8.124:9999:9999/udp phoenix-wg-peer:local
+    docker exec phoenix-wg-peer mkdir -p /run/pq
+    docker cp platforms/linux/rust/target/rosenpass/rosenpass phoenix-wg-peer:/run/pq/rosenpass
+    docker exec phoenix-wg-peer sh /usr/local/bin/bench-pq keys
+    ssh rock 'mkdir -p /tmp/phoenix-pq-signal'
+    scp benchmarks/linux/wg-peer/session.py rock:/tmp/phoenix-session.py
+    docker cp phoenix-wg-peer:/run/pq/server.pk /tmp/server-rosenpass.pk
+    scp /tmp/server-rosenpass.pk rock:/tmp/phoenix-pq-signal/server-rosenpass.pk
+    docker logs phoenix-wg-peer | head -1 | ssh rock 'cat > /tmp/phoenix-pq-signal/peer-wireguard.pub'
+
+Sulla ROCK, in modalità diretta o bloccata, in tmux (sudo richiede il
+terminale). La sessione `--pq` non tocca l'access point e alla fine torna alla
+modalità di partenza con il profilo VPN originale:
+
+    sudo sh -c 'umask 077; mkdir -p /run/phoenix-bench-wg; [ -s /run/phoenix-bench-wg/client.key ] || wg genkey > /run/phoenix-bench-wg/client.key'
+    sudo python3 /tmp/phoenix-session.py /tmp/phoenix-pq-signal - --pq --endpoint=192.168.8.124 2>&1 | tee /tmp/phoenix-pq-session.log
+
+La sessione scrive `gateway-rosenpass.pk` e `gateway-wireguard.pub` nella
+cartella dei segnali e attende `start`. Sul Mac:
+
+    scp rock:/tmp/phoenix-pq-signal/gateway-rosenpass.pk /tmp/gateway-rosenpass.pk
+    docker cp /tmp/gateway-rosenpass.pk phoenix-wg-peer:/run/pq/gateway.pk
+    docker exec -d phoenix-wg-peer sh /usr/local/bin/bench-pq run "$(ssh rock cat /tmp/phoenix-pq-signal/gateway-wireguard.pub)"
+    ssh rock 'touch /tmp/phoenix-pq-signal/start'
+
+`bench-pq run` imposta prima una PSK casuale sul peer: da quel momento il solo
+WireGuard non fa più handshake neanche lato server (check-path.sh deve
+fallire). Il log della sessione riporta `post-quantum key exchanged` e poi
+lo stato VPN/PQ ogni 15 s (nessuna chiave); sul
+container `wg show benchwg preshared-keys` cambia ogni 2 minuti. Per terminare
+e ripristinare profilo e modalità diretta: `ssh rock 'touch
+/tmp/phoenix-pq-signal/done'`, poi `docker rm -f phoenix-wg-peer`.
+Prova facoltativa del fail-closed: fermare Rosenpass nel container; entro
+~190 s la ROCK sostituisce la PSK con una casuale e, al rekey successivo,
+il tunnel non passa più traffico.

@@ -655,6 +655,19 @@ impl<'c, 'a, S: Stream> Exchange<'c, 'a, S> {
         if !self.authorized() {
             return;
         }
+        if path == "/api/v1/vpn/pq/public-key" {
+            // The gateway's Rosenpass public key (~512 KB), for the server.
+            let key = self.api.call("pq_public_key", Map::new()).and_then(|value| {
+                let encoded = value.get("data").and_then(Value::as_str).unwrap_or("");
+                base64::engine::general_purpose::STANDARD.decode(encoded).map_err(|_| Error::Invalid("invalid_pq_reply".into()))
+            });
+            match key {
+                Ok(data) => self.reply_bytes(200, &data, "application/octet-stream", &[("Content-Disposition", "attachment; filename=\"phoenix-rosenpass.pk\"".to_string())]),
+                Err(Error::Unavailable(_)) => self.error(503, "pq_unavailable"),
+                Err(_) => self.error(500, "operation_failed"),
+            }
+            return;
+        }
         let method = match path.as_str() {
             "/api/v1/hotspot" => Some("hotspot"),
             "/api/v1/speedtest" => Some("speedtest"),
@@ -665,6 +678,7 @@ impl<'c, 'a, S: Stream> Exchange<'c, 'a, S> {
             "/api/v1/status" => Some("status"),
             "/api/v1/policy" => Some("policy"),
             "/api/v1/vpn" => Some("vpn"),
+            "/api/v1/server" => Some("server"),
             _ => None,
         };
         let result = match method {
@@ -714,6 +728,44 @@ impl<'c, 'a, S: Stream> Exchange<'c, 'a, S> {
             drop(data);
             return Ok((202, self.api.call("upload", args)?));
         }
+        if path == "/api/v1/vpn/pq/peer-key" && content_type == "application/octet-stream" {
+            // The VPN server's Rosenpass public key: exactly one raw key file.
+            let Some(size) = content_length(&self.request).filter(|_| !self.request.transfer_encoding()) else {
+                return Ok((411, json!({"error": "content_length_required"})));
+            };
+            if size != crate::pq::PUBLIC_KEY_LEN as u64 {
+                return Ok((400, json!({"error": "invalid_pq_public_key"})));
+            }
+            self.conn.stream.extend_deadline(UPLOAD_DEADLINE);
+            let data = self.conn.read_body(size as usize)?;
+            if data.len() as u64 != size {
+                return invalid("incomplete_upload");
+            }
+            let mut args = Map::new();
+            args.insert("data".into(), Value::String(base64::engine::general_purpose::STANDARD.encode(&data)));
+            return Ok((200, self.api.call("pq_peer_key", args)?));
+        }
+        if path == "/api/v1/server/pq-key" && content_type == "application/octet-stream" {
+            // Rosenpass public key of one post-quantum peer of the gateway's server.
+            let Some(peer) = query_value(self.request.query(), "peer").and_then(|p| p.parse::<u8>().ok()) else {
+                return Ok((400, json!({"error": "invalid_server_peer"})));
+            };
+            let Some(size) = content_length(&self.request).filter(|_| !self.request.transfer_encoding()) else {
+                return Ok((411, json!({"error": "content_length_required"})));
+            };
+            if size != crate::pq::PUBLIC_KEY_LEN as u64 {
+                return Ok((400, json!({"error": "invalid_pq_public_key"})));
+            }
+            self.conn.stream.extend_deadline(UPLOAD_DEADLINE);
+            let data = self.conn.read_body(size as usize)?;
+            if data.len() as u64 != size {
+                return invalid("incomplete_upload");
+            }
+            let mut args = Map::new();
+            args.insert("id".into(), json!(peer));
+            args.insert("data".into(), Value::String(base64::engine::general_purpose::STANDARD.encode(&data)));
+            return Ok(server_status_code(self.api.call("server_pq_key", args)?));
+        }
         if self.request.transfer_encoding() || content_type != "application/json" {
             return Ok((415, json!({"error": "json_required"})));
         }
@@ -747,6 +799,7 @@ impl<'c, 'a, S: Stream> Exchange<'c, 'a, S> {
                 // imported profile; other errors stay generic.
                 let mut check = Map::new();
                 check.insert("profile".into(), body.get("profile").cloned().unwrap_or(Value::Null));
+                check.insert("pq".into(), body.get("pq").cloned().unwrap_or(Value::Null));
                 let checked = self.api.call("wireguard_check", check)?;
                 if checked.get("valid") != Some(&Value::Bool(true)) {
                     let code = checked.get("error").and_then(Value::as_str).filter(|c| is_code(c)).unwrap_or("invalid_wireguard_profile");
@@ -762,6 +815,7 @@ impl<'c, 'a, S: Stream> Exchange<'c, 'a, S> {
                 Ok((202, accepted))
             }
             "/api/v1/vpn" => Ok((202, self.api.call("command", body)?)),
+            "/api/v1/server" => Ok(server_status_code(self.api.call("server_command", body)?)),
             _ => Ok((501, json!({"error": "endpoint_not_implemented"}))),
         }
     }
@@ -781,6 +835,24 @@ impl<'c, 'a, S: Stream> Exchange<'c, 'a, S> {
 }
 
 /// Error codes passed through to the panel: short snake_case only.
+/// Server results carry their own non-secret error code (see local_api).
+/// Server errors come back as `{"error", "kind"}`; a status also carries an
+/// `error` field (its last setup error), so only `kind` marks a failure.
+fn server_status_code(value: Value) -> (u16, Value) {
+    match (value.get("error").and_then(Value::as_str), value.get("kind").and_then(Value::as_str)) {
+        (Some(code), Some(kind)) => {
+            let status = match kind {
+                "network" => 502,
+                "conflict" => 409,
+                _ => 400,
+            };
+            let code = if is_code(code) { code } else { "operation_failed" };
+            (status, json!({"error": code}))
+        }
+        _ => (200, value),
+    }
+}
+
 fn is_code(code: &str) -> bool {
     (1..=64).contains(&code.len()) && code.bytes().all(|b| b.is_ascii_lowercase() || b.is_ascii_digit() || b == b'_')
 }
@@ -1041,6 +1113,36 @@ pub(crate) mod tests {
         assert_eq!(post(&s, &api, "/api/v1/hotspot", &h, "{}").status, 503);
         assert_eq!(post(&s, &api, "/api/v1/policy", &h, "{}").status, 500);
         assert_eq!(post(&s, &api, "/api/v1/speedtest", &h, r#"{"action":"cancel"}"#).status, 202);
+    }
+
+    #[test]
+    fn server_routes_and_codes() {
+        let s = bearer_settings();
+        let api = FakeApi::new(|method, args| match method {
+            "server" => Ok(json!({"enabled": false, "peers": []})),
+            "server_command" if args.get("action") == Some(&json!("add_peer")) => Ok(json!({"error": "too_many_server_peers", "kind": "invalid"})),
+            "server_command" if args.get("action") == Some(&json!("configure")) => Ok(json!({"error": "command_failed:wg", "kind": "network"})),
+            "server_command" if args.get("action") == Some(&json!("update_peer")) => Ok(json!({"error": "command_in_progress", "kind": "conflict"})),
+            "server_command" => Ok(json!({"enabled": true, "error": "pq_daemon_stopped"})),
+            "server_pq_key" => Ok(json!({"peer_key_fingerprint": "00112233aabbccdd"})),
+            _ => invalid("unknown"),
+        });
+        let token = format!("Bearer {}", "a".repeat(64));
+        let h = [HOST, ("Authorization", token.as_str()), ("Content-Type", "application/json")];
+        assert_eq!(get(&s, &api, "/api/v1/server", &[HOST, ("Authorization", token.as_str())]).status, 200);
+        let full = post(&s, &api, "/api/v1/server", &h, r#"{"action":"add_peer"}"#);
+        assert_eq!((full.status, String::from_utf8_lossy(&full.body).into_owned()), (400, r#"{"error":"too_many_server_peers"}"#.to_string()));
+        let failed = post(&s, &api, "/api/v1/server", &h, r#"{"action":"configure"}"#);
+        assert_eq!((failed.status, String::from_utf8_lossy(&failed.body).into_owned()), (502, r#"{"error":"operation_failed"}"#.to_string()));
+        let busy = post(&s, &api, "/api/v1/server", &h, r#"{"action":"update_peer","id":1}"#);
+        assert_eq!((busy.status, String::from_utf8_lossy(&busy.body).into_owned()), (409, r#"{"error":"command_in_progress"}"#.to_string()));
+        assert_eq!(post(&s, &api, "/api/v1/server", &h, r#"{"action":"remove_peer","id":1}"#).status, 200);
+        let key = "k".repeat(crate::pq::PUBLIC_KEY_LEN);
+        let raw = [HOST, ("Authorization", token.as_str()), ("Content-Type", "application/octet-stream")];
+        assert_eq!(post(&s, &api, "/api/v1/server/pq-key", &raw, &key).status, 400, "peer required");
+        assert_eq!(post(&s, &api, "/api/v1/server/pq-key?peer=2", &raw, "short").status, 400);
+        assert_eq!(post(&s, &api, "/api/v1/server/pq-key?peer=2", &raw, &key).status, 200);
+        assert_eq!(api.calls.lock().unwrap().last().unwrap().1["id"], 2);
     }
 
     #[test]

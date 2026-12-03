@@ -3,14 +3,17 @@
 //!
 //! All commands are argv lists; no wg-quick hooks, shell scripts or key
 //! arguments. Owns only the phoenix nft table, phwg0, rule priorities
-//! 17690-17711 and tables 17700/17710. Methods take &self; mutable state
+//! 17689-17712 and tables 17700/17710/17720, and the transient Rosenpass
+//! unit (pq.rs) of a strict post-quantum profile. The gateway's own
+//! WireGuard server (server.rs) adds its forwarding through `set_server`. Methods take &self; mutable state
 //! lives in a short-lived mutex never held while a command runs, so status
 //! reads never wait for long operations. The controller serializes mutations.
 use crate::error::{invalid, Error, Result};
-use crate::firewall::{compile_rules, interface, Mode, Names};
+use crate::firewall::{compile_rules_with, interface, Mode, Names, ServerRules};
 use crate::json::{self, json, Map, Value};
 use crate::py::{self, Clock};
 use crate::runner::SharedRunner;
+use crate::pq::{self, KeyEvent};
 use crate::wireguard::{Peer, Profile};
 use crate::{ipv4, nord, speedcheck, uplink_http};
 use std::path::{Path, PathBuf};
@@ -27,6 +30,8 @@ pub struct RuntimeState {
     pub profile: Option<Profile>,
     pub policy: Option<Value>,
     pub enforced: bool,
+    /// Forwarding of the gateway's WireGuard server while it is up.
+    pub server: Option<ServerRules>,
 }
 
 /// (path, headers, uplink device, fwmark) -> JSON; production uplink_http::get.
@@ -42,6 +47,16 @@ pub struct Runtime {
     root: PathBuf,
     transport: NordTransport,
     resolver: EndpointResolver,
+    /// Rosenpass daemon of the connected strict-PQ profile.
+    pq: Mutex<Option<PqState>>,
+}
+
+struct PqState {
+    session: pq::Session,
+    /// WireGuard public key of the peer whose preshared key it feeds.
+    peer: String,
+    /// Source rule 17692 installed for a selected uplink.
+    rule: bool,
 }
 
 const MARK: &str = "0x5048";
@@ -75,6 +90,7 @@ impl Runtime {
             profile: None,
             policy: None,
             enforced: false,
+            server: None,
         };
         Ok(Runtime {
             run: runner,
@@ -83,6 +99,7 @@ impl Runtime {
             root: PathBuf::from("/"),
             transport: Arc::new(uplink_http::get),
             resolver: Arc::new(uplink_http::resolve),
+            pq: Mutex::new(None),
         })
     }
 
@@ -136,6 +153,11 @@ impl Runtime {
     pub fn state(&self) -> RuntimeState {
         self.state.lock().unwrap().clone()
     }
+    /// Wall time of this runtime's clock (WireGuard handshakes are epoch seconds).
+    pub fn wall(&self) -> f64 {
+        (self.clock)()
+    }
+
     pub fn names(&self) -> Names {
         self.state.lock().unwrap().names.clone()
     }
@@ -164,9 +186,12 @@ impl Runtime {
     }
 
     pub fn firewall(&self, policy: &Value, mode: Mode) -> Result<()> {
-        let names = self.names();
+        let (names, server) = {
+            let state = self.state.lock().unwrap();
+            (state.names.clone(), state.server.clone())
+        };
         let exists = self.run.optional(&["nft", "list", "table", "inet", "phoenix"])?.code == 0;
-        let text = compile_rules(policy, &names, mode, exists)?;
+        let text = compile_rules_with(policy, &names, mode, exists, server.as_ref())?;
         self.run.input(&["nft", "--check", "-f", "-"], &text)?;
         self.run.input(&["nft", "-f", "-"], &text)?;
         let mut state = self.state.lock().unwrap();
@@ -176,10 +201,25 @@ impl Runtime {
         Ok(())
     }
 
+    /// Server forwarding (None: server down), applied at once in the current
+    /// mode when a ruleset is already enforced.
+    pub fn set_server(&self, rules: Option<ServerRules>) -> Result<()> {
+        let (policy, mode) = {
+            let mut state = self.state.lock().unwrap();
+            state.server = rules;
+            (state.policy.clone().filter(|_| state.enforced), state.mode)
+        };
+        match policy {
+            Some(policy) => self.firewall(&policy, mode),
+            None => Ok(()),
+        }
+    }
+
     pub fn block(&self, policy: &Value) -> Result<()> {
         self.firewall(policy, Mode::Blocked)?;
-        // Remove old NAT mappings in both directions after the drop barrier.
-        for subnet in ["192.168.7.0/24", "192.168.9.0/24"] {
+        // Remove old NAT mappings in both directions after the drop barrier
+        // (remote clients of the gateway's server included).
+        for subnet in ["192.168.7.0/24", "192.168.9.0/24", crate::server::SUBNET] {
             for direction in ["-s", "-d"] {
                 let result = self.run.optional(&["conntrack", "-D", "-f", "ipv4", direction, subnet])?;
                 if result.code != 0 && result.code != 1 {
@@ -193,6 +233,7 @@ impl Runtime {
     pub fn connect(&self, policy: &Value, profile: &Profile) -> Result<()> {
         // Install drop before touching routes or the old tunnel; no direct fallback.
         self.block(policy)?;
+        self.pq_stop();
         self.set_profile(None);
         match self.connect_steps(policy, profile) {
             Ok(()) => Ok(()),
@@ -248,6 +289,9 @@ impl Runtime {
         }
         run.optional(&["ip", "rule", "del", "priority", "17702"])?;
         run.run(&["ip", "rule", "add", "priority", "17702", "oif", "phwg0", "lookup", "17700"])?;
+        // Remote clients of the gateway's server exit through the tunnel too.
+        run.optional(&["ip", "rule", "del", "priority", "17703"])?;
+        run.run(&["ip", "rule", "add", "priority", "17703", "iif", crate::server::INTERFACE, "lookup", "17700"])?;
         for peer in profile.active_peers() {
             self.check_endpoint_route(peer, &names, selected)?;
         }
@@ -289,8 +333,9 @@ impl Runtime {
 
     pub fn disconnect(&self, policy: &Value) -> Result<()> {
         self.block(policy)?;
+        self.pq_stop();
         self.run.optional(&["ip", "link", "delete", "phwg0"])?;
-        for priority in ["17700", "17701", "17702"] {
+        for priority in ["17700", "17701", "17702", "17703"] {
             self.run.optional(&["ip", "rule", "del", "priority", priority])?;
         }
         self.set_profile(None);
@@ -300,6 +345,135 @@ impl Runtime {
     pub fn direct(&self, policy: &Value) -> Result<()> {
         self.disconnect(policy)?;
         self.firewall(policy, Mode::Direct)
+    }
+
+    /// First IPv4 address of `uplink`.
+    pub fn uplink_address(&self, uplink: &str) -> Result<std::net::Ipv4Addr> {
+        let addresses = json::parse(self.run.run(&["ip", "-j", "address", "show", "dev", uplink])?.stdout.as_bytes())?;
+        addresses
+            .as_array()
+            .map(Vec::as_slice)
+            .unwrap_or(&[])
+            .iter()
+            .flat_map(|entry| addr_info(Some(entry)).iter())
+            .find(|a| is_inet(a))
+            .and_then(|a| a.get("local").and_then(Value::as_str))
+            .and_then(|a| ipv4::address(a).ok())
+            .ok_or_else(|| network_error("uplink_has_no_address"))
+    }
+
+    /// Strict post-quantum mode for the connected single-peer profile: starts
+    /// Rosenpass towards `endpoint` ("host:port"). Its datagrams leave from
+    /// the uplink address and must route through the uplink, like
+    /// WireGuard's; a selected uplink gets source rule 17692 to its table.
+    /// The peer keeps the random preshared key it was connected with until
+    /// `pq_step` applies the first exchanged key.
+    pub fn pq_start(&self, settings: &pq::Settings, endpoint: &str) -> Result<()> {
+        self.pq_stop();
+        let (host, port) = pq::endpoint_parts(endpoint)?;
+        let (names, selected, mode, profile) = {
+            let state = self.state.lock().unwrap();
+            (state.names.clone(), state.selected_route, state.mode, state.profile.clone())
+        };
+        let Some(profile) = profile.filter(|p| mode == Mode::Vpn && p.peers.len() == 1) else {
+            return Err(network_error("vpn_not_connected"));
+        };
+        let address = match ipv4::address(&host) {
+            Ok(address) => address,
+            Err(_) => (self.resolver)(&host, &names.uplink, if selected { 0x5048 } else { 0 }).map_err(|_| network_error("endpoint_resolution_failed"))?,
+        };
+        let listen = self.uplink_address(&names.uplink)?;
+        let source = listen.to_string();
+        if selected {
+            self.run.optional(&["ip", "rule", "del", "priority", "17692"])?;
+            self.run.run(&["ip", "rule", "add", "priority", "17692", "from", &source, "lookup", "17710"])?;
+        }
+        let started = (|| -> Result<pq::Session> {
+            let target = address.to_string();
+            let routes = json::parse(self.run.run(&["ip", "-j", "route", "get", &target, "from", &source])?.stdout.as_bytes())?;
+            let dev = routes.as_array().and_then(|r| r.first()).and_then(|r| r.get("dev")).and_then(Value::as_str);
+            if dev != Some(names.uplink.as_str()) {
+                return Err(network_error("pq_endpoint_route_not_selected_uplink"));
+            }
+            pq::Session::start(settings, self.run.as_ref(), listen, std::net::SocketAddrV4::new(address, port), &self.clock)
+        })();
+        match started {
+            Ok(session) => {
+                *self.pq.lock().unwrap() = Some(PqState { session, peer: profile.peers[0].public_key.clone(), rule: selected });
+                Ok(())
+            }
+            Err(error) => {
+                if selected {
+                    let _ = self.run.optional(&["ip", "rule", "del", "priority", "17692"]);
+                }
+                Err(error)
+            }
+        }
+    }
+
+    /// Stops the Rosenpass daemon, if any (the tunnel is being replaced or removed).
+    pub fn pq_stop(&self) {
+        let state = self.pq.lock().unwrap().take();
+        if let Some(state) = state {
+            state.session.stop(self.run.as_ref());
+            if state.rule {
+                let _ = self.run.optional(&["ip", "rule", "del", "priority", "17692"]);
+            }
+        }
+    }
+
+    /// One supervision step of strict post-quantum mode: copies the key
+    /// Rosenpass wrote last (exchanged, or random once stale) into the peer,
+    /// and replaces a key older than its lifetime with a random one if the
+    /// daemon stays silent. A stopped daemon is an error: the peer gets a
+    /// random key and the caller blocks and reconnects.
+    pub fn pq_step(&self) -> Result<()> {
+        let now = (self.clock)();
+        let (peer, action) = {
+            let mut guard = self.pq.lock().unwrap();
+            let Some(state) = guard.as_mut() else {
+                return Ok(());
+            };
+            if !state.session.alive() {
+                let state = guard.take().expect("checked");
+                drop(guard);
+                let _ = self.set_psk(&state.peer, &pq::random_key());
+                state.session.stop(self.run.as_ref());
+                if state.rule {
+                    let _ = self.run.optional(&["ip", "rule", "del", "priority", "17692"]);
+                }
+                return Err(network_error("pq_daemon_stopped"));
+            }
+            let action = match state.session.pending() {
+                // A key being rewritten reads as invalid: retry next tick.
+                Some((count, kind)) => state.session.read_key().ok().map(|key| (count, kind, key)),
+                None => match state.session.current {
+                    Some((KeyEvent::Exchanged, at)) if pq::expired(at, now) => Some((state.session.applied, KeyEvent::Stale, pq::random_key())),
+                    _ => None,
+                },
+            };
+            (state.peer.clone(), action)
+        };
+        let Some((count, kind, key)) = action else {
+            return Ok(());
+        };
+        self.set_psk(&peer, &key)?;
+        if let Some(state) = self.pq.lock().unwrap().as_mut() {
+            state.session.applied = count;
+            state.session.current = Some((kind, now));
+        }
+        Ok(())
+    }
+
+    fn set_psk(&self, peer: &str, key: &str) -> Result<()> {
+        self.run.input(&["wg", "set", "phwg0", "peer", peer, "preshared-key", "/dev/stdin"], &format!("{key}\n"))?;
+        Ok(())
+    }
+
+    /// Non-secret Rosenpass state of the connected profile, None without one.
+    pub fn pq_status(&self) -> Option<Value> {
+        let guard = self.pq.lock().unwrap();
+        guard.as_ref().map(|state| state.session.status((self.clock)()))
     }
 
     /// The tunnel profile in use and, per group, the age in seconds of its
@@ -503,7 +677,7 @@ impl Runtime {
         let ip = address.ip.to_string();
         run.run(&["ip", "route", "add", "table", "17710", &address.network().to_string(), "dev", &name, "src", &ip])?;
         run.run(&["ip", "route", "add", "table", "17710", "default", "via", &gateway, "dev", &name])?;
-        for priority in ["17690", "17691", "17710", "17711"] {
+        for priority in ["17690", "17691", "17710", "17711", "17712"] {
             run.optional(&["ip", "rule", "del", "priority", priority])?;
         }
         run.run(&["ip", "rule", "add", "priority", "17690", "fwmark", MARK, "lookup", "17710"])?;
@@ -512,6 +686,7 @@ impl Runtime {
         for (offset, role) in ["ap", "usb"].iter().enumerate() {
             run.run(&["ip", "rule", "add", "priority", &(17710 + offset).to_string(), "iif", candidate.get(role), "lookup", "17710"])?;
         }
+        run.run(&["ip", "rule", "add", "priority", "17712", "iif", crate::server::INTERFACE, "lookup", "17710"])?;
         {
             let mut state = self.state.lock().unwrap();
             state.names = candidate;
@@ -612,6 +787,8 @@ pub mod tests {
             "ip rule add priority 17701 iif usb0 lookup 17700",
             "ip rule del priority 17702",
             "ip rule add priority 17702 oif phwg0 lookup 17700",
+            "ip rule del priority 17703",
+            "ip rule add priority 17703 iif phsrv0 lookup 17700",
             "ip -j route get 192.0.2.1",
             "nft list table inet phoenix",
         ];
@@ -913,6 +1090,7 @@ pub mod tests {
             "ip rule add priority 17691 oif wlan1 lookup 17710",
             "ip rule add priority 17710 iif wlan0 lookup 17710",
             "ip rule add priority 17711 iif usb0 lookup 17710",
+            "ip rule add priority 17712 iif phsrv0 lookup 17710",
         ] {
             assert!(calls.contains(&expected.to_string()), "{expected}");
         }

@@ -11,9 +11,11 @@ use crate::history::History;
 use crate::json::{self, json, Map, Value};
 use crate::lan::Lan;
 use crate::nord::{self, Country, Location};
+use crate::pq;
 use crate::py::{self, Clock};
 use crate::rotation::{choose_country, Rotation};
 use crate::runtime::Runtime;
+use crate::server::Server;
 use crate::speedcheck::{self, Measurement};
 use crate::station::{self, Station};
 use crate::store::ConfigStore;
@@ -22,6 +24,10 @@ use crate::vault::Vault;
 use crate::wireguard::{self, Profile};
 use std::path::Path;
 use std::sync::{Arc, Mutex, MutexGuard};
+
+/// How long an API request waits for the supervision tick to release the
+/// operation lock (the tick holds it for one supervision step).
+const OP_WAIT: std::time::Duration = std::time::Duration::from_secs(2);
 
 pub struct State {
     pub busy: bool,
@@ -85,6 +91,11 @@ pub struct Controller {
     pub station: Mutex<Option<Station>>,
     pub updates: Option<Updates>,
     pub base_ap: Option<String>,
+    /// Rosenpass on this target (target.json `rosenpass`); None: no strict
+    /// post-quantum profiles.
+    pub pq: Option<pq::Settings>,
+    /// The gateway's own WireGuard server (remote access, server.rs).
+    pub server: Mutex<Server>,
     clock: Clock,
 }
 
@@ -156,6 +167,8 @@ impl Controller {
             station: Mutex::new(None),
             updates: None,
             base_ap,
+            pq: None,
+            server: Mutex::new(Server::load(directory)?),
             clock,
         };
         // Reboot always starts blocked; explicit connect restores the saved profile.
@@ -177,12 +190,22 @@ impl Controller {
         self.op.lock().unwrap_or_else(|e| e.into_inner())
     }
 
-    /// Non-blocking acquisition; Conflict when another operation runs.
+    /// Acquisition for API requests: waits up to OP_WAIT for the short
+    /// supervision tick, never queues behind a running command (Conflict).
     pub fn try_op(&self) -> Result<MutexGuard<'_, ()>> {
-        match self.op.try_lock() {
-            Ok(guard) => Ok(guard),
-            Err(std::sync::TryLockError::Poisoned(e)) => Ok(e.into_inner()),
-            Err(std::sync::TryLockError::WouldBlock) => conflict("command_in_progress"),
+        let deadline = std::time::Instant::now() + OP_WAIT;
+        loop {
+            match self.op.try_lock() {
+                Ok(guard) => return Ok(guard),
+                Err(std::sync::TryLockError::Poisoned(e)) => return Ok(e.into_inner()),
+                Err(std::sync::TryLockError::WouldBlock) => {
+                    let st = self.st();
+                    if st.busy || st.closing || st.updating || std::time::Instant::now() >= deadline {
+                        return conflict("command_in_progress");
+                    }
+                }
+            }
+            std::thread::sleep(std::time::Duration::from_millis(20));
         }
     }
 
@@ -306,7 +329,7 @@ impl Controller {
                 Ok(())
             }
             "wireguard" => match body.get("profile").unwrap_or(&json!("")) {
-                Value::String(text) => wireguard::parse(text).map(|_| ()),
+                Value::String(text) => self.check_pq(&wireguard::parse(text)?, body.get("pq")).map(|_| ()),
                 _ => invalid("invalid_profile"),
             },
             "nordvpn" => {
@@ -324,6 +347,9 @@ impl Controller {
                 let st = self.st();
                 if !matches!(st.provider(), "wireguard" | "nordvpn") {
                     return invalid("profile_required");
+                }
+                if st.settings.get("pq").is_some() && self.pq.is_none() {
+                    return unavailable("pq_unavailable");
                 }
                 if action == "rotate" && st.provider() != "nordvpn" {
                     return invalid("nordvpn_required");
@@ -414,6 +440,41 @@ impl Controller {
         Ok(self.measurement.status())
     }
 
+    /// Remote access server status (never a private or preshared key).
+    pub fn server_status(&self) -> Result<Value> {
+        let runtime = self.runtime()?;
+        let server = self.server.lock().unwrap_or_else(|e| e.into_inner());
+        Ok(server.status(runtime, self.pq.as_ref(), runtime.wall()))
+    }
+
+    /// `POST /api/v1/server`; serialized with the VPN commands.
+    pub fn server_command(&self, body: &Map<String, Value>) -> Result<Value> {
+        let runtime = self.runtime()?;
+        let _op = self.try_op()?;
+        self.require_idle()?;
+        let mut server = self.server.lock().unwrap_or_else(|e| e.into_inner());
+        server.command(runtime, self.pq.as_ref(), body, runtime.wall())
+    }
+
+    /// Rosenpass public key of a post-quantum server peer.
+    pub fn server_pq_key(&self, id: i64, data: &[u8]) -> Result<Value> {
+        let runtime = self.runtime()?;
+        let _op = self.try_op()?;
+        self.require_idle()?;
+        let mut server = self.server.lock().unwrap_or_else(|e| e.into_inner());
+        server.set_peer_key(runtime, self.pq.as_ref(), id, data, runtime.wall())
+    }
+
+    /// Startup: bring a saved, enabled server back (errors in its status).
+    pub fn server_restore(&self) {
+        if let Some(runtime) = &self.runtime {
+            let mut server = self.server.lock().unwrap_or_else(|e| e.into_inner());
+            if server.config.enabled {
+                let _ = server.apply(runtime, self.pq.as_ref(), runtime.wall());
+            }
+        }
+    }
+
     pub fn shutdown(&self) {
         self.measurement.cancel();
         let _op = self.lock_op();
@@ -429,8 +490,9 @@ impl Controller {
             if let Ok(policy) = self.policy() {
                 let _ = runtime.disconnect(&policy);
             }
+            self.server.lock().unwrap_or_else(|e| e.into_inner()).down(runtime);
             if runtime.selected_route() {
-                for priority in ["17690", "17691", "17710", "17711"] {
+                for priority in ["17690", "17691", "17692", "17710", "17711", "17712"] {
                     let _ = runtime.run.optional(&["ip", "rule", "del", "priority", priority]);
                 }
             }
@@ -517,6 +579,8 @@ impl Controller {
             st.connected_recorded = false;
         }
         let text = |key: &str| settings.get(key).and_then(Value::as_str).unwrap_or("").to_string();
+        // Strict post-quantum WireGuard profile: Rosenpass endpoint.
+        let pq_endpoint = settings.get("pq").filter(|_| text("provider") == "wireguard").map(|pq| pq.get("endpoint").and_then(Value::as_str).unwrap_or("").to_string());
         let profile: Profile = if text("provider") == "nordvpn" {
             let exclude = settings.get("exclude_restricted").map(json::boolean).transpose()?.unwrap_or(false);
             let fixed = fixed_country(settings.get("country"))?;
@@ -528,7 +592,15 @@ impl Controller {
             let profile = wireguard::parse(&text("profile"))?;
             self.st().location = Location { id: 0, country: String::new(), server: profile.primary().endpoint.clone() };
             // Host names are resolved again at every (re)connect.
-            runtime.resolve_endpoint(&profile)?
+            let mut profile = runtime.resolve_endpoint(&profile)?;
+            if pq_endpoint.is_some() {
+                pq::check_profile(self.pq.as_ref(), &profile)?;
+                // No handshake can succeed before Rosenpass delivers a key.
+                for peer in &mut profile.peers {
+                    peer.preshared_key = pq::random_key();
+                }
+            }
+            profile
         };
         if let Some(ap) = self.access_point.lock().unwrap_or_else(|e| e.into_inner()).as_mut() {
             ap.set_dns(&profile.dns_text())?;
@@ -537,6 +609,13 @@ impl Controller {
             usb.set_dns(&profile.dns_text())?;
         }
         runtime.connect(&self.policy()?, &profile)?;
+        if let Some(endpoint) = pq_endpoint {
+            let started = self.pq.as_ref().ok_or_else(|| Error::Unavailable("pq_unavailable".into())).and_then(|settings| runtime.pq_start(settings, &endpoint));
+            if let Err(error) = started {
+                runtime.disconnect(&self.policy()?)?;
+                return Err(error);
+            }
+        }
         let now = self.now();
         let mut st = self.st();
         st.enabled = true;
@@ -609,8 +688,11 @@ impl Controller {
             "wifi" | "uplink" => self.network_command(body)?,
             "wireguard" => {
                 let profile = json::field(body, "profile")?.as_str().ok_or_else(|| Error::Invalid("invalid_profile".into()))?;
-                wireguard::parse(profile)?;
-                let settings = json!({"provider": "wireguard", "profile": profile, "rotation": false});
+                let pq = self.check_pq(&wireguard::parse(profile)?, body.get("pq"))?;
+                let mut settings = json!({"provider": "wireguard", "profile": profile, "rotation": false});
+                if let (Some(pq), Some(object)) = (pq, settings.as_object_mut()) {
+                    object.insert("pq".into(), pq);
+                }
                 self.vault.save(&settings)?;
                 self.st().settings = settings.as_object().cloned().unwrap_or_default();
                 self.connect_now()?;
@@ -682,6 +764,9 @@ impl Controller {
                     runtime.disconnect(&self.policy()?)?;
                 }
                 if action == "forget" {
+                    if let Some(settings) = &self.pq {
+                        pq::forget_peer_key(settings)?;
+                    }
                     self.vault.save(&json!({}))?;
                     self.st().settings = Map::new();
                 }
@@ -699,6 +784,8 @@ impl Controller {
         let Some(runtime) = &self.runtime else {
             return Ok(());
         };
+        // The server's own failures stay in its status; never the VPN's.
+        self.server.lock().unwrap_or_else(|e| e.into_inner()).step(runtime, self.pq.as_ref(), runtime.wall());
         {
             let st = self.st();
             if st.busy || st.closing || st.updating {
@@ -754,6 +841,7 @@ impl Controller {
         if !self.st().enabled {
             return Ok(());
         }
+        runtime.pq_step()?;
         let failover = self.failover(runtime)?;
         let connected = runtime.handshake();
         let record = {
@@ -862,14 +950,48 @@ impl Controller {
         }))
     }
 
-    /// Dry run of a WireGuard profile for the panel: the specific rejection
-    /// code or the non-secret notes. Nothing is stored or applied.
-    pub fn wireguard_check(&self, profile: Option<&Value>) -> Value {
-        match profile.and_then(Value::as_str).map(wireguard::parse) {
+    /// Validated `pq` settings for a profile (None: classic WireGuard).
+    fn check_pq(&self, profile: &Profile, pq_config: Option<&Value>) -> Result<Option<Value>> {
+        match pq_config {
+            None | Some(Value::Null) => Ok(None),
+            Some(value) => {
+                let config = pq::parse_config(value)?;
+                pq::check_profile(self.pq.as_ref(), profile)?;
+                Ok(Some(config))
+            }
+        }
+    }
+
+    /// Dry run of a WireGuard profile (and optional strict post-quantum
+    /// settings) for the panel: the specific rejection code or the
+    /// non-secret notes. Nothing is stored or applied.
+    pub fn wireguard_check(&self, profile: Option<&Value>, pq_config: Option<&Value>) -> Value {
+        match profile.and_then(Value::as_str).map(|text| wireguard::parse(text).and_then(|p| self.check_pq(&p, pq_config).map(|_| p))) {
             Some(Ok(parsed)) => json!({"valid": true, "notes": parsed.notes, "details": profile_details(&parsed)}),
             Some(Err(error)) => json!({"valid": false, "error": error.code()}),
             None => json!({"valid": false, "error": "invalid_profile"}),
         }
+    }
+
+    /// Strict post-quantum state of the saved WireGuard profile (null without
+    /// one): Rosenpass endpoint, key fingerprints and, while connected, the
+    /// daemon's key state ("waiting" for the first key, "exchanged", "stale").
+    fn pq_status(&self, settings: &Map<String, Value>) -> Value {
+        let Some(config) = settings.get("pq").filter(|_| settings.get("provider").and_then(Value::as_str) == Some("wireguard")) else {
+            return Value::Null;
+        };
+        let mut status = json!({
+            "endpoint": config.get("endpoint").cloned().unwrap_or(Value::Null), "available": self.pq.is_some(),
+            "state": "stopped", "key_age_s": null, "exchanges": 0,
+            "gateway_key_fingerprint": self.pq.as_ref().and_then(pq::gateway_key_fingerprint),
+            "peer_key_fingerprint": self.pq.as_ref().and_then(pq::peer_key_fingerprint),
+        });
+        if let (Some(live), Some(object)) = (self.runtime.as_ref().and_then(Runtime::pq_status), status.as_object_mut()) {
+            for (key, value) in json::object(&live).cloned().unwrap_or_default() {
+                object.insert(key, value);
+            }
+        }
+        status
     }
 
     pub fn vpn_status(&self) -> Value {
@@ -895,6 +1017,7 @@ impl Controller {
             Some((profile, ages)) if profile.peers.len() == saved.peers.len() => peers_json(profile, Some(ages)),
             _ => peers_json(saved, None),
         });
+        let pq_status = self.pq_status(&self.st().settings.clone());
         let st = self.st();
         let state = if measuring {
             "measuring"
@@ -920,7 +1043,7 @@ impl Controller {
             "exclude_restricted": st.raw("exclude_restricted", json!(false)),
             "next_rotation_seconds": st.timer.remaining(), "exit_ip": st.exit_ip, "exit_country": st.exit_country,
             "api_verified": st.api_verified, "endpoint": endpoint, "profile_notes": notes,
-            "profile_details": details, "peers": peers,
+            "profile_details": details, "peers": peers, "pq": pq_status,
         })
     }
 }
@@ -966,6 +1089,11 @@ fn peers_json(profile: &Profile, ages: Option<&Vec<Option<f64>>>) -> Value {
 fn vpn_failure(error: &Error) -> &'static str {
     match error.code() {
         "endpoint_resolution_failed" => "endpoint_resolution_failed",
+        "pq_daemon_stopped" => "pq_daemon_stopped",
+        "pq_daemon_start_failed" => "pq_daemon_start_failed",
+        "pq_endpoint_route_not_selected_uplink" => "pq_endpoint_route_not_selected_uplink",
+        "pq_peer_key_missing" => "pq_peer_key_missing",
+        "pq_unavailable" => "pq_unavailable",
         _ => "vpn_operation_failed",
     }
 }
@@ -1032,6 +1160,26 @@ mod tests {
         assert_eq!(c.vpn_status()["state"], "blocked");
     }
 
+    /// A request waits for a short tick instead of failing with 409, but
+    /// never queues behind a running command.
+    #[test]
+    fn api_requests_wait_for_the_tick_only() {
+        let dir = TempDir::new();
+        let c = Arc::new(controller(&dir, None, &Arc::new(AtomicU64::new(100)), json!([])));
+        let tick = c.lock_op();
+        let other = Arc::clone(&c);
+        let waiter = std::thread::spawn(move || other.try_op().map(|_| ()).is_ok());
+        std::thread::sleep(std::time::Duration::from_millis(150));
+        drop(tick);
+        assert!(waiter.join().unwrap(), "request refused while only the tick held the lock");
+        let command = c.lock_op();
+        c.st().busy = true;
+        let started = std::time::Instant::now();
+        assert!(matches!(c.try_op(), Err(Error::Conflict(_))));
+        assert!(started.elapsed() < std::time::Duration::from_millis(500));
+        drop(command);
+    }
+
     /// Extended import: dry-run codes/notes, hostname re-resolution at every
     /// connect, notes in the VPN status, specific error when DoH fails.
     #[test]
@@ -1048,11 +1196,11 @@ mod tests {
         let c = controller(&dir, Some(rt), &mono, json!([]));
         let k = key();
         let text = format!("[Interface]\nPrivateKey={k}\nAddress=10.5.0.2/32, fd00::2/128\nPostUp=id\n[Peer]\nPublicKey={k}\nEndpoint=vpn.example.org:51820\nAllowedIPs=0.0.0.0/0, ::/0\n");
-        assert_eq!(c.wireguard_check(Some(&json!(text))), json!({"valid": true, "notes": ["ignored_ipv6", "dns_fallback", "hostname_endpoint", "ignored_hooks"], "details": {}}));
-        assert_eq!(c.wireguard_check(Some(&json!(format!("{text}[Peer]\n")))), json!({"valid": false, "error": "missing_profile_fields"}));
+        assert_eq!(c.wireguard_check(Some(&json!(text)), None), json!({"valid": true, "notes": ["ignored_ipv6", "dns_fallback", "hostname_endpoint", "ignored_hooks"], "details": {}}));
+        assert_eq!(c.wireguard_check(Some(&json!(format!("{text}[Peer]\n"))), None), json!({"valid": false, "error": "missing_profile_fields"}));
         let split = text.replace("0.0.0.0/0, ::/0", "10.88.0.0/24");
-        assert_eq!(c.wireguard_check(Some(&json!(split)))["details"], json!({"dns_outside_allowed_ips": ["1.1.1.1"]}));
-        assert_eq!(c.wireguard_check(None), json!({"valid": false, "error": "invalid_profile"}));
+        assert_eq!(c.wireguard_check(Some(&json!(split)), None)["details"], json!({"dns_outside_allowed_ips": ["1.1.1.1"]}));
+        assert_eq!(c.wireguard_check(None, None), json!({"valid": false, "error": "invalid_profile"}));
         c.command(&json!({"action": "wireguard", "profile": text})).unwrap();
         let status = c.vpn_status();
         assert_eq!(status["endpoint"], "192.0.2.1:51820");
@@ -1144,6 +1292,123 @@ mod tests {
         assert_eq!(c.st().retry_at, None);
     }
 
+    /// Fake `rosenpass exchange-config`: writes `key` to its key_out file,
+    /// reports it, then stays up (or exits at once with `exit`).
+    fn fake_rosenpass(dir: &TempDir, key: &str, exit: bool) -> crate::pq::Settings {
+        use std::os::unix::fs::PermissionsExt;
+        let script = dir.path().join("rosenpass");
+        let tail = if exit { "exit 0" } else { "exec sleep 30" };
+        std::fs::write(&script, format!("#!/bin/sh\nout=$(sed -n 's/^key_out = \"\\(.*\\)\"$/\\1/p' \"$2\")\nprintf '%s' '{key}' > \"$out\"\necho \"output-key peer X key-file \\\"$out\\\" exchanged\"\n{tail}\n")).unwrap();
+        std::fs::set_permissions(&script, std::fs::Permissions::from_mode(0o755)).unwrap();
+        let keys = dir.path().join("pq");
+        std::fs::create_dir(&keys).unwrap();
+        std::fs::set_permissions(&keys, std::fs::Permissions::from_mode(0o700)).unwrap();
+        crate::fsutil::write_private(&keys.join("self.sk"), &[1u8; crate::pq::SECRET_KEY_LEN]).unwrap();
+        std::fs::write(keys.join("self.pk"), vec![2u8; crate::pq::PUBLIC_KEY_LEN]).unwrap();
+        let settings = crate::pq::Settings { binary: script, launcher: crate::pq::Launcher::Direct, keys, run_dir: dir.path().join("run") };
+        crate::pq::store_peer_key(&settings, &vec![3u8; crate::pq::PUBLIC_KEY_LEN]).unwrap();
+        settings
+    }
+
+    fn pq_runner() -> Arc<FakeRunner> {
+        let k = key();
+        Arc::new(FakeRunner::with(move |argv, _| {
+            if argv.len() >= 6 && argv[..6] == ["ip", "-j", "address", "show", "dev", "end0"] {
+                return ok(r#"[{"ifname":"end0","addr_info":[{"family":"inet","local":"192.0.2.2","prefixlen":24}]}]"#);
+            }
+            if argv.len() >= 4 && argv[..4] == ["ip", "-j", "route", "get"] {
+                return ok(r#"[{"dev":"end0"}]"#);
+            }
+            if argv.len() >= 3 && argv[..3] == ["wg", "show", "phwg0"] {
+                return ok(&format!("{k}\t1000\n"));
+            }
+            None
+        }))
+    }
+
+    fn psk_inputs(fake: &FakeRunner) -> Vec<String> {
+        let k = key();
+        let wanted = ["wg", "set", "phwg0", "peer", k.as_str(), "preshared-key", "/dev/stdin"];
+        fake.calls.lock().unwrap().iter().filter(|c| c.argv.iter().map(String::as_str).eq(wanted.iter().copied())).map(|c| c.input.clone().unwrap_or_default()).collect()
+    }
+
+    #[test]
+    fn strict_pq_profile_uses_only_rosenpass_keys() {
+        let dir = TempDir::new();
+        let exchanged = base64::engine::general_purpose::STANDARD.encode([5u8; 32]);
+        let fake = pq_runner();
+        let wall = Arc::new(AtomicU64::new(1000));
+        let mono = Arc::new(AtomicU64::new(100));
+        let mut c = controller(&dir, Some(runtime(fake.clone(), &wall)), &mono, json!([]));
+        let pq = json!({"endpoint": "192.0.2.20:9999"});
+        // Without a Rosenpass binary on the target: refused, nothing stored.
+        assert_eq!(c.validate_command(&json!({"action": "wireguard", "profile": profile(), "pq": pq})).unwrap_err().code(), "pq_unavailable");
+        c.pq = Some(fake_rosenpass(&dir, &exchanged, false));
+        let static_psk = profile().replace("[Peer]\n", &format!("[Peer]\nPresharedKey={}\n", key()));
+        assert_eq!(c.wireguard_check(Some(&json!(static_psk)), Some(&pq)), json!({"valid": false, "error": "pq_static_psk_unsupported"}));
+        assert_eq!(c.wireguard_check(Some(&json!(profile())), Some(&json!({"endpoint": "192.0.2.20"}))), json!({"valid": false, "error": "invalid_pq_endpoint"}));
+        assert_eq!(c.wireguard_check(Some(&json!(profile())), Some(&pq))["valid"], json!(true));
+        c.command(&json!({"action": "wireguard", "profile": profile(), "pq": pq})).unwrap();
+        assert_eq!(c.st().settings.get("pq"), Some(&pq));
+        // The peer starts with a random key: no handshake before Rosenpass.
+        let setconf = fake.calls.lock().unwrap().iter().find(|c| c.argv[..2] == ["wg", "setconf"]).unwrap().input.clone().unwrap();
+        let initial = setconf.lines().find_map(|l| l.strip_prefix("PresharedKey = ")).expect("random initial key").to_string();
+        assert!(wireguard::key(&initial).is_ok() && initial != exchanged);
+        assert!(fake.argvs().contains(&["ip", "-j", "route", "get", "192.0.2.20", "from", "192.0.2.2"].map(String::from).to_vec()));
+        let config = std::fs::read_to_string(dir.path().join("run/config.toml")).unwrap();
+        assert!(config.contains("listen = [\"192.0.2.2:0\"]") && config.contains("endpoint = \"192.0.2.20:9999\""), "{config}");
+        let mut applied = Vec::new();
+        for _ in 0..300 {
+            c.tick().unwrap();
+            applied = psk_inputs(&fake);
+            if !applied.is_empty() {
+                break;
+            }
+            std::thread::sleep(std::time::Duration::from_millis(10));
+        }
+        assert_eq!(applied, vec![format!("{exchanged}\n")]);
+        let status = c.vpn_status();
+        assert_eq!((status["pq"]["state"].clone(), status["pq"]["exchanges"].clone(), status["state"].clone()), (json!("exchanged"), json!(1), json!("connected")));
+        assert_eq!(status["pq"]["peer_key_fingerprint"], json!(crate::pq::fingerprint(&vec![3u8; crate::pq::PUBLIC_KEY_LEN])));
+        assert!(!serde_json::to_string(&status).unwrap().contains(&exchanged), "no key in the API");
+        // A silent daemon: once the key outlives Rosenpass's lifetime, a random one replaces it.
+        wall.store(1000 + 191, Ordering::SeqCst);
+        c.tick().unwrap();
+        let applied = psk_inputs(&fake);
+        assert_eq!(applied.len(), 2);
+        assert!(applied[1] != applied[0] && wireguard::key(applied[1].trim_end()).is_ok());
+        assert_eq!(c.vpn_status()["pq"]["state"], json!("stale"));
+        c.command(&json!({"action": "disconnect"})).unwrap();
+        assert_eq!(c.vpn_status()["pq"]["state"], json!("stopped"));
+        assert!(!dir.path().join("run/osk").exists());
+    }
+
+    #[test]
+    fn stopped_rosenpass_blocks_and_retries() {
+        let dir = TempDir::new();
+        let fake = pq_runner();
+        let wall = Arc::new(AtomicU64::new(1000));
+        let mono = Arc::new(AtomicU64::new(100));
+        let mut c = controller(&dir, Some(runtime(fake.clone(), &wall)), &mono, json!([]));
+        c.pq = Some(fake_rosenpass(&dir, "not a key", true));
+        c.command(&json!({"action": "wireguard", "profile": profile(), "pq": {"endpoint": "192.0.2.20:9999"}})).unwrap();
+        for _ in 0..300 {
+            c.tick().unwrap();
+            if !c.st().enabled {
+                break;
+            }
+            std::thread::sleep(std::time::Duration::from_millis(10));
+        }
+        let st = c.st();
+        assert_eq!((st.enabled, st.error.as_str(), st.retry_at.is_some()), (false, "pq_daemon_stopped", true));
+        drop(st);
+        // An invalid key output is never applied; the daemon's exit sets a random key.
+        let applied = psk_inputs(&fake);
+        assert_eq!(applied.len(), 1);
+        assert!(wireguard::key(applied[0].trim_end()).is_ok());
+        assert_eq!(c.runtime().unwrap().mode(), Mode::Blocked);
+    }
+
     #[test]
     fn confirmed_tunnel_loss_does_not_wait_for_initial_grace() {
         let dir = TempDir::new();
@@ -1184,7 +1449,7 @@ mod tests {
         let rt = runtime(fake.clone(), &wall).with_resolver(Arc::new(|_, _, _| Ok(std::net::Ipv4Addr::new(192, 0, 2, 21))));
         let c = controller(&dir, Some(rt), &mono, json!([]));
         let text = crate::runtime::tests::multi_peer_text();
-        assert_eq!(c.wireguard_check(Some(&json!(text)))["details"], json!({"multiple_peers": {"peers": 3, "groups": 2}}));
+        assert_eq!(c.wireguard_check(Some(&json!(text)), None)["details"], json!({"multiple_peers": {"peers": 3, "groups": 2}}));
         c.command(&json!({"action": "wireguard", "profile": text})).unwrap();
         c.tick().unwrap();
         let status = c.vpn_status();

@@ -60,6 +60,54 @@ ancora stata eseguita perché il workflow non è pubblicato.
   6/6. Browser ×3: elenco peer (Attivo/Riserva/Senza handshake, campi resi
   come testo) e flusso password.
 
+- **WireGuard post-quantum con Rosenpass (03/12)**: Rosenpass v0.2.3 statico
+  (aarch64 musl, 3 348 440 byte, commit `512fe426…`). 169 test unitari + 5
+  parità (chiavi, configurazione, eventi, sandbox dell'unità, PSK solo da
+  Rosenpass con orologio finto, scadenza a 190 s, daemon fermo → blocco e
+  nuovo tentativo, `forget`). `tools/rust-systemd-tests.sh`: systemd reale
+  (PID 1), test eseguito dentro un'unità con la sandbox di
+  phoenix-control.service; `phoenix-pq.service` con UID dinamico non root,
+  CapEff 0, NoNewPrivs 1, stessa chiave sui due lati. Black-box: rifiuti,
+  download/upload delle chiavi pubbliche, nessun handshake né traffico
+  senza il daemon del server, scambio → stessa PSK su gateway e server e
+  traffico, kill del daemon del gateway → `pq_daemon_stopped`, traffico
+  bloccato, riconnessione; disconnect senza daemon residui; `forget`
+  rimuove solo la chiave del server. RSS dopo lo scenario: worker 2788 KiB,
+  frontend 2288 KiB. Server di banco (`benchmarks/linux/wg-peer`, Docker):
+  il solo WireGuard viene rifiutato, con Rosenpass il tunnel passa dopo
+  ~2 s, PSK uguale. Browser ×3: opzione nascosta senza capability, file
+  chiave errato rifiutato senza upload, scheda stato resa come testo.
+  Kernel 6/6. Non provati: ROCK reale e wg-peer via LAN, rekey e
+  scadenza a 180 s con daemon reali, prestazioni, ESP32 (non supportato).
+
+- **Accesso remoto, Phoenix come server WireGuard (03/12)**: 177 test
+  unitari + 5 parità (configurazione e validazione, testi con e senza chiave
+  privata, comandi e stato, regole firewall per modalità, PSK dei dispositivi
+  post-quantum solo da Rosenpass, setup fallito senza forwarding, codici HTTP,
+  attesa del tick in `try_op`), kernel 6/6. Black-box (container, server
+  `phsrv0` reale, dispositivo remoto sul lato uplink): codici di
+  validazione, handshake; con gateway bloccato LAN raggiungibile e uscita
+  no, nessuna connessione dalla LAN verso il dispositivo; uscita con NAT in
+  modalità diretta; permessi LAN/uscita per dispositivo; uscita attraverso
+  il tunnel VPN del gateway e nessun ripiego diretto quando il tunnel cade;
+  contatori e nessuna chiave privata nelle API; server ripristinato dopo il
+  riavvio del worker; dispositivo rimosso escluso. Post-quantum per
+  dispositivo con Rosenpass reale su entrambi i lati: nessun handshake prima
+  dello scambio, stessa PSK sui due lati, responder del gateway ucciso →
+  `pq_daemon_stopped`, ripartito, nuovo scambio dopo 117 s senza
+  interruzione del traffico; rimozione → responder fermo e chiave del
+  dispositivo cancellata; spegnimento → nessuna interfaccia, regola o riga
+  nft residua. RSS dopo lo scenario: worker 3016 KiB, frontend 2448 KiB.
+  Browser ×3 su backend reale: scheda e pagina, errore porta, attivazione,
+  dispositivo con configurazione mostrata una volta e scaricata, nome reso
+  come testo, nome duplicato, chiave del dispositivo, permessi, rimozione,
+  spegnimento; scheda nascosta senza capability; dispositivo post-quantum
+  simulato; nessun overflow a 390/320 px. Non provati: ROCK reale e client
+  reali (telefono, portatile, secondo Phoenix), raggiungibilità da Internet
+  e NAT del router a monte, responder nell'unità systemd
+  `phoenix-pq-server.service` (solo launcher `direct`), prestazioni, ESP32
+  (non supportato).
+
 Non provati: enumerazione USB, radio/AP reali in questi test, handshake con un
 provider VPN reale, throughput, power loss durante scritture.
 L'endpoint per nome con un DNS pubblico reale non è provato (solo fixture DoH

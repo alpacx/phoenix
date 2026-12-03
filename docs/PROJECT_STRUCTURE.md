@@ -52,6 +52,8 @@ Dalla root:
 ```sh
 ./tools/test-linux.sh        # servizi Linux Rust: unit + parità (Docker)
 ./tools/rust-kernel-tests.sh # test kernel/systemd in container (Docker)
+./tools/rosenpass-build.sh   # una volta: Rosenpass statico per i test post-quantum
+./tools/rust-systemd-tests.sh # Rosenpass reale nell'unità sandboxed (systemd PID 1)
 python3 platforms/linux/tests/integration/rust_blackbox.py
 ./tools/test.sh
 ./tools/test-history.sh

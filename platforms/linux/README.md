@@ -22,6 +22,15 @@ principali (`rust/src/`):
   asincroni, rotazione, paese fisso, esclusioni e ritentativi 5–60 secondi.
 - `runtime.rs`, `firewall.rs`, `policy.rs`: nftables/WireGuard kernel, blocco
   prima delle transizioni, NAT e port forwarding; nessun fallback diretto.
+- `pq.rs`: WireGuard post-quantum rigoroso con Rosenpass (facoltativo, bundle
+  `--rosenpass`): chiavi, daemon nell'unità transitoria sandboxed
+  `phoenix-pq.service`, PSK applicata solo dalle chiavi scambiate; senza chiave
+  nessun handshake. Non disponibile su ESP32.
+- `server.rs`: accesso remoto, Phoenix come server WireGuard (`phsrv0`,
+  10.97.0.0/24, fino a 32 dispositivi con permessi LAN/uscita e post-quantum
+  per dispositivo tramite il responder `phoenix-pq-server.service`); la
+  chiave privata generata per un dispositivo è restituita una sola volta.
+  Non disponibile su ESP32.
 - `uplink_http.rs`, `httpc.rs`, `nord.rs`: DoH e HTTPS vincolati all'interfaccia
   selezionata. DNS/API NordVPN non dipendono dalla route Ethernet di gestione.
 - `usb_gadget.rs`, `lan.rs`: gadget ECM/NCM opt-in e DHCP USB;

@@ -1,0 +1,8 @@
+# Static musl build of the upstream Rosenpass daemon (liboqs and libsodium
+# linked in). Alpine's own Rust links build scripts dynamically, so bindgen
+# can load libclang; the daemon itself is linked statically (crt-static is
+# passed for the explicit --target only). Builds for the container
+# architecture: aarch64 on Apple Silicon, like the targets.
+FROM alpine:3.23
+RUN apk add --no-cache rust cargo musl-dev git cmake make clang-dev llvm-dev linux-headers libsodium-dev libsodium-static pkgconf mandoc file
+WORKDIR /src

@@ -168,3 +168,133 @@ Nessuna nota o errore contiene chiavi. Profili accettati dal parser precedente
 restano identici (test di parità). RPC interna: metodo `wireguard_check` (dry
 run, nessuna scrittura).
 
+
+## WireGuard post-quantum con Rosenpass (Linux, capability `pq_rosenpass`, 2026-12-03)
+
+Modalità rigorosa: la PresharedKey di WireGuard è sempre e soltanto l’ultima
+chiave scambiata da Rosenpass v0.2.3 (Classic McEliece 460896 + Kyber), rinnovata
+ogni 2 minuti. Senza chiave valida il tunnel non fa handshake e il kill switch
+resta attivo: nessun ripiego sul solo WireGuard. Il server deve eseguire
+Rosenpass con la chiave pubblica di Phoenix come peer.
+
+| Endpoint | Stato |
+|---|---|
+| GET vpn/pq/public-key | Chiave pubblica Rosenpass del gateway, `application/octet-stream`, 524160 byte, allegato `phoenix-rosenpass.pk`; generata al primo uso in state/pq |
+| POST vpn/pq/peer-key | Chiave pubblica del server, `application/octet-stream`, esattamente 524160 byte; 411 senza Content-Length; rifiutata con un comando VPN in corso |
+
+`POST /api/v1/vpn {"action":"wireguard","profile":TEXT,"pq":{"endpoint":"host:porta"}}`
+abilita la modalità. Il profilo deve avere un solo `[Peer]` e nessuna
+PresharedKey. Errori sincroni: `pq_unavailable`, `pq_peer_key_missing`,
+`pq_static_psk_unsupported`, `pq_single_peer_required`,
+`invalid_pq_endpoint`, `invalid_pq_config`, `invalid_pq_public_key`. Errori del
+supervisore (stato VPN, traffico bloccato, nuovo tentativo con backoff):
+`pq_daemon_stopped`, `pq_daemon_start_failed`,
+`pq_endpoint_route_not_selected_uplink`, `invalid_pq_key_file`,
+`invalid_pq_output`.
+
+`GET /api/v1/vpn` aggiunge `pq` per i profili WireGuard in questa modalità:
+`{endpoint, available, state: waiting|exchanged|stale|stopped, key_age_s,
+exchanges, gateway_key_fingerprint, peer_key_fingerprint}`. Le impronte sono i
+primi 16 caratteri esadecimali dello SHA-256 della chiave pubblica; nessuna
+chiave segreta o PSK è esposta.
+
+Comportamento:
+- all’avvio il peer riceve una PSK casuale; ogni evento `exchanged` di
+  Rosenpass viene applicato con `wg set … preshared-key /dev/stdin`;
+- una chiave più vecchia di 190 s (180 s di Rosenpass + 10 s di margine) e
+  ogni evento `stale` la sostituiscono con una PSK casuale;
+- se il daemon termina: PSK casuale, blocco, errore `pq_daemon_stopped`,
+  nuovo tentativo;
+- Rosenpass ascolta sull’IP dell’uplink scelto; l’endpoint deve essere
+  instradato sull’uplink scelto (`ip route get … from IP`), con la regola di
+  sorgente 17692 quando l’uplink è selezionato esplicitamente;
+- il daemon gira nell’unità transitoria `phoenix-pq.service` (systemd-run):
+  DynamicUser, nessuna capability, NoNewPrivileges, solo AF_INET verso l’IP
+  dell’endpoint (IPAddressAllow), filtro @system-service, 64 MiB, 8 task.
+  Dettagli e requisiti: deploy/README.md.
+
+La capability è vera solo se `/opt/phoenix/bin/rosenpass` (bundle costruito con
+`--rosenpass`) esiste e systemd è in esecuzione; la configurazione facoltativa
+`rosenpass` in target.json (`binary`, `launcher: systemd|direct`, `run_dir`)
+serve ai test. Il launcher `direct` (figlio del worker, senza sandbox) è solo per
+container di test.
+
+Divergenze: ESP32 non supporta Rosenpass (chiavi McEliece da 512 KiB e
+handshake a memoria/CPU non compatibili con il firmware attuale); non espone la
+capability e la UI nasconde l’opzione. NordVPN e profili con più peer non sono
+supportati in modalità post-quantum. `forget` rimuove la chiave pubblica del
+server; la coppia di chiavi del gateway resta in state/pq (identità del
+dispositivo già installata sui server) finché non viene cancellata a mano. La
+sua impronta è nello stato, per confrontarla con quella installata sul server.
+
+## Accesso remoto: Phoenix come server WireGuard (Linux, capability `vpn_server`, 2026-12-03)
+
+Phoenix accetta dispositivi WireGuard (telefono, portatile, un altro Phoenix
+come client) sull’interfaccia `phsrv0`, rete 10.97.0.0/24, gateway
+10.97.0.1, al massimo 32 dispositivi (indirizzo 10.97.0.(id+1)). Ogni
+dispositivo ha due permessi: `lan` (reti di Phoenix 192.168.9.0/24 e
+192.168.7.0/24, in ogni modalità) ed `exit` (Internet attraverso Phoenix,
+con NAT, solo come esce Phoenix: tunnel VPN in modalità VPN, uplink in
+modalità diretta, niente in modalità bloccata; nessun ripiego diretto se il
+tunnel cade). Le reti di Phoenix non possono aprire connessioni verso i
+dispositivi. Phoenix non filtra il traffico in ingresso al gateway: i servizi
+dell’host in ascolto su tutti gli indirizzi (per esempio SSH) sono
+raggiungibili dai dispositivi come dalla LAN; il pannello resta su 127.0.0.1.
+
+| Endpoint | Stato |
+|---|---|
+| GET server | Stato: `enabled, up, interface, address, port, pq_port, endpoint, dns, public_key, error, pq{available, running, gateway_key_fingerprint}, max_peers, peers[]` |
+| POST server | `{"action": configure\|add_peer\|update_peer\|remove_peer, …}`; 200 con lo stato (per `add_peer`: `{peer, config}`), 400 validazione, 502 configurazione di rete fallita, 409 comando VPN in corso |
+| POST server/pq-key?peer=ID | Chiave pubblica Rosenpass del dispositivo, `application/octet-stream`, esattamente 524160 byte |
+
+Azioni:
+- `configure`: `enabled` (bool), `port` e `pq_port` (UDP 1024–65535, diverse
+  fra loro e da 8443; predefinite 51820 e 9999), `endpoint` (nome host o IPv4
+  da scrivere nelle configurazioni dei dispositivi; vuoto = IPv4
+  dell’uplink), `dns` (IPv4 per i dispositivi con `exit`, predefinito 1.1.1.1);
+- `add_peer`: `name` (1–32 caratteri, unico senza distinzione di maiuscole),
+  `lan` (predefinito true), `exit` (false), `pq` (false), `public_key`
+  facoltativa. Senza chiave Phoenix genera la coppia e restituisce la chiave
+  privata una sola volta nel testo `config` (wg-quick); non la salva;
+- `update_peer`: `id` più `name`, `lan`, `exit`, `pq`;
+- `remove_peer`: `id` (rimuove anche la chiave Rosenpass del dispositivo).
+
+Ogni dispositivo nello stato: `id, name, public_key, lan, exit, pq, address,
+latest_handshake_age_s, connected` (handshake ≤ 180 s), `rx_bytes, tx_bytes,
+endpoint` e, se post-quantum, `pq_status{state: waiting|exchanged|stale|stopped,
+key_age_s, exchanges, peer_key_fingerprint}`. Nessuna chiave privata né PSK
+nelle risposte, salvo la chiave privata generata in `add_peer`.
+
+Codici: `invalid_server_request`, `invalid_server_action`,
+`invalid_server_port`, `server_ports_conflict`, `invalid_server_endpoint`,
+`server_endpoint_unknown`, `invalid_server_dns`, `invalid_server_key`,
+`invalid_peer_name`, `duplicate_peer_name`, `duplicate_server_peer`,
+`too_many_server_peers`, `invalid_server_peer`, `server_peer_not_pq`,
+`pq_unavailable`, `invalid_pq_public_key`. Nel campo `error` dello stato:
+errori di configurazione (`up: false`, nuovo tentativo ogni 10 s) e
+`pq_daemon_stopped`; non toccano la VPN di Phoenix.
+
+Post-quantum per dispositivo (`pq: true`, richiede `pq_rosenpass`): stessa
+modalità rigorosa del client. Il responder Rosenpass di Phoenix ascolta su
+`IP uplink:pq_port` (unità transitoria `phoenix-pq-server.service`) con la
+stessa coppia di chiavi del gateway (`GET vpn/pq/public-key`); il dispositivo
+esegue Rosenpass come initiator verso quell’indirizzo e il suo file `.pk` va
+caricato con `server/pq-key`. Fino al primo scambio il dispositivo ha una PSK
+casuale: nessun handshake. Se il responder termina, le chiavi già scambiate
+restano valide fino alla loro scadenza (180 s + 10 s), il responder riparte
+dopo 10 s e il dispositivo rinnova la chiave al proprio rekey successivo
+(circa 2 minuti dopo l’ultimo scambio);
+nessun altro canale fornisce chiavi.
+
+Persistenza: `state/server-private.json` (0600: chiave privata del server e
+dispositivi). Il server attivo torna all’avvio del worker. Phoenix-to-Phoenix:
+l’altro Phoenix importa la `config` come profilo WireGuard (anche con
+post-quantum); non c’è instradamento LAN-to-LAN perché tutti i Phoenix usano
+le stesse reti 192.168.9.0/24 e 192.168.7.0/24.
+
+Richieste API e tick di supervisione: una richiesta attende fino a 2 s il
+lock del tick da 1 s invece di rispondere 409; risponde 409
+(`command_in_progress`) solo se un comando VPN è davvero in corso.
+
+Divergenze: ESP32 non ha il server (capability assente, scheda nascosta,
+endpoint non implementati). IPv6 non supportato; un solo server per gateway.

@@ -88,6 +88,10 @@ impl Api for LocalApi {
                     "catalog_test": network,
                     // Any wg/wg-quick client profile (IPv4 parts used, hooks never run).
                     "wireguard_import": "extended",
+                    // Strict post-quantum WireGuard with Rosenpass (pq.rs).
+                    "pq_rosenpass": network && c.pq.is_some(),
+                    // The gateway's own WireGuard server (server.rs).
+                    "vpn_server": network,
                 }))
             }
             "hotspot" => Ok(c.hotspot_status()),
@@ -118,7 +122,30 @@ impl Api for LocalApi {
                 c.save_policy(&Value::Object(args))
             }
             "vpn" => Ok(c.vpn_status()),
-            "wireguard_check" => Ok(c.wireguard_check(args.get("profile"))),
+            "wireguard_check" => Ok(c.wireguard_check(args.get("profile"), args.get("pq"))),
+            "pq_public_key" => {
+                let settings = c.pq.as_ref().ok_or_else(|| Error::Unavailable("pq_unavailable".into()))?;
+                let data = crate::pq::gateway_public_key(settings, c.runtime()?.run.as_ref())?;
+                Ok(json!({"data": base64::engine::general_purpose::STANDARD.encode(&data), "fingerprint": crate::pq::fingerprint(&data)}))
+            }
+            "pq_peer_key" => {
+                let settings = c.pq.as_ref().ok_or_else(|| Error::Unavailable("pq_unavailable".into()))?;
+                let encoded = args.get("data").and_then(Value::as_str).ok_or_else(|| Error::Invalid("invalid_pq_public_key".into()))?;
+                let data = base64::engine::general_purpose::STANDARD.decode(encoded).map_err(|_| Error::Invalid("invalid_pq_public_key".into()))?;
+                let _op = c.try_op()?;
+                c.require_idle()?;
+                Ok(json!({"peer_key_fingerprint": crate::pq::store_peer_key(settings, &data)?}))
+            }
+            "server" => c.server_status(),
+            // Specific, non-secret codes travel as a result: the RPC carries
+            // only error categories.
+            "server_command" => server_reply(c.server_command(&args)),
+            "server_pq_key" => {
+                let id = args.get("id").and_then(Value::as_i64).ok_or_else(|| Error::Invalid("invalid_server_peer".into()))?;
+                let encoded = args.get("data").and_then(Value::as_str).ok_or_else(|| Error::Invalid("invalid_pq_public_key".into()))?;
+                let data = base64::engine::general_purpose::STANDARD.decode(encoded).map_err(|_| Error::Invalid("invalid_pq_public_key".into()))?;
+                server_reply(c.server_pq_key(id, &data))
+            }
             "command" => c.submit(&Value::Object(args)),
             "history" => c.history.page(Self::history_cursor(&args)?),
             "preflight" => Ok(crate::preflight::inspect()),
@@ -140,5 +167,16 @@ impl Api for LocalApi {
             "upload" => self.upload(&args),
             _ => invalid("unknown_rpc_method"),
         }
+    }
+}
+
+/// Invalid input, conflicts and failed system steps as `{"error", "kind"}`
+/// results: the RPC carries only error categories, not codes.
+fn server_reply(result: Result<Value>) -> Result<Value> {
+    match result {
+        Err(Error::Invalid(code)) => Ok(json!({"error": code, "kind": "invalid"})),
+        Err(Error::Network(code)) => Ok(json!({"error": code, "kind": "network"})),
+        Err(Error::Conflict(code)) => Ok(json!({"error": code, "kind": "conflict"})),
+        other => other,
     }
 }

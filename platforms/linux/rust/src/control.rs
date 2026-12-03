@@ -20,7 +20,7 @@ use std::sync::Arc;
 use std::time::Duration;
 
 const IP_FORWARD: &str = "/proc/sys/net/ipv4/ip_forward";
-const PRIORITIES: [&str; 4] = ["17690", "17691", "17710", "17711"];
+const PRIORITIES: [&str; 9] = ["17689", "17690", "17691", "17692", "17693", "17703", "17710", "17711", "17712"];
 
 fn model() -> String {
     std::fs::read_to_string("/proc/device-tree/model").unwrap_or_default().trim_matches(|c| c == '\0' || c == '\n').to_string()
@@ -72,6 +72,9 @@ fn attach(controller: &mut Controller, config: &Value, state_dir: &Path, owned: 
     for priority in PRIORITIES {
         run.optional(&["ip", "rule", "del", "priority", priority])?;
     }
+    // Strict post-quantum WireGuard: off unless a Rosenpass binary and a
+    // launcher exist on this target.
+    controller.pq = crate::pq::Settings::from_config(config.get("rosenpass"), state_dir)?;
     if let Some(path) = config.get("updates_config").filter(|v| json::truthy(Some(v))) {
         if path.as_str() != Some("/etc/phoenix/updates.json") {
             return invalid("unexpected_updates_config_path");
@@ -130,6 +133,8 @@ fn attach(controller: &mut Controller, config: &Value, state_dir: &Path, owned: 
         *controller.access_point.lock().unwrap_or_else(|e| e.into_inner()) = Some(ap);
         owned.ap = true;
     }
+    // Remote access server (if saved enabled); its failures stay in its status.
+    controller.server_restore();
     run.optional(&["nft", "delete", "table", "inet", "phoenix_stop"])?;
     set_forwarding("1")
 }

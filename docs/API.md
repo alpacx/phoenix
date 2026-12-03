@@ -19,6 +19,7 @@ Le risposte API non contengono chiavi.
 | POST /api/v1/vpn | JSON action, descritto sotto | 202 accodato, 400 configurazione, 409 comando in corso |
 | GET /api/v1/policy | Bearer | Regole, forwarding e revisione |
 | POST /api/v1/policy | Policy completa con revisione attesa | 200 salvata, 409 conflitto, 400 validazione |
+| GET/POST /api/v1/server | Solo Linux (capability `vpn_server`): accesso remoto, Phoenix come server WireGuard | Vedi platforms/linux/API_STATUS.md; assente su ESP32 |
 
 401 senza token valido, 403 per Origin non ammessa. Chiamate browser ammesse solo dalle origini locali autorizzate.
 Lo stato `vpn_up` indica sessione crittografica valida, non accessibilità Internet.
@@ -42,7 +43,11 @@ Rinnovare DHCP sul client dopo un cambio DNS. Il cambio server interrompe sessio
 
 `POST /api/v1/vpn` riceve JSON con `action`:
 
-- `wireguard`: `profile` contiene il testo wg-quick supportato.
+- `wireguard`: `profile` contiene il testo wg-quick supportato. Solo Linux con
+  capability `pq_rosenpass`: `pq: {"endpoint": "host:porta"}` attiva il
+  post-quantum rigoroso con Rosenpass (endpoint `vpn/pq/public-key` e
+  `vpn/pq/peer-key`, campo `pq` in GET vpn): vedere
+  [API_STATUS.md](../platforms/linux/API_STATUS.md). ESP32 non lo supporta.
 - `nordvpn`: `token` facoltativo se la chiave è già configurata, `country`
   codice ISO oppure stringa vuota, `rotation` booleano, `interval` 30–86400.
 - `connect`, `disconnect`, `direct`, `forget`, `rotate`, `catalog_test`, `verify_exit`.
