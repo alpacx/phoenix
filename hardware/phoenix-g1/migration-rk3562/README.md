@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint LCSC](experiments/phy-power-parallel/layout-eth-cfg-ext-lcsc.json) corregge i soli codici di acquisto di U22, U23 e U26. Il PCB conserva **289 collegamenti aperti su 189 reti**, 121 firme DRC e 917 verifiche di connettività più quattro del selettore USB.
+
+## Checkpoint precedente PHY_CFG_EXT
+
 Il [checkpoint PHY_CFG_EXT](experiments/phy-power-parallel/layout-eth-cfg-ext.json) porta il PCB a **289 collegamenti aperti su 189 reti**. Conserva le 121 firme DRC e verifica 917 coppie più quattro del selettore USB. Avvio del PHY, alimentazione da 1 V e fabbricazione restano da qualificare.
 
 ## Checkpoint precedente eMMC VCCQ
