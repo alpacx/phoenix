@@ -80,3 +80,11 @@ Le due copie spostano C414 di +0,290 e +0,340 mm in Y, lasciando in posizione tu
 Il varco di rame fra le due piazzole del C413 ruotato è nominalmente 0,400 mm. Una sola pista SYS da 0,127 mm con 0,20 mm di distanza per lato richiederebbe 0,527 mm. Il rame non può passare fra i terminali senza variare la topologia. Le due copie restano respinte prima della verifica USB e dei piani di ritorno. Il PCB contact conserva il suo hash.
 
 Per riprodurre le copie usare la procedura del coupon VDC e chiamare `probe_vref_two_positions.py` con `ref-north` oppure `ref-south`, il PCB contact e la destinazione.
+
+## +3V3_SYS su In4 per liberare C413
+
+Partendo dal coupon `ref-north`, la nuova copia rimuove il ramo SYS frontale accanto a C413 e riusa il tronco SYS da 0,60 mm in In4. Due vie da 0,45/0,20 mm a (64,150; 8,300) e (65,450; 7,680) mm danno accesso al tronco da U4.45 e da C424. Il ramo verso C424 conserva 0,85 mm. La coppia di vie evita il varco fra i terminali di C413, senza nuove piste strette rispetto alle sezioni corrispondenti.
+
+Sul PCB ricaricato rimangono 287 unioni aperte. Il DRC riporta 147 violazioni contro le 121 firme del checkpoint contact. La via lato U4 cortocircuita EXP_I2C_SCL su In3. La via lato C424 cortocircuita EXP_SPI_MOSI su In3 e +3V3_IO su In2. Il coupon resta respinto prima di USB e ritorni. Per riprodurlo, generare prima `ref-north` con `probe_vref_two_positions.py`, poi passare la copia e la nuova destinazione a `probe_vref_sys_inner.py` e lanciare il DRC nativo. [Geometria](probe_vref_sys_inner.py) · [DRC nativo](vref-sys-inner-drc.json)
+
+Sul ramo indipendente VDDA_0V9, il router fra U4.21 e C1643.1 restituisce `blocked_endpoint` anche omettendo nella sola prova i due tratti locali SYS dell’uscita di U4.22. Riproduzione con `tools/route_open_join.py`, PCB contact e destinazione temporanea, opzioni `--a U4.21 --b C1643.1 --layers F,In2,In3,B --width .2 --clearance .2 --grid .025 --margin 2 --guard .45 --dry --rip dc482a90,cccf024a`. Il PCB contact resta invariato.

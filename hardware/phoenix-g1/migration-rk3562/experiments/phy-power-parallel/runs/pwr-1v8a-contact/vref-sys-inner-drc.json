@@ -1,0 +1,588 @@
+{
+  "remaining_minimum_joins": 287,
+  "all_violations_by_type": {
+    "tracks_crossing": 1,
+    "clearance": 17,
+    "shorting_items": 5,
+    "hole_clearance": 1,
+    "solder_mask_bridge": 1,
+    "via_dangling": 122
+  },
+  "selected_violations": [
+    {
+      "description": "Tracks crossing",
+      "items": [
+        {
+          "description": "Pista [PMIC_1V8A] su F.Cu, lung. 0.5860 mm",
+          "pos": {
+            "x": 64.05,
+            "y": 9.09
+          },
+          "uuid": "cbb0195b-1326-4eb1-be17-9d6d52d3e233"
+        },
+        {
+          "description": "Pista [GND] su F.Cu, lung. 0.7354 mm",
+          "pos": {
+            "x": 64.42,
+            "y": 9.02
+          },
+          "uuid": "fc6114cf-63d9-4ad3-8066-7f1f3453daea"
+        }
+      ],
+      "severity": "error",
+      "type": "tracks_crossing"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1677 mm)",
+      "items": [
+        {
+          "description": "Pista [PMIC_1V8A] su F.Cu, lung. 0.2250 mm",
+          "pos": {
+            "x": 64.4,
+            "y": 9.56
+          },
+          "uuid": "1212c739-f8a2-4f86-a2c0-048464120bd1"
+        },
+        {
+          "description": "Pista [GND] su F.Cu, lung. 0.7354 mm",
+          "pos": {
+            "x": 64.42,
+            "y": 9.02
+          },
+          "uuid": "fc6114cf-63d9-4ad3-8066-7f1f3453daea"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0121 mm)",
+      "items": [
+        {
+          "description": "Pista [PMIC_1V8A] su F.Cu, lung. 0.3800 mm",
+          "pos": {
+            "x": 64.05,
+            "y": 8.71
+          },
+          "uuid": "a6115675-c8d9-4389-a99a-d8a069c8d721"
+        },
+        {
+          "description": "Pista [GND] su F.Cu, lung. 0.7354 mm",
+          "pos": {
+            "x": 64.42,
+            "y": 9.02
+          },
+          "uuid": "fc6114cf-63d9-4ad3-8066-7f1f3453daea"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1808 mm)",
+      "items": [
+        {
+          "description": "Pista [PMIC_1V8A] su F.Cu, lung. 0.2165 mm",
+          "pos": {
+            "x": 63.842,
+            "y": 8.65
+          },
+          "uuid": "3cf8e7ce-da80-469f-a5e3-9a38c2eeb5ff"
+        },
+        {
+          "description": "Pista [GND] su F.Cu, lung. 0.2970 mm",
+          "pos": {
+            "x": 64.63,
+            "y": 8.59
+          },
+          "uuid": "74eb819d-0e90-4bbb-a5b1-d7d6b076d32c"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1600 mm)",
+      "items": [
+        {
+          "description": "Pista [PMIC_1V8D] su F.Cu, lung. 0.2900 mm",
+          "pos": {
+            "x": 63.85,
+            "y": 7.25
+          },
+          "uuid": "24418741-b2c7-47b2-a54d-bcb1de489465"
+        },
+        {
+          "description": "Piazzola 1 [PMIC_VREF] di C413 su F.Cu",
+          "pos": {
+            "x": 64.63,
+            "y": 7.63
+          },
+          "uuid": "9191b61b-8080-40af-96f9-d1974dccb437"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1560 mm)",
+      "items": [
+        {
+          "description": "Piazzola 1 [PMIC_VREF] di C413 su F.Cu",
+          "pos": {
+            "x": 64.63,
+            "y": 7.63
+          },
+          "uuid": "9191b61b-8080-40af-96f9-d1974dccb437"
+        },
+        {
+          "description": "Pista [PMIC_1V8D] su F.Cu, lung. 0.8485 mm",
+          "pos": {
+            "x": 64.14,
+            "y": 7.25
+          },
+          "uuid": "a42fa91a-ee92-45e3-a590-497821a06534"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0884 mm)",
+      "items": [
+        {
+          "description": "Pista [EXP_SPI_MOSI] su In3.Cu, lung. 0.0707 mm",
+          "pos": {
+            "x": 65.05,
+            "y": 7.95
+          },
+          "uuid": "316ee963-3853-4677-abe9-7a21601250b9"
+        },
+        {
+          "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 65.45,
+            "y": 7.68
+          },
+          "uuid": "38312430-385d-4835-8710-d07b0ddeab15"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Elementi che cortocircuitano (coll EXP_SPI_MOSI e +3V3_SYS)",
+      "items": [
+        {
+          "description": "Pista [EXP_SPI_MOSI] su In3.Cu, lung. 0.0500 mm",
+          "pos": {
+            "x": 65.45,
+            "y": 7.75
+          },
+          "uuid": "2efd701f-3a9f-47bc-9d24-d80246c96d5a"
+        },
+        {
+          "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 65.45,
+            "y": 7.68
+          },
+          "uuid": "38312430-385d-4835-8710-d07b0ddeab15"
+        }
+      ],
+      "severity": "error",
+      "type": "shorting_items"
+    },
+    {
+      "description": "Elementi che cortocircuitano (coll EXP_SPI_MOSI e +3V3_SYS)",
+      "items": [
+        {
+          "description": "Pista [EXP_SPI_MOSI] su In3.Cu, lung. 0.0500 mm",
+          "pos": {
+            "x": 65.35,
+            "y": 7.8
+          },
+          "uuid": "0734ca98-f4f0-49bd-8292-3b18b174754e"
+        },
+        {
+          "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 65.45,
+            "y": 7.68
+          },
+          "uuid": "38312430-385d-4835-8710-d07b0ddeab15"
+        }
+      ],
+      "severity": "error",
+      "type": "shorting_items"
+    },
+    {
+      "description": "Elementi che cortocircuitano (coll EXP_SPI_MOSI e +3V3_SYS)",
+      "items": [
+        {
+          "description": "Pista [EXP_SPI_MOSI] su In3.Cu, lung. 0.0707 mm",
+          "pos": {
+            "x": 65.6,
+            "y": 7.7
+          },
+          "uuid": "0a270624-3bb0-4069-870e-d1eaf7885313"
+        },
+        {
+          "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 65.45,
+            "y": 7.68
+          },
+          "uuid": "38312430-385d-4835-8710-d07b0ddeab15"
+        }
+      ],
+      "severity": "error",
+      "type": "shorting_items"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1913 mm)",
+      "items": [
+        {
+          "description": "Pista [PMIC_VREF] su F.Cu, lung. 0.3303 mm",
+          "pos": {
+            "x": 63.865,
+            "y": 7.93
+          },
+          "uuid": "1cb6f966-19c5-4883-a732-be726aa689ac"
+        },
+        {
+          "description": "Pista [+3V3_SYS] su F.Cu, lung. 0.2402 mm",
+          "pos": {
+            "x": 63.76,
+            "y": 8.289
+          },
+          "uuid": "ae530947-d1e7-4d70-97fb-178183b57b17"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1420 mm)",
+      "items": [
+        {
+          "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 64.15,
+            "y": 8.3
+          },
+          "uuid": "14c7eceb-6e43-4170-ad40-9a8472b416ad"
+        },
+        {
+          "description": "Pista [PMIC_VREF] su F.Cu, lung. 0.3303 mm",
+          "pos": {
+            "x": 63.865,
+            "y": 7.93
+          },
+          "uuid": "1cb6f966-19c5-4883-a732-be726aa689ac"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0550 mm)",
+      "items": [
+        {
+          "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 65.45,
+            "y": 7.68
+          },
+          "uuid": "38312430-385d-4835-8710-d07b0ddeab15"
+        },
+        {
+          "description": "Pista [GND] su B.Cu, lung. 2.2000 mm",
+          "pos": {
+            "x": 65.019999,
+            "y": 9.0
+          },
+          "uuid": "52fe06c6-bf10-4f49-9341-55104c2527e1"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Elementi che cortocircuitano (coll +3V3_SYS e +3V3_IO)",
+      "items": [
+        {
+          "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 65.45,
+            "y": 7.68
+          },
+          "uuid": "38312430-385d-4835-8710-d07b0ddeab15"
+        },
+        {
+          "description": "Pista [+3V3_IO] su In2.Cu, lung. 5.3009 mm",
+          "pos": {
+            "x": 61.6,
+            "y": 10.65
+          },
+          "uuid": "95acbe6d-a9cc-4607-bbbf-4f59687e17ee"
+        }
+      ],
+      "severity": "error",
+      "type": "shorting_items"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0900 mm)",
+      "items": [
+        {
+          "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 64.15,
+            "y": 8.3
+          },
+          "uuid": "14c7eceb-6e43-4170-ad40-9a8472b416ad"
+        },
+        {
+          "description": "Pista [+3V3_IO] su In2.Cu, lung. 5.3009 mm",
+          "pos": {
+            "x": 61.6,
+            "y": 10.65
+          },
+          "uuid": "95acbe6d-a9cc-4607-bbbf-4f59687e17ee"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1576 mm)",
+      "items": [
+        {
+          "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 65.45,
+            "y": 7.68
+          },
+          "uuid": "38312430-385d-4835-8710-d07b0ddeab15"
+        },
+        {
+          "description": "Pista [EXP_SPI_MOSI] su In3.Cu, lung. 0.0500 mm",
+          "pos": {
+            "x": 65.0,
+            "y": 7.95
+          },
+          "uuid": "66792505-a803-4057-9132-7bc3accffbcb"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Elementi che cortocircuitano (coll +3V3_SYS e EXP_I2C_SCL)",
+      "items": [
+        {
+          "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 64.15,
+            "y": 8.3
+          },
+          "uuid": "14c7eceb-6e43-4170-ad40-9a8472b416ad"
+        },
+        {
+          "description": "Pista [EXP_I2C_SCL] su In3.Cu, lung. 5.3740 mm",
+          "pos": {
+            "x": 61.6,
+            "y": 10.65
+          },
+          "uuid": "2690e682-4af8-42bf-8593-6a09ad977867"
+        }
+      ],
+      "severity": "error",
+      "type": "shorting_items"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0850 mm)",
+      "items": [
+        {
+          "description": "Piazzola 1 [PMIC_VREF] di C413 su F.Cu",
+          "pos": {
+            "x": 64.63,
+            "y": 7.63
+          },
+          "uuid": "9191b61b-8080-40af-96f9-d1974dccb437"
+        },
+        {
+          "description": "Pista [+3V3_SYS] su F.Cu, lung. 1.0984 mm",
+          "pos": {
+            "x": 65.45,
+            "y": 7.68
+          },
+          "uuid": "d782b645-85c4-47b5-8d55-6fa996a4be60"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1801 mm)",
+      "items": [
+        {
+          "description": "Pista [+3V3_SYS] su F.Cu, lung. 0.1513 mm",
+          "pos": {
+            "x": 64.0,
+            "y": 8.28
+          },
+          "uuid": "060cc217-2479-4d4e-a1ee-8dccf3b3b412"
+        },
+        {
+          "description": "Pista [PMIC_VREF] su F.Cu, lung. 0.3303 mm",
+          "pos": {
+            "x": 63.865,
+            "y": 7.93
+          },
+          "uuid": "1cb6f966-19c5-4883-a732-be726aa689ac"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0772 mm)",
+      "items": [
+        {
+          "description": "Piazzola 41 [<no net>] di U4 su F.Cu",
+          "pos": {
+            "x": 63.41,
+            "y": 9.7
+          },
+          "uuid": "a90294db-5f37-49cf-9f89-82982803aadd"
+        },
+        {
+          "description": "Pista [GND] su F.Cu, lung. 0.7354 mm",
+          "pos": {
+            "x": 64.42,
+            "y": 9.02
+          },
+          "uuid": "fc6114cf-63d9-4ad3-8066-7f1f3453daea"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1700 mm)",
+      "items": [
+        {
+          "description": "Pista [GND] su F.Cu, lung. 0.2200 mm",
+          "pos": {
+            "x": 64.42,
+            "y": 8.8
+          },
+          "uuid": "8deda435-b583-4ae6-af2b-f5a46b622547"
+        },
+        {
+          "description": "Pista [PMIC_1V8A] su F.Cu, lung. 0.3800 mm",
+          "pos": {
+            "x": 64.05,
+            "y": 8.71
+          },
+          "uuid": "a6115675-c8d9-4389-a99a-d8a069c8d721"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1891 mm)",
+      "items": [
+        {
+          "description": "Pista [GND] su F.Cu, lung. 0.5100 mm",
+          "pos": {
+            "x": 63.9,
+            "y": 9.54
+          },
+          "uuid": "7b10f36d-905c-434f-a411-5088249a83ea"
+        },
+        {
+          "description": "Pista [PMIC_1V8A] su F.Cu, lung. 0.5860 mm",
+          "pos": {
+            "x": 64.05,
+            "y": 9.09
+          },
+          "uuid": "cbb0195b-1326-4eb1-be17-9d6d52d3e233"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1700 mm)",
+      "items": [
+        {
+          "description": "Pista [GND] su F.Cu, lung. 0.2970 mm",
+          "pos": {
+            "x": 64.63,
+            "y": 8.59
+          },
+          "uuid": "74eb819d-0e90-4bbb-a5b1-d7d6b076d32c"
+        },
+        {
+          "description": "Pista [PMIC_1V8A] su F.Cu, lung. 0.3800 mm",
+          "pos": {
+            "x": 64.05,
+            "y": 8.71
+          },
+          "uuid": "a6115675-c8d9-4389-a99a-d8a069c8d721"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.1044 mm)",
+      "items": [
+        {
+          "description": "Piazzola 2 [GND] di C413 su F.Cu",
+          "pos": {
+            "x": 64.63,
+            "y": 8.59
+          },
+          "uuid": "536fef22-5f3a-4fa9-942a-62f904b8a049"
+        },
+        {
+          "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 64.15,
+            "y": 8.3
+          },
+          "uuid": "14c7eceb-6e43-4170-ad40-9a8472b416ad"
+        }
+      ],
+      "severity": "error",
+      "type": "hole_clearance"
+    },
+    {
+      "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+      "items": [
+        {
+          "description": "Via [+3V3_SYS] su F.Cu - B.Cu",
+          "pos": {
+            "x": 64.15,
+            "y": 8.3
+          },
+          "uuid": "14c7eceb-6e43-4170-ad40-9a8472b416ad"
+        },
+        {
+          "description": "Piazzola 2 [GND] di C413 su F.Cu",
+          "pos": {
+            "x": 64.63,
+            "y": 8.59
+          },
+          "uuid": "536fef22-5f3a-4fa9-942a-62f904b8a049"
+        }
+      ],
+      "severity": "error",
+      "type": "solder_mask_bridge"
+    }
+  ]
+}
