@@ -1,0 +1,365 @@
+{
+  "parent_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "baseline_pairs": [
+    917,
+    4
+  ],
+  "phy_rx_clk_fixed": [
+    {
+      "case": "fixed",
+      "removed_uuids": [
+        "736e79e1-286e-48ff-ba5e-d54c58153cd9",
+        "f91f620d-b730-4c10-955e-723a9675ac76",
+        "732ee2dd-0094-4602-b859-50bd1e457f07",
+        "a9a65379-0270-4111-81b3-6085d23db3ff"
+      ],
+      "result": [
+        {
+          "step_mm": 0.025,
+          "guard_mm": 0.35,
+          "net": "PHY_RXD0",
+          "center": [
+            63.2,
+            28.6
+          ],
+          "front_cells": 29,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        },
+        {
+          "step_mm": 0.025,
+          "guard_mm": 0,
+          "net": "PHY_RXD0",
+          "center": [
+            63.2,
+            28.6
+          ],
+          "front_cells": 29,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        },
+        {
+          "step_mm": 0.0125,
+          "guard_mm": 0.35,
+          "net": "PHY_RXD0",
+          "center": [
+            63.2,
+            28.6
+          ],
+          "front_cells": 59,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        },
+        {
+          "step_mm": 0.0125,
+          "guard_mm": 0,
+          "net": "PHY_RXD0",
+          "center": [
+            63.2,
+            28.6
+          ],
+          "front_cells": 59,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        }
+      ]
+    },
+    {
+      "case": "released",
+      "removed_uuids": [
+        "736e79e1-286e-48ff-ba5e-d54c58153cd9",
+        "f91f620d-b730-4c10-955e-723a9675ac76",
+        "732ee2dd-0094-4602-b859-50bd1e457f07",
+        "a9a65379-0270-4111-81b3-6085d23db3ff"
+      ],
+      "result": [
+        {
+          "step_mm": 0.025,
+          "guard_mm": 0.35,
+          "net": "PHY_RXD0",
+          "center": [
+            63.2,
+            28.6
+          ],
+          "front_cells": 29,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        },
+        {
+          "step_mm": 0.025,
+          "guard_mm": 0,
+          "net": "PHY_RXD0",
+          "center": [
+            63.2,
+            28.6
+          ],
+          "front_cells": 29,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        },
+        {
+          "step_mm": 0.0125,
+          "guard_mm": 0.35,
+          "net": "PHY_RXD0",
+          "center": [
+            63.2,
+            28.6
+          ],
+          "front_cells": 59,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        },
+        {
+          "step_mm": 0.0125,
+          "guard_mm": 0,
+          "net": "PHY_RXD0",
+          "center": [
+            63.2,
+            28.6
+          ],
+          "front_cells": 59,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        }
+      ]
+    }
+  ],
+  "front_poses": {
+    "R507": {
+      "window_mm": [
+        60.8,
+        26.5,
+        66.1,
+        30.2
+      ],
+      "grid_mm": 0.0125,
+      "pose_grid_mm": 0.025,
+      "counts": {
+        "tested": 194000,
+        "courtyard_clear": 36,
+        "copper_clear": 0,
+        "signal_contact": 0
+      },
+      "poses": [],
+      "reach_cells": 59
+    },
+    "R526": {
+      "window_mm": [
+        60.8,
+        26.5,
+        66.1,
+        30.2
+      ],
+      "grid_mm": 0.0125,
+      "pose_grid_mm": 0.025,
+      "counts": {
+        "tested": 194000,
+        "courtyard_clear": 36,
+        "copper_clear": 0,
+        "signal_contact": 0
+      },
+      "poses": [],
+      "reach_cells": 59
+    }
+  },
+  "mac_rx_d1_direct_west": {
+    "(-1, -1)": {
+      "pad_clear": 0,
+      "pads": {
+        "('TP8.1', ('B.Cu',))": 3610,
+        "('U1.U1', ('F.Cu',))": 80,
+        "('R506.2', ('F.Cu',))": 389,
+        "('R506.1', ('F.Cu',))": 309,
+        "('R506.2', ('F.Cu', 'F-track'))": 267,
+        "('R506.1', ('F.Cu', 'F-track'))": 124
+      },
+      "classes": []
+    },
+    "(-1, 1)": {
+      "pad_clear": 32,
+      "pads": {
+        "('TP8.1', ('B.Cu',))": 2486,
+        "('U1.AA1', ('F.Cu',))": 80,
+        "('C1617.1', ('B.Cu',))": 26,
+        "('R501.1', ('F.Cu',))": 658,
+        "('R501.1', ('F.Cu', 'F-track'))": 1067,
+        "('R506.2', ('F.Cu',))": 222,
+        "('R506.2', ('F.Cu', 'F-track'))": 208
+      },
+      "classes": [
+        {
+          "nets": [
+            "ETH_TXCLK",
+            "ETH_TXD0",
+            "LCD_CS_N",
+            "VDD_GPU",
+            "VDD_NPU"
+          ],
+          "count": 21,
+          "example": {
+            "xy_nm": [
+              36125000,
+              23287500
+            ],
+            "objects": [
+              [
+                "087bb679-0322-4e21-858d-d6292defbb11",
+                "VDD_NPU",
+                [
+                  "In2.Cu"
+                ]
+              ],
+              [
+                "2b4a31a8-7ab9-434b-b893-ae61ee10a5fe",
+                "VDD_NPU",
+                [
+                  "In2.Cu"
+                ]
+              ],
+              [
+                "5079ab44-72b5-45fd-ac99-dd0cb89d0275",
+                "ETH_TXCLK",
+                [
+                  "F.Cu",
+                  "F-track"
+                ]
+              ],
+              [
+                "748cfed8-ba61-42f2-9ea0-2590f043248a",
+                "LCD_CS_N",
+                [
+                  "In3.Cu"
+                ]
+              ],
+              [
+                "791a0cbf-29fe-4bbd-9973-56ceabc5ddb1",
+                "ETH_TXD0",
+                [
+                  "F.Cu",
+                  "F-track"
+                ]
+              ],
+              [
+                "9d35b26b-aec0-40d2-88b7-c51487991a2f",
+                "ETH_TXCLK",
+                [
+                  "F.Cu",
+                  "F-track"
+                ]
+              ],
+              [
+                "e46b7e5a-9fe2-40f4-8410-d082687e624b",
+                "VDD_GPU",
+                [
+                  "B.Cu"
+                ]
+              ],
+              [
+                "f1644682-2a2c-4adb-be25-91a6963a705d",
+                "ETH_TXCLK",
+                [
+                  "F.Cu",
+                  "F-track"
+                ]
+              ],
+              [
+                "f306beed-c894-4e2d-9dac-dc7758f42fa4",
+                "ETH_TXCLK",
+                [
+                  "F.Cu",
+                  "F-track"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "nets": [
+            "ETH_TXCLK",
+            "ETH_TXD0",
+            "LCD_CS_N",
+            "VDD_NPU"
+          ],
+          "count": 11,
+          "example": {
+            "xy_nm": [
+              36162500,
+              23237500
+            ],
+            "objects": [
+              [
+                "087bb679-0322-4e21-858d-d6292defbb11",
+                "VDD_NPU",
+                [
+                  "In2.Cu"
+                ]
+              ],
+              [
+                "2b4a31a8-7ab9-434b-b893-ae61ee10a5fe",
+                "VDD_NPU",
+                [
+                  "In2.Cu"
+                ]
+              ],
+              [
+                "5079ab44-72b5-45fd-ac99-dd0cb89d0275",
+                "ETH_TXCLK",
+                [
+                  "F.Cu",
+                  "F-track"
+                ]
+              ],
+              [
+                "748cfed8-ba61-42f2-9ea0-2590f043248a",
+                "LCD_CS_N",
+                [
+                  "In3.Cu"
+                ]
+              ],
+              [
+                "791a0cbf-29fe-4bbd-9973-56ceabc5ddb1",
+                "ETH_TXD0",
+                [
+                  "F.Cu",
+                  "F-track"
+                ]
+              ],
+              [
+                "9d35b26b-aec0-40d2-88b7-c51487991a2f",
+                "ETH_TXCLK",
+                [
+                  "F.Cu",
+                  "F-track"
+                ]
+              ],
+              [
+                "f1644682-2a2c-4adb-be25-91a6963a705d",
+                "ETH_TXCLK",
+                [
+                  "F.Cu",
+                  "F-track"
+                ]
+              ],
+              [
+                "f306beed-c894-4e2d-9dac-dc7758f42fa4",
+                "ETH_TXCLK",
+                [
+                  "F.Cu",
+                  "F-track"
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
