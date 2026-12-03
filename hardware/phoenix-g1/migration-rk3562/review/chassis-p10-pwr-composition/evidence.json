@@ -1,0 +1,159 @@
+{
+  "adopted_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "pwr_sha256": "1afb68a2c683cd364cc7046079fc671257d8911779725a60b1c1ac4c3c24de1b",
+  "composition_sha256": "bc82ae7c8a7e1eaf1f3f5a8aaf45696667bc45ef45b171aa716316d860db6e78",
+  "source_pairs": 918,
+  "composition_pairs": 919,
+  "local_pairs": [
+    [
+      "U4.44",
+      "C414.1"
+    ],
+    [
+      "C414.2",
+      "U4.40"
+    ],
+    [
+      "C414.2",
+      "U4.47"
+    ],
+    [
+      "U4.48",
+      "C415.1"
+    ],
+    [
+      "C415.2",
+      "U4.47"
+    ],
+    [
+      "U4.45",
+      "C424.1"
+    ],
+    [
+      "L403.2",
+      "C1646.1"
+    ]
+  ],
+  "open_joins": 287,
+  "open_nets": 188,
+  "drc_signatures_unchanged": true,
+  "drc_counts": {
+    "via_dangling": 121
+  },
+  "plane_audit": {
+    "In1.Cu": {
+      "delta_pwr": {
+        "loss_mm2": 0.0,
+        "gain_mm2": 0.0
+      },
+      "delta_adopted": {
+        "loss_mm2": 0.0,
+        "gain_mm2": 0.0
+      },
+      "chassis_projection_mm2": 0.6510012716265
+    },
+    "In4.Cu": {
+      "delta_pwr": {
+        "loss_mm2": 0.0,
+        "gain_mm2": 0.0
+      },
+      "delta_adopted": {
+        "loss_mm2": 0.0,
+        "gain_mm2": 0.0
+      },
+      "chassis_projection_mm2": 0.6510012716265
+    }
+  },
+  "cut_preserves_pwr": true,
+  "p10_shield1_open": true,
+  "changed_copper": [
+    "6bc68fe4-e283-54a9-b34f-20f3f3868d60"
+  ],
+  "usb": {
+    "layout_sha256": "bc82ae7c8a7e1eaf1f3f5a8aaf45696667bc45ef45b171aa716316d860db6e78",
+    "selector_sha256": "3b39cf42dd30dd5c18a20fcce554d182d98656b10774aeb05a910601d339f05f",
+    "shared_parent_sha256": "02a1533baeddff4eacdbcbc8b6e6ea209aa1dd280f7ff08d73bccf7d0e228c8d",
+    "changed_footprint_poses": [
+      "C1011",
+      "C1305",
+      "C1602",
+      "C1610",
+      "C1614",
+      "C1618",
+      "C1619",
+      "C1622",
+      "C1625",
+      "C1626",
+      "C1629",
+      "C1632",
+      "C1633",
+      "C1645",
+      "C1681",
+      "C1682",
+      "C1683",
+      "C414",
+      "C415",
+      "C424",
+      "C433",
+      "C443",
+      "C454",
+      "C512",
+      "C514",
+      "C517",
+      "C8003",
+      "L403",
+      "L501",
+      "R1507",
+      "R1602",
+      "R2011",
+      "R2103",
+      "R2104",
+      "R424",
+      "R507",
+      "R508",
+      "R509",
+      "R514",
+      "R521",
+      "R524",
+      "R525",
+      "R526",
+      "R527",
+      "R528",
+      "TP11"
+    ],
+    "validated_layout_pairs": 919,
+    "validated_selector_pairs": 4,
+    "remaining_minimum_joins": 287,
+    "introduced_drc": [],
+    "scope": "Reloaded temporary combined PCB; source boards retained."
+  },
+  "native_pad_partition": {
+    "nets_before_after": [
+      285,
+      285
+    ],
+    "changed": {
+      "CHASSIS": {
+        "before_only": [
+          [
+            "1aa0b31e-3491-44dd-b766-2d682bec9e76"
+          ],
+          [
+            "4ca2842a-500c-40c7-bda0-e18920f251ae"
+          ]
+        ],
+        "after_only": [
+          [
+            "1aa0b31e-3491-44dd-b766-2d682bec9e76",
+            "4ca2842a-500c-40c7-bda0-e18920f251ae"
+          ]
+        ]
+      }
+    }
+  },
+  "drc_signatures_with_coordinates_unchanged": true,
+  "combined_usb_drc_counts": {
+    "via_dangling": 121
+  },
+  "two_replays_identical": true
+}
