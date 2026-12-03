@@ -47,9 +47,21 @@ Per nuovi lotti usa il [checkpoint corrente](README.md#checkpoint-corrente) e ve
 
 Il [checkpoint batch13](experiments/phy-power-parallel/layout-batch13.json) registra **295 collegamenti minimi aperti su 192 reti**. Il [DRC](experiments/phy-power-parallel/runs/batch13/drc.json) identifica i due estremi e le coordinate di ogni collegamento. La [verifica](experiments/phy-power-parallel/runs/batch13/verification.json) e il [README della migrazione](README.md) conservano rispettivamente le prove e le ipotesi già scartate. SHA-256 del PCB di partenza: `c0f5cbd0d09839608ac64f4faee5bc33324c5e2d9c1dd30c5398b45004ef4d90`.
 
-## Prima assegnazione
+## Ordine di lavoro per corridoio fisico
 
-Per partire con tre LLM, assegnare **ETH** a un progettista CAD, **MEM** a un secondo progettista per uno studio di escape su copia privata e **STACK** a un revisore in sola lettura. ETH e MEM possono esplorare sullo stesso checkpoint. Prima di fissare le uscite dal SoC devono concordare con l’integratore pad, strati e spazio per i via. Ripartire dall’ultimo risultato accettato ogni volta che un lotto concorrente occupa quello spazio.
+**L'unità di assegnazione è un corridoio completo.** Un solo responsabile gestisce nello stesso feature branch fanout, spostamento dei passivi, ripristino delle connessioni e verifiche. Le misure intermedie restano sul branch. Nel registro condiviso si pubblicano presa in carico, cambio di perimetro, consegna ed esito. Le prenotazioni esistenti continuano a valere.
+
+| Ordine | Lotto | Risultato che conclude il lotto |
+|---|---|---|
+| 1 | Decisioni dell’integratore sui candidati esistenti | Decidere separatamente sul raccordo RJ45 J2.P10–SHIELD0/1 e sul contatto PMIC C414–U4.44. Riprodurre sulla base corrente e registrare adozione, scarto o sospensione con requisito misurabile e responsabile. Per RJ45 esplicitare isolamento e qualifica EMC residua. Per PMIC esplicitare il margine di fabbricazione del contatto. Una sospensione lascia libero il lavoro su un altro corridoio. |
+| 2 | MEM-B0B-CORRIDOR — byte 0 del canale B, da U1 a U2 | Usare il piano MEM-BYTE-LANE-REVIEW e i suoi tentativi successivi. Trattare insieme gli otto DQ, DM, DQS±, i ritorni e la distribuzione da 1,1 V. Consegnare un candidato unico con le undici continuità, lunghezze e scarti rispetto allo strobe, riferimenti per strato e confronto del rail prima/dopo. Se il gruppo non passa, consegnare il collo di bottiglia quotato, la geometria già provata e quale spostamento o cambio di disposizione lo sbloccherebbe. |
+| 3 | FLASH — corridoio eMMC | Riunire nello stesso candidato l’uscita CMD/CLK, le connessioni di alimentazione e massa interessate e i ripristini necessari. Usare il lavoro FLASH già assegnato. Avviare il rame dopo aver concordato con MEM i confini dell’escape U1. |
+
+Prima della presa in carico, ricavare pad e aperture dal DRC del checkpoint adottato, concordare con i titolari delle zone ogni sovrapposizione e prenotare il perimetro complessivo. La coda sopra indica priorità; l’assegnazione effettiva compare nel registro. Usare i controlli di integrazione sotto per ogni candidato.
+
+Alla consegna registrare **ore effettive osservate**, aperture prima/dopo sul candidato e, all’adozione, saldo sul PCB condiviso. Se le ore non sono disponibili, indicarlo. Contare separatamente margini migliorati, blocchi dimostrati e verifiche ancora fisiche. Dopo due lotti CAD confrontare ore e chiusure adottate prima di aggiornare la stima.
+
+### Perimetri e dipendenze dei sottosistemi
 
 | ID | Primo risultato da consegnare | Dipendenze e conflitti da riservare |
 |---|---|---|
