@@ -1,0 +1,403 @@
+{
+  "source_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "baseline_pairs": [
+    917,
+    4
+  ],
+  "mac_routes": {
+    "U2-clk": {
+      "result": "no_path",
+      "src": 39,
+      "dst": 194
+    },
+    "W1-clk": {
+      "result": "no_path",
+      "src": 56,
+      "dst": 142
+    },
+    "W3-clk": {
+      "result": "no_path",
+      "src": 54,
+      "dst": 194
+    },
+    "W1-fixed": {
+      "result": "no_path",
+      "src": 36,
+      "dst": 142
+    },
+    "U2-fixed": {
+      "result": "no_path",
+      "src": 39,
+      "dst": 194
+    },
+    "W3-fixed": {
+      "result": "no_path",
+      "src": 54,
+      "dst": 194
+    }
+  },
+  "mac_launch": [
+    {
+      "case": "clk",
+      "release": [
+        "5079ab44",
+        "9d35b26b",
+        "f1644682",
+        "f306beed",
+        "fa723200"
+      ],
+      "launches": {
+        "U2": {
+          "net": "ETH_RXCLK",
+          "center": [
+            37.0,
+            21.5
+          ],
+          "front_cells": 2839,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        },
+        "W3": {
+          "net": "ETH_RXD0",
+          "center": [
+            37.5,
+            22.5
+          ],
+          "front_cells": 1099,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        },
+        "W1": {
+          "net": "ETH_RXD1",
+          "center": [
+            36.5,
+            22.5
+          ],
+          "front_cells": 2783,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        }
+      }
+    },
+    {
+      "case": "fixed",
+      "release": [],
+      "launches": {
+        "U2": {
+          "net": "ETH_RXCLK",
+          "center": [
+            37.0,
+            21.5
+          ],
+          "front_cells": 1092,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        },
+        "W3": {
+          "net": "ETH_RXD0",
+          "center": [
+            37.5,
+            22.5
+          ],
+          "front_cells": 1095,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        },
+        "W1": {
+          "net": "ETH_RXD1",
+          "center": [
+            36.5,
+            22.5
+          ],
+          "front_cells": 846,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        }
+      }
+    },
+    {
+      "case": "gnd",
+      "release": [
+        "6841ac21",
+        "7743df3c",
+        "d10acc82",
+        "36814186"
+      ],
+      "launches": {
+        "U2": {
+          "net": "ETH_RXCLK",
+          "center": [
+            37.0,
+            21.5
+          ],
+          "front_cells": 1227,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        },
+        "W3": {
+          "net": "ETH_RXD0",
+          "center": [
+            37.5,
+            22.5
+          ],
+          "front_cells": 2000,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        },
+        "W1": {
+          "net": "ETH_RXD1",
+          "center": [
+            36.5,
+            22.5
+          ],
+          "front_cells": 846,
+          "via_cells": 0,
+          "nearest_sites": [],
+          "via_box_mm": null
+        }
+      }
+    }
+  ],
+  "phy_shift": {
+    "window_nm": [
+      [
+        62400000,
+        27975000
+      ],
+      [
+        63400000,
+        28400000
+      ]
+    ],
+    "grid_nm": 12500,
+    "tested": 2835,
+    "clearance_nm": 200000,
+    "clear": [],
+    "conflicts": {
+      "+3V3_PHY": 2832,
+      "ETH_RXCLK": 2205,
+      "PHY_RXDV_CRS": 2642,
+      "PHY_RXD0": 1939,
+      "+1V0_PHY": 1365,
+      "PHY_RXD1": 910
+    },
+    "closest": [
+      [
+        2,
+        [
+          62400000,
+          27975000
+        ],
+        [
+          "+3V3_PHY",
+          "ETH_RXCLK"
+        ]
+      ],
+      [
+        2,
+        [
+          62400000,
+          27987500
+        ],
+        [
+          "+3V3_PHY",
+          "ETH_RXCLK"
+        ]
+      ],
+      [
+        2,
+        [
+          62412500,
+          27975000
+        ],
+        [
+          "+3V3_PHY",
+          "ETH_RXCLK"
+        ]
+      ],
+      [
+        2,
+        [
+          62425000,
+          27975000
+        ],
+        [
+          "+3V3_PHY",
+          "ETH_RXCLK"
+        ]
+      ],
+      [
+        3,
+        [
+          62400000,
+          28000000
+        ],
+        [
+          "+3V3_PHY",
+          "ETH_RXCLK",
+          "PHY_RXDV_CRS"
+        ]
+      ],
+      [
+        3,
+        [
+          62400000,
+          28012500
+        ],
+        [
+          "+3V3_PHY",
+          "ETH_RXCLK",
+          "PHY_RXDV_CRS"
+        ]
+      ],
+      [
+        3,
+        [
+          62400000,
+          28025000
+        ],
+        [
+          "+3V3_PHY",
+          "ETH_RXCLK",
+          "PHY_RXDV_CRS"
+        ]
+      ],
+      [
+        3,
+        [
+          62400000,
+          28037500
+        ],
+        [
+          "+3V3_PHY",
+          "ETH_RXCLK",
+          "PHY_RXDV_CRS"
+        ]
+      ]
+    ]
+  },
+  "native_diagnostic": {
+    "open_joins": 289,
+    "types": {
+      "clearance": 2,
+      "shorting_items": 3,
+      "hole_clearance": 1,
+      "solder_mask_bridge": 2,
+      "via_dangling": 121
+    },
+    "added_violations": [
+      {
+        "type": "clearance",
+        "items": [
+          [
+            "Pista [+3V3_PHY] su F.Cu, lung. 0.3002 mm",
+            "2e1a05fe-2a76-4262-85e2-371131e54626"
+          ],
+          [
+            "Via [PHY_RXCLK] su F.Cu - B.Cu",
+            "34266047-808b-4900-8d93-9403ba1ac1a9"
+          ]
+        ]
+      },
+      {
+        "type": "shorting_items",
+        "items": [
+          [
+            "Piazzola 1 [ETH_RXCLK] di R512 su B.Cu",
+            "62025029-da00-4b02-a49e-d0b8232ce4cc"
+          ],
+          [
+            "Pista [PHY_RXCLK] su B.Cu, lung. 1.0289 mm",
+            "674fdf2c-a442-4b78-a324-fe19beab9855"
+          ]
+        ]
+      },
+      {
+        "type": "clearance",
+        "items": [
+          [
+            "Via [PHY_RXCLK] su F.Cu - B.Cu",
+            "34266047-808b-4900-8d93-9403ba1ac1a9"
+          ],
+          [
+            "Pista [+3V3_PHY] su F.Cu, lung. 0.1200 mm",
+            "34c2442d-b7b5-4e7d-ade3-d713583553e0"
+          ]
+        ]
+      },
+      {
+        "type": "shorting_items",
+        "items": [
+          [
+            "Via [PHY_RXCLK] su F.Cu - B.Cu",
+            "34266047-808b-4900-8d93-9403ba1ac1a9"
+          ],
+          [
+            "Piazzola 1 [ETH_RXCLK] di R512 su B.Cu",
+            "62025029-da00-4b02-a49e-d0b8232ce4cc"
+          ]
+        ]
+      },
+      {
+        "type": "shorting_items",
+        "items": [
+          [
+            "Via [PHY_RXCLK] su F.Cu - B.Cu",
+            "34266047-808b-4900-8d93-9403ba1ac1a9"
+          ],
+          [
+            "Pista [+3V3_PHY] su In2.Cu, lung. 4.2012 mm",
+            "a6d43e3f-7ab0-4ad2-98ff-0d1f0ab59596"
+          ]
+        ]
+      },
+      {
+        "type": "hole_clearance",
+        "items": [
+          [
+            "Piazzola 1 [ETH_RXCLK] di R512 su B.Cu",
+            "62025029-da00-4b02-a49e-d0b8232ce4cc"
+          ],
+          [
+            "Via [PHY_RXCLK] su F.Cu - B.Cu",
+            "34266047-808b-4900-8d93-9403ba1ac1a9"
+          ]
+        ]
+      },
+      {
+        "type": "solder_mask_bridge",
+        "items": [
+          [
+            "Via [PHY_RXCLK] su F.Cu - B.Cu",
+            "34266047-808b-4900-8d93-9403ba1ac1a9"
+          ],
+          [
+            "Piazzola 1 [ETH_RXCLK] di R512 su B.Cu",
+            "62025029-da00-4b02-a49e-d0b8232ce4cc"
+          ]
+        ]
+      },
+      {
+        "type": "solder_mask_bridge",
+        "items": [
+          [
+            "Pista [PHY_RXCLK] su B.Cu, lung. 1.0289 mm",
+            "674fdf2c-a442-4b78-a324-fe19beab9855"
+          ],
+          [
+            "Piazzola 1 [ETH_RXCLK] di R512 su B.Cu",
+            "62025029-da00-4b02-a49e-d0b8232ce4cc"
+          ]
+        ]
+      }
+    ]
+  }
+}
