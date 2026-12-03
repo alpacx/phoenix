@@ -1,0 +1,670 @@
+[
+  {
+    "trial": "joint_triple_0",
+    "parent_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+    "reloaded_sha256": "9a191e2d738d9e216613bf1a96586ee64e34c2d690b6514ff9291e9b202a768c",
+    "local_pad_via": {
+      "LPDDR4_DQ2_A": true,
+      "LPDDR4_DQ1_A": true,
+      "LPDDR4_DM0_A": true
+    },
+    "inherited_pairs": 917,
+    "missing_pairs": [],
+    "preserved_tracks_vias": 8890,
+    "removed_or_replaced": [
+      "16e15de3-48a3-4595-9dc8-ee3f5b10897d",
+      "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81",
+      "58877b57-bd40-4857-90e0-ca1e703fd44f",
+      "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6",
+      "752d56b9-6219-4c47-8f02-097ff86854cd"
+    ],
+    "open": 289,
+    "open_added": {},
+    "open_removed": {},
+    "drc_counts": {
+      "shorting_items": 1,
+      "hole_clearance": 2,
+      "solder_mask_bridge": 1,
+      "via_dangling": 120,
+      "track_dangling": 1
+    },
+    "introduced_drc": [
+      "('hole_clearance', 'error', ('6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6', '77f701cb-52a9-4c46-bb86-4dd5fd173ddc'))",
+      "('hole_clearance', 'error', ('6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6', 'aa2a7ce3-04c8-49ba-ab5d-94b9c75fac8f'))",
+      "('shorting_items', 'error', ('6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6', '77f701cb-52a9-4c46-bb86-4dd5fd173ddc'))",
+      "('solder_mask_bridge', 'error', ('6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6', '77f701cb-52a9-4c46-bb86-4dd5fd173ddc'))",
+      "('track_dangling', 'warning', ('b6f763dd-330f-582d-a327-26b8244785dc',))",
+      "('via_dangling', 'warning', ('7111b8e9-236e-5dcc-9c18-e32e2c113eca',))"
+    ],
+    "exp_continuity": {
+      "inherited_group_items": 366,
+      "disconnected_inherited_items": [],
+      "all_new_tracks_connected": true
+    },
+    "diagnostic_details": [
+      {
+        "type": "shorting_items",
+        "description": "Elementi che cortocircuitano (coll LPDDR4_DQ2_A e <no connessione>)",
+        "items": [
+          "Via [LPDDR4_DQ2_A] su F.Cu - B.Cu",
+          "Piazzola A13 [<no net>] di U8001 su B.Cu"
+        ]
+      },
+      {
+        "type": "hole_clearance",
+        "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.0932 mm)",
+        "items": [
+          "Piazzola A13 [<no net>] di U8001 su B.Cu",
+          "Via [LPDDR4_DQ2_A] su F.Cu - B.Cu"
+        ]
+      },
+      {
+        "type": "hole_clearance",
+        "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.1303 mm)",
+        "items": [
+          "Piazzola A14 [<no net>] di U8001 su B.Cu",
+          "Via [LPDDR4_DQ2_A] su F.Cu - B.Cu"
+        ]
+      },
+      {
+        "type": "solder_mask_bridge",
+        "description": "L'apertura maschera di saldatura retro fa ponte tra elementi con collegamenti diversi",
+        "items": [
+          "Via [LPDDR4_DQ2_A] su F.Cu - B.Cu",
+          "Piazzola A13 [<no net>] di U8001 su B.Cu"
+        ]
+      },
+      {
+        "type": "track_dangling",
+        "description": "Track has unconnected end",
+        "items": [
+          "Pista [LPDDR4_DM0_A] su In3.Cu, lung. 4.6402 mm"
+        ]
+      }
+    ],
+    "removed_drc": [
+      "('via_dangling', 'warning', ('16e15de3-48a3-4595-9dc8-ee3f5b10897d',))",
+      "('via_dangling', 'warning', ('6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6',))"
+    ],
+    "ground_delta": {
+      "In1.Cu": {
+        "lost_mm2": 0.9865648806425,
+        "gained_mm2": 0.602593801464
+      },
+      "In4.Cu": {
+        "lost_mm2": 0.9865648685155,
+        "gained_mm2": 0.602593635119
+      }
+    },
+    "retained_reference_losses": [],
+    "new_reference": [
+      {
+        "net": "LPDDR4_DM0_A",
+        "layer": "F.Cu",
+        "uncovered_mm2": 0.0319152443615,
+        "copper_mm2": 0.1037542195305
+      },
+      {
+        "net": "LPDDR4_DQ1_A",
+        "layer": "F.Cu",
+        "uncovered_mm2": 0.031156079396,
+        "copper_mm2": 0.0932725039905
+      },
+      {
+        "net": "LPDDR4_DQ2_A",
+        "layer": "F.Cu",
+        "uncovered_mm2": 0.0445315031815,
+        "copper_mm2": 0.113437620408
+      },
+      {
+        "net": "EXP_GPIO1",
+        "layer": "In2.Cu",
+        "uncovered_mm2": 0.0,
+        "copper_mm2": 1.8360937825165
+      },
+      {
+        "net": "LPDDR4_DM0_A",
+        "layer": "In3.Cu",
+        "uncovered_mm2": 0.0850819527435,
+        "copper_mm2": 1.0872981979085
+      }
+    ],
+    "sampled_returns": {
+      "changed_via_centers_nm": [
+        [
+          39375000,
+          12750000
+        ],
+        [
+          39500000,
+          13850000
+        ],
+        [
+          39900000,
+          13000000
+        ],
+        [
+          39900000,
+          13350000
+        ],
+        [
+          40975000,
+          12475000
+        ]
+      ],
+      "samples_by_net_and_layer": {
+        "EMMC_D0 In2.Cu": {
+          "sampled": 185,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "EXP_GPIO1 In2.Cu": {
+          "sampled": 127,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_A0_A F.Cu": {
+          "sampled": 105,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_A1_A F.Cu": {
+          "sampled": 41,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_A1_A In3.Cu": {
+          "sampled": 717,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ0_A F.Cu": {
+          "sampled": 162,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ3_A F.Cu": {
+          "sampled": 42,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ5_A F.Cu": {
+          "sampled": 2,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ6_A F.Cu": {
+          "sampled": 51,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ7_A F.Cu": {
+          "sampled": 72,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        }
+      },
+      "sample_pitch_mm": 0.012,
+      "via_window_radius_mm": 1.0,
+      "scope": "Center and edges of unchanged straight copper only. Local ground-fill comparison; no field or impedance simulation."
+    }
+  },
+  {
+    "trial": "joint_triple_1",
+    "parent_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+    "reloaded_sha256": "6694fbfcce8a72def8ae7a195212803e6bd47d5fa9480bc24821b36ab8926f25",
+    "local_pad_via": {
+      "LPDDR4_DQ2_A": true,
+      "LPDDR4_DQ1_A": true,
+      "LPDDR4_DM0_A": true
+    },
+    "inherited_pairs": 917,
+    "missing_pairs": [],
+    "preserved_tracks_vias": 8890,
+    "removed_or_replaced": [
+      "16e15de3-48a3-4595-9dc8-ee3f5b10897d",
+      "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81",
+      "58877b57-bd40-4857-90e0-ca1e703fd44f",
+      "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6",
+      "752d56b9-6219-4c47-8f02-097ff86854cd"
+    ],
+    "open": 289,
+    "open_added": {},
+    "open_removed": {},
+    "drc_counts": {
+      "clearance": 1,
+      "hole_clearance": 2,
+      "via_dangling": 121,
+      "track_dangling": 1
+    },
+    "introduced_drc": [
+      "('clearance', 'error', ('6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6', '77f701cb-52a9-4c46-bb86-4dd5fd173ddc'))",
+      "('hole_clearance', 'error', ('6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6', '77f701cb-52a9-4c46-bb86-4dd5fd173ddc'))",
+      "('hole_clearance', 'error', ('6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6', 'aa2a7ce3-04c8-49ba-ab5d-94b9c75fac8f'))",
+      "('track_dangling', 'warning', ('385a4188-1f79-5bbe-a027-462e31b35c32',))",
+      "('via_dangling', 'warning', ('70cff249-b29b-53b7-be81-7a362445eea3',))"
+    ],
+    "exp_continuity": {
+      "inherited_group_items": 366,
+      "disconnected_inherited_items": [],
+      "all_new_tracks_connected": true
+    },
+    "diagnostic_details": [
+      {
+        "type": "clearance",
+        "description": "Violazione clearance (regola 'Experimental DDR copper spacing' clearance 0.0762 mm; reale 0.0036 mm)",
+        "items": [
+          "Via [LPDDR4_DQ2_A] su F.Cu - B.Cu",
+          "Piazzola A13 [<no net>] di U8001 su B.Cu"
+        ]
+      },
+      {
+        "type": "hole_clearance",
+        "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.1286 mm)",
+        "items": [
+          "Piazzola A13 [<no net>] di U8001 su B.Cu",
+          "Via [LPDDR4_DQ2_A] su F.Cu - B.Cu"
+        ]
+      },
+      {
+        "type": "hole_clearance",
+        "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.1286 mm)",
+        "items": [
+          "Piazzola A14 [<no net>] di U8001 su B.Cu",
+          "Via [LPDDR4_DQ2_A] su F.Cu - B.Cu"
+        ]
+      },
+      {
+        "type": "track_dangling",
+        "description": "Track has unconnected end",
+        "items": [
+          "Pista [LPDDR4_DM0_A] su In3.Cu, lung. 4.6402 mm"
+        ]
+      }
+    ],
+    "removed_drc": [
+      "('via_dangling', 'warning', ('16e15de3-48a3-4595-9dc8-ee3f5b10897d',))"
+    ],
+    "ground_delta": {
+      "In1.Cu": {
+        "lost_mm2": 0.986564930722,
+        "gained_mm2": 0.6025937420285
+      },
+      "In4.Cu": {
+        "lost_mm2": 0.9865648997285,
+        "gained_mm2": 0.6025935781385
+      }
+    },
+    "retained_reference_losses": [],
+    "new_reference": [
+      {
+        "net": "LPDDR4_DM0_A",
+        "layer": "F.Cu",
+        "uncovered_mm2": 0.0319152443615,
+        "copper_mm2": 0.1037542195305
+      },
+      {
+        "net": "LPDDR4_DQ1_A",
+        "layer": "F.Cu",
+        "uncovered_mm2": 0.031156079396,
+        "copper_mm2": 0.0932724901495
+      },
+      {
+        "net": "LPDDR4_DQ2_A",
+        "layer": "F.Cu",
+        "uncovered_mm2": 0.044537692793,
+        "copper_mm2": 0.1144417146295
+      },
+      {
+        "net": "EXP_GPIO1",
+        "layer": "In2.Cu",
+        "uncovered_mm2": 0.0,
+        "copper_mm2": 1.833994166847
+      },
+      {
+        "net": "LPDDR4_DM0_A",
+        "layer": "In3.Cu",
+        "uncovered_mm2": 0.0850819527435,
+        "copper_mm2": 1.0872981979085
+      }
+    ],
+    "sampled_returns": {
+      "changed_via_centers_nm": [
+        [
+          39375000,
+          12750000
+        ],
+        [
+          39500000,
+          13850000
+        ],
+        [
+          39900000,
+          13000000
+        ],
+        [
+          39900000,
+          13350000
+        ],
+        [
+          41000000,
+          12500000
+        ]
+      ],
+      "samples_by_net_and_layer": {
+        "EMMC_D0 In2.Cu": {
+          "sampled": 155,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "EXP_GPIO1 In2.Cu": {
+          "sampled": 127,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_A0_A F.Cu": {
+          "sampled": 105,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_A1_A F.Cu": {
+          "sampled": 48,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_A1_A In3.Cu": {
+          "sampled": 717,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ0_A F.Cu": {
+          "sampled": 162,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ3_A F.Cu": {
+          "sampled": 42,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ5_A F.Cu": {
+          "sampled": 2,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ6_A F.Cu": {
+          "sampled": 51,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ7_A F.Cu": {
+          "sampled": 72,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        }
+      },
+      "sample_pitch_mm": 0.012,
+      "via_window_radius_mm": 1.0,
+      "scope": "Center and edges of unchanged straight copper only. Local ground-fill comparison; no field or impedance simulation."
+    }
+  },
+  {
+    "trial": "joint_triple_2",
+    "parent_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+    "reloaded_sha256": "001706558799dca772aec18645a09437bab4542106e157a2d2e6b67799e68873",
+    "local_pad_via": {
+      "LPDDR4_DQ2_A": true,
+      "LPDDR4_DQ1_A": true,
+      "LPDDR4_DM0_A": true
+    },
+    "inherited_pairs": 917,
+    "missing_pairs": [],
+    "preserved_tracks_vias": 8890,
+    "removed_or_replaced": [
+      "16e15de3-48a3-4595-9dc8-ee3f5b10897d",
+      "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81",
+      "58877b57-bd40-4857-90e0-ca1e703fd44f",
+      "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6",
+      "752d56b9-6219-4c47-8f02-097ff86854cd"
+    ],
+    "open": 289,
+    "open_added": {},
+    "open_removed": {},
+    "drc_counts": {
+      "clearance": 1,
+      "hole_clearance": 2,
+      "via_dangling": 121,
+      "track_dangling": 1
+    },
+    "introduced_drc": [
+      "('clearance', 'error', ('6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6', '77f701cb-52a9-4c46-bb86-4dd5fd173ddc'))",
+      "('hole_clearance', 'error', ('6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6', '77f701cb-52a9-4c46-bb86-4dd5fd173ddc'))",
+      "('hole_clearance', 'error', ('6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6', 'aa2a7ce3-04c8-49ba-ab5d-94b9c75fac8f'))",
+      "('track_dangling', 'warning', ('c5ffddd7-68c1-5cdd-a7aa-d6ce0bcd1b53',))",
+      "('via_dangling', 'warning', ('b3e15d93-087a-5577-929f-452e0ea55a4f',))"
+    ],
+    "exp_continuity": {
+      "inherited_group_items": 366,
+      "disconnected_inherited_items": [],
+      "all_new_tracks_connected": true
+    },
+    "diagnostic_details": [
+      {
+        "type": "clearance",
+        "description": "Violazione clearance (regola 'Experimental DDR copper spacing' clearance 0.0762 mm; reale 0.0389 mm)",
+        "items": [
+          "Via [LPDDR4_DQ2_A] su F.Cu - B.Cu",
+          "Piazzola A13 [<no net>] di U8001 su B.Cu"
+        ]
+      },
+      {
+        "type": "hole_clearance",
+        "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.1639 mm)",
+        "items": [
+          "Piazzola A13 [<no net>] di U8001 su B.Cu",
+          "Via [LPDDR4_DQ2_A] su F.Cu - B.Cu"
+        ]
+      },
+      {
+        "type": "hole_clearance",
+        "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.1303 mm)",
+        "items": [
+          "Piazzola A14 [<no net>] di U8001 su B.Cu",
+          "Via [LPDDR4_DQ2_A] su F.Cu - B.Cu"
+        ]
+      },
+      {
+        "type": "track_dangling",
+        "description": "Track has unconnected end",
+        "items": [
+          "Pista [LPDDR4_DM0_A] su In3.Cu, lung. 4.6402 mm"
+        ]
+      }
+    ],
+    "removed_drc": [
+      "('via_dangling', 'warning', ('16e15de3-48a3-4595-9dc8-ee3f5b10897d',))"
+    ],
+    "ground_delta": {
+      "In1.Cu": {
+        "lost_mm2": 0.997910253446,
+        "gained_mm2": 0.602593651461
+      },
+      "In4.Cu": {
+        "lost_mm2": 0.997910239254,
+        "gained_mm2": 0.602593662869
+      }
+    },
+    "retained_reference_losses": [],
+    "new_reference": [
+      {
+        "net": "LPDDR4_DM0_A",
+        "layer": "F.Cu",
+        "uncovered_mm2": 0.0319152443615,
+        "copper_mm2": 0.1037542195305
+      },
+      {
+        "net": "LPDDR4_DQ1_A",
+        "layer": "F.Cu",
+        "uncovered_mm2": 0.031156079396,
+        "copper_mm2": 0.0932724952965
+      },
+      {
+        "net": "LPDDR4_DQ2_A",
+        "layer": "F.Cu",
+        "uncovered_mm2": 0.044543836499,
+        "copper_mm2": 0.115502842744
+      },
+      {
+        "net": "EXP_GPIO1",
+        "layer": "In2.Cu",
+        "uncovered_mm2": 0.0,
+        "copper_mm2": 1.8325906537785
+      },
+      {
+        "net": "LPDDR4_DM0_A",
+        "layer": "In3.Cu",
+        "uncovered_mm2": 0.0850819527435,
+        "copper_mm2": 1.0872981979085
+      }
+    ],
+    "sampled_returns": {
+      "changed_via_centers_nm": [
+        [
+          39375000,
+          12750000
+        ],
+        [
+          39500000,
+          13850000
+        ],
+        [
+          39900000,
+          13000000
+        ],
+        [
+          39900000,
+          13350000
+        ],
+        [
+          41025000,
+          12525000
+        ]
+      ],
+      "samples_by_net_and_layer": {
+        "EMMC_D0 In2.Cu": {
+          "sampled": 120,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "EXP_GPIO1 In2.Cu": {
+          "sampled": 127,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_A0_A F.Cu": {
+          "sampled": 105,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_A1_A F.Cu": {
+          "sampled": 51,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_A1_A In3.Cu": {
+          "sampled": 717,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ0_A F.Cu": {
+          "sampled": 162,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ3_A F.Cu": {
+          "sampled": 42,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ5_A F.Cu": {
+          "sampled": 2,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ6_A F.Cu": {
+          "sampled": 51,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        },
+        "LPDDR4_DQ7_A F.Cu": {
+          "sampled": 72,
+          "lost": 0,
+          "gained": 0,
+          "lost_in_same_rail_antipad": 0,
+          "lost_examples": []
+        }
+      },
+      "sample_pitch_mm": 0.012,
+      "via_window_radius_mm": 1.0,
+      "scope": "Center and edges of unchanged straight copper only. Local ground-fill comparison; no field or impedance simulation."
+    }
+  }
+]
