@@ -1,87 +1,301 @@
 {
-  "board_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
-  "source_report_sha256": "c830c9de0067d3adbdbf5f6b547a9803fe89ec138ef951797b0156125eedf3e0",
-  "north_gate_max_y_mm": 13.1,
-  "exp_uuid": "58877b57-bd40-4857-90e0-ca1e703fd44f",
-  "exp_original_ends_mm": [
-    [
-      38.875,
-      12.45
-    ],
-    [
-      47.7,
-      12.45
-    ]
-  ],
-  "exp_native_reference": {
-    "xy_mm": [
-      [
-        38.875,
-        12.45
-      ],
-      [
-        47.7,
-        12.45
-      ]
-    ],
-    "reference": "In1.Cu",
-    "length_mm": 8.825,
-    "uncovered_mm": 0.0,
-    "maximum_gap_mm": 0.0
-  },
-  "dq2_first_existing_exp": {
-    "standalone_centers": {
-      "LPDDR4_DQ1_A": 56,
-      "LPDDR4_DQ2_A": 208,
-      "LPDDR4_DM0_A": 62
-    },
-    "dq2_north_via_centers": 88,
-    "compatible_dq2_first_pair_centers": 0,
-    "compatible_full_three_centers": 0,
-    "nearest_dq2_north": {
-      "cost": [
-        0.25,
-        0.412311,
-        2,
-        [
-          39.9,
-          13.1
-        ]
-      ],
-      "via_xy_mm": [
-        39.9,
-        13.1
-      ],
-      "path_mm": [
-        [
-          40.0,
-          13.5
-        ],
-        [
-          39.9,
-          13.1
-        ]
-      ],
-      "legal_with_other_four_fixed": true,
-      "nearest_existing_gnd_via": {
-        "xy_mm": [
-          38.675,
-          12.95
-        ],
-        "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-        "distance_mm": 1.23415
-      }
-    }
-  },
-  "dq2_first_exp_selected_segment_omitted": {
-    "standalone_centers": {
+  "rear_pad_model": {
+    "pad_count": 611,
+    "reserve_mm": 0.025,
+    "copper_clearance_mm": 0.0762,
+    "hole_clearance_mm": 0.25,
+    "raw_centers": {
       "LPDDR4_DQ1_A": 626,
       "LPDDR4_DQ2_A": 997,
       "LPDDR4_DM0_A": 585
     },
-    "dq2_north_via_centers": 877,
-    "compatible_dq2_first_pair_centers": 141422,
-    "compatible_full_three_centers": 338418,
+    "historic_native_controls": [
+      {
+        "dq2_site_mm": [
+          40.975,
+          12.475
+        ],
+        "pads": {
+          "U8001.A13": {
+            "uuid": "77f701cb-52a9-4c46-bb86-4dd5fd173ddc",
+            "center_mm": [
+              40.75,
+              12.25
+            ],
+            "radius_mm": 0.125,
+            "hole_gap_mm": 0.093198,
+            "signed_copper_gap_mm": -0.031802
+          },
+          "U8001.A14": {
+            "uuid": "aa2a7ce3-04c8-49ba-ab5d-94b9c75fac8f",
+            "center_mm": [
+              41.25,
+              12.25
+            ],
+            "radius_mm": 0.125,
+            "hole_gap_mm": 0.130317,
+            "signed_copper_gap_mm": 0.005317
+          }
+        }
+      },
+      {
+        "dq2_site_mm": [
+          41.0,
+          12.5
+        ],
+        "pads": {
+          "U8001.A13": {
+            "uuid": "77f701cb-52a9-4c46-bb86-4dd5fd173ddc",
+            "center_mm": [
+              40.75,
+              12.25
+            ],
+            "radius_mm": 0.125,
+            "hole_gap_mm": 0.128553,
+            "signed_copper_gap_mm": 0.003553
+          },
+          "U8001.A14": {
+            "uuid": "aa2a7ce3-04c8-49ba-ab5d-94b9c75fac8f",
+            "center_mm": [
+              41.25,
+              12.25
+            ],
+            "radius_mm": 0.125,
+            "hole_gap_mm": 0.128553,
+            "signed_copper_gap_mm": 0.003553
+          }
+        }
+      },
+      {
+        "dq2_site_mm": [
+          41.025,
+          12.525
+        ],
+        "pads": {
+          "U8001.A13": {
+            "uuid": "77f701cb-52a9-4c46-bb86-4dd5fd173ddc",
+            "center_mm": [
+              40.75,
+              12.25
+            ],
+            "radius_mm": 0.125,
+            "hole_gap_mm": 0.163909,
+            "signed_copper_gap_mm": 0.038909
+          },
+          "U8001.A14": {
+            "uuid": "aa2a7ce3-04c8-49ba-ab5d-94b9c75fac8f",
+            "center_mm": [
+              41.25,
+              12.25
+            ],
+            "radius_mm": 0.125,
+            "hole_gap_mm": 0.130317,
+            "signed_copper_gap_mm": 0.005317
+          }
+        }
+      }
+    ],
+    "joint_hole_limit": {
+      "upper_bound_mm": 0.187310563,
+      "required_mm": 0.25,
+      "achieved_in_grid": {
+        "LPDDR4_DQ2_A": {
+          "front": {
+            "cost": [
+              1.432655,
+              1.531371,
+              9,
+              [
+                41.15,
+                12.65
+              ]
+            ],
+            "via_xy_mm": [
+              41.15,
+              12.65
+            ],
+            "path_mm": [
+              [
+                40.0,
+                13.5
+              ],
+              [
+                40.0,
+                13.45
+              ],
+              [
+                40.3,
+                13.15
+              ],
+              [
+                40.325,
+                13.15
+              ],
+              [
+                40.35,
+                13.125
+              ],
+              [
+                40.4,
+                13.125
+              ],
+              [
+                40.425,
+                13.1
+              ],
+              [
+                40.7,
+                13.1
+              ],
+              [
+                41.15,
+                12.65
+              ]
+            ],
+            "legal_with_other_four_fixed": false,
+            "nearest_existing_gnd_via": {
+              "xy_mm": [
+                41.7,
+                13.05
+              ],
+              "uuid": "693eb4c1-d8be-4088-a9d9-9481f87d791c",
+              "distance_mm": 0.680074
+            }
+          },
+          "rear": {
+            "pad": [
+              "U8001.A14",
+              "aa2a7ce3-04c8-49ba-ab5d-94b9c75fac8f"
+            ],
+            "copper_gap_mm": 0.062311,
+            "hole_gap_mm": 0.187311
+          }
+        },
+        "LPDDR4_DQ1_A": {
+          "front": {
+            "cost": [
+              1.004988,
+              1.165685,
+              7,
+              [
+                39.9,
+                13.0
+              ]
+            ],
+            "via_xy_mm": [
+              39.9,
+              13.0
+            ],
+            "path_mm": [
+              [
+                40.0,
+                14.0
+              ],
+              [
+                40.0,
+                13.85
+              ],
+              [
+                39.775,
+                13.625
+              ],
+              [
+                39.775,
+                13.6
+              ],
+              [
+                39.75,
+                13.575
+              ],
+              [
+                39.75,
+                13.15
+              ],
+              [
+                39.9,
+                13.0
+              ]
+            ],
+            "legal_with_other_four_fixed": false,
+            "nearest_existing_gnd_via": {
+              "xy_mm": [
+                38.675,
+                12.95
+              ],
+              "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+              "distance_mm": 1.22602
+            }
+          },
+          "rear": {
+            "pad": [
+              "U8001.A11",
+              "bf80f1fd-1a4f-4147-afc9-90e8f06d4d0c"
+            ],
+            "copper_gap_mm": 0.414853,
+            "hole_gap_mm": 0.539853
+          }
+        },
+        "LPDDR4_DM0_A": {
+          "front": {
+            "cost": [
+              1.107079,
+              1.301777,
+              3,
+              [
+                39.375,
+                12.75
+              ]
+            ],
+            "via_xy_mm": [
+              39.375,
+              12.75
+            ],
+            "path_mm": [
+              [
+                39.5,
+                14.0
+              ],
+              [
+                39.5,
+                12.875
+              ],
+              [
+                39.375,
+                12.75
+              ]
+            ],
+            "legal_with_other_four_fixed": false,
+            "nearest_existing_gnd_via": {
+              "xy_mm": [
+                38.675,
+                12.95
+              ],
+              "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+              "distance_mm": 0.728011
+            }
+          },
+          "rear": {
+            "pad": [
+              "U8001.A10",
+              "ac373933-8572-4596-88ae-2b1ff192568e"
+            ],
+            "copper_gap_mm": 0.165388,
+            "hole_gap_mm": 0.290388
+          }
+        }
+      }
+    }
+  },
+  "dq2_first_with_extra_rear_reserve": {
+    "standalone_centers": {
+      "LPDDR4_DQ1_A": 197,
+      "LPDDR4_DQ2_A": 349,
+      "LPDDR4_DM0_A": 208
+    },
+    "dq2_north_via_centers": 229,
+    "compatible_dq2_first_pair_centers": 117,
+    "compatible_pairs_with_original_dm_front": 0,
+    "compatible_full_three_centers": 0,
     "nearest_dq2_north": {
       "cost": [
         0.25,
@@ -189,21 +403,141 @@
           "distance_mm": 0.834416
         }
       }
+    }
+  },
+  "board_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "source_report_sha256": "c830c9de0067d3adbdbf5f6b547a9803fe89ec138ef951797b0156125eedf3e0",
+  "north_gate_max_y_mm": 13.1,
+  "exp_uuid": "58877b57-bd40-4857-90e0-ca1e703fd44f",
+  "exp_original_ends_mm": [
+    [
+      38.875,
+      12.45
+    ],
+    [
+      47.7,
+      12.45
+    ]
+  ],
+  "exp_native_reference": {
+    "xy_mm": [
+      [
+        38.875,
+        12.45
+      ],
+      [
+        47.7,
+        12.45
+      ]
+    ],
+    "reference": "In1.Cu",
+    "length_mm": 8.825,
+    "uncovered_mm": 0.0,
+    "maximum_gap_mm": 0.0
+  },
+  "dq2_first_existing_exp": {
+    "standalone_centers": {
+      "LPDDR4_DQ1_A": 56,
+      "LPDDR4_DQ2_A": 208,
+      "LPDDR4_DM0_A": 62
     },
-    "best_triple": {
+    "dq2_north_via_centers": 88,
+    "compatible_dq2_first_pair_centers": 0,
+    "compatible_pairs_with_original_dm_front": 0,
+    "compatible_full_three_centers": 0,
+    "nearest_dq2_north": {
+      "cost": [
+        0.25,
+        0.412311,
+        2,
+        [
+          39.9,
+          13.1
+        ]
+      ],
+      "via_xy_mm": [
+        39.9,
+        13.1
+      ],
+      "path_mm": [
+        [
+          40.0,
+          13.5
+        ],
+        [
+          39.9,
+          13.1
+        ]
+      ],
+      "legal_with_other_four_fixed": true,
+      "nearest_existing_gnd_via": {
+        "xy_mm": [
+          38.675,
+          12.95
+        ],
+        "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+        "distance_mm": 1.23415
+      }
+    }
+  },
+  "dq2_first_exp_selected_segment_omitted": {
+    "standalone_centers": {
+      "LPDDR4_DQ1_A": 214,
+      "LPDDR4_DQ2_A": 366,
+      "LPDDR4_DM0_A": 225
+    },
+    "dq2_north_via_centers": 246,
+    "compatible_dq2_first_pair_centers": 170,
+    "compatible_pairs_with_original_dm_front": 0,
+    "compatible_full_three_centers": 0,
+    "nearest_dq2_north": {
+      "cost": [
+        0.25,
+        0.412311,
+        2,
+        [
+          39.9,
+          13.1
+        ]
+      ],
+      "via_xy_mm": [
+        39.9,
+        13.1
+      ],
+      "path_mm": [
+        [
+          40.0,
+          13.5
+        ],
+        [
+          39.9,
+          13.1
+        ]
+      ],
+      "legal_with_other_four_fixed": true,
+      "nearest_existing_gnd_via": {
+        "xy_mm": [
+          38.675,
+          12.95
+        ],
+        "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+        "distance_mm": 1.23415
+      }
+    },
+    "best_dq2_first_pair": {
       "LPDDR4_DQ2_A": {
         "cost": [
-          1.386092,
-          1.428858,
-          3,
+          0.279508,
+          0.40078,
+          2,
           [
-            40.975,
-            12.475
+            40.025,
+            13.1
           ]
         ],
         "via_xy_mm": [
-          40.975,
-          12.475
+          40.025,
+          13.1
         ],
         "path_mm": [
           [
@@ -211,104 +545,46 @@
             13.5
           ],
           [
-            40.0,
-            13.45
-          ],
-          [
-            40.975,
-            12.475
+            40.025,
+            13.1
           ]
         ],
-        "legal_with_other_four_fixed": false,
+        "legal_with_other_four_fixed": true,
         "nearest_existing_gnd_via": {
           "xy_mm": [
-            41.7,
-            13.05
+            38.675,
+            12.95
           ],
-          "uuid": "693eb4c1-d8be-4088-a9d9-9481f87d791c",
-          "distance_mm": 0.925338
+          "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+          "distance_mm": 1.358308
         }
       },
       "LPDDR4_DQ1_A": {
         "cost": [
-          1.004988,
-          1.165685,
-          7,
-          [
-            39.9,
-            13.0
-          ]
-        ],
-        "via_xy_mm": [
-          39.9,
-          13.0
-        ],
-        "path_mm": [
-          [
-            40.0,
-            14.0
-          ],
-          [
-            40.0,
-            13.85
-          ],
-          [
-            39.775,
-            13.625
-          ],
-          [
-            39.775,
-            13.6
-          ],
-          [
-            39.75,
-            13.575
-          ],
-          [
-            39.75,
-            13.15
-          ],
-          [
-            39.9,
-            13.0
-          ]
-        ],
-        "legal_with_other_four_fixed": false,
-        "nearest_existing_gnd_via": {
-          "xy_mm": [
-            38.675,
-            12.95
-          ],
-          "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-          "distance_mm": 1.22602
-        }
-      },
-      "LPDDR4_DM0_A": {
-        "cost": [
-          1.107079,
-          1.301777,
+          1.276959,
+          1.382107,
           3,
           [
-            39.375,
-            12.75
+            39.5,
+            12.825
           ]
         ],
         "via_xy_mm": [
-          39.375,
-          12.75
+          39.5,
+          12.825
         ],
         "path_mm": [
           [
-            39.5,
+            40.0,
             14.0
           ],
           [
             39.5,
-            12.875
+            13.5
           ],
           [
-            39.375,
-            12.75
+            39.5,
+            12.825
           ]
         ],
         "legal_with_other_four_fixed": false,
@@ -318,923 +594,15 @@
             12.95
           ],
           "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-          "distance_mm": 0.728011
+          "distance_mm": 0.834416
         }
       }
     }
   },
   "attempts_to_restore_exp": [
     {
-      "name": "joint_triple_0",
-      "selected_front_fanouts": {
-        "LPDDR4_DQ2_A": {
-          "cost": [
-            1.386092,
-            1.428858,
-            3,
-            [
-              40.975,
-              12.475
-            ]
-          ],
-          "via_xy_mm": [
-            40.975,
-            12.475
-          ],
-          "path_mm": [
-            [
-              40.0,
-              13.5
-            ],
-            [
-              40.0,
-              13.45
-            ],
-            [
-              40.975,
-              12.475
-            ]
-          ],
-          "legal_with_other_four_fixed": false,
-          "nearest_existing_gnd_via": {
-            "xy_mm": [
-              41.7,
-              13.05
-            ],
-            "uuid": "693eb4c1-d8be-4088-a9d9-9481f87d791c",
-            "distance_mm": 0.925338
-          }
-        },
-        "LPDDR4_DQ1_A": {
-          "cost": [
-            1.004988,
-            1.165685,
-            7,
-            [
-              39.9,
-              13.0
-            ]
-          ],
-          "via_xy_mm": [
-            39.9,
-            13.0
-          ],
-          "path_mm": [
-            [
-              40.0,
-              14.0
-            ],
-            [
-              40.0,
-              13.85
-            ],
-            [
-              39.775,
-              13.625
-            ],
-            [
-              39.775,
-              13.6
-            ],
-            [
-              39.75,
-              13.575
-            ],
-            [
-              39.75,
-              13.15
-            ],
-            [
-              39.9,
-              13.0
-            ]
-          ],
-          "legal_with_other_four_fixed": false,
-          "nearest_existing_gnd_via": {
-            "xy_mm": [
-              38.675,
-              12.95
-            ],
-            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-            "distance_mm": 1.22602
-          }
-        },
-        "LPDDR4_DM0_A": {
-          "cost": [
-            1.107079,
-            1.301777,
-            3,
-            [
-              39.375,
-              12.75
-            ]
-          ],
-          "via_xy_mm": [
-            39.375,
-            12.75
-          ],
-          "path_mm": [
-            [
-              39.5,
-              14.0
-            ],
-            [
-              39.5,
-              12.875
-            ],
-            [
-              39.375,
-              12.75
-            ]
-          ],
-          "legal_with_other_four_fixed": false,
-          "nearest_existing_gnd_via": {
-            "xy_mm": [
-              38.675,
-              12.95
-            ],
-            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-            "distance_mm": 0.728011
-          }
-        }
-      },
-      "splice_mm": [
-        42.25,
-        12.45
-      ],
-      "restoration": {
-        "north": {
-          "route": {
-            "xy_mm": [
-              [
-                38.875,
-                12.45
-              ],
-              [
-                39.175,
-                12.25
-              ],
-              [
-                40.825,
-                11.95
-              ],
-              [
-                41.175,
-                11.95
-              ],
-              [
-                42.25,
-                12.45
-              ],
-              [
-                47.7,
-                12.45
-              ]
-            ],
-            "reference": "In1.Cu",
-            "length_mm": 9.023197,
-            "uncovered_mm": 0.0,
-            "maximum_gap_mm": 0.0
-          },
-          "diagnostics": {}
-        },
-        "south": {
-          "route": null,
-          "diagnostics": {
-            "nearest_reachable_mm": [
-              38.925,
-              12.45
-            ],
-            "distance_remaining_mm": 3.325,
-            "nodes": 5,
-            "remainder_blockers": [
-              {
-                "uuid": "new-LPDDR4_DQ2_A",
-                "net": "LPDDR4_DQ2_A",
-                "xy_mm": [
-                  [
-                    40.975,
-                    12.475
-                  ],
-                  [
-                    40.975,
-                    12.475
-                  ]
-                ],
-                "shortfall_mm": 0.5
-              },
-              {
-                "uuid": "new-LPDDR4_DM0_A",
-                "net": "LPDDR4_DM0_A",
-                "xy_mm": [
-                  [
-                    39.375,
-                    12.75
-                  ],
-                  [
-                    39.375,
-                    12.75
-                  ]
-                ],
-                "shortfall_mm": 0.225
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "name": "joint_triple_1",
-      "selected_front_fanouts": {
-        "LPDDR4_DQ2_A": {
-          "cost": [
-            1.390144,
-            1.443503,
-            7,
-            [
-              41.0,
-              12.5
-            ]
-          ],
-          "via_xy_mm": [
-            41.0,
-            12.5
-          ],
-          "path_mm": [
-            [
-              40.0,
-              13.5
-            ],
-            [
-              40.0,
-              13.45
-            ],
-            [
-              40.3,
-              13.15
-            ],
-            [
-              40.325,
-              13.15
-            ],
-            [
-              40.35,
-              13.125
-            ],
-            [
-              40.375,
-              13.125
-            ],
-            [
-              41.0,
-              12.5
-            ]
-          ],
-          "legal_with_other_four_fixed": false,
-          "nearest_existing_gnd_via": {
-            "xy_mm": [
-              41.7,
-              13.05
-            ],
-            "uuid": "693eb4c1-d8be-4088-a9d9-9481f87d791c",
-            "distance_mm": 0.890225
-          }
-        },
-        "LPDDR4_DQ1_A": {
-          "cost": [
-            1.004988,
-            1.165685,
-            7,
-            [
-              39.9,
-              13.0
-            ]
-          ],
-          "via_xy_mm": [
-            39.9,
-            13.0
-          ],
-          "path_mm": [
-            [
-              40.0,
-              14.0
-            ],
-            [
-              40.0,
-              13.85
-            ],
-            [
-              39.775,
-              13.625
-            ],
-            [
-              39.775,
-              13.6
-            ],
-            [
-              39.75,
-              13.575
-            ],
-            [
-              39.75,
-              13.15
-            ],
-            [
-              39.9,
-              13.0
-            ]
-          ],
-          "legal_with_other_four_fixed": false,
-          "nearest_existing_gnd_via": {
-            "xy_mm": [
-              38.675,
-              12.95
-            ],
-            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-            "distance_mm": 1.22602
-          }
-        },
-        "LPDDR4_DM0_A": {
-          "cost": [
-            1.107079,
-            1.301777,
-            3,
-            [
-              39.375,
-              12.75
-            ]
-          ],
-          "via_xy_mm": [
-            39.375,
-            12.75
-          ],
-          "path_mm": [
-            [
-              39.5,
-              14.0
-            ],
-            [
-              39.5,
-              12.875
-            ],
-            [
-              39.375,
-              12.75
-            ]
-          ],
-          "legal_with_other_four_fixed": false,
-          "nearest_existing_gnd_via": {
-            "xy_mm": [
-              38.675,
-              12.95
-            ],
-            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-            "distance_mm": 0.728011
-          }
-        }
-      },
-      "splice_mm": [
-        42.25,
-        12.45
-      ],
-      "restoration": {
-        "north": {
-          "route": {
-            "xy_mm": [
-              [
-                38.875,
-                12.45
-              ],
-              [
-                39.175,
-                12.25
-              ],
-              [
-                40.85,
-                11.975
-              ],
-              [
-                41.225,
-                11.975
-              ],
-              [
-                42.25,
-                12.45
-              ],
-              [
-                47.7,
-                12.45
-              ]
-            ],
-            "reference": "In1.Cu",
-            "length_mm": 9.012692,
-            "uncovered_mm": 0.0,
-            "maximum_gap_mm": 0.0
-          },
-          "diagnostics": {}
-        },
-        "south": {
-          "route": null,
-          "diagnostics": {
-            "nearest_reachable_mm": [
-              38.925,
-              12.45
-            ],
-            "distance_remaining_mm": 3.325,
-            "nodes": 5,
-            "remainder_blockers": [
-              {
-                "uuid": "new-LPDDR4_DQ2_A",
-                "net": "LPDDR4_DQ2_A",
-                "xy_mm": [
-                  [
-                    41.0,
-                    12.5
-                  ],
-                  [
-                    41.0,
-                    12.5
-                  ]
-                ],
-                "shortfall_mm": 0.475
-              },
-              {
-                "uuid": "new-LPDDR4_DM0_A",
-                "net": "LPDDR4_DM0_A",
-                "xy_mm": [
-                  [
-                    39.375,
-                    12.75
-                  ],
-                  [
-                    39.375,
-                    12.75
-                  ]
-                ],
-                "shortfall_mm": 0.225
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "name": "joint_triple_2",
-      "selected_front_fanouts": {
-        "LPDDR4_DQ2_A": {
-          "cost": [
-            1.395081,
-            1.458148,
-            9,
-            [
-              41.025,
-              12.525
-            ]
-          ],
-          "via_xy_mm": [
-            41.025,
-            12.525
-          ],
-          "path_mm": [
-            [
-              40.0,
-              13.5
-            ],
-            [
-              40.0,
-              13.45
-            ],
-            [
-              40.3,
-              13.15
-            ],
-            [
-              40.325,
-              13.15
-            ],
-            [
-              40.35,
-              13.125
-            ],
-            [
-              40.4,
-              13.125
-            ],
-            [
-              40.425,
-              13.1
-            ],
-            [
-              40.45,
-              13.1
-            ],
-            [
-              41.025,
-              12.525
-            ]
-          ],
-          "legal_with_other_four_fixed": false,
-          "nearest_existing_gnd_via": {
-            "xy_mm": [
-              41.7,
-              13.05
-            ],
-            "uuid": "693eb4c1-d8be-4088-a9d9-9481f87d791c",
-            "distance_mm": 0.855132
-          }
-        },
-        "LPDDR4_DQ1_A": {
-          "cost": [
-            1.004988,
-            1.165685,
-            7,
-            [
-              39.9,
-              13.0
-            ]
-          ],
-          "via_xy_mm": [
-            39.9,
-            13.0
-          ],
-          "path_mm": [
-            [
-              40.0,
-              14.0
-            ],
-            [
-              40.0,
-              13.85
-            ],
-            [
-              39.775,
-              13.625
-            ],
-            [
-              39.775,
-              13.6
-            ],
-            [
-              39.75,
-              13.575
-            ],
-            [
-              39.75,
-              13.15
-            ],
-            [
-              39.9,
-              13.0
-            ]
-          ],
-          "legal_with_other_four_fixed": false,
-          "nearest_existing_gnd_via": {
-            "xy_mm": [
-              38.675,
-              12.95
-            ],
-            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-            "distance_mm": 1.22602
-          }
-        },
-        "LPDDR4_DM0_A": {
-          "cost": [
-            1.107079,
-            1.301777,
-            3,
-            [
-              39.375,
-              12.75
-            ]
-          ],
-          "via_xy_mm": [
-            39.375,
-            12.75
-          ],
-          "path_mm": [
-            [
-              39.5,
-              14.0
-            ],
-            [
-              39.5,
-              12.875
-            ],
-            [
-              39.375,
-              12.75
-            ]
-          ],
-          "legal_with_other_four_fixed": false,
-          "nearest_existing_gnd_via": {
-            "xy_mm": [
-              38.675,
-              12.95
-            ],
-            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-            "distance_mm": 0.728011
-          }
-        }
-      },
-      "splice_mm": [
-        42.25,
-        12.45
-      ],
-      "restoration": {
-        "north": {
-          "route": {
-            "xy_mm": [
-              [
-                38.875,
-                12.45
-              ],
-              [
-                39.175,
-                12.25
-              ],
-              [
-                39.225,
-                12.225
-              ],
-              [
-                40.875,
-                12.0
-              ],
-              [
-                41.275,
-                12.0
-              ],
-              [
-                42.25,
-                12.45
-              ],
-              [
-                47.7,
-                12.45
-              ]
-            ],
-            "reference": "In1.Cu",
-            "length_mm": 9.005564,
-            "uncovered_mm": 0.0,
-            "maximum_gap_mm": 0.0
-          },
-          "diagnostics": {}
-        },
-        "south": {
-          "route": null,
-          "diagnostics": {
-            "nearest_reachable_mm": [
-              38.925,
-              12.45
-            ],
-            "distance_remaining_mm": 3.325,
-            "nodes": 5,
-            "remainder_blockers": [
-              {
-                "uuid": "new-LPDDR4_DQ2_A",
-                "net": "LPDDR4_DQ2_A",
-                "xy_mm": [
-                  [
-                    41.025,
-                    12.525
-                  ],
-                  [
-                    41.025,
-                    12.525
-                  ]
-                ],
-                "shortfall_mm": 0.45
-              },
-              {
-                "uuid": "new-LPDDR4_DM0_A",
-                "net": "LPDDR4_DM0_A",
-                "xy_mm": [
-                  [
-                    39.375,
-                    12.75
-                  ],
-                  [
-                    39.375,
-                    12.75
-                  ]
-                ],
-                "shortfall_mm": 0.225
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "name": "joint_triple_3",
-      "selected_front_fanouts": {
-        "LPDDR4_DQ2_A": {
-          "cost": [
-            1.396648,
-            1.440703,
-            2,
-            [
-              40.9,
-              12.375
-            ]
-          ],
-          "via_xy_mm": [
-            40.9,
-            12.375
-          ],
-          "path_mm": [
-            [
-              40.0,
-              13.5
-            ],
-            [
-              40.9,
-              12.375
-            ]
-          ],
-          "legal_with_other_four_fixed": false,
-          "nearest_existing_gnd_via": {
-            "xy_mm": [
-              41.7,
-              13.05
-            ],
-            "uuid": "693eb4c1-d8be-4088-a9d9-9481f87d791c",
-            "distance_mm": 1.046721
-          }
-        },
-        "LPDDR4_DQ1_A": {
-          "cost": [
-            1.004988,
-            1.165685,
-            7,
-            [
-              39.9,
-              13.0
-            ]
-          ],
-          "via_xy_mm": [
-            39.9,
-            13.0
-          ],
-          "path_mm": [
-            [
-              40.0,
-              14.0
-            ],
-            [
-              40.0,
-              13.85
-            ],
-            [
-              39.775,
-              13.625
-            ],
-            [
-              39.775,
-              13.6
-            ],
-            [
-              39.75,
-              13.575
-            ],
-            [
-              39.75,
-              13.15
-            ],
-            [
-              39.9,
-              13.0
-            ]
-          ],
-          "legal_with_other_four_fixed": false,
-          "nearest_existing_gnd_via": {
-            "xy_mm": [
-              38.675,
-              12.95
-            ],
-            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-            "distance_mm": 1.22602
-          }
-        },
-        "LPDDR4_DM0_A": {
-          "cost": [
-            1.107079,
-            1.301777,
-            3,
-            [
-              39.375,
-              12.75
-            ]
-          ],
-          "via_xy_mm": [
-            39.375,
-            12.75
-          ],
-          "path_mm": [
-            [
-              39.5,
-              14.0
-            ],
-            [
-              39.5,
-              12.875
-            ],
-            [
-              39.375,
-              12.75
-            ]
-          ],
-          "legal_with_other_four_fixed": false,
-          "nearest_existing_gnd_via": {
-            "xy_mm": [
-              38.675,
-              12.95
-            ],
-            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-            "distance_mm": 0.728011
-          }
-        }
-      },
-      "splice_mm": [
-        42.25,
-        12.45
-      ],
-      "restoration": {
-        "north": {
-          "route": null,
-          "diagnostics": {
-            "nearest_reachable_mm": [
-              40.55,
-              11.975
-            ],
-            "distance_remaining_mm": 1.765113,
-            "nodes": 766,
-            "remainder_blockers": [
-              {
-                "uuid": "new-LPDDR4_DQ2_A",
-                "net": "LPDDR4_DQ2_A",
-                "xy_mm": [
-                  [
-                    40.9,
-                    12.375
-                  ],
-                  [
-                    40.9,
-                    12.375
-                  ]
-                ],
-                "shortfall_mm": 0.233942
-              }
-            ]
-          }
-        },
-        "south": {
-          "route": null,
-          "diagnostics": {
-            "nearest_reachable_mm": [
-              38.925,
-              12.45
-            ],
-            "distance_remaining_mm": 3.325,
-            "nodes": 5,
-            "remainder_blockers": [
-              {
-                "uuid": "new-LPDDR4_DQ2_A",
-                "net": "LPDDR4_DQ2_A",
-                "xy_mm": [
-                  [
-                    40.9,
-                    12.375
-                  ],
-                  [
-                    40.9,
-                    12.375
-                  ]
-                ],
-                "shortfall_mm": 0.45
-              },
-              {
-                "uuid": "new-LPDDR4_DM0_A",
-                "net": "LPDDR4_DM0_A",
-                "xy_mm": [
-                  [
-                    39.375,
-                    12.75
-                  ],
-                  [
-                    39.375,
-                    12.75
-                  ]
-                ],
-                "shortfall_mm": 0.225
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "name": "joint_pair_0",
+      "name": "joint_pair_margin_0",
+      "new_front_fanouts_fit_original_dm": false,
       "selected_front_fanouts": {
         "LPDDR4_DQ2_A": {
           "cost": [
@@ -1309,6 +677,24 @@
           }
         }
       },
+      "rear_gaps": {
+        "LPDDR4_DQ2_A": {
+          "pad": [
+            "U8001.A12",
+            "4a15414c-9c65-4762-92c2-8002e66de3d1"
+          ],
+          "copper_gap_mm": 0.529275,
+          "hole_gap_mm": 0.654275
+        },
+        "LPDDR4_DQ1_A": {
+          "pad": [
+            "U8001.A10",
+            "ac373933-8572-4596-88ae-2b1ff192568e"
+          ],
+          "copper_gap_mm": 0.276997,
+          "hole_gap_mm": 0.401997
+        }
+      },
       "splice_mm": [
         42.25,
         12.45
@@ -1376,7 +762,8 @@
       }
     },
     {
-      "name": "joint_pair_1",
+      "name": "joint_pair_margin_1",
+      "new_front_fanouts_fit_original_dm": false,
       "selected_front_fanouts": {
         "LPDDR4_DQ2_A": {
           "cost": [
@@ -1451,6 +838,24 @@
           }
         }
       },
+      "rear_gaps": {
+        "LPDDR4_DQ2_A": {
+          "pad": [
+            "U8001.A11",
+            "bf80f1fd-1a4f-4147-afc9-90e8f06d4d0c"
+          ],
+          "copper_gap_mm": 0.536002,
+          "hole_gap_mm": 0.661002
+        },
+        "LPDDR4_DQ1_A": {
+          "pad": [
+            "U8001.A10",
+            "ac373933-8572-4596-88ae-2b1ff192568e"
+          ],
+          "copper_gap_mm": 0.254152,
+          "hole_gap_mm": 0.379152
+        }
+      },
       "splice_mm": [
         42.25,
         12.45
@@ -1518,149 +923,8 @@
       }
     },
     {
-      "name": "joint_pair_2",
-      "selected_front_fanouts": {
-        "LPDDR4_DQ2_A": {
-          "cost": [
-            0.279508,
-            0.40078,
-            2,
-            [
-              40.025,
-              13.1
-            ]
-          ],
-          "via_xy_mm": [
-            40.025,
-            13.1
-          ],
-          "path_mm": [
-            [
-              40.0,
-              13.5
-            ],
-            [
-              40.025,
-              13.1
-            ]
-          ],
-          "legal_with_other_four_fixed": true,
-          "nearest_existing_gnd_via": {
-            "xy_mm": [
-              38.675,
-              12.95
-            ],
-            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-            "distance_mm": 1.358308
-          }
-        },
-        "LPDDR4_DQ1_A": {
-          "cost": [
-            1.290591,
-            1.396751,
-            3,
-            [
-              39.525,
-              12.8
-            ]
-          ],
-          "via_xy_mm": [
-            39.525,
-            12.8
-          ],
-          "path_mm": [
-            [
-              40.0,
-              14.0
-            ],
-            [
-              39.525,
-              13.525
-            ],
-            [
-              39.525,
-              12.8
-            ]
-          ],
-          "legal_with_other_four_fixed": false,
-          "nearest_existing_gnd_via": {
-            "xy_mm": [
-              38.675,
-              12.95
-            ],
-            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-            "distance_mm": 0.863134
-          }
-        }
-      },
-      "splice_mm": [
-        42.25,
-        12.45
-      ],
-      "restoration": {
-        "north": {
-          "route": {
-            "xy_mm": [
-              [
-                38.875,
-                12.45
-              ],
-              [
-                39.375,
-                12.275
-              ],
-              [
-                41.875,
-                12.275
-              ],
-              [
-                42.25,
-                12.45
-              ],
-              [
-                47.7,
-                12.45
-              ]
-            ],
-            "reference": "In1.Cu",
-            "length_mm": 8.893564,
-            "uncovered_mm": 0.0,
-            "maximum_gap_mm": 0.0
-          },
-          "diagnostics": {}
-        },
-        "south": {
-          "route": null,
-          "diagnostics": {
-            "nearest_reachable_mm": [
-              39.125,
-              12.45
-            ],
-            "distance_remaining_mm": 3.125,
-            "nodes": 33,
-            "remainder_blockers": [
-              {
-                "uuid": "new-LPDDR4_DQ1_A",
-                "net": "LPDDR4_DQ1_A",
-                "xy_mm": [
-                  [
-                    39.525,
-                    12.8
-                  ],
-                  [
-                    39.525,
-                    12.8
-                  ]
-                ],
-                "shortfall_mm": 0.175
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "name": "joint_pair_3",
+      "name": "joint_pair_margin_2",
+      "new_front_fanouts_fit_original_dm": false,
       "selected_front_fanouts": {
         "LPDDR4_DQ2_A": {
           "cost": [
@@ -1735,6 +999,24 @@
           }
         }
       },
+      "rear_gaps": {
+        "LPDDR4_DQ2_A": {
+          "pad": [
+            "U8001.A12",
+            "4a15414c-9c65-4762-92c2-8002e66de3d1"
+          ],
+          "copper_gap_mm": 0.505132,
+          "hole_gap_mm": 0.630132
+        },
+        "LPDDR4_DQ1_A": {
+          "pad": [
+            "U8001.A10",
+            "ac373933-8572-4596-88ae-2b1ff192568e"
+          ],
+          "copper_gap_mm": 0.276997,
+          "hole_gap_mm": 0.401997
+        }
+      },
       "splice_mm": [
         42.25,
         12.45
@@ -1802,21 +1084,22 @@
       }
     },
     {
-      "name": "LPDDR4_DQ2_A_new_site_in_isolation",
+      "name": "joint_pair_margin_3",
+      "new_front_fanouts_fit_original_dm": false,
       "selected_front_fanouts": {
         "LPDDR4_DQ2_A": {
           "cost": [
-            0.4,
-            0.559017,
+            0.313249,
+            0.427931,
             2,
             [
-              39.9,
-              12.95
+              40.05,
+              13.075
             ]
           ],
           "via_xy_mm": [
-            39.9,
-            12.95
+            40.05,
+            13.075
           ],
           "path_mm": [
             [
@@ -1824,103 +1107,33 @@
               13.5
             ],
             [
-              39.9,
-              12.95
+              40.05,
+              13.075
             ]
           ],
-          "legal_with_other_four_fixed": false,
+          "legal_with_other_four_fixed": true,
           "nearest_existing_gnd_via": {
             "xy_mm": [
               38.675,
               12.95
             ],
             "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-            "distance_mm": 1.225
+            "distance_mm": 1.38067
           }
-        }
-      },
-      "splice_mm": [
-        42.25,
-        12.45
-      ],
-      "restoration": {
-        "north": {
-          "route": {
-            "xy_mm": [
-              [
-                38.875,
-                12.45
-              ],
-              [
-                39.75,
-                12.425
-              ],
-              [
-                42.225,
-                12.425
-              ],
-              [
-                42.25,
-                12.45
-              ],
-              [
-                47.7,
-                12.45
-              ]
-            ],
-            "reference": "In1.Cu",
-            "length_mm": 8.835712,
-            "uncovered_mm": 0.0,
-            "maximum_gap_mm": 0.0
-          },
-          "diagnostics": {}
         },
-        "south": {
-          "route": null,
-          "diagnostics": {
-            "nearest_reachable_mm": [
-              39.725,
-              12.45
-            ],
-            "distance_remaining_mm": 2.525,
-            "nodes": 292,
-            "remainder_blockers": [
-              {
-                "uuid": "new-LPDDR4_DQ2_A",
-                "net": "LPDDR4_DQ2_A",
-                "xy_mm": [
-                  [
-                    39.9,
-                    12.95
-                  ],
-                  [
-                    39.9,
-                    12.95
-                  ]
-                ],
-                "shortfall_mm": 0.025
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "name": "LPDDR4_DQ1_A_new_site_in_isolation",
-      "selected_front_fanouts": {
         "LPDDR4_DQ1_A": {
           "cost": [
-            1.05119,
-            1.236396,
-            7,
+            1.267379,
+            1.371751,
+            3,
             [
-              39.95,
-              12.95
+              39.525,
+              12.825
             ]
           ],
           "via_xy_mm": [
-            39.95,
-            12.95
+            39.525,
+            12.825
           ],
           "path_mm": [
             [
@@ -1928,28 +1141,12 @@
               14.0
             ],
             [
-              40.0,
-              13.85
+              39.525,
+              13.525
             ],
             [
-              39.775,
-              13.625
-            ],
-            [
-              39.775,
-              13.6
-            ],
-            [
-              39.75,
-              13.575
-            ],
-            [
-              39.75,
-              13.15
-            ],
-            [
-              39.95,
-              12.95
+              39.525,
+              12.825
             ]
           ],
           "legal_with_other_four_fixed": false,
@@ -1959,8 +1156,26 @@
               12.95
             ],
             "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
-            "distance_mm": 1.275
+            "distance_mm": 0.859142
           }
+        }
+      },
+      "rear_gaps": {
+        "LPDDR4_DQ2_A": {
+          "pad": [
+            "U8001.A12",
+            "4a15414c-9c65-4762-92c2-8002e66de3d1"
+          ],
+          "copper_gap_mm": 0.498896,
+          "hole_gap_mm": 0.623896
+        },
+        "LPDDR4_DQ1_A": {
+          "pad": [
+            "U8001.A11",
+            "bf80f1fd-1a4f-4147-afc9-90e8f06d4d0c"
+          ],
+          "copper_gap_mm": 0.267454,
+          "hole_gap_mm": 0.392454
         }
       },
       "splice_mm": [
@@ -1976,12 +1191,12 @@
                 12.45
               ],
               [
-                39.8,
-                12.425
+                39.375,
+                12.3
               ],
               [
-                42.225,
-                12.425
+                41.925,
+                12.3
               ],
               [
                 42.25,
@@ -1993,7 +1208,7 @@
               ]
             ],
             "reference": "In1.Cu",
-            "length_mm": 8.835693,
+            "length_mm": 8.879961,
             "uncovered_mm": 0.0,
             "maximum_gap_mm": 0.0
           },
@@ -2003,26 +1218,348 @@
           "route": null,
           "diagnostics": {
             "nearest_reachable_mm": [
-              39.775,
+              39.15,
               12.45
             ],
-            "distance_remaining_mm": 2.475,
-            "nodes": 331,
+            "distance_remaining_mm": 3.1,
+            "nodes": 37,
             "remainder_blockers": [
               {
                 "uuid": "new-LPDDR4_DQ1_A",
                 "net": "LPDDR4_DQ1_A",
                 "xy_mm": [
                   [
-                    39.95,
-                    12.95
+                    39.525,
+                    12.825
                   ],
                   [
-                    39.95,
-                    12.95
+                    39.525,
+                    12.825
                   ]
                 ],
-                "shortfall_mm": 0.025
+                "shortfall_mm": 0.15
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "joint_pair_margin_4",
+      "new_front_fanouts_fit_original_dm": false,
+      "selected_front_fanouts": {
+        "LPDDR4_DQ2_A": {
+          "cost": [
+            0.261008,
+            0.40078,
+            2,
+            [
+              39.975,
+              13.1
+            ]
+          ],
+          "via_xy_mm": [
+            39.975,
+            13.1
+          ],
+          "path_mm": [
+            [
+              40.0,
+              13.5
+            ],
+            [
+              39.975,
+              13.1
+            ]
+          ],
+          "legal_with_other_four_fixed": true,
+          "nearest_existing_gnd_via": {
+            "xy_mm": [
+              38.675,
+              12.95
+            ],
+            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+            "distance_mm": 1.308625
+          }
+        },
+        "LPDDR4_DQ1_A": {
+          "cost": [
+            1.323112,
+            1.432107,
+            3,
+            [
+              39.5,
+              12.775
+            ]
+          ],
+          "via_xy_mm": [
+            39.5,
+            12.775
+          ],
+          "path_mm": [
+            [
+              40.0,
+              14.0
+            ],
+            [
+              39.5,
+              13.5
+            ],
+            [
+              39.5,
+              12.775
+            ]
+          ],
+          "legal_with_other_four_fixed": false,
+          "nearest_existing_gnd_via": {
+            "xy_mm": [
+              38.675,
+              12.95
+            ],
+            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+            "distance_mm": 0.843356
+          }
+        }
+      },
+      "rear_gaps": {
+        "LPDDR4_DQ2_A": {
+          "pad": [
+            "U8001.A11",
+            "bf80f1fd-1a4f-4147-afc9-90e8f06d4d0c"
+          ],
+          "copper_gap_mm": 0.529275,
+          "hole_gap_mm": 0.654275
+        },
+        "LPDDR4_DQ1_A": {
+          "pad": [
+            "U8001.A10",
+            "ac373933-8572-4596-88ae-2b1ff192568e"
+          ],
+          "copper_gap_mm": 0.231485,
+          "hole_gap_mm": 0.356485
+        }
+      },
+      "splice_mm": [
+        42.25,
+        12.45
+      ],
+      "restoration": {
+        "north": {
+          "route": {
+            "xy_mm": [
+              [
+                38.875,
+                12.45
+              ],
+              [
+                39.35,
+                12.25
+              ],
+              [
+                41.825,
+                12.25
+              ],
+              [
+                42.25,
+                12.45
+              ],
+              [
+                47.7,
+                12.45
+              ]
+            ],
+            "reference": "In1.Cu",
+            "length_mm": 8.910096,
+            "uncovered_mm": 0.0,
+            "maximum_gap_mm": 0.0
+          },
+          "diagnostics": {}
+        },
+        "south": {
+          "route": null,
+          "diagnostics": {
+            "nearest_reachable_mm": [
+              39.075,
+              12.45
+            ],
+            "distance_remaining_mm": 3.175,
+            "nodes": 24,
+            "remainder_blockers": [
+              {
+                "uuid": "new-LPDDR4_DQ1_A",
+                "net": "LPDDR4_DQ1_A",
+                "xy_mm": [
+                  [
+                    39.5,
+                    12.775
+                  ],
+                  [
+                    39.5,
+                    12.775
+                  ]
+                ],
+                "shortfall_mm": 0.2
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "joint_pair_margin_5",
+      "new_front_fanouts_fit_original_dm": false,
+      "selected_front_fanouts": {
+        "LPDDR4_DQ2_A": {
+          "cost": [
+            0.33541,
+            0.452769,
+            2,
+            [
+              40.05,
+              13.05
+            ]
+          ],
+          "via_xy_mm": [
+            40.05,
+            13.05
+          ],
+          "path_mm": [
+            [
+              40.0,
+              13.5
+            ],
+            [
+              40.05,
+              13.05
+            ]
+          ],
+          "legal_with_other_four_fixed": true,
+          "nearest_existing_gnd_via": {
+            "xy_mm": [
+              38.675,
+              12.95
+            ],
+            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+            "distance_mm": 1.378632
+          }
+        },
+        "LPDDR4_DQ1_A": {
+          "cost": [
+            1.276959,
+            1.382107,
+            3,
+            [
+              39.5,
+              12.825
+            ]
+          ],
+          "via_xy_mm": [
+            39.5,
+            12.825
+          ],
+          "path_mm": [
+            [
+              40.0,
+              14.0
+            ],
+            [
+              39.5,
+              13.5
+            ],
+            [
+              39.5,
+              12.825
+            ]
+          ],
+          "legal_with_other_four_fixed": false,
+          "nearest_existing_gnd_via": {
+            "xy_mm": [
+              38.675,
+              12.95
+            ],
+            "uuid": "3b25ac06-d4e8-4719-b80a-2b4a8b690011",
+            "distance_mm": 0.834416
+          }
+        }
+      },
+      "rear_gaps": {
+        "LPDDR4_DQ2_A": {
+          "pad": [
+            "U8001.A12",
+            "4a15414c-9c65-4762-92c2-8002e66de3d1"
+          ],
+          "copper_gap_mm": 0.474621,
+          "hole_gap_mm": 0.599621
+        },
+        "LPDDR4_DQ1_A": {
+          "pad": [
+            "U8001.A10",
+            "ac373933-8572-4596-88ae-2b1ff192568e"
+          ],
+          "copper_gap_mm": 0.276997,
+          "hole_gap_mm": 0.401997
+        }
+      },
+      "splice_mm": [
+        42.25,
+        12.45
+      ],
+      "restoration": {
+        "north": {
+          "route": {
+            "xy_mm": [
+              [
+                38.875,
+                12.45
+              ],
+              [
+                39.35,
+                12.3
+              ],
+              [
+                41.925,
+                12.3
+              ],
+              [
+                42.25,
+                12.45
+              ],
+              [
+                47.7,
+                12.45
+              ]
+            ],
+            "reference": "In1.Cu",
+            "length_mm": 8.881067,
+            "uncovered_mm": 0.0,
+            "maximum_gap_mm": 0.0
+          },
+          "diagnostics": {}
+        },
+        "south": {
+          "route": null,
+          "diagnostics": {
+            "nearest_reachable_mm": [
+              39.125,
+              12.45
+            ],
+            "distance_remaining_mm": 3.125,
+            "nodes": 31,
+            "remainder_blockers": [
+              {
+                "uuid": "new-LPDDR4_DQ1_A",
+                "net": "LPDDR4_DQ1_A",
+                "xy_mm": [
+                  [
+                    39.5,
+                    12.825
+                  ],
+                  [
+                    39.5,
+                    12.825
+                  ]
+                ],
+                "shortfall_mm": 0.15
               }
             ]
           }
@@ -2059,179 +1596,7 @@
       "old_in4_uncovered_mm": 0.342493,
       "old_in4_maximum_gap_mm": 0.342493
     },
-    "checked": [
-      {
-        "trial": "joint_triple_0",
-        "front_pair_margins": {
-          "LPDDR4_DQ2_A/LPDDR4_DQ1_A": {
-            "via_center_separation_mm": 1.196349,
-            "minimum_via_to_other_stub_center_mm": 0.388909,
-            "front_trace_edge_gap_mm": 0.170021
-          },
-          "LPDDR4_DQ2_A/LPDDR4_DM0_A": {
-            "via_center_separation_mm": 1.623461,
-            "minimum_via_to_other_stub_center_mm": 0.936916,
-            "front_trace_edge_gap_mm": 0.4238
-          },
-          "LPDDR4_DQ1_A/LPDDR4_DM0_A": {
-            "via_center_separation_mm": 0.581485,
-            "minimum_via_to_other_stub_center_mm": 0.4,
-            "front_trace_edge_gap_mm": 0.1738
-          }
-        },
-        "exp_to_new_barrel_gaps": {
-          "LPDDR4_DQ2_A": {
-            "copper_gap_mm": 0.2,
-            "drill_gap_mm": 0.325
-          },
-          "LPDDR4_DQ1_A": {
-            "copper_gap_mm": 0.542594,
-            "drill_gap_mm": 0.667594
-          },
-          "LPDDR4_DM0_A": {
-            "copper_gap_mm": 0.201965,
-            "drill_gap_mm": 0.326965
-          }
-        },
-        "dm0_to_published_west_mouth": {
-          "xy_mm": [
-            [
-              39.375,
-              12.75
-            ],
-            [
-              38.825,
-              12.425
-            ],
-            [
-              34.2,
-              12.05
-            ]
-          ],
-          "reference": "In4.Cu",
-          "length_mm": 5.279024,
-          "uncovered_mm": 0.0,
-          "maximum_gap_mm": 0.0,
-          "edge_gap_to_reserved_dqs_mm": 0.2,
-          "closest_projection_to_exp_in2_mm": 0.003913
-        },
-        "dm0_access_diagnostics": {}
-      },
-      {
-        "trial": "joint_triple_1",
-        "front_pair_margins": {
-          "LPDDR4_DQ2_A/LPDDR4_DQ1_A": {
-            "via_center_separation_mm": 1.208305,
-            "minimum_via_to_other_stub_center_mm": 0.388909,
-            "front_trace_edge_gap_mm": 0.170021
-          },
-          "LPDDR4_DQ2_A/LPDDR4_DM0_A": {
-            "via_center_separation_mm": 1.644118,
-            "minimum_via_to_other_stub_center_mm": 0.936916,
-            "front_trace_edge_gap_mm": 0.4238
-          },
-          "LPDDR4_DQ1_A/LPDDR4_DM0_A": {
-            "via_center_separation_mm": 0.581485,
-            "minimum_via_to_other_stub_center_mm": 0.4,
-            "front_trace_edge_gap_mm": 0.1738
-          }
-        },
-        "exp_to_new_barrel_gaps": {
-          "LPDDR4_DQ2_A": {
-            "copper_gap_mm": 0.2,
-            "drill_gap_mm": 0.325
-          },
-          "LPDDR4_DQ1_A": {
-            "copper_gap_mm": 0.532549,
-            "drill_gap_mm": 0.657549
-          },
-          "LPDDR4_DM0_A": {
-            "copper_gap_mm": 0.200797,
-            "drill_gap_mm": 0.325797
-          }
-        },
-        "dm0_to_published_west_mouth": {
-          "xy_mm": [
-            [
-              39.375,
-              12.75
-            ],
-            [
-              38.825,
-              12.425
-            ],
-            [
-              34.2,
-              12.05
-            ]
-          ],
-          "reference": "In4.Cu",
-          "length_mm": 5.279024,
-          "uncovered_mm": 0.0,
-          "maximum_gap_mm": 0.0,
-          "edge_gap_to_reserved_dqs_mm": 0.2,
-          "closest_projection_to_exp_in2_mm": 0.003913
-        },
-        "dm0_access_diagnostics": {}
-      },
-      {
-        "trial": "joint_triple_2",
-        "front_pair_margins": {
-          "LPDDR4_DQ2_A/LPDDR4_DQ1_A": {
-            "via_center_separation_mm": 1.221167,
-            "minimum_via_to_other_stub_center_mm": 0.388909,
-            "front_trace_edge_gap_mm": 0.170021
-          },
-          "LPDDR4_DQ2_A/LPDDR4_DM0_A": {
-            "via_center_separation_mm": 1.66527,
-            "minimum_via_to_other_stub_center_mm": 0.936916,
-            "front_trace_edge_gap_mm": 0.4238
-          },
-          "LPDDR4_DQ1_A/LPDDR4_DM0_A": {
-            "via_center_separation_mm": 0.581485,
-            "minimum_via_to_other_stub_center_mm": 0.4,
-            "front_trace_edge_gap_mm": 0.1738
-          }
-        },
-        "exp_to_new_barrel_gaps": {
-          "LPDDR4_DQ2_A": {
-            "copper_gap_mm": 0.2,
-            "drill_gap_mm": 0.325
-          },
-          "LPDDR4_DQ1_A": {
-            "copper_gap_mm": 0.534095,
-            "drill_gap_mm": 0.659095
-          },
-          "LPDDR4_DM0_A": {
-            "copper_gap_mm": 0.201965,
-            "drill_gap_mm": 0.326965
-          }
-        },
-        "dm0_to_published_west_mouth": {
-          "xy_mm": [
-            [
-              39.375,
-              12.75
-            ],
-            [
-              38.825,
-              12.425
-            ],
-            [
-              34.2,
-              12.05
-            ]
-          ],
-          "reference": "In4.Cu",
-          "length_mm": 5.279024,
-          "uncovered_mm": 0.0,
-          "maximum_gap_mm": 0.0,
-          "edge_gap_to_reserved_dqs_mm": 0.2,
-          "closest_projection_to_exp_in2_mm": 0.003913
-        },
-        "dm0_access_diagnostics": {}
-      }
-    ]
+    "checked": []
   },
   "independent_existing_dq2_standard_vias": {
     "terminals_mm": [

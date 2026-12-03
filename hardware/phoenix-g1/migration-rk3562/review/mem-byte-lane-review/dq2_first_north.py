@@ -2,7 +2,7 @@
 import hashlib
 import json
 import math
-from itertools import product
+from functools import lru_cache
 
 import pcbnew as p
 
@@ -63,9 +63,18 @@ def build_candidate_pool():
         proposals[name]=plans
     return proposals
 
+original_dm={"via_xy_mm":old["B7"]["via_mm"],
+             "path_mm":old["B7"].get("baseline_path_mm",
+                                    (old["B7"]["pad_mm"],old["B7"]["via_mm"]))}
+
+def preserves_original_dm(fans):
+    return all(compatible(row,original_dm) for row in fans.values())
+
 def estimate(proposals):
     north=[entry for entry in proposals[dq2] if entry["via_xy_mm"][1]<=13.10+1e-8]
     dqpairs={}
+    retained_dm_pairs=set()
+    dq1_retains_dm=[compatible(row,original_dm) for row in proposals[dq1]]
     triples={}
     dm_center_masks={}
     mask_routes=proposals[dm]
@@ -75,11 +84,14 @@ def estimate(proposals):
     routes_to_sites={}
     dq1_dm_masks={}
     for earlier in north:
+        earlier_retains_dm=compatible(earlier,original_dm)
         first_mask=sum(1<<index for index,row in enumerate(mask_routes) if compatible(earlier,row))
         for index,new in enumerate(proposals[dq1]):
             if not compatible(earlier,new):
                 continue
             key=earlier["via_xy_mm"],new["via_xy_mm"]
+            if earlier_retains_dm and dq1_retains_dm[index]:
+                retained_dm_pairs.add(key)
             score=earlier["cost"][0]+new["cost"][0],earlier["cost"][1]+new["cost"][1]
             if key not in dqpairs or score<dqpairs[key][0]:
                 dqpairs[key]=score,earlier,new
@@ -106,6 +118,7 @@ def estimate(proposals):
         "standalone_centers":{name:len({item["via_xy_mm"] for item in opts}) for name,opts in proposals.items()},
         "dq2_north_via_centers":len({item["via_xy_mm"] for item in north}),
         "compatible_dq2_first_pair_centers":len(dqpairs),
+        "compatible_pairs_with_original_dm_front":len(retained_dm_pairs),
         "compatible_full_three_centers":sum(bin(mask).count("1") for mask in dm_center_masks.values()),
     }
     if north:
@@ -163,26 +176,140 @@ def plane_metric(path,reference):
     return {"xy_mm":path,"reference":board.GetLayerName(reference),"length_mm":round(total,6),
             "uncovered_mm":round(void,6),"maximum_gap_mm":round(max_run,6)}
 
-open_sites=build_candidate_pool()
+rear_pads=[]
+for footprint in board.GetFootprints():
+    for pad in footprint.Pads():
+        if not pad.IsOnLayer(p.B_Cu):
+            continue
+        shape=pad.GetEffectiveShape(p.B_Cu)
+        box=shape.BBox()
+        pos=base.xy(pad)
+        circle=p.ToMM(pad.GetSize().x)/2 if pad.GetShape()==p.PAD_SHAPE_CIRCLE else None
+        bounds=(*base.mm(box.GetOrigin()),*base.mm(box.GetEnd()))
+        rear_pads.append((f"{footprint.GetReference()}.{pad.GetNumber()}",
+                          base.uid(pad),pos,circle,shape,bounds))
+
+@lru_cache(maxsize=None)
+def rear_clearance(site):
+    position=p.VECTOR2I(*(round(n*1000000) for n in site))
+    minimum=1.
+    nearest=None
+    for name,uid,center,radius,shape,(x0,y0,x1,y1) in rear_pads:
+        x,y=site
+        if not (x0-1<=x<=x1+1 and y0-1<=y<=y1+1):
+            continue
+        if radius is not None:
+            distance=math.dist(site,center)-radius
+        else:
+            lo,hi=0,1000000
+            if not shape.Collide(position,hi):
+                continue
+            while lo<hi:
+                middle=(lo+hi)//2
+                if shape.Collide(position,middle):
+                    hi=middle
+                else:
+                    lo=middle+1
+            distance=max(0,lo-1)/1000000
+        if distance<minimum:
+            minimum,nearest=distance,(name,uid)
+    return minimum,nearest
+
+def rear_gaps(site):
+    distance,nearest=rear_clearance(tuple(site))
+    return {"pad":nearest,"copper_gap_mm":round(distance-.225,6),
+            "hole_gap_mm":round(distance-.100,6)}
+
+def native_replay_control():
+    output=[]
+    historic=[((40.975,12.475),(.0932,.1303)),
+              ((41.,12.5),(.1286,.1286)),
+              ((41.025,12.525),(.1639,.1303))]
+    for site,expected in historic:
+        gaps={}
+        for name,uid,center,radius,*_ in rear_pads:
+            if name in ("U8001.A13","U8001.A14"):
+                assert radius==.125
+                distance=math.dist(site,center)-radius
+                gaps[name]={"uuid":uid,"center_mm":center,"radius_mm":radius,
+                            "hole_gap_mm":round(distance-.1,6),
+                            "signed_copper_gap_mm":round(distance-.225,6)}
+        assert tuple(round(gaps[name]["hole_gap_mm"],4)
+                     for name in ("U8001.A13","U8001.A14"))==expected
+        assert rear_clearance(site)[0]<.35
+        output.append({"dq2_site_mm":site,"pads":gaps})
+    return output
+
+def filter_rear(pool,reserve):
+    return {name:[row for row in choices
+                  if rear_clearance(row["via_xy_mm"])[0]>=max(.225+.0762,.1+.25)+reserve-1e-9]
+            for name,choices in pool.items()}
+
+raw_sites=build_candidate_pool()
+open_sites=filter_rear(raw_sites,0)
+margin_sites=filter_rear(raw_sites,.025)
 native_sites={name:[row for row in choices if base.point_segment(row["via_xy_mm"],a,b)>=.525-1e-8]
               for name,choices in open_sites.items()}
 without,pairs,triples=estimate(open_sites)
 with_exp,_,_=estimate(native_sites)
+with_margin,margin_pairs,margin_triples=estimate(margin_sites)
+
+def joint_hole_limit(pool):
+    # A descending DM list bounds the best possible bottleneck for each pair.
+    # Start below the native rule, independently of the filtered pair sample.
+    minimum=.10
+    def gap(row):
+        return rear_clearance(row["via_xy_mm"])[0]-.1
+    ranked={name:sorted((row for row in choices if gap(row)>=minimum),
+                        key=gap,reverse=True) for name,choices in pool.items()}
+    for name in ranked:
+        ranked[name]=[(row,gap(row)) for row in ranked[name]]
+    best=minimum
+    witness=None
+    for earlier,space in ranked[dq2]:
+        if space<=best:
+            break
+        if earlier["via_xy_mm"][1]>13.10+1e-8:
+            continue
+        reachable=[(row,margin) for row,margin in ranked[dm]
+                   if margin>best and compatible(earlier,row)]
+        if not reachable:
+            continue
+        for newer,room in ranked[dq1]:
+            if room<=best:
+                break
+            if not compatible(earlier,newer):
+                continue
+            for mask,margin in reachable:
+                if margin<=best:
+                    break
+                bound=min(space,room,margin)
+                if bound>best and compatible(newer,mask):
+                    best=bound
+                    witness={name:{"front":prior.describe(name,row),"rear":rear_gaps(row["via_xy_mm"])}
+                             for name,row in zip((dq2,dq1,dm),(earlier,newer,mask))}
+                    break
+    return {"upper_bound_mm":round(best,9),"required_mm":.25,
+            "achieved_in_grid":witness}
 
 def select_restoration_examples():
     held=[]
-    available={name:{r["via_xy_mm"] for r in native_sites[name]} for name in rows}
-    if triples:
-        for index,row in enumerate(sorted(triples.values(),key=lambda item:item[0])[:4]):
-            held.append((f"joint_triple_{index}",{name:item for name,item in zip((dq2,dq1,dm),row[1:])}))
-    if pairs:
-        for index,row in enumerate(sorted(pairs.values(),key=lambda item:item[0])[:4]):
-            held.append((f"joint_pair_{index}",{name:item for name,item in zip((dq2,dq1),row[1:])}))
-    for name in (dq2,dq1):
-        newly=[row for row in open_sites[name]
-               if row["via_xy_mm"] not in available[name] and row["via_xy_mm"][1]<=13.1]
-        if newly:
-            held.append((f"{name}_new_site_in_isolation",{name:newly[0]}))
+    seen=set()
+    for prefix,options,names in (
+        ("joint_triple_margin",margin_triples,(dq2,dq1,dm)),
+        ("joint_triple_nominal",triples,(dq2,dq1,dm)),
+        ("joint_pair_margin",margin_pairs,(dq2,dq1)),
+    ):
+        used_dq2=set()
+        for row in sorted(options.values(),key=lambda item:item[0]):
+            centers=tuple(item["via_xy_mm"] for item in row[1:])
+            if centers in seen or centers[0] in used_dq2:
+                continue
+            held.append((f"{prefix}_{len(used_dq2)}",dict(zip(names,row[1:]))))
+            seen.add(centers)
+            used_dq2.add(centers[0])
+            if len(used_dq2)==6:
+                break
     return held
 
 def restoration(study_name,fans):
@@ -196,7 +323,9 @@ def restoration(study_name,fans):
         path,blocked=fit.find(a,splice,[*route_obstacles(p.In2_Cu,exp,removals|{exp_uuid}),*add],limits)
         candidates[side]={"route":plane_metric([*path,b],p.In1_Cu) if path else None,
                           "diagnostics":blocked}
-    return {"name":study_name,"selected_front_fanouts":{name:prior.describe(name,row) for name,row in fans.items()},
+    return {"name":study_name,"new_front_fanouts_fit_original_dm":preserves_original_dm(fans) if dm not in fans else None,
+            "selected_front_fanouts":{name:prior.describe(name,row) for name,row in fans.items()},
+            "rear_gaps":{name:rear_gaps(row["via_xy_mm"]) for name,row in fans.items()},
             "splice_mm":splice,"restoration":candidates}
 
 exp_tests=[restoration(name,opts) for name,opts in select_restoration_examples()]
@@ -290,7 +419,13 @@ def corroborate_restored_triples():
     return {"published_dm_u1_sha256":hashlib.sha256(published_file.read_bytes()).hexdigest(),
             "published_dm_reference":published,"checked":output}
 
-result={"board_sha256":base.digest,"source_report_sha256":hashlib.sha256(origin.read_bytes()).hexdigest(),
+result={"rear_pad_model":{"pad_count":len(rear_pads),"reserve_mm":.025,
+        "copper_clearance_mm":.0762,"hole_clearance_mm":.25,
+        "raw_centers":{n:len({r["via_xy_mm"] for r in variants}) for n,variants in raw_sites.items()},
+        "historic_native_controls":native_replay_control(),
+        "joint_hole_limit":joint_hole_limit(raw_sites)},
+        "dq2_first_with_extra_rear_reserve":with_margin,
+        "board_sha256":base.digest,"source_report_sha256":hashlib.sha256(origin.read_bytes()).hexdigest(),
         "north_gate_max_y_mm":13.10,"exp_uuid":exp_uuid,"exp_original_ends_mm":exp_ends,
         "exp_native_reference":plane_metric(exp_ends,p.In1_Cu),
         "dq2_first_existing_exp":with_exp,"dq2_first_exp_selected_segment_omitted":without,
