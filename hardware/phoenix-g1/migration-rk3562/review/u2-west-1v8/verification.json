@@ -1,0 +1,301 @@
+{
+  "source_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "kicad_version": "10.0.7",
+  "replays": {
+    "base": {
+      "sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+      "geometry": null,
+      "width_mm": null,
+      "native_signatures_equal_to_parent": true,
+      "drc_counts": {
+        "via_dangling": 121
+      },
+      "open_joins": 289,
+      "open_nets": 189,
+      "open_delta": {},
+      "new_opens": {},
+      "pad_closure_to_rail": {
+        "U2.T4": false,
+        "U2.U1": false
+      },
+      "preservation": {
+        "existing_pad_instances_preserved": 2008,
+        "existing_tracks_vias_preserved": 8895,
+        "explicitly_replaced_copper": {},
+        "added_tracks_vias": 0,
+        "existing_connected_pad_groups_preserved": 141
+      },
+      "native_inherited_pairs": 917,
+      "plane_delta": {
+        "In1.Cu": {
+          "ground_lost_mm2": 0.0,
+          "ground_gained_mm2": 0.0,
+          "preexisting_ddr_and_rail_projection_losses": []
+        },
+        "In4.Cu": {
+          "ground_lost_mm2": 0.0,
+          "ground_gained_mm2": 0.0,
+          "preexisting_ddr_and_rail_projection_losses": []
+        }
+      },
+      "usb": {
+        "sha256": "3b45ef66c25de5946e0b9dcfcb42fc7c1b56208d340cd4ff0f5c5bb020c87ef1",
+        "signatures_equal_to_native": true,
+        "open_counts_equal_to_native": true,
+        "layout_pairs": 917,
+        "selector_pairs": 4,
+        "closure": {
+          "U2.T4": false,
+          "U2.U1": false
+        }
+      }
+    },
+    "t4-standard": {
+      "sha256": "ef4e30bf7efe20a0fac13cc84262386c46fe9248b78144d62edd6e02aa1176eb",
+      "geometry": {
+        "segments": [
+          [
+            "F.Cu",
+            [
+              27.775,
+              12.05
+            ],
+            [
+              27.65,
+              12.175
+            ]
+          ],
+          [
+            "B.Cu",
+            [
+              27.65,
+              12.175
+            ],
+            [
+              27.65,
+              11.875
+            ]
+          ]
+        ],
+        "vias_mm": [
+          [
+            27.65,
+            12.175
+          ]
+        ]
+      },
+      "width_mm": 0.25,
+      "native_signatures_equal_to_parent": true,
+      "drc_counts": {
+        "via_dangling": 121
+      },
+      "open_joins": 288,
+      "open_nets": 189,
+      "open_delta": {
+        "+1V8_SYS": 1
+      },
+      "new_opens": {},
+      "pad_closure_to_rail": {
+        "U2.T4": true,
+        "U2.U1": false
+      },
+      "preservation": {
+        "existing_pad_instances_preserved": 2008,
+        "existing_tracks_vias_preserved": 8895,
+        "explicitly_replaced_copper": {},
+        "added_tracks_vias": 3,
+        "existing_connected_pad_groups_preserved": 141
+      },
+      "native_inherited_pairs": 917,
+      "plane_delta": {
+        "In1.Cu": {
+          "ground_lost_mm2": 0.806755182624,
+          "ground_gained_mm2": 7.52795e-08,
+          "preexisting_ddr_and_rail_projection_losses": [
+            {
+              "uuid": "2d28ed20-6454-4c4f-9cdb-23441dd7d909",
+              "pad": "U2.T4",
+              "net": "+1V8_SYS",
+              "projected_ground_loss_mm2": 0.033433009839
+            },
+            {
+              "uuid": "39cce7ea-2746-4a93-9dbb-cc9a9cbb52c1",
+              "pad": "U2.U3",
+              "net": "+1V1_LPDDR4",
+              "projected_ground_loss_mm2": 0.070395559516
+            },
+            {
+              "uuid": "ab4c880e-d34e-433e-8a50-62890e5e6f1c",
+              "pad": "U2.U4",
+              "net": "LPDDR4_DQ4_B",
+              "projected_ground_loss_mm2": 0.070395559516
+            },
+            {
+              "uuid": "e0e1c60c-cd2a-48f7-a903-9509b8286041",
+              "pad": null,
+              "net": "LPDDR4_DQ4_B",
+              "projected_ground_loss_mm2": 0.020399684007
+            }
+          ]
+        },
+        "In4.Cu": {
+          "ground_lost_mm2": 0.806755223448,
+          "ground_gained_mm2": 7.52795e-08,
+          "preexisting_ddr_and_rail_projection_losses": [
+            {
+              "uuid": "6b993be1-70fb-4fe8-acea-bb8c3071043a",
+              "pad": null,
+              "net": "+1V8_SYS",
+              "projected_ground_loss_mm2": 0.0048344521455
+            },
+            {
+              "uuid": "b7933543-c0f2-4774-a3e6-11bf6e2221ab",
+              "pad": null,
+              "net": "+1V8_SYS",
+              "projected_ground_loss_mm2": 0.0024617271635
+            }
+          ]
+        }
+      },
+      "usb": {
+        "sha256": "ac492449e4966ca9df9c224c06be8d445098703db6810a33c27abe395224de18",
+        "signatures_equal_to_native": true,
+        "open_counts_equal_to_native": true,
+        "layout_pairs": 917,
+        "selector_pairs": 4,
+        "closure": {
+          "U2.T4": true,
+          "U2.U1": false
+        }
+      }
+    },
+    "t4-minimum-projected": {
+      "sha256": "eb6eb01beb28e4d47da6291cef6e51153dad3a1351978705b5dcc0632417366d",
+      "geometry": {
+        "segments": [
+          [
+            "F.Cu",
+            [
+              27.8375,
+              12.0375
+            ],
+            [
+              27.8,
+              12.075
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.8,
+              12.075
+            ],
+            [
+              27.7875,
+              12.075
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.7875,
+              12.075
+            ],
+            [
+              27.6,
+              12.2625
+            ]
+          ],
+          [
+            "B.Cu",
+            [
+              27.6,
+              12.2625
+            ],
+            [
+              27.6,
+              11.8125
+            ]
+          ]
+        ],
+        "vias_mm": [
+          [
+            27.6,
+            12.2625
+          ]
+        ]
+      },
+      "width_mm": 0.127,
+      "native_signatures_equal_to_parent": true,
+      "drc_counts": {
+        "via_dangling": 121
+      },
+      "open_joins": 288,
+      "open_nets": 189,
+      "open_delta": {
+        "+1V8_SYS": 1
+      },
+      "new_opens": {},
+      "pad_closure_to_rail": {
+        "U2.T4": true,
+        "U2.U1": false
+      },
+      "preservation": {
+        "existing_pad_instances_preserved": 2008,
+        "existing_tracks_vias_preserved": 8895,
+        "explicitly_replaced_copper": {},
+        "added_tracks_vias": 5,
+        "existing_connected_pad_groups_preserved": 141
+      },
+      "native_inherited_pairs": 917,
+      "plane_delta": {
+        "In1.Cu": {
+          "ground_lost_mm2": 0.7334135719805,
+          "ground_gained_mm2": 6.42705e-08,
+          "preexisting_ddr_and_rail_projection_losses": [
+            {
+              "uuid": "2d28ed20-6454-4c4f-9cdb-23441dd7d909",
+              "pad": "U2.T4",
+              "net": "+1V8_SYS",
+              "projected_ground_loss_mm2": 0.007447372189
+            },
+            {
+              "uuid": "39cce7ea-2746-4a93-9dbb-cc9a9cbb52c1",
+              "pad": "U2.U3",
+              "net": "+1V1_LPDDR4",
+              "projected_ground_loss_mm2": 0.070395559516
+            },
+            {
+              "uuid": "ab4c880e-d34e-433e-8a50-62890e5e6f1c",
+              "pad": "U2.U4",
+              "net": "LPDDR4_DQ4_B",
+              "projected_ground_loss_mm2": 0.070395559516
+            },
+            {
+              "uuid": "e0e1c60c-cd2a-48f7-a903-9509b8286041",
+              "pad": null,
+              "net": "LPDDR4_DQ4_B",
+              "projected_ground_loss_mm2": 0.020399684007
+            }
+          ]
+        },
+        "In4.Cu": {
+          "ground_lost_mm2": 0.733413618976,
+          "ground_gained_mm2": 6.0294e-08,
+          "preexisting_ddr_and_rail_projection_losses": []
+        }
+      },
+      "usb": {
+        "sha256": "2ddc64ad1f2cb5eb11168200c5b341b1261fb0dbed6f7d54c0e0f1c31647d3bb",
+        "signatures_equal_to_native": true,
+        "open_counts_equal_to_native": true,
+        "layout_pairs": 917,
+        "selector_pairs": 4,
+        "closure": {
+          "U2.T4": true,
+          "U2.U1": false
+        }
+      }
+    }
+  }
+}
