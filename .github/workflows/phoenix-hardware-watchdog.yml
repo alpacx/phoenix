@@ -1,0 +1,40 @@
+name: Phoenix hardware queue watchdog
+on:
+  schedule:
+    - cron: '8,23,38,53 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency: phoenix-hardware-watchdog
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check server heartbeat and keep one incident open
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          now=$(date +%s)
+          data=$(gh api -H 'Accept: application/vnd.github.raw+json' "repos/$REPO/contents/health.txt?ref=phoenix-queue-health" || true)
+          reason=""
+          if [[ "$data" =~ ^(working|blocked)[[:space:]]+([0-9]{10})[[:space:]]+([0-9]{10})$ ]]; then
+            phase=${BASH_REMATCH[1]}
+            since=${BASH_REMATCH[2]}
+            stamp=${BASH_REMATCH[3]}
+            if (( stamp > now + 300 || now - stamp >= 2700 )); then reason="Heartbeat assente o scaduto."
+            elif [[ "$phase" == blocked ]] && (( now - since >= 1800 )); then reason="La coda segnala un blocco persistente."
+            fi
+          else
+            reason="Heartbeat indisponibile o non valido."
+          fi
+          title="Phoenix hardware: supervisore da controllare"
+          issue=$(gh issue list --repo "$REPO" --state open --search "in:title \"$title\"" --json number,title,author | jq -r --arg title "$title" '[.[] | select(.title==$title and (.author.login=="app/github-actions" or .author.login=="github-actions[bot]"))][0].number // empty')
+          if [[ -n "$reason" && -z "$issue" ]]; then
+            gh issue create --repo "$REPO" --title "$title" --body "$reason Controllare i servizi utente phoenix-queue e phoenix-heartbeat sul server. @alpacx"
+          elif [[ -z "$reason" && -n "$issue" && "$phase" == working ]]; then
+            gh issue close --repo "$REPO" "$issue" --comment 'Heartbeat operativo ripristinato.'
+          fi
