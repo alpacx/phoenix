@@ -1,0 +1,108 @@
+{
+  "source_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "probe_sha256": "c4bc082a1f762379d2e37a12238f01091efe0038909731b03fa1265678dcd034",
+  "incomplete_probe_with_dq3_fanout_missing": true,
+  "g4_geometry": {
+    "segments": [
+      [
+        "F.Cu",
+        [
+          27.81875,
+          5.99375
+        ],
+        [
+          27.275,
+          5.7625
+        ]
+      ],
+      [
+        "F.Cu",
+        [
+          27.275,
+          5.7625
+        ],
+        [
+          26.3125,
+          5.7125
+        ]
+      ],
+      [
+        "F.Cu",
+        [
+          26.3125,
+          5.7125
+        ],
+        [
+          25.88125,
+          5.525
+        ]
+      ]
+    ],
+    "vias_mm": []
+  },
+  "power": {
+    "U2.G4": true,
+    "U2.F1": true,
+    "C2304.1": true,
+    "C2306.1": true,
+    "C2308.1": true
+  },
+  "open_joins": 288,
+  "open_drop": {
+    "+1V8_SYS": 1
+  },
+  "added_drc": [],
+  "removed_drc": [
+    [
+      "via_dangling",
+      "warning",
+      [
+        [
+          "74317f14-1783-411f-a21e-62a1a2da173a",
+          26.8,
+          5.75
+        ]
+      ]
+    ]
+  ],
+  "dq3_via_screen": {
+    "normal_non_ddr_clearance": {
+      "sites": 0,
+      "front_extent_mm": [
+        [
+          25.925,
+          4.8625
+        ],
+        [
+          26.525,
+          5.4
+        ]
+      ],
+      "nearest_ordinary_via_to_reachable_front": null
+    },
+    "all_copper_clearance_0p0762_mm": {
+      "sites": 0,
+      "front_extent_mm": [
+        [
+          25.7125,
+          4.7125
+        ],
+        [
+          26.925,
+          5.55
+        ]
+      ],
+      "nearest_ordinary_via_to_reachable_front": {
+        "distance_mm": 0.7126096406869613,
+        "lateral_launch_xy_mm": [
+          26.125,
+          4.7125
+        ],
+        "ordinary_via_xy_mm": [
+          26.7875,
+          4.45
+        ]
+      }
+    }
+  }
+}

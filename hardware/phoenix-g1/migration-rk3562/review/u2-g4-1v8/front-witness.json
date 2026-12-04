@@ -1,0 +1,1301 @@
+{
+  "objects": {
+    "DQ3_A_trace": {
+      "uuid": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+      "net": "LPDDR4_DQ3_A",
+      "position_start_mm": [
+        26.4,
+        5.425
+      ],
+      "end_mm": [
+        26.8,
+        5.75
+      ]
+    },
+    "DQ3_A_via": {
+      "uuid": "74317f14-1783-411f-a21e-62a1a2da173a",
+      "net": "LPDDR4_DQ3_A",
+      "position_start_mm": [
+        26.8,
+        5.75
+      ],
+      "end_mm": [
+        26.8,
+        5.75
+      ]
+    },
+    "DQ4_A_trace": {
+      "uuid": "b3cc0c4b-d712-460b-8729-b77915f1f058",
+      "net": "LPDDR4_DQ4_A",
+      "position_start_mm": [
+        28.0,
+        5.425
+      ],
+      "end_mm": [
+        28.4,
+        5.75
+      ]
+    },
+    "DQ4_A_via": {
+      "uuid": "c326dc36-c790-4cb1-be04-918f5ce42317",
+      "net": "LPDDR4_DQ4_A",
+      "position_start_mm": [
+        28.4,
+        5.75
+      ],
+      "end_mm": [
+        28.4,
+        5.75
+      ]
+    },
+    "U2.F2": {
+      "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+      "net": "LPDDR4_DQ3_A",
+      "position_start_mm": [
+        26.4,
+        5.425
+      ],
+      "end_mm": null
+    },
+    "U2.F3": {
+      "uuid": "eee90ac6-8ba8-4a24-b2a2-2dbf57261966",
+      "net": "+1V1_LPDDR4",
+      "position_start_mm": [
+        27.2,
+        5.425
+      ],
+      "end_mm": null
+    },
+    "U2.F4": {
+      "uuid": "93d1c3e7-5ccb-4600-a08a-cf53929a61c2",
+      "net": "LPDDR4_DQ4_A",
+      "position_start_mm": [
+        28.0,
+        5.425
+      ],
+      "end_mm": null
+    },
+    "U2.G2": {
+      "uuid": "d8b93f71-54d3-4786-afed-fe0c084f4ed3",
+      "net": "+1V1_LPDDR4",
+      "position_start_mm": [
+        26.4,
+        6.075
+      ],
+      "end_mm": null
+    },
+    "U2.G3": {
+      "uuid": "08529fcc-0f16-494a-83c0-42a341704673",
+      "net": "GND",
+      "position_start_mm": [
+        27.2,
+        6.075
+      ],
+      "end_mm": null
+    },
+    "U2.H3": {
+      "uuid": "feeee3ac-d158-4a4c-9fb1-28202953d930",
+      "net": "",
+      "position_start_mm": [
+        27.2,
+        6.725
+      ],
+      "end_mm": null
+    },
+    "U2.H4": {
+      "uuid": "40965ce0-0ff2-4201-bd11-78afc59cc8bb",
+      "net": "LPDDR4_CS0N_A",
+      "position_start_mm": [
+        28.0,
+        6.725
+      ],
+      "end_mm": null
+    },
+    "U2.F1": {
+      "uuid": "02dd412f-9e0e-42f8-9afa-03005ff2b776",
+      "net": "+1V8_SYS",
+      "position_start_mm": [
+        25.6,
+        5.425
+      ],
+      "end_mm": null
+    },
+    "U2.G4": {
+      "uuid": "ad9e54e4-db68-488f-80d6-79745cbbe602",
+      "net": "+1V8_SYS",
+      "position_start_mm": [
+        28.0,
+        6.075
+      ],
+      "end_mm": null
+    }
+  },
+  "front_only_profiles": [
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [],
+      "front_cells": 901,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 1.0012492197250393,
+      "nearest_cell_xy_mm": [
+        [
+          27.225,
+          5.75
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.069896,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "net": "LPDDR4_DQ3_A",
+          "label": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        },
+        {
+          "uuid": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "net": "LPDDR4_DQ3_A",
+          "label": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ3_A_trace"
+      ],
+      "front_cells": 901,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 1.0012492197250393,
+      "nearest_cell_xy_mm": [
+        [
+          27.225,
+          5.75
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.069896,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "net": "LPDDR4_DQ3_A",
+          "label": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ3_A_via"
+      ],
+      "front_cells": 930,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 0.7504165509901818,
+      "nearest_cell_xy_mm": [
+        [
+          26.975,
+          5.675
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.055518,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "net": "LPDDR4_DQ3_A",
+          "label": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ4_A_trace"
+      ],
+      "front_cells": 901,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 1.0012492197250393,
+      "nearest_cell_xy_mm": [
+        [
+          27.225,
+          5.75
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.069896,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "net": "LPDDR4_DQ3_A",
+          "label": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        },
+        {
+          "uuid": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "net": "LPDDR4_DQ3_A",
+          "label": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ4_A_via"
+      ],
+      "front_cells": 1098,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 1.0012492197250393,
+      "nearest_cell_xy_mm": [
+        [
+          27.225,
+          5.75
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.069896,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "net": "LPDDR4_DQ3_A",
+          "label": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        },
+        {
+          "uuid": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "net": "LPDDR4_DQ3_A",
+          "label": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ3_A_trace",
+        "DQ3_A_via"
+      ],
+      "front_cells": 1407,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 0.25495097567963926,
+      "nearest_cell_xy_mm": [
+        [
+          26.475,
+          5.75
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.090481,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "f978a1c4-01c9-4f4c-9c67-69e8a257f7e1",
+          "net": "+1V1_LPDDR4",
+          "label": "f978a1c4-01c9-4f4c-9c67-69e8a257f7e1",
+          "gap_mm": 0.192956,
+          "required_gap_mm": 0.2
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ3_A_trace",
+        "DQ4_A_trace"
+      ],
+      "front_cells": 901,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 1.0012492197250393,
+      "nearest_cell_xy_mm": [
+        [
+          27.225,
+          5.75
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.069896,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "net": "LPDDR4_DQ3_A",
+          "label": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ3_A_trace",
+        "DQ4_A_via"
+      ],
+      "front_cells": 1098,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 1.0012492197250393,
+      "nearest_cell_xy_mm": [
+        [
+          27.225,
+          5.75
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.069896,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "net": "LPDDR4_DQ3_A",
+          "label": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ3_A_via",
+        "DQ4_A_trace"
+      ],
+      "front_cells": 930,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 0.7504165509901818,
+      "nearest_cell_xy_mm": [
+        [
+          26.975,
+          5.675
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.055518,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "net": "LPDDR4_DQ3_A",
+          "label": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ3_A_via",
+        "DQ4_A_via"
+      ],
+      "front_cells": 1127,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 0.7504165509901818,
+      "nearest_cell_xy_mm": [
+        [
+          26.975,
+          5.675
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.055518,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "net": "LPDDR4_DQ3_A",
+          "label": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ4_A_trace",
+        "DQ4_A_via"
+      ],
+      "front_cells": 1336,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 1.0012492197250393,
+      "nearest_cell_xy_mm": [
+        [
+          27.225,
+          5.75
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.069896,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "net": "LPDDR4_DQ3_A",
+          "label": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        },
+        {
+          "uuid": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "net": "LPDDR4_DQ3_A",
+          "label": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ3_A_trace",
+        "DQ3_A_via",
+        "DQ4_A_trace"
+      ],
+      "front_cells": 1407,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 0.25495097567963926,
+      "nearest_cell_xy_mm": [
+        [
+          26.475,
+          5.75
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.090481,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "f978a1c4-01c9-4f4c-9c67-69e8a257f7e1",
+          "net": "+1V1_LPDDR4",
+          "label": "f978a1c4-01c9-4f4c-9c67-69e8a257f7e1",
+          "gap_mm": 0.192956,
+          "required_gap_mm": 0.2
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ3_A_trace",
+        "DQ3_A_via",
+        "DQ4_A_via"
+      ],
+      "front_cells": 1604,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 0.25495097567963926,
+      "nearest_cell_xy_mm": [
+        [
+          26.475,
+          5.75
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.090481,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "f978a1c4-01c9-4f4c-9c67-69e8a257f7e1",
+          "net": "+1V1_LPDDR4",
+          "label": "f978a1c4-01c9-4f4c-9c67-69e8a257f7e1",
+          "gap_mm": 0.192956,
+          "required_gap_mm": 0.2
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ3_A_trace",
+        "DQ4_A_trace",
+        "DQ4_A_via"
+      ],
+      "front_cells": 1336,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 1.0012492197250393,
+      "nearest_cell_xy_mm": [
+        [
+          27.225,
+          5.75
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.069896,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "net": "LPDDR4_DQ3_A",
+          "label": "74317f14-1783-411f-a21e-62a1a2da173a",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ3_A_via",
+        "DQ4_A_trace",
+        "DQ4_A_via"
+      ],
+      "front_cells": 1365,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 0.7504165509901818,
+      "nearest_cell_xy_mm": [
+        [
+          26.975,
+          5.675
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.055518,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "net": "LPDDR4_DQ3_A",
+          "label": "56e35d49-820f-4fac-b715-5ea77a2bcbc5",
+          "gap_mm": 0.0,
+          "required_gap_mm": 0.0762
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": false,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ3_A_trace",
+        "DQ3_A_via",
+        "DQ4_A_trace",
+        "DQ4_A_via"
+      ],
+      "front_cells": 1842,
+      "powered_front_cells": 2637,
+      "nearest_cell_distance_mm": 0.25495097567963926,
+      "nearest_cell_xy_mm": [
+        [
+          26.475,
+          5.75
+        ],
+        [
+          26.225,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [
+        {
+          "uuid": "130c0ef4-aa63-4cbd-9637-524269c6244f",
+          "net": "LPDDR4_DQ3_A",
+          "label": "U2.F2",
+          "gap_mm": 0.090481,
+          "required_gap_mm": 0.1
+        },
+        {
+          "uuid": "f978a1c4-01c9-4f4c-9c67-69e8a257f7e1",
+          "net": "+1V1_LPDDR4",
+          "label": "f978a1c4-01c9-4f4c-9c67-69e8a257f7e1",
+          "gap_mm": 0.192956,
+          "required_gap_mm": 0.2
+        }
+      ],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": true,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ3_A_trace",
+        "DQ3_A_via"
+      ],
+      "front_cells": 1464,
+      "powered_front_cells": 2685,
+      "nearest_cell_distance_mm": 0.10307764064044152,
+      "nearest_cell_xy_mm": [
+        [
+          26.4,
+          5.725
+        ],
+        [
+          26.3,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": true,
+      "grid_mm": 0.025,
+      "virtually_omitted": [
+        "DQ3_A_trace",
+        "DQ3_A_via",
+        "DQ4_A_trace",
+        "DQ4_A_via"
+      ],
+      "front_cells": 1915,
+      "powered_front_cells": 2685,
+      "nearest_cell_distance_mm": 0.10307764064044152,
+      "nearest_cell_xy_mm": [
+        [
+          26.4,
+          5.725
+        ],
+        [
+          26.3,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": true,
+      "grid_mm": 0.0125,
+      "virtually_omitted": [
+        "DQ3_A_trace",
+        "DQ3_A_via",
+        "DQ4_A_trace",
+        "DQ4_A_via"
+      ],
+      "front_cells": 7678,
+      "powered_front_cells": 10630,
+      "nearest_cell_distance_mm": 0.09100137361600648,
+      "nearest_cell_xy_mm": [
+        [
+          26.3875,
+          5.725
+        ],
+        [
+          26.3,
+          5.7
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [],
+      "route": null
+    },
+    {
+      "experimental_ddr_pad_rule": true,
+      "grid_mm": 0.00625,
+      "virtually_omitted": [
+        "DQ3_A_trace",
+        "DQ3_A_via",
+        "DQ4_A_trace",
+        "DQ4_A_via"
+      ],
+      "front_cells": 73544,
+      "powered_front_cells": 73544,
+      "nearest_cell_distance_mm": 0.0,
+      "nearest_cell_xy_mm": [
+        [
+          24.26875,
+          4.30625
+        ],
+        [
+          24.26875,
+          4.30625
+        ]
+      ],
+      "closest_bridge_copper_clearance_violations": [],
+      "route": {
+        "segments": [
+          [
+            "F.Cu",
+            [
+              27.81875,
+              5.99375
+            ],
+            [
+              27.8,
+              5.975
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.8,
+              5.975
+            ],
+            [
+              27.7875,
+              5.975
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.7875,
+              5.975
+            ],
+            [
+              27.6375,
+              5.825
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.6375,
+              5.825
+            ],
+            [
+              27.4,
+              5.825
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.4,
+              5.825
+            ],
+            [
+              27.39375,
+              5.81875
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.39375,
+              5.81875
+            ],
+            [
+              27.3875,
+              5.81875
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.3875,
+              5.81875
+            ],
+            [
+              27.375,
+              5.80625
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.375,
+              5.80625
+            ],
+            [
+              27.36875,
+              5.80625
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.36875,
+              5.80625
+            ],
+            [
+              27.35625,
+              5.79375
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.35625,
+              5.79375
+            ],
+            [
+              27.35,
+              5.79375
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.35,
+              5.79375
+            ],
+            [
+              27.34375,
+              5.7875
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.34375,
+              5.7875
+            ],
+            [
+              27.3375,
+              5.7875
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.3375,
+              5.7875
+            ],
+            [
+              27.33125,
+              5.78125
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.33125,
+              5.78125
+            ],
+            [
+              27.31875,
+              5.78125
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.31875,
+              5.78125
+            ],
+            [
+              27.3125,
+              5.775
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.3125,
+              5.775
+            ],
+            [
+              27.3,
+              5.775
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.3,
+              5.775
+            ],
+            [
+              27.29375,
+              5.76875
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.29375,
+              5.76875
+            ],
+            [
+              27.28125,
+              5.76875
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.28125,
+              5.76875
+            ],
+            [
+              27.275,
+              5.7625
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.275,
+              5.7625
+            ],
+            [
+              27.2375,
+              5.7625
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.2375,
+              5.7625
+            ],
+            [
+              27.23125,
+              5.75625
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              27.23125,
+              5.75625
+            ],
+            [
+              26.475,
+              5.75625
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.475,
+              5.75625
+            ],
+            [
+              26.46875,
+              5.75
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.46875,
+              5.75
+            ],
+            [
+              26.4625,
+              5.75
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.4625,
+              5.75
+            ],
+            [
+              26.45625,
+              5.74375
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.45625,
+              5.74375
+            ],
+            [
+              26.45,
+              5.74375
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.45,
+              5.74375
+            ],
+            [
+              26.44375,
+              5.7375
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.44375,
+              5.7375
+            ],
+            [
+              26.43125,
+              5.7375
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.43125,
+              5.7375
+            ],
+            [
+              26.425,
+              5.73125
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.425,
+              5.73125
+            ],
+            [
+              26.4125,
+              5.73125
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.4125,
+              5.73125
+            ],
+            [
+              26.40625,
+              5.725
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.40625,
+              5.725
+            ],
+            [
+              26.39375,
+              5.725
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.39375,
+              5.725
+            ],
+            [
+              26.3875,
+              5.71875
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.3875,
+              5.71875
+            ],
+            [
+              26.3625,
+              5.71875
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.3625,
+              5.71875
+            ],
+            [
+              26.35625,
+              5.7125
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.35625,
+              5.7125
+            ],
+            [
+              26.3125,
+              5.7125
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.3125,
+              5.7125
+            ],
+            [
+              26.30625,
+              5.70625
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.30625,
+              5.70625
+            ],
+            [
+              26.0625,
+              5.70625
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              26.0625,
+              5.70625
+            ],
+            [
+              25.88125,
+              5.525
+            ]
+          ]
+        ],
+        "vias_mm": []
+      }
+    }
+  ]
+}
