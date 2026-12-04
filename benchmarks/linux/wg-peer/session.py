@@ -52,8 +52,11 @@ def wait_for(check, seconds):
 if Path("/proc/device-tree/model").read_bytes().rstrip(b"\0") != b"Radxa ROCK 4C+":
     raise SystemExit("unexpected board")
 was_direct = bool(api("status").get("direct"))
-if not was_direct and not (pq and api("vpn").get("state") == "blocked"):
-    raise SystemExit("expected direct mode" + (" or blocked" if pq else ""))
+# A VPN left on (`resume`, release 0.6.1+) comes back by itself once the
+# original vault is restored and the service restarts at the end.
+was_on = bool(api("vpn").get("resume"))
+if not was_direct and not (pq and (was_on or api("vpn").get("state") == "blocked")):
+    raise SystemExit("expected direct mode" + (" or blocked or VPN on" if pq else ""))
 if pq and not api("capabilities").get("pq_rosenpass"):
     raise SystemExit("release without Rosenpass")
 if "--check" in options:
@@ -144,4 +147,12 @@ finally:
         api("vpn", {"action": "direct"})
         wait_for(lambda: api("status").get("direct"), 30)
     backup.unlink()
-    print("original profile restored, " + ("direct mode" if was_direct else "traffic blocked"), flush=True)
+    if was_on and not was_direct:
+        try:
+            wait_for(lambda: api("status").get("vpn_up"), 90)
+            ending = "VPN resumed"
+        except TimeoutError:
+            ending = "VPN not resumed within 90 s (still retrying, traffic blocked)"
+    else:
+        ending = "direct mode" if was_direct else "traffic blocked"
+    print("original profile restored, " + ending, flush=True)

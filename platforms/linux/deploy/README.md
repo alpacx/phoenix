@@ -52,9 +52,11 @@ I profili STA sono keyfile senza password, con SSID codificato come byte decimal
 non richiedono `nmcli --offline`. La password resta nel file privato temporaneo
 passato con `passwd-file`, eliminato anche in caso di errore.
 
-Dopo ogni avvio il traffico è bloccato, selezione Ethernet; il pannello deve
-richiedere esplicitamente connessione VPN o uscita diretta. Credenziali salvate
-non autorizzano un fallback automatico. Il vecchio HTTP monoprocesso resta
+Dopo ogni avvio il traffico è bloccato, selezione Ethernet. Una VPN lasciata
+attiva dall'utente (`resume`) viene ricollegata dal worker al primo ciclo,
+restando bloccata fino all'handshake; disconnessa o in uscita diretta, il
+pannello deve richiederla di nuovo. Credenziali salvate non autorizzano mai
+un fallback diretto. Il vecchio HTTP monoprocesso resta
 solo uno strumento locale di sviluppo, non l'unità installata.
 
 ## Accesso HTTPS

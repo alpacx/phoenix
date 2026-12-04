@@ -135,6 +135,8 @@ fn attach(controller: &mut Controller, config: &Value, state_dir: &Path, owned: 
     }
     // Remote access server (if saved enabled); its failures stay in its status.
     controller.server_restore();
+    // VPN left on by the user: first attempt at the next tick (still blocked).
+    controller.vpn_restore();
     run.optional(&["nft", "delete", "table", "inet", "phoenix_stop"])?;
     set_forwarding("1")
 }

@@ -57,6 +57,12 @@ Il controllo IP usa solo il tunnel e non effettua fallback sull'uplink.
 `next_rotation_seconds` è zero quando il timer non è attivo; controllare anche
 `rotation`, `enabled` e `state`. Il timer parte dal tunnel connesso.
 
+Linux: `resume` (GET vpn) indica se la VPN torna da sola dopo riavvio o
+aggiornamento. Diventa true con `wireguard`, `nordvpn`, `connect`, `rotate`
+e false con `disconnect` e `direct`; arresto e riavvio non lo cambiano. Al
+riavvio il traffico resta bloccato fino all'handshake, con i ritentativi
+5–60 s; la modalità diretta non viene mai ripresa.
+
 NVS conserva profilo VPN, chiave NordVPN, modalità diretta e preferenze di
 rotazione. Il token NordVPN viene scartato dopo lo scambio HTTPS. Namespace
 `phoenix` conserva hash del token admin e policy; `vpn_manager` il profilo.

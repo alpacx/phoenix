@@ -78,7 +78,9 @@ e nuovi comandi. L'updater separato ferma frontend e worker, cambia symlink, li 
 controlla /healthz via HTTPS sulla loopback per massimo 30 secondi, inclusa identità della
 release. Se fallisce torna alla precedente. Questa prova controlla l'avvio del
 servizio, NON navigazione, radio, VPN, performance o compatibilità dei dati.
-Il gateway riparte bloccato: riconnettere esplicitamente la VPN dal pannello.
+Il gateway riparte bloccato; una VPN lasciata attiva si ricollega da sola
+(release 0.6.1+, dopo una prima connessione dal pannello con quella release),
+la modalità diretta va scelta di nuovo dal pannello.
 
 La recovery viene eseguita prima del servizio al boot e dopo un fallimento
 dell'updater. Uno switch interrotto torna alla precedente release. Il bootstrap

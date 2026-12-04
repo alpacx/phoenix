@@ -171,7 +171,8 @@ impl Controller {
             server: Mutex::new(Server::load(directory)?),
             clock,
         };
-        // Reboot always starts blocked; explicit connect restores the saved profile.
+        // Every start is blocked; vpn_restore() may then schedule a reconnect
+        // of the VPN the user left on, which stays blocked until its handshake.
         if let Some(runtime) = &controller.runtime {
             runtime.block(&controller.policy()?)?;
         }
@@ -475,6 +476,41 @@ impl Controller {
         }
     }
 
+    /// Startup, after `pq` is attached: resume the VPN the user left on
+    /// (saved `resume`, like the ESP32's persisted `enabled`). Only schedules
+    /// the first attempt for the next tick, so failures follow the usual
+    /// blocked state and 5–60 s backoff. Direct mode is never resumed; a
+    /// strict post-quantum profile without Rosenpass stays blocked.
+    pub fn vpn_restore(&self) {
+        if self.runtime.is_none() {
+            return;
+        }
+        let now = self.now();
+        let mut st = self.st();
+        let resume = st.settings.get("resume").and_then(Value::as_bool).unwrap_or(false);
+        let pq_ready = st.settings.get("pq").is_none() || self.pq.is_some();
+        if resume && matches!(st.provider(), "wireguard" | "nordvpn") && pq_ready {
+            st.want_connected = true;
+            st.retry_at = Some(now);
+        }
+    }
+
+    /// Persists whether the VPN comes back after a restart. Shutdown never
+    /// calls it: only an explicit command changes the user's choice.
+    fn remember(&self, resume: bool) -> Result<()> {
+        let mut settings = {
+            let st = self.st();
+            if st.provider().is_empty() || st.settings.get("resume").and_then(Value::as_bool) == Some(resume) {
+                return Ok(());
+            }
+            st.settings.clone()
+        };
+        settings.insert("resume".into(), json!(resume));
+        self.vault.save(&Value::Object(settings.clone()))?;
+        self.st().settings = settings;
+        Ok(())
+    }
+
     pub fn shutdown(&self) {
         self.measurement.cancel();
         let _op = self.lock_op();
@@ -689,7 +725,7 @@ impl Controller {
             "wireguard" => {
                 let profile = json::field(body, "profile")?.as_str().ok_or_else(|| Error::Invalid("invalid_profile".into()))?;
                 let pq = self.check_pq(&wireguard::parse(profile)?, body.get("pq"))?;
-                let mut settings = json!({"provider": "wireguard", "profile": profile, "rotation": false});
+                let mut settings = json!({"provider": "wireguard", "profile": profile, "rotation": false, "resume": true});
                 if let (Some(pq), Some(object)) = (pq, settings.as_object_mut()) {
                     object.insert("pq".into(), pq);
                 }
@@ -712,7 +748,8 @@ impl Controller {
                 };
                 wireguard::key(&private)?;
                 let settings = json!({"provider": "nordvpn", "nord_key": private, "country": fixed,
-                                      "rotation": rotation, "interval": interval, "exclude_restricted": exclude});
+                                      "rotation": rotation, "interval": interval, "exclude_restricted": exclude,
+                                      "resume": true});
                 self.vault.save(&settings)?;
                 self.st().settings = settings.as_object().cloned().unwrap_or_default();
                 self.connect_now()?;
@@ -721,6 +758,7 @@ impl Controller {
                 if action == "rotate" && self.st().provider() != "nordvpn" {
                     return invalid("nordvpn_required");
                 }
+                self.remember(true)?;
                 self.connect_now()?;
             }
             "verify_exit" => {
@@ -741,6 +779,10 @@ impl Controller {
                     let mut st = self.st();
                     st.want_connected = false;
                     st.retry_at = None;
+                }
+                // Stays off after a restart (forget clears the vault below).
+                if action != "forget" {
+                    self.remember(false)?;
                 }
                 runtime.block(&self.policy()?)?;
                 {
@@ -1044,6 +1086,7 @@ impl Controller {
             "next_rotation_seconds": st.timer.remaining(), "exit_ip": st.exit_ip, "exit_country": st.exit_country,
             "api_verified": st.api_verified, "endpoint": endpoint, "profile_notes": notes,
             "profile_details": details, "peers": peers, "pq": pq_status,
+            "resume": st.raw("resume", json!(false)),
         })
     }
 }
@@ -1241,6 +1284,62 @@ mod tests {
         restarted.command(&json!({"action": "forget"})).unwrap();
         let saved = std::fs::read_to_string(dir.path().join("vpn-private.json")).unwrap();
         assert!(!saved.contains("profile"));
+    }
+
+    /// Only a VPN the user left on comes back after a restart, and only
+    /// through the blocked state and the next tick; disconnect and direct
+    /// are remembered as off, direct is never resumed, vaults saved before
+    /// `resume` existed and strict post-quantum without Rosenpass stay blocked.
+    #[test]
+    fn restart_resumes_only_a_vpn_left_on() {
+        let dir = TempDir::new();
+        let wall = Arc::new(AtomicU64::new(1010));
+        let mono = Arc::new(AtomicU64::new(100));
+        let start = || controller(&dir, Some(runtime(runner(None), &wall)), &mono, json!([]));
+        let mode = |c: &Controller| c.runtime.as_ref().unwrap().mode();
+        let vault = Vault::new(dir.path());
+        let pq = json!({"provider": "wireguard", "profile": profile(), "rotation": false, "resume": true, "pq": {"endpoint": "192.0.2.1:9999"}});
+        vault.save(&pq).unwrap();
+        let no_rosenpass = start();
+        no_rosenpass.vpn_restore();
+        no_rosenpass.tick().unwrap();
+        assert!(!no_rosenpass.st().want_connected && !no_rosenpass.st().enabled);
+        vault.save(&json!({"provider": "wireguard", "profile": profile(), "rotation": false})).unwrap();
+        let old = start();
+        old.vpn_restore();
+        old.tick().unwrap();
+        assert!(!old.st().want_connected && !old.st().enabled);
+        assert_eq!((mode(&old), old.vpn_status()["resume"].clone()), (Mode::Blocked, json!(false)));
+        old.command(&json!({"action": "connect"})).unwrap();
+        assert_eq!(old.vpn_status()["resume"], true);
+        assert_eq!(vault.load().unwrap()["resume"], true);
+        old.shutdown();
+        assert_eq!(vault.load().unwrap()["resume"], true, "shutdown is not a user choice");
+        let resumed = start();
+        resumed.vpn_restore();
+        assert!(resumed.st().want_connected && !resumed.st().enabled);
+        assert_eq!(mode(&resumed), Mode::Blocked, "nothing forwarded before the reconnect");
+        resumed.tick().unwrap();
+        resumed.tick().unwrap();
+        assert_eq!((mode(&resumed), resumed.vpn_status()["state"].clone()), (Mode::Vpn, json!("connected")));
+        assert_eq!(resumed.st().settings["profile"], profile());
+        resumed.command(&json!({"action": "disconnect"})).unwrap();
+        assert_eq!(vault.load().unwrap()["resume"], false);
+        resumed.shutdown();
+        let off = start();
+        off.vpn_restore();
+        off.tick().unwrap();
+        assert!(!off.st().want_connected && !off.st().enabled);
+        assert_eq!(mode(&off), Mode::Blocked);
+        off.command(&json!({"action": "connect"})).unwrap();
+        off.command(&json!({"action": "direct"})).unwrap();
+        assert_eq!((mode(&off), vault.load().unwrap()["resume"].clone()), (Mode::Direct, json!(false)));
+        off.shutdown();
+        let after_direct = start();
+        after_direct.vpn_restore();
+        after_direct.tick().unwrap();
+        assert!(!after_direct.st().want_connected);
+        assert_eq!(mode(&after_direct), Mode::Blocked);
     }
 
     #[test]

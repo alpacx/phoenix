@@ -3,8 +3,9 @@
 Starts `phoenix control` (root) and `phoenix frontend` (phoenix-web) exactly as
 the systemd units do, drives them only through HTTPS, checks real packets
 (blocked, direct NAT, ordered deny, inbound forwarding with default deny and
-source restriction, WireGuard tunnel with a real handshake, tunnel loss
-without direct fallback, disconnect, imported wg-quick profiles: IPv6 parts and
+source restriction, WireGuard tunnel with a real handshake, resumed after a
+worker restart while left on, tunnel loss without direct fallback, disconnect
+remembered across a restart, imported wg-quick profiles: IPv6 parts and
 PostUp ignored, PresharedKey, rejection codes, split AllowedIPs without direct
 fallback and DNS warning; multiple peers: a failover group whose dead first
 member is replaced by a live alternate, and a second site peer used together
@@ -250,6 +251,13 @@ def scenario(gateway, client, peer, api, names, full, peer2=None):
     wait_for(lambda: api('GET', '/api/v1/vpn/history')[1]['entries'], 5, 'history not recorded')
     assert 'PrivateKey' not in json.dumps(vpn) and private_gateway not in json.dumps(api('GET', '/api/v1/status')[1])
     print('Packets via API: WireGuard tunnel, real handshake, history, no key exposure PASS')
+    # Restart (update, reboot) with the VPN left on: the saved tunnel comes back.
+    assert vpn['resume'] is True, vpn
+    restart_worker(gateway)
+    assert vpn_state(api) != 'direct'
+    wait_for(lambda: vpn_state(api) == 'connected', 30, 'VPN left on not resumed after a worker restart')
+    assert reachable(client, 'http://10.77.0.1:8000'), 'tunnel traffic failed after the resume'
+    print('Packets via API: VPN left on resumes after a worker restart PASS')
     lose_tunnel(gateway, peer)
     wait_for(lambda: vpn_state(api) != 'connected', 10, 'tunnel loss not detected')
     for _ in range(3):
@@ -265,6 +273,13 @@ def scenario(gateway, client, peer, api, names, full, peer2=None):
     assert not reachable(client, 'http://192.0.2.20:8000'), 'disconnect left forwarding open'
     assert not reachable(client, 'http://10.77.0.1:8000'), 'disconnect left tunnel open'
     print('Packets via API: disconnect blocks without direct fallback PASS')
+    restart_worker(gateway)
+    time.sleep(3)
+    vpn = api('GET', '/api/v1/vpn', expect=200)[1]
+    assert vpn['state'] == 'blocked' and vpn['resume'] is False, vpn
+    assert not reachable(client, 'http://10.77.0.1:8000'), 'disconnected VPN resumed after a worker restart'
+    assert not reachable(client, 'http://192.0.2.20:8000'), 'forwarding open after a worker restart'
+    print('Packets via API: disconnect remembered across a worker restart PASS')
     imported_profiles(gateway, client, peer, api)
     if peer2:
         multiple_peers(gateway, client, peer, peer2, api)

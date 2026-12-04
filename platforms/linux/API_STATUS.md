@@ -19,7 +19,10 @@ Azioni VPN: wireguard, nordvpn, connect, disconnect, direct, forget, rotate,
 catalog_test, verify_exit. Verifica IP vincolata a phwg0, senza proxy ambiente
 o fallback in chiaro. NordVPN API/account NON provati con un abbonamento Linux.
 
-Divergenze: default post-reboot bloccato anche con credenziali salvate;
+Divergenze: al riavvio (anche dopo un aggiornamento) torna solo una VPN
+lasciata attiva (`resume` in GET vpn, salvato con il profilo), passando dal
+blocco fino all'handshake; la modalità diretta non viene ripresa, a
+differenza di ESP32; un profilo post-quantum senza Rosenpass resta bloccato;
 ritentativi automatici con backoff 5–60 secondi, senza fallback geografico. Contatori riferiti al ruleset
 corrente e azzerati quando viene sostituito. `heap_free` riporta MemAvailable
 Linux per compatibilità UI, non heap embedded. `malformed_counter_available`
