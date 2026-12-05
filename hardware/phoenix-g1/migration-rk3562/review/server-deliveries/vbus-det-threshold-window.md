@@ -1,0 +1,8 @@
+PRONTO  
+Analisi completata per R1505.2, R1506.1, C1503.1 e U1.1P14. Verificati commit padre, hash LCSC, geometria e DRC archiviato. Chiusure fisiche **0**, come previsto dalla prenotazione di sola analisi.
+
+- Il DRC archiviato conferma una sola apertura su `SOC_VBUS_DET`, dal tronco F.Cu a (37,000; 34,400) mm a U1.1P14 a (46,900; 23,900) mm. Il checkpoint riporta 289 unioni aperte, 121 firme DRC e 917 coppie verificate più quattro del selettore USB. KiCad non era disponibile per rieseguire il DRC.
+- Con i valori attuali, soglie ipotizzate di 2,7/0,8 V e leakage di ±1 µA, i margini minimi sono **+49,2/+707,6 mV**. Con 5 pF di raccordo, i ritardi massimi sono **47 425/17 484 µs**. Il budget del raccordo è **6 876 pF** con una finestra di 50 ms dal gradino di +3V3_IO. La finestra da 20 ms fallisce già a 0 pF.
+- A SoC spento, con +3V3_IO ancora a 3,465 V, il modello stima fino a **35,23 µA** di iniezione continua con clamp ideale a 0 V. La scelta dei valori richiede soglie, leakage e limiti d’iniezione specifici di U1.1P14. Se +3V3_IO resta alto dopo il distacco, nessuna delle combinazioni studiate rileva l’assenza di VBUS.
+
+Il replay riproduce la tabella completa. I tre file di consegna restano locali, senza commit o push. [Relazione](hardware/phoenix-g1/migration-rk3562/review/vbus-det-threshold-window/README.md) · [Tabella](hardware/phoenix-g1/migration-rk3562/review/vbus-det-threshold-window/results.json) · [Replay](hardware/phoenix-g1/migration-rk3562/review/vbus-det-threshold-window/replay.py)

@@ -1,0 +1,1330 @@
+{
+  "geometry": {
+    "pcb_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+    "manifest_sha256": "f0d655603dd0af84291cf25dcc07998140461684946d1e71ff9e97dfc0e130fe",
+    "pads": {
+      "R1506.1": {
+        "value": "1M 1%",
+        "net": "SOC_VBUS_DET",
+        "uuid": "dd014a17-2da5-43c4-b92b-0705b004a231",
+        "xy_mm": [
+          37.0,
+          34.4
+        ]
+      },
+      "R1506.2": {
+        "value": "1M 1%",
+        "net": "GND",
+        "uuid": "d3eebdcb-ce0f-40fd-a429-64f277a2fa83",
+        "xy_mm": [
+          38.02,
+          34.4
+        ]
+      },
+      "C1503.1": {
+        "value": "100n",
+        "net": "SOC_VBUS_DET",
+        "uuid": "8adb01c5-f99d-47a3-a2e3-798884037253",
+        "xy_mm": [
+          35.98,
+          34.4
+        ]
+      },
+      "C1503.2": {
+        "value": "100n",
+        "net": "GND",
+        "uuid": "29820527-47da-4bbd-b11d-6f8c03e6d4cb",
+        "xy_mm": [
+          35.02,
+          34.4
+        ]
+      },
+      "U1.1P14": {
+        "value": "RK3562",
+        "net": "SOC_VBUS_DET",
+        "uuid": "57a4af79-0006-40e1-aea1-f510a5cceeb9",
+        "xy_mm": [
+          46.9,
+          23.9
+        ]
+      },
+      "R1505.1": {
+        "value": "100k 1%",
+        "net": "+3V3_IO",
+        "uuid": "e6672540-5a36-42b8-bb88-322ba4b13ff4",
+        "xy_mm": [
+          35.99,
+          35.5
+        ]
+      },
+      "R1505.2": {
+        "value": "100k 1%",
+        "net": "SOC_VBUS_DET",
+        "uuid": "c34fbd40-0a0a-4c15-b841-e85530b8b5ac",
+        "xy_mm": [
+          37.01,
+          35.5
+        ]
+      }
+    },
+    "segments_xy_mm": [
+      [
+        [
+          37.0,
+          34.4
+        ],
+        [
+          35.98,
+          34.4
+        ]
+      ],
+      [
+        [
+          37.01,
+          35.5
+        ],
+        [
+          37.0,
+          34.4
+        ]
+      ]
+    ],
+    "gap_drc": [
+      {
+        "description": "Pista [SOC_VBUS_DET] su F.Cu, lung. 1.0200 mm",
+        "pos": {
+          "x": 37.0,
+          "y": 34.4
+        },
+        "uuid": "0e004bfd-af06-4ab3-944e-57be16370725"
+      },
+      {
+        "description": "Piazzola 1P14 [SOC_VBUS_DET] di U1 su F.Cu",
+        "pos": {
+          "x": 46.9,
+          "y": 23.9
+        },
+        "uuid": "57a4af79-0006-40e1-aea1-f510a5cceeb9"
+      }
+    ],
+    "straight_lower_bound_mm": 14.43121616496683,
+    "orthogonal_reference_mm": 20.4,
+    "open_joins": 289,
+    "open_nets": 189,
+    "actual_closures": 0,
+    "archived_drc_signatures": 121,
+    "archived_layout_pairs": 917,
+    "archived_selector_pairs": 4
+  },
+  "inputs": {
+    "rail_on_V": [
+      3.135,
+      3.465
+    ],
+    "resistor_tolerance": 0.0165,
+    "fixed_parasitic_pF": 20,
+    "route_sweep_pF": [
+      0,
+      5,
+      50
+    ],
+    "c1503_low_factor": 0.3825,
+    "c1503_high_factor": 1.265
+  },
+  "powered": [
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 0,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": 141.333,
+      "min_low_margin_mV": 800.0,
+      "nominal_rise_us": 20936.778,
+      "nominal_fall_us": 12018.365,
+      "rise_bound_us": [
+        35085.432,
+        35086.818,
+        35099.297
+      ],
+      "fall_bound_us": [
+        16058.43,
+        16059.064,
+        16064.776
+      ],
+      "route_max_pF": {
+        "20": -54398.9,
+        "50": 53782.76,
+        "100": 234085.51
+      },
+      "max_sink_uA_for_dc_high": 1.534,
+      "max_source_uA_for_dc_low": 8.657,
+      "max_input_voltage_V": 3.159324,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": 49.205,
+      "min_low_margin_mV": 707.591,
+      "nominal_rise_us": 20936.778,
+      "nominal_fall_us": 12018.365,
+      "rise_bound_us": [
+        47422.686,
+        47424.56,
+        47441.427
+      ],
+      "fall_bound_us": [
+        17483.395,
+        17484.086,
+        17490.304
+      ],
+      "route_max_pF": {
+        "20": -73161.57,
+        "50": 6876.07,
+        "100": 140272.14
+      },
+      "max_sink_uA_for_dc_high": 1.534,
+      "max_source_uA_for_dc_low": 8.657,
+      "max_input_voltage_V": 3.248998,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 5,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": -319.307,
+      "min_low_margin_mV": 337.955,
+      "nominal_rise_us": 20936.778,
+      "nominal_fall_us": 12018.365,
+      "rise_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "fall_bound_us": [
+        26098.527,
+        26099.558,
+        26108.841
+      ],
+      "route_max_pF": {
+        "20": null,
+        "50": null,
+        "100": null
+      },
+      "max_sink_uA_for_dc_high": 1.534,
+      "max_source_uA_for_dc_low": 8.657,
+      "max_input_voltage_V": 3.612045,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.9,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": -150.795,
+      "min_low_margin_mV": 707.591,
+      "nominal_rise_us": 30926.16,
+      "nominal_fall_us": 12018.365,
+      "rise_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "fall_bound_us": [
+        17483.395,
+        17484.086,
+        17490.304
+      ],
+      "route_max_pF": {
+        "20": null,
+        "50": null,
+        "100": null
+      },
+      "max_sink_uA_for_dc_high": -0.637,
+      "max_source_uA_for_dc_low": 8.657,
+      "max_input_voltage_V": 3.248998,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 0,
+      "threshold_high_V": 3.0,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": -158.667,
+      "min_low_margin_mV": 800.0,
+      "nominal_rise_us": null,
+      "nominal_fall_us": 12018.365,
+      "rise_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "fall_bound_us": [
+        16058.43,
+        16059.064,
+        16064.776
+      ],
+      "route_max_pF": {
+        "20": null,
+        "50": null,
+        "100": null
+      },
+      "max_sink_uA_for_dc_high": -1.722,
+      "max_source_uA_for_dc_low": 8.657,
+      "max_input_voltage_V": 3.159324,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0.3,
+      "min_high_margin_mV": 49.205,
+      "min_low_margin_mV": 434.864,
+      "nominal_rise_us": 20070.149,
+      "nominal_fall_us": 14942.438,
+      "rise_bound_us": [
+        46245.504,
+        46247.332,
+        46263.78
+      ],
+      "fall_bound_us": [
+        22118.785,
+        22119.659,
+        22127.526
+      ],
+      "route_max_pF": {
+        "20": -71803.33,
+        "50": 10271.68,
+        "100": 147063.35
+      },
+      "max_sink_uA_for_dc_high": 1.534,
+      "max_source_uA_for_dc_low": 5.706,
+      "max_input_voltage_V": 3.248998,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.3,
+      "rail_absent_V": 0.3,
+      "min_high_margin_mV": 49.205,
+      "min_low_margin_mV": -65.136,
+      "nominal_rise_us": 20070.149,
+      "nominal_fall_us": 41873.557,
+      "rise_bound_us": [
+        46245.504,
+        46247.332,
+        46263.78
+      ],
+      "fall_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "route_max_pF": {
+        "20": null,
+        "50": null,
+        "100": null
+      },
+      "max_sink_uA_for_dc_high": 1.534,
+      "max_source_uA_for_dc_low": 0.295,
+      "max_input_voltage_V": 3.248998,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 3.465,
+      "min_high_margin_mV": 49.205,
+      "min_low_margin_mV": -2448.998,
+      "nominal_rise_us": null,
+      "nominal_fall_us": null,
+      "rise_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "fall_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "route_max_pF": {
+        "20": null,
+        "50": null,
+        "100": null
+      },
+      "max_sink_uA_for_dc_high": 1.534,
+      "max_source_uA_for_dc_low": -26.31,
+      "max_input_voltage_V": 3.248998,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        10
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 0,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": 141.333,
+      "min_low_margin_mV": 800.0,
+      "nominal_rise_us": 2097.446,
+      "nominal_fall_us": 1203.999,
+      "rise_bound_us": [
+        3513.535,
+        3514.921,
+        3527.4
+      ],
+      "fall_bound_us": [
+        1608.128,
+        1608.762,
+        1614.474
+      ],
+      "route_max_pF": {
+        "20": 59451.1,
+        "50": 167632.76,
+        "100": 347935.51
+      },
+      "max_sink_uA_for_dc_high": 1.534,
+      "max_source_uA_for_dc_low": 8.657,
+      "max_input_voltage_V": 3.159324,
+      "min_cap_screen_nF": 3.825
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        10
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": 49.205,
+      "min_low_margin_mV": 707.591,
+      "nominal_rise_us": 2097.446,
+      "nominal_fall_us": 1203.999,
+      "rise_bound_us": [
+        4749.015,
+        4750.89,
+        4767.757
+      ],
+      "fall_bound_us": [
+        1750.827,
+        1751.518,
+        1757.736
+      ],
+      "route_max_pF": {
+        "20": 40688.43,
+        "50": 120726.07,
+        "100": 254122.14
+      },
+      "max_sink_uA_for_dc_high": 1.534,
+      "max_source_uA_for_dc_low": 8.657,
+      "max_input_voltage_V": 3.248998,
+      "min_cap_screen_nF": 3.825
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        10
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 5,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": -319.307,
+      "min_low_margin_mV": 337.955,
+      "nominal_rise_us": 2097.446,
+      "nominal_fall_us": 1203.999,
+      "rise_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "fall_bound_us": [
+        2613.566,
+        2614.597,
+        2623.88
+      ],
+      "route_max_pF": {
+        "20": null,
+        "50": null,
+        "100": null
+      },
+      "max_sink_uA_for_dc_high": 1.534,
+      "max_source_uA_for_dc_low": 8.657,
+      "max_input_voltage_V": 3.612045,
+      "min_cap_screen_nF": 3.825
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        10
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.9,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": -150.795,
+      "min_low_margin_mV": 707.591,
+      "nominal_rise_us": 3098.182,
+      "nominal_fall_us": 1203.999,
+      "rise_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "fall_bound_us": [
+        1750.827,
+        1751.518,
+        1757.736
+      ],
+      "route_max_pF": {
+        "20": null,
+        "50": null,
+        "100": null
+      },
+      "max_sink_uA_for_dc_high": -0.637,
+      "max_source_uA_for_dc_low": 8.657,
+      "max_input_voltage_V": 3.248998,
+      "min_cap_screen_nF": 3.825
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        10
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 0,
+      "threshold_high_V": 3.0,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": -158.667,
+      "min_low_margin_mV": 800.0,
+      "nominal_rise_us": null,
+      "nominal_fall_us": 1203.999,
+      "rise_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "fall_bound_us": [
+        1608.128,
+        1608.762,
+        1614.474
+      ],
+      "route_max_pF": {
+        "20": null,
+        "50": null,
+        "100": null
+      },
+      "max_sink_uA_for_dc_high": -1.722,
+      "max_source_uA_for_dc_low": 8.657,
+      "max_input_voltage_V": 3.159324,
+      "min_cap_screen_nF": 3.825
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        10
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0.3,
+      "min_high_margin_mV": 49.205,
+      "min_low_margin_mV": 434.864,
+      "nominal_rise_us": 2010.627,
+      "nominal_fall_us": 1496.933,
+      "rise_bound_us": [
+        4631.13,
+        4632.957,
+        4649.406
+      ],
+      "fall_bound_us": [
+        2215.025,
+        2215.899,
+        2223.767
+      ],
+      "route_max_pF": {
+        "20": 42046.67,
+        "50": 124121.68,
+        "100": 260913.35
+      },
+      "max_sink_uA_for_dc_high": 1.534,
+      "max_source_uA_for_dc_low": 5.706,
+      "max_input_voltage_V": 3.248998,
+      "min_cap_screen_nF": 3.825
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        10
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.3,
+      "rail_absent_V": 0.3,
+      "min_high_margin_mV": 49.205,
+      "min_low_margin_mV": -65.136,
+      "nominal_rise_us": 2010.627,
+      "nominal_fall_us": 4194.891,
+      "rise_bound_us": [
+        4631.13,
+        4632.957,
+        4649.406
+      ],
+      "fall_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "route_max_pF": {
+        "20": null,
+        "50": null,
+        "100": null
+      },
+      "max_sink_uA_for_dc_high": 1.534,
+      "max_source_uA_for_dc_low": 0.295,
+      "max_input_voltage_V": 3.248998,
+      "min_cap_screen_nF": 3.825
+    },
+    {
+      "values": [
+        100000.0,
+        1000000.0,
+        10
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 3.465,
+      "min_high_margin_mV": 49.205,
+      "min_low_margin_mV": -2448.998,
+      "nominal_rise_us": null,
+      "nominal_fall_us": null,
+      "rise_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "fall_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "route_max_pF": {
+        "20": null,
+        "50": null,
+        "100": null
+      },
+      "max_sink_uA_for_dc_high": 1.534,
+      "max_source_uA_for_dc_low": -26.31,
+      "max_input_voltage_V": 3.248998,
+      "min_cap_screen_nF": 3.825
+    },
+    {
+      "values": [
+        10000.0,
+        100000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 0,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": 141.333,
+      "min_low_margin_mV": 800.0,
+      "nominal_rise_us": 2093.678,
+      "nominal_fall_us": 1201.837,
+      "rise_bound_us": [
+        3508.543,
+        3508.682,
+        3509.93
+      ],
+      "fall_bound_us": [
+        1605.843,
+        1605.906,
+        1606.478
+      ],
+      "route_max_pF": {
+        "20": 594691.02,
+        "50": 1676507.55,
+        "100": 3479535.1
+      },
+      "max_sink_uA_for_dc_high": 15.341,
+      "max_source_uA_for_dc_low": 86.572,
+      "max_input_voltage_V": 3.159324,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        10000.0,
+        100000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": 132.12,
+      "min_low_margin_mV": 790.759,
+      "nominal_rise_us": 2093.678,
+      "nominal_fall_us": 1201.837,
+      "rise_bound_us": [
+        3587.364,
+        3587.506,
+        3588.782
+      ],
+      "fall_bound_us": [
+        1619.325,
+        1619.389,
+        1619.965
+      ],
+      "route_max_pF": {
+        "20": 578844.72,
+        "50": 1636891.8,
+        "100": 3400303.6
+      },
+      "max_sink_uA_for_dc_high": 15.341,
+      "max_source_uA_for_dc_low": 86.572,
+      "max_input_voltage_V": 3.168291,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        10000.0,
+        100000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 5,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": 95.269,
+      "min_low_margin_mV": 753.795,
+      "nominal_rise_us": 2093.678,
+      "nominal_fall_us": 1201.837,
+      "rise_bound_us": [
+        3969.735,
+        3969.892,
+        3971.304
+      ],
+      "fall_bound_us": [
+        1674.891,
+        1674.957,
+        1675.553
+      ],
+      "route_max_pF": {
+        "20": 510902.93,
+        "50": 1467037.32,
+        "100": 3060594.64
+      },
+      "max_sink_uA_for_dc_high": 15.341,
+      "max_source_uA_for_dc_low": 86.572,
+      "max_input_voltage_V": 3.204161,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        10000.0,
+        100000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.9,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": -67.88,
+      "min_low_margin_mV": 790.759,
+      "nominal_rise_us": 3092.616,
+      "nominal_fall_us": 1201.837,
+      "rise_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "fall_bound_us": [
+        1619.325,
+        1619.389,
+        1619.965
+      ],
+      "route_max_pF": {
+        "20": null,
+        "50": null,
+        "100": null
+      },
+      "max_sink_uA_for_dc_high": -6.368,
+      "max_source_uA_for_dc_low": 86.572,
+      "max_input_voltage_V": 3.168291,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        10000.0,
+        100000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 0,
+      "threshold_high_V": 3.0,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0,
+      "min_high_margin_mV": -158.667,
+      "min_low_margin_mV": 800.0,
+      "nominal_rise_us": null,
+      "nominal_fall_us": 1201.837,
+      "rise_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "fall_bound_us": [
+        1605.843,
+        1605.906,
+        1606.478
+      ],
+      "route_max_pF": {
+        "20": null,
+        "50": null,
+        "100": null
+      },
+      "max_sink_uA_for_dc_high": -17.222,
+      "max_source_uA_for_dc_low": 86.572,
+      "max_input_voltage_V": 3.159324,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        10000.0,
+        100000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 0.3,
+      "min_high_margin_mV": 132.12,
+      "min_low_margin_mV": 517.498,
+      "nominal_rise_us": 2007.015,
+      "nominal_fall_us": 1494.244,
+      "rise_bound_us": [
+        3469.75,
+        3469.887,
+        3471.121
+      ],
+      "fall_bound_us": [
+        2009.257,
+        2009.337,
+        2010.051
+      ],
+      "route_max_pF": {
+        "20": 602754.47,
+        "50": 1696666.17,
+        "100": 3519852.35
+      },
+      "max_sink_uA_for_dc_high": 15.341,
+      "max_source_uA_for_dc_low": 57.059,
+      "max_input_voltage_V": 3.168291,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        10000.0,
+        100000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.3,
+      "rail_absent_V": 0.3,
+      "min_high_margin_mV": 132.12,
+      "min_low_margin_mV": 17.498,
+      "nominal_rise_us": 2007.015,
+      "nominal_fall_us": 4187.356,
+      "rise_bound_us": [
+        3469.75,
+        3469.887,
+        3471.121
+      ],
+      "fall_bound_us": [
+        5969.103,
+        5969.338,
+        5971.461
+      ],
+      "route_max_pF": {
+        "20": 297396.32,
+        "50": 933270.81,
+        "100": 1993061.62
+      },
+      "max_sink_uA_for_dc_high": 15.341,
+      "max_source_uA_for_dc_low": 2.951,
+      "max_input_voltage_V": 3.168291,
+      "min_cap_screen_nF": 38.25
+    },
+    {
+      "values": [
+        10000.0,
+        100000.0,
+        100
+      ],
+      "rail_on_V": [
+        3.135,
+        3.465
+      ],
+      "leakage_abs_uA": 1,
+      "threshold_high_V": 2.7,
+      "threshold_low_V": 0.8,
+      "rail_absent_V": 3.465,
+      "min_high_margin_mV": 132.12,
+      "min_low_margin_mV": -2368.291,
+      "nominal_rise_us": null,
+      "nominal_fall_us": null,
+      "rise_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "fall_bound_us": [
+        null,
+        null,
+        null
+      ],
+      "route_max_pF": {
+        "20": null,
+        "50": null,
+        "100": null
+      },
+      "max_sink_uA_for_dc_high": 15.341,
+      "max_source_uA_for_dc_low": -263.101,
+      "max_input_voltage_V": 3.168291,
+      "min_cap_screen_nF": 38.25
+    }
+  ],
+  "wider_rail_screen": {
+    "values": [
+      100000.0,
+      1000000.0,
+      100
+    ],
+    "rail_on_V": [
+      2.97,
+      3.63
+    ],
+    "leakage_abs_uA": 1,
+    "threshold_high_V": 2.7,
+    "threshold_low_V": 0.8,
+    "rail_absent_V": 0,
+    "min_high_margin_mV": -100.339,
+    "min_low_margin_mV": 707.591,
+    "nominal_rise_us": 20936.778,
+    "nominal_fall_us": 12018.365,
+    "rise_bound_us": [
+      null,
+      null,
+      null
+    ],
+    "fall_bound_us": [
+      18027.749,
+      18028.461,
+      18034.873
+    ],
+    "route_max_pF": {
+      "20": null,
+      "50": null,
+      "100": null
+    },
+    "max_sink_uA_for_dc_high": -0.089,
+    "max_source_uA_for_dc_low": 8.657,
+    "max_input_voltage_V": 3.399442,
+    "min_cap_screen_nF": 38.25
+  },
+  "off_clamp": [
+    {
+      "values_ohm": [
+        100000.0,
+        1000000.0
+      ],
+      "rail_V": 0,
+      "clamp_V": 0,
+      "injection_steady_uA_range": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "values_ohm": [
+        100000.0,
+        1000000.0
+      ],
+      "rail_V": 0,
+      "clamp_V": 0.3,
+      "injection_steady_uA_range": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "values_ohm": [
+        100000.0,
+        1000000.0
+      ],
+      "rail_V": 0,
+      "clamp_V": 0.7,
+      "injection_steady_uA_range": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "values_ohm": [
+        100000.0,
+        1000000.0
+      ],
+      "rail_V": 0.3,
+      "clamp_V": 0,
+      "injection_steady_uA_range": [
+        2.951,
+        3.05
+      ]
+    },
+    {
+      "values_ohm": [
+        100000.0,
+        1000000.0
+      ],
+      "rail_V": 0.3,
+      "clamp_V": 0.3,
+      "injection_steady_uA_range": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "values_ohm": [
+        100000.0,
+        1000000.0
+      ],
+      "rail_V": 0.3,
+      "clamp_V": 0.7,
+      "injection_steady_uA_range": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "values_ohm": [
+        100000.0,
+        1000000.0
+      ],
+      "rail_V": 3.465,
+      "clamp_V": 0,
+      "injection_steady_uA_range": [
+        34.088,
+        35.231
+      ]
+    },
+    {
+      "values_ohm": [
+        100000.0,
+        1000000.0
+      ],
+      "rail_V": 3.465,
+      "clamp_V": 0.3,
+      "injection_steady_uA_range": [
+        30.831,
+        31.886
+      ]
+    },
+    {
+      "values_ohm": [
+        100000.0,
+        1000000.0
+      ],
+      "rail_V": 3.465,
+      "clamp_V": 0.7,
+      "injection_steady_uA_range": [
+        26.489,
+        27.425
+      ]
+    },
+    {
+      "values_ohm": [
+        10000.0,
+        100000.0
+      ],
+      "rail_V": 0,
+      "clamp_V": 0,
+      "injection_steady_uA_range": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "values_ohm": [
+        10000.0,
+        100000.0
+      ],
+      "rail_V": 0,
+      "clamp_V": 0.3,
+      "injection_steady_uA_range": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "values_ohm": [
+        10000.0,
+        100000.0
+      ],
+      "rail_V": 0,
+      "clamp_V": 0.7,
+      "injection_steady_uA_range": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "values_ohm": [
+        10000.0,
+        100000.0
+      ],
+      "rail_V": 0.3,
+      "clamp_V": 0,
+      "injection_steady_uA_range": [
+        29.513,
+        30.503
+      ]
+    },
+    {
+      "values_ohm": [
+        10000.0,
+        100000.0
+      ],
+      "rail_V": 0.3,
+      "clamp_V": 0.3,
+      "injection_steady_uA_range": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "values_ohm": [
+        10000.0,
+        100000.0
+      ],
+      "rail_V": 0.3,
+      "clamp_V": 0.7,
+      "injection_steady_uA_range": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "values_ohm": [
+        10000.0,
+        100000.0
+      ],
+      "rail_V": 3.465,
+      "clamp_V": 0,
+      "injection_steady_uA_range": [
+        340.876,
+        352.313
+      ]
+    },
+    {
+      "values_ohm": [
+        10000.0,
+        100000.0
+      ],
+      "rail_V": 3.465,
+      "clamp_V": 0.3,
+      "injection_steady_uA_range": [
+        308.312,
+        318.859
+      ]
+    },
+    {
+      "values_ohm": [
+        10000.0,
+        100000.0
+      ],
+      "rail_V": 3.465,
+      "clamp_V": 0.7,
+      "injection_steady_uA_range": [
+        264.894,
+        274.252
+      ]
+    }
+  ],
+  "open_source_fall": [
+    {
+      "source_uA": 0,
+      "final_V": 0.0,
+      "fall_us": 180249.464
+    },
+    {
+      "source_uA": 0.1,
+      "final_V": 0.10165,
+      "fall_us": 193638.671
+    },
+    {
+      "source_uA": 1,
+      "final_V": 1.0165,
+      "fall_us": null
+    }
+  ],
+  "max_stored_charge_nC_above_clamp": {
+    "0": 411.08,
+    "0.3": 373.122,
+    "0.7": 322.512
+  },
+  "trace_proxy_pF": {
+    "3313": 1.774,
+    "7628": 1.756
+  }
+}
