@@ -1,0 +1,6 @@
+PRONTO  
+Verificati tutti i 16 pad PTH di J2, inclusi SHIELD0 e SHIELD1. DRC e continuità riprodotti, 0 chiusure elettriche, 289 aperture prima e dopo.
+
+- La punta verticale sagomata passa su 16/16 pad con errore radiale di 0,25 mm. Il gioco residuo minimo è 0,250 mm per la punta e 0,727 mm per il filo. La punta tonda passa su 10/16. P2 e SHIELD1 richiedono una sagomatura verso C2002 e U23. [Pose quotate e confronto delle ipotesi](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-j2-robotic-solder-approach/hardware/phoenix-g1/migration-rk3562/review/dfm-j2-robotic-solder-approach/README.md)
+- KiCad 10.0.7 ha riprodotto le 121 firme DRC, le 917 coppie di continuità e le 4 verifiche USB. Due esecuzioni del modello hanno prodotto un JSON identico byte per byte. [Misure e verifiche](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-j2-robotic-solder-approach/hardware/phoenix-g1/migration-rk3562/review/dfm-j2-robotic-solder-approach/measurements.json)
+- L’alternativa al pallet resta da confermare con l’assemblatore. Il modello assume una sporgenza posteriore massima di 2,00 mm e richiede riscontro sull’utensile reale e sul riempimento PTH. La consegna è locale, con PCB adottato, registro e lock intatti.

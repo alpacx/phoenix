@@ -1,0 +1,5129 @@
+{
+  "pcb_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "manifest_sha256": "f0d655603dd0af84291cf25dcc07998140461684946d1e71ff9e97dfc0e130fe",
+  "kicad": "10.0.7",
+  "drc_replay": {
+    "violations": {
+      "via_dangling": 121
+    },
+    "open_joins": 289,
+    "open_nets": 189
+  },
+  "cam": {
+    "pth_and_copper_flashes": 16,
+    "npth_without_copper_flash": 2,
+    "back_mask_flashes": 18,
+    "edge_x90_confirmed": true,
+    "back_courtyard_exported": true
+  },
+  "usb_replay": {
+    "layout_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+    "selector_sha256": "3b39cf42dd30dd5c18a20fcce554d182d98656b10774aeb05a910601d339f05f",
+    "shared_parent_sha256": "02a1533baeddff4eacdbcbc8b6e6ea209aa1dd280f7ff08d73bccf7d0e228c8d",
+    "changed_footprint_poses": [
+      "C1011",
+      "C1305",
+      "C1602",
+      "C1610",
+      "C1614",
+      "C1618",
+      "C1619",
+      "C1622",
+      "C1625",
+      "C1626",
+      "C1629",
+      "C1632",
+      "C1633",
+      "C1645",
+      "C1681",
+      "C1682",
+      "C1683",
+      "C415",
+      "C424",
+      "C433",
+      "C443",
+      "C454",
+      "C512",
+      "C514",
+      "C517",
+      "C8003",
+      "L501",
+      "R1507",
+      "R1602",
+      "R2011",
+      "R2103",
+      "R2104",
+      "R424",
+      "R507",
+      "R508",
+      "R509",
+      "R514",
+      "R521",
+      "R524",
+      "R525",
+      "R526",
+      "R527",
+      "R528",
+      "TP11",
+      "U22",
+      "U23",
+      "U26"
+    ],
+    "validated_layout_pairs": 917,
+    "validated_selector_pairs": 4,
+    "remaining_minimum_joins": 289,
+    "introduced_drc": [],
+    "scope": "Reloaded temporary combined PCB; source boards retained."
+  },
+  "closed_joins": 0,
+  "rear_copper_segments_in_roi": 93,
+  "rear_via_flashes": [],
+  "settings": {
+    "xy_registration_mm": 0.25,
+    "minimum_clearance_mm": 0.25,
+    "geometry_guard_mm": 0.002,
+    "swept_stroke_mm": 3.0,
+    "maximum_pin_projection_mm_assumed": 2.0,
+    "wire_diameter_mm": 0.25,
+    "lip_mm": 0.08
+  },
+  "terminals": {
+    "11": {
+      "center_xy_mm": [
+        83.59,
+        26.63
+      ],
+      "drill_mm": 1.100024,
+      "land_inscribed_diameter_mm": 1.7,
+      "pin_envelope_diameter_mm": 0.8071067811865476,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.375999999999998,
+            "round_limiter": "J2.12",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 2.14,
+            "profile_dimensions_mm": [
+              2.14,
+              2.14
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.367999999999999,
+            "tip_obstacle": "J2.12",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.11876893987706258,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 180,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                5.134658628521065e-17,
+                0.8385533905932738,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                -0.4799999999999999,
+                0.8385533905932739,
+                3.0
+              ],
+              "clearance_mm": 2.151553390593273,
+              "obstacle": "J2.12"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.375999999999998,
+            "round_limiter": "J2.12",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 2.14,
+            "profile_dimensions_mm": [
+              2.14,
+              2.14
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.367999999999999,
+            "tip_obstacle": "J2.12",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.11876893987706258,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 180,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                5.134658628521065e-17,
+                0.8385533905932738,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                -0.4799999999999999,
+                0.8385533905932739,
+                3.0
+              ],
+              "clearance_mm": 2.151553390593273,
+              "obstacle": "J2.12"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 8,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.375999999999998,
+            "round_limiter": "J2.12",
+            "round_min_diameter_mm": 1.5769270408994178,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.416927040899418,
+            "blank_diameter_mm": 2.14,
+            "profile_dimensions_mm": [
+              2.14,
+              2.14
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.052365194784652756,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.367999999999999,
+            "tip_obstacle": "J2.12",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.08385881002062742,
+            "nominal_contact_xy_relative_mm": [
+              0.7229602444376101,
+              0.19371661365686468
+            ],
+            "wire": {
+              "azimuth_deg": 180,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                -0.48673176022485426,
+                0.8430441383668804,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                -0.9667317602248542,
+                0.8430441383668805,
+                3.0
+              ],
+              "clearance_mm": 2.1499558616331207,
+              "obstacle": "limite rilievo y30"
+            }
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.3019444313392334,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.2712696104306924,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.3019444313392334,
+              "failure": null
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.375999999999998,
+            "round_limiter": "J2.12",
+            "round_min_diameter_mm": 1.8570614352902435,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.6970614352902436,
+            "failure": "contatto robusto non dimostrato"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.004817036463224,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 1.8510680188444542,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.004817036463224,
+              "failure": "contatto robusto non dimostrato"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.375999999999998,
+            "round_limiter": "J2.12",
+            "round_min_diameter_mm": 2.2124147040204076,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 2.0524147040204075,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 1.6279079774093677,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 1.3180381157492085,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.12",
+              "round_max_diameter_mm": 1.6279079774093672,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "12": {
+      "center_xy_mm": [
+        83.59,
+        24.09
+      ],
+      "drill_mm": 1.100024,
+      "land_inscribed_diameter_mm": 1.7,
+      "pin_envelope_diameter_mm": 0.8071067811865476,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.375999999999998,
+            "round_limiter": "J2.11",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 2.14,
+            "profile_dimensions_mm": [
+              2.14,
+              2.14
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.367999999999999,
+            "tip_obstacle": "J2.11",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.11876893987706258,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 345,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                -1.8618673733324999e-16,
+                -1.0135533905932739,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.4636443966187526,
+                -1.1377865322424838,
+                3.0
+              ],
+              "clearance_mm": 2.326553390593273,
+              "obstacle": "J2.11"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.375999999999998,
+            "round_limiter": "J2.11",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 2.14,
+            "profile_dimensions_mm": [
+              2.14,
+              2.14
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.367999999999999,
+            "tip_obstacle": "J2.11",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.11876893987706258,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 345,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                -1.8618673733324999e-16,
+                -1.0135533905932739,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.4636443966187526,
+                -1.1377865322424838,
+                3.0
+              ],
+              "clearance_mm": 2.326553390593273,
+              "obstacle": "J2.11"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 8,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.375999999999998,
+            "round_limiter": "J2.11",
+            "round_min_diameter_mm": 1.5769270408994178,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.416927040899418,
+            "blank_diameter_mm": 2.14,
+            "profile_dimensions_mm": [
+              2.14,
+              2.14
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.052365194784652756,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.367999999999999,
+            "tip_obstacle": "J2.11",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.08385881002062742,
+            "nominal_contact_xy_relative_mm": [
+              0.7229602444376101,
+              0.19371661365686468
+            ],
+            "wire": {
+              "azimuth_deg": 345,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                -1.8800719865442268e-16,
+                -1.0234635204497091,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.4636443966187526,
+                -1.147696662098919,
+                3.0
+              ],
+              "clearance_mm": 2.3364635204497084,
+              "obstacle": "J2.11"
+            }
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.3019444313392334,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.2712696104306924,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.3019444313392334,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": null
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.375999999999998,
+            "round_limiter": "J2.11",
+            "round_min_diameter_mm": 1.8570614352902435,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.6970614352902436,
+            "failure": "contatto robusto non dimostrato"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.004817036463224,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 1.8510680188444542,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.004817036463224,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "contatto robusto non dimostrato"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.375999999999998,
+            "round_limiter": "J2.11",
+            "round_min_diameter_mm": 2.2124147040204076,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 2.0524147040204075,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 1.6279079774093677,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 1.3180381157492085,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 1.6279079774093672,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.11",
+              "round_max_diameter_mm": 2.375999999999998,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "13": {
+      "center_xy_mm": [
+        83.59,
+        15.91
+      ],
+      "drill_mm": 1.100024,
+      "land_inscribed_diameter_mm": 1.7,
+      "pin_envelope_diameter_mm": 0.8071067811865476,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.3760000000000017,
+            "round_limiter": "J2.14",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 2.14,
+            "profile_dimensions_mm": [
+              2.14,
+              2.14
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.36800000000000077,
+            "tip_obstacle": "J2.14",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.11876893987706258,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 180,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                6.206224577774999e-17,
+                1.0135533905932739,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                -0.4799999999999999,
+                1.0135533905932739,
+                3.0
+              ],
+              "clearance_mm": 2.3265533905932747,
+              "obstacle": "J2.14"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.3760000000000017,
+            "round_limiter": "J2.14",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 2.14,
+            "profile_dimensions_mm": [
+              2.14,
+              2.14
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.36800000000000077,
+            "tip_obstacle": "J2.14",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.11876893987706258,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 180,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                6.206224577774999e-17,
+                1.0135533905932739,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                -0.4799999999999999,
+                1.0135533905932739,
+                3.0
+              ],
+              "clearance_mm": 2.3265533905932747,
+              "obstacle": "J2.14"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 8,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.3760000000000017,
+            "round_limiter": "J2.14",
+            "round_min_diameter_mm": 1.5769270408994178,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.416927040899418,
+            "blank_diameter_mm": 2.14,
+            "profile_dimensions_mm": [
+              2.14,
+              2.14
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.052365194784652756,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.36800000000000077,
+            "tip_obstacle": "J2.14",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.08385881002062742,
+            "nominal_contact_xy_relative_mm": [
+              0.7229602444376101,
+              0.19371661365686468
+            ],
+            "wire": {
+              "azimuth_deg": 180,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                6.26690662181409e-17,
+                1.0234635204497091,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                -0.4799999999999999,
+                1.0234635204497091,
+                3.0
+              ],
+              "clearance_mm": 2.33646352044971,
+              "obstacle": "J2.14"
+            }
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.301944431339237,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.271269610430696,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.301944431339237,
+              "failure": null
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.3760000000000017,
+            "round_limiter": "J2.14",
+            "round_min_diameter_mm": 1.8570614352902435,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.6970614352902436,
+            "failure": "contatto robusto non dimostrato"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.0048170364632276,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 1.8510680188444577,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.0048170364632276,
+              "failure": "contatto robusto non dimostrato"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.3760000000000017,
+            "round_limiter": "J2.14",
+            "round_min_diameter_mm": 2.2124147040204076,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 2.0524147040204075,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 1.6279079774093712,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 1.318038115749212,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.14",
+              "round_max_diameter_mm": 1.6279079774093708,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "14": {
+      "center_xy_mm": [
+        83.59,
+        13.37
+      ],
+      "drill_mm": 1.100024,
+      "land_inscribed_diameter_mm": 1.7,
+      "pin_envelope_diameter_mm": 0.8071067811865476,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.3760000000000017,
+            "round_limiter": "J2.13",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 2.14,
+            "profile_dimensions_mm": [
+              2.14,
+              2.14
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.36800000000000077,
+            "tip_obstacle": "J2.13",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.11876893987706258,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 0,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.30390315800322065,
+                -0.8349670643147984,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.7839031580032206,
+                -0.8349670643147984,
+                3.0
+              ],
+              "clearance_mm": 2.1479670643147992,
+              "obstacle": "J2.13"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.3760000000000017,
+            "round_limiter": "J2.13",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 2.14,
+            "profile_dimensions_mm": [
+              2.14,
+              2.14
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.36800000000000077,
+            "tip_obstacle": "J2.13",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.11876893987706258,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 0,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.30390315800322065,
+                -0.8349670643147984,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.7839031580032206,
+                -0.8349670643147984,
+                3.0
+              ],
+              "clearance_mm": 2.1479670643147992,
+              "obstacle": "J2.13"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 8,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.3760000000000017,
+            "round_limiter": "J2.13",
+            "round_min_diameter_mm": 1.5769270408994178,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.416927040899418,
+            "blank_diameter_mm": 2.14,
+            "profile_dimensions_mm": [
+              2.14,
+              2.14
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.052365194784652756,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.36800000000000077,
+            "tip_obstacle": "J2.13",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.08385881002062742,
+            "nominal_contact_xy_relative_mm": [
+              0.7229602444376101,
+              0.19371661365686468
+            ],
+            "wire": {
+              "azimuth_deg": 0,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.4867317602248546,
+                -0.8430441383668803,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.9667317602248546,
+                -0.8430441383668803,
+                3.0
+              ],
+              "clearance_mm": 2.149955861633119,
+              "obstacle": "limite rilievo y10"
+            }
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.301944431339237,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.271269610430696,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.301944431339237,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": null
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.3760000000000017,
+            "round_limiter": "J2.13",
+            "round_min_diameter_mm": 1.8570614352902435,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.6970614352902436,
+            "failure": "contatto robusto non dimostrato"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.0048170364632276,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 1.8510680188444577,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.0048170364632276,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "contatto robusto non dimostrato"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.3760000000000017,
+            "round_limiter": "J2.13",
+            "round_min_diameter_mm": 2.2124147040204076,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 2.0524147040204075,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 1.6279079774093712,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 1.318038115749212,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 1.6279079774093708,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.13",
+              "round_max_diameter_mm": 2.3760000000000017,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "P1": {
+      "center_xy_mm": [
+        69.81,
+        25.72
+      ],
+      "drill_mm": 0.90998,
+      "land_inscribed_diameter_mm": 1.524,
+      "pin_envelope_diameter_mm": 0.8071067811865476,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.4659999999999989,
+            "round_limiter": "C2002 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0.04110678118654865,
+            "bore_diameter_mm": 1.3471067811865476,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.4659999999999989,
+            "round_limiter": "C2002 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0.04110678118654865,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.7149999999999994,
+              1.964
+            ],
+            "clipped_sides": [
+              {
+                "obstacle": "C2002 courtyard",
+                "normal_xy": [
+                  1.0,
+                  0.0
+                ],
+                "maximum_support_from_center_mm": 0.7329999999999994,
+                "blank_radial_reduction_mm": 0.24900000000000055
+              },
+              {
+                "obstacle": "C2002.2 mask",
+                "normal_xy": [
+                  1.0,
+                  0.0
+                ],
+                "maximum_support_from_center_mm": 0.9279999999999926,
+                "blank_radial_reduction_mm": 0.054000000000007375
+              }
+            ],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.25,
+            "tip_obstacle": "C2002 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.546613609732683,
+              0.458663278323176
+            ],
+            "wire": {
+              "azimuth_deg": 90,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                -0.286802150836937,
+                0.787982433275503,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                -0.28680215083693694,
+                1.267982433275503,
+                3.0
+              ],
+              "clearance_mm": 1.1011978491630636,
+              "obstacle": "U25 courtyard"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.3612696104306932,
+            "round_limiter": "C2002 courtyard",
+            "round_min_diameter_mm": 1.5769270408994178,
+            "round_required_od_reduction_mm": 0.21565743046872465,
+            "bore_diameter_mm": 1.416927040899418,
+            "failure": "contatto robusto non dimostrato"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.3612696104306932,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.3919444313392342,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.3919444313392342,
+              "failure": "contatto robusto non dimostrato"
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 0.9410680188444549,
+            "round_limiter": "C2002 courtyard",
+            "round_min_diameter_mm": 1.8570614352902435,
+            "round_required_od_reduction_mm": 0.9159934164457886,
+            "bore_diameter_mm": 1.6970614352902436,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 0.9410680188444549,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.0948170364632248,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.0948170364632248,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 0.408038115749209,
+            "round_limiter": "C2002 courtyard",
+            "round_min_diameter_mm": 2.2124147040204076,
+            "round_required_od_reduction_mm": 1.8043765882711986,
+            "bore_diameter_mm": 2.0524147040204075,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 0.408038115749209,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 0.717907977409368,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.4659999999999989,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 0.7179079774093684,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "P2": {
+      "center_xy_mm": [
+        72.35,
+        24.44
+      ],
+      "drill_mm": 0.90998,
+      "land_inscribed_diameter_mm": 1.524,
+      "pin_envelope_diameter_mm": 0.8071067811865476,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.1059999999999994,
+            "round_limiter": "C2002 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0.4011067811865481,
+            "bore_diameter_mm": 1.3471067811865476,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.1059999999999994,
+            "round_limiter": "C2002 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0.4011067811865481,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.964,
+              1.5349999999999997
+            ],
+            "clipped_sides": [
+              {
+                "obstacle": "C2002 courtyard",
+                "normal_xy": [
+                  0.0,
+                  1.0
+                ],
+                "maximum_support_from_center_mm": 0.5529999999999997,
+                "blank_radial_reduction_mm": 0.42900000000000027
+              },
+              {
+                "obstacle": "C2002.1 mask",
+                "normal_xy": [
+                  0.0,
+                  1.0
+                ],
+                "maximum_support_from_center_mm": 0.748,
+                "blank_radial_reduction_mm": 0.23399999999999999
+              },
+              {
+                "obstacle": "C2002.2 mask",
+                "normal_xy": [
+                  -0.4027386142660151,
+                  0.9153150324227664
+                ],
+                "maximum_support_from_center_mm": 0.8636500283747652,
+                "blank_radial_reduction_mm": 0.11834997162523475
+              }
+            ],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.25,
+            "tip_obstacle": "C2002 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 285,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                -0.7858322310390812,
+                -0.21056311169326924,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                -0.6615990893898714,
+                -0.674207508312022,
+                3.0
+              ],
+              "clearance_mm": 0.7267924916879807,
+              "obstacle": "J2.P4"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.1059999999999994,
+            "round_limiter": "C2002 courtyard",
+            "round_min_diameter_mm": 1.5769270408994178,
+            "round_required_od_reduction_mm": 0.4709270408994184,
+            "bore_diameter_mm": 1.416927040899418,
+            "failure": "contatto robusto non dimostrato"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.0319444313392347,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.0012696104306937,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.0319444313392347,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "contatto robusto non dimostrato"
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.1059999999999994,
+            "round_limiter": "C2002 courtyard",
+            "round_min_diameter_mm": 1.8570614352902435,
+            "round_required_od_reduction_mm": 0.751061435290244,
+            "bore_diameter_mm": 1.6970614352902436,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 0.7348170364632254,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 0.5810680188444555,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 0.7348170364632252,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.1059999999999994,
+            "round_limiter": "C2002 courtyard",
+            "round_min_diameter_mm": 2.2124147040204076,
+            "round_required_od_reduction_mm": 1.1064147040204082,
+            "bore_diameter_mm": 2.0524147040204075,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 0.35790797740936875,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 0.048038115749209576,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 0.3579079774093685,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C2002 courtyard",
+              "round_max_diameter_mm": 1.1059999999999994,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "P3": {
+      "center_xy_mm": [
+        69.81,
+        23.18
+      ],
+      "drill_mm": 0.90998,
+      "land_inscribed_diameter_mm": 1.524,
+      "pin_envelope_diameter_mm": 0.8071067811865476,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.526000000000001,
+            "round_limiter": "U25 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.964,
+              1.964
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.5310000000000006,
+            "tip_obstacle": "U25 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 300,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.7045579035887392,
+                0.40677669529663685,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.9445579035887393,
+                -0.008915498519893705,
+                3.0
+              ],
+              "clearance_mm": 0.854143645457232,
+              "obstacle": "J2.P2"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.526000000000001,
+            "round_limiter": "U25 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.964,
+              1.964
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.5310000000000006,
+            "tip_obstacle": "U25 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 300,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.7045579035887392,
+                0.40677669529663685,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.9445579035887393,
+                -0.008915498519893705,
+                3.0
+              ],
+              "clearance_mm": 0.854143645457232,
+              "obstacle": "J2.P2"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.526000000000001,
+            "round_limiter": "U25 courtyard",
+            "round_min_diameter_mm": 1.5769270408994178,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.416927040899418,
+            "failure": "contatto robusto non dimostrato"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.526000000000001,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P1",
+              "round_max_diameter_mm": 2.4779444313392327,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P1",
+              "round_max_diameter_mm": 2.4472696104306917,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.4519444313392365,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.4212696104306954,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.4519444313392365,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.P5",
+              "round_max_diameter_mm": 2.4472696104306926,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.P5",
+              "round_max_diameter_mm": 2.4779444313392336,
+              "failure": "contatto robusto non dimostrato"
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.526000000000001,
+            "round_limiter": "U25 courtyard",
+            "round_min_diameter_mm": 1.8570614352902435,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.6970614352902436,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.526000000000001,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P1",
+              "round_max_diameter_mm": 2.1808170364632233,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P1",
+              "round_max_diameter_mm": 2.0270680188444534,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.154817036463227,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.001068018844457,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.154817036463227,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.P5",
+              "round_max_diameter_mm": 2.0270680188444543,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.P5",
+              "round_max_diameter_mm": 2.1808170364632242,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.1949389064024136,
+            "round_limiter": "J2.P2",
+            "round_min_diameter_mm": 2.2124147040204076,
+            "round_required_od_reduction_mm": 0.017475797617994004,
+            "bore_diameter_mm": 2.0524147040204075,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "J2.P2",
+              "round_max_diameter_mm": 2.1949389064024136,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P1",
+              "round_max_diameter_mm": 1.803907977409367,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P1",
+              "round_max_diameter_mm": 1.4940381157492078,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 1.7779079774093707,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 1.4680381157492115,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 1.7779079774093702,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.P5",
+              "round_max_diameter_mm": 1.4940381157492086,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.P5",
+              "round_max_diameter_mm": 1.8039079774093674,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "P4": {
+      "center_xy_mm": [
+        72.35,
+        21.9
+      ],
+      "drill_mm": 0.90998,
+      "land_inscribed_diameter_mm": 1.524,
+      "pin_envelope_diameter_mm": 0.8071067811865476,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.3860000000000148,
+            "round_limiter": "C2008 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0.12110678118653273,
+            "bore_diameter_mm": 1.3471067811865476,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.3860000000000148,
+            "round_limiter": "C2008 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0.12110678118653273,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.6750000000000074,
+              1.964
+            ],
+            "clipped_sides": [
+              {
+                "obstacle": "C2008 courtyard",
+                "normal_xy": [
+                  1.0,
+                  0.0
+                ],
+                "maximum_support_from_center_mm": 0.6930000000000074,
+                "blank_radial_reduction_mm": 0.2889999999999926
+              },
+              {
+                "obstacle": "C2008.2 mask",
+                "normal_xy": [
+                  1.0,
+                  0.0
+                ],
+                "maximum_support_from_center_mm": 0.8880000000000006,
+                "blank_radial_reduction_mm": 0.09399999999999942
+              }
+            ],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.25,
+            "tip_obstacle": "C2008 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.546613609732683,
+              0.458663278323176
+            ],
+            "wire": {
+              "azimuth_deg": 240,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                -0.7045579035887392,
+                0.40677669529663685,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                -0.9445579035887394,
+                -0.008915498519893594,
+                3.0
+              ],
+              "clearance_mm": 0.8462197314021498,
+              "obstacle": "J2.P5"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.281269610430709,
+            "round_limiter": "C2008 courtyard",
+            "round_min_diameter_mm": 1.5769270408994178,
+            "round_required_od_reduction_mm": 0.29565743046870874,
+            "bore_diameter_mm": 1.416927040899418,
+            "failure": "contatto robusto non dimostrato"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.281269610430709,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.31194443133925,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.31194443133925,
+              "failure": "contatto robusto non dimostrato"
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 0.8610680188444708,
+            "round_limiter": "C2008 courtyard",
+            "round_min_diameter_mm": 1.8570614352902435,
+            "round_required_od_reduction_mm": 0.9959934164457727,
+            "bore_diameter_mm": 1.6970614352902436,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 0.8610680188444708,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.0148170364632407,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.0148170364632407,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 0.3280381157492249,
+            "round_limiter": "C2008 courtyard",
+            "round_min_diameter_mm": 2.2124147040204076,
+            "round_required_od_reduction_mm": 1.8843765882711827,
+            "bore_diameter_mm": 2.0524147040204075,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 0.3280381157492249,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 0.6379079774093839,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C2008 courtyard",
+              "round_max_diameter_mm": 0.6379079774093843,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "P5": {
+      "center_xy_mm": [
+        69.81,
+        20.64
+      ],
+      "drill_mm": 0.90998,
+      "land_inscribed_diameter_mm": 1.524,
+      "pin_envelope_diameter_mm": 0.8071067811865476,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.526000000000001,
+            "round_limiter": "U25 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.964,
+              1.964
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.5310000000000006,
+            "tip_obstacle": "U25 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 300,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.7045579035887392,
+                0.40677669529663685,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.9445579035887393,
+                -0.008915498519893705,
+                3.0
+              ],
+              "clearance_mm": 0.8541436454572298,
+              "obstacle": "J2.P4"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.526000000000001,
+            "round_limiter": "U25 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.964,
+              1.964
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.5310000000000006,
+            "tip_obstacle": "U25 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 300,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.7045579035887392,
+                0.40677669529663685,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.9445579035887393,
+                -0.008915498519893705,
+                3.0
+              ],
+              "clearance_mm": 0.8541436454572298,
+              "obstacle": "J2.P4"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.526000000000001,
+            "round_limiter": "U25 courtyard",
+            "round_min_diameter_mm": 1.5769270408994178,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.416927040899418,
+            "failure": "contatto robusto non dimostrato"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.526000000000001,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P3",
+              "round_max_diameter_mm": 2.4779444313392336,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P3",
+              "round_max_diameter_mm": 2.4472696104306926,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.4519444313392365,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.4212696104306954,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.4519444313392365,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.P7",
+              "round_max_diameter_mm": 2.4472696104306926,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.P7",
+              "round_max_diameter_mm": 2.4779444313392336,
+              "failure": "contatto robusto non dimostrato"
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.526000000000001,
+            "round_limiter": "U25 courtyard",
+            "round_min_diameter_mm": 1.8570614352902435,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.6970614352902436,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.526000000000001,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P3",
+              "round_max_diameter_mm": 2.1808170364632242,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P3",
+              "round_max_diameter_mm": 2.0270680188444543,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.154817036463227,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.001068018844457,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.154817036463227,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.P7",
+              "round_max_diameter_mm": 2.0270680188444543,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.P7",
+              "round_max_diameter_mm": 2.1808170364632242,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.1949389064024096,
+            "round_limiter": "J2.P4",
+            "round_min_diameter_mm": 2.2124147040204076,
+            "round_required_od_reduction_mm": 0.017475797617998,
+            "bore_diameter_mm": 2.0524147040204075,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 2.1949389064024096,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P3",
+              "round_max_diameter_mm": 1.8039079774093678,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P3",
+              "round_max_diameter_mm": 1.4940381157492086,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 1.7779079774093707,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 1.4680381157492115,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 1.7779079774093702,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.P7",
+              "round_max_diameter_mm": 1.4940381157492086,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.P7",
+              "round_max_diameter_mm": 1.8039079774093674,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "P6": {
+      "center_xy_mm": [
+        72.35,
+        19.36
+      ],
+      "drill_mm": 0.90998,
+      "land_inscribed_diameter_mm": 1.524,
+      "pin_envelope_diameter_mm": 0.8071067811865476,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.5519999999999983,
+            "round_limiter": "J2.P4",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.964,
+              1.964
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.5439999999999992,
+            "tip_obstacle": "J2.P4",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 0,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.8885533905932739,
+                0.0,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                1.3685533905932739,
+                0.0,
+                3.0
+              ],
+              "clearance_mm": 1.4009999999999991,
+              "obstacle": "J2.P4"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.5519999999999983,
+            "round_limiter": "J2.P4",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.964,
+              1.964
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.5439999999999992,
+            "tip_obstacle": "J2.P4",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 0,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.8885533905932739,
+                0.0,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                1.3685533905932739,
+                0.0,
+                3.0
+              ],
+              "clearance_mm": 1.4009999999999991,
+              "obstacle": "J2.P4"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.5519999999999983,
+            "round_limiter": "J2.P4",
+            "round_min_diameter_mm": 1.5769270408994178,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.416927040899418,
+            "failure": "contatto robusto non dimostrato"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 2.5519999999999983,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 2.4779444313392336,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 2.4472696104306926,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 2.4779444313392336,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 2.5519999999999983,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 2.4779444313392336,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 2.4472696104306926,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 2.4779444313392336,
+              "failure": "contatto robusto non dimostrato"
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.5519999999999983,
+            "round_limiter": "J2.P4",
+            "round_min_diameter_mm": 1.8570614352902435,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.6970614352902436,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 2.5519999999999983,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 2.1808170364632242,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 2.0270680188444543,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 2.1808170364632242,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 2.5519999999999983,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 2.1808170364632242,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 2.0270680188444543,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 2.1808170364632242,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.5519999999999983,
+            "round_limiter": "J2.P4",
+            "round_min_diameter_mm": 2.2124147040204076,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 2.0524147040204075,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 2.5519999999999983,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 1.8039079774093678,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 1.4940381157492086,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.P4",
+              "round_max_diameter_mm": 1.8039079774093674,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "J2.P7",
+              "round_max_diameter_mm": 2.1949389064024096,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 1.8039079774093678,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 1.4940381157492086,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 1.8039079774093674,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "P7": {
+      "center_xy_mm": [
+        69.81,
+        18.1
+      ],
+      "drill_mm": 0.90998,
+      "land_inscribed_diameter_mm": 1.524,
+      "pin_envelope_diameter_mm": 0.8071067811865476,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.526000000000001,
+            "round_limiter": "U25 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.964,
+              1.964
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.5310000000000006,
+            "tip_obstacle": "U25 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 300,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.7045579035887392,
+                0.40677669529663685,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.9445579035887393,
+                -0.008915498519893705,
+                3.0
+              ],
+              "clearance_mm": 0.8541436454572298,
+              "obstacle": "J2.P6"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.526000000000001,
+            "round_limiter": "U25 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.964,
+              1.964
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.5310000000000006,
+            "tip_obstacle": "U25 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 300,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.7045579035887392,
+                0.40677669529663685,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.9445579035887393,
+                -0.008915498519893705,
+                3.0
+              ],
+              "clearance_mm": 0.8541436454572298,
+              "obstacle": "J2.P6"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.526000000000001,
+            "round_limiter": "U25 courtyard",
+            "round_min_diameter_mm": 1.5769270408994178,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.416927040899418,
+            "failure": "contatto robusto non dimostrato"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.526000000000001,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P5",
+              "round_max_diameter_mm": 2.4779444313392336,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P5",
+              "round_max_diameter_mm": 2.4472696104306926,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.4519444313392365,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.4212696104306954,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.4519444313392365,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.P9",
+              "round_max_diameter_mm": 2.447269610430696,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.P9",
+              "round_max_diameter_mm": 2.477944431339237,
+              "failure": "contatto robusto non dimostrato"
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.526000000000001,
+            "round_limiter": "U25 courtyard",
+            "round_min_diameter_mm": 1.8570614352902435,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.6970614352902436,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.526000000000001,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P5",
+              "round_max_diameter_mm": 2.1808170364632242,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P5",
+              "round_max_diameter_mm": 2.0270680188444543,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.154817036463227,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.001068018844457,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.154817036463227,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.P9",
+              "round_max_diameter_mm": 2.027068018844458,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.P9",
+              "round_max_diameter_mm": 2.1808170364632278,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.1949389064024096,
+            "round_limiter": "J2.P6",
+            "round_min_diameter_mm": 2.2124147040204076,
+            "round_required_od_reduction_mm": 0.017475797617998,
+            "bore_diameter_mm": 2.0524147040204075,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "J2.P6",
+              "round_max_diameter_mm": 2.1949389064024096,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P5",
+              "round_max_diameter_mm": 1.8039079774093678,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P5",
+              "round_max_diameter_mm": 1.4940381157492086,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 1.7779079774093707,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 1.4680381157492115,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 1.7779079774093702,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "J2.P9",
+              "round_max_diameter_mm": 1.4940381157492122,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "J2.P9",
+              "round_max_diameter_mm": 1.803907977409371,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "P8": {
+      "center_xy_mm": [
+        72.35,
+        16.82
+      ],
+      "drill_mm": 0.90998,
+      "land_inscribed_diameter_mm": 1.524,
+      "pin_envelope_diameter_mm": 0.8071067811865476,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.3860000000000148,
+            "round_limiter": "C2009 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0.12110678118653273,
+            "bore_diameter_mm": 1.3471067811865476,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.3860000000000148,
+            "round_limiter": "C2009 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0.12110678118653273,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.6750000000000074,
+              1.964
+            ],
+            "clipped_sides": [
+              {
+                "obstacle": "C2009 courtyard",
+                "normal_xy": [
+                  1.0,
+                  0.0
+                ],
+                "maximum_support_from_center_mm": 0.6930000000000074,
+                "blank_radial_reduction_mm": 0.2889999999999926
+              },
+              {
+                "obstacle": "C2009.2 mask",
+                "normal_xy": [
+                  0.9999741224267944,
+                  -0.007194058434726262
+                ],
+                "maximum_support_from_center_mm": 0.8880359707575922,
+                "blank_radial_reduction_mm": 0.09396402924240776
+              }
+            ],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.25,
+            "tip_obstacle": "C2009 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.546613609732683,
+              0.458663278323176
+            ],
+            "wire": {
+              "azimuth_deg": 240,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                -0.7045579035887392,
+                0.40677669529663685,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                -0.9445579035887394,
+                -0.008915498519893594,
+                3.0
+              ],
+              "clearance_mm": 0.8462197314021502,
+              "obstacle": "J2.P9"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.281269610430709,
+            "round_limiter": "C2009 courtyard",
+            "round_min_diameter_mm": 1.5769270408994178,
+            "round_required_od_reduction_mm": 0.29565743046870874,
+            "bore_diameter_mm": 1.416927040899418,
+            "failure": "contatto robusto non dimostrato"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.281269610430709,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.31194443133925,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.31194443133925,
+              "failure": "contatto robusto non dimostrato"
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 0.8610680188444708,
+            "round_limiter": "C2009 courtyard",
+            "round_min_diameter_mm": 1.8570614352902435,
+            "round_required_od_reduction_mm": 0.9959934164457727,
+            "bore_diameter_mm": 1.6970614352902436,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 0.8610680188444708,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.0148170364632407,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.0148170364632407,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 0.3280381157492249,
+            "round_limiter": "C2009 courtyard",
+            "round_min_diameter_mm": 2.2124147040204076,
+            "round_required_od_reduction_mm": 1.8843765882711827,
+            "bore_diameter_mm": 2.0524147040204075,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 0.3280381157492249,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 0.6379079774093839,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 1.3860000000000148,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C2009 courtyard",
+              "round_max_diameter_mm": 0.6379079774093843,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "P9": {
+      "center_xy_mm": [
+        69.81,
+        15.56
+      ],
+      "drill_mm": 0.90998,
+      "land_inscribed_diameter_mm": 1.524,
+      "pin_envelope_diameter_mm": 0.8071067811865476,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.026000000000001,
+            "round_limiter": "C443 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.964,
+              1.964
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.2810000000000006,
+            "tip_obstacle": "C443 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 300,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.7045579035887392,
+                0.40677669529663685,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.9445579035887393,
+                -0.008915498519893705,
+                3.0
+              ],
+              "clearance_mm": 0.8541436454572302,
+              "obstacle": "J2.P8"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.026000000000001,
+            "round_limiter": "C443 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.964,
+              1.964
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.2810000000000006,
+            "tip_obstacle": "C443 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 300,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.7045579035887392,
+                0.40677669529663685,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.9445579035887393,
+                -0.008915498519893705,
+                3.0
+              ],
+              "clearance_mm": 0.8541436454572302,
+              "obstacle": "J2.P8"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.026000000000001,
+            "round_limiter": "C443 courtyard",
+            "round_min_diameter_mm": 1.5769270408994178,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.416927040899418,
+            "failure": "contatto robusto non dimostrato"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.026000000000001,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.026000000000001,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.026000000000001,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.026000000000001,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.026000000000001,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 1.9519444313392365,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 1.9212696104306954,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 1.9519444313392365,
+              "failure": "contatto robusto non dimostrato"
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.026000000000001,
+            "round_limiter": "C443 courtyard",
+            "round_min_diameter_mm": 1.8570614352902435,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.6970614352902436,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.026000000000001,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.026000000000001,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.026000000000001,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.026000000000001,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 2.001068018844457,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 1.654817036463227,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 1.5010680188444572,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 1.654817036463227,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.026000000000001,
+            "round_limiter": "C443 courtyard",
+            "round_min_diameter_mm": 2.2124147040204076,
+            "round_required_od_reduction_mm": 0.1864147040204065,
+            "bore_diameter_mm": 2.0524147040204075,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.026000000000001,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P7",
+              "round_max_diameter_mm": 1.8039079774093714,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P7",
+              "round_max_diameter_mm": 1.4940381157492122,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 1.7779079774093707,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "U25 courtyard",
+              "round_max_diameter_mm": 1.4680381157492115,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 1.2779079774093707,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 0.9680381157492113,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 1.2779079774093702,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "P10": {
+      "center_xy_mm": [
+        72.35,
+        14.28
+      ],
+      "drill_mm": 0.90998,
+      "land_inscribed_diameter_mm": 1.524,
+      "pin_envelope_diameter_mm": 0.8071067811865476,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.4778673151054913,
+            "round_limiter": "C443 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.964,
+              1.964
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.5070027647650598,
+            "tip_obstacle": "C443 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 240,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.6232180540445806,
+                -0.5229420392918301,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.3832180540445804,
+                -0.9386342331083606,
+                3.0
+              ],
+              "clearance_mm": 1.5864378786755415,
+              "obstacle": "J2.SHIELD0"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.4778673151054913,
+            "round_limiter": "C443 courtyard",
+            "round_min_diameter_mm": 1.5071067811865475,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.3471067811865476,
+            "blank_diameter_mm": 1.964,
+            "profile_dimensions_mm": [
+              1.964,
+              1.964
+            ],
+            "clipped_sides": [],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.5070027647650598,
+            "tip_obstacle": "C443 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.030768939877062605,
+            "nominal_contact_xy_relative_mm": [
+              0.7027129112444044,
+              0.12390724594458134
+            ],
+            "wire": {
+              "azimuth_deg": 240,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                0.6232180540445806,
+                -0.5229420392918301,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                0.3832180540445804,
+                -0.9386342331083606,
+                3.0
+              ],
+              "clearance_mm": 1.5864378786755415,
+              "obstacle": "J2.SHIELD0"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.4778673151054913,
+            "round_limiter": "C443 courtyard",
+            "round_min_diameter_mm": 1.5769270408994178,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.416927040899418,
+            "failure": "contatto robusto non dimostrato"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.4778673151054913,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.4778673151054913,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 2.447269610430696,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.4144859238469354,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.37409545612437,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.394493136000277,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.463730279244295,
+              "failure": "contatto robusto non dimostrato"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.4778673151054913,
+              "failure": "contatto robusto non dimostrato"
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.4778673151054913,
+            "round_limiter": "C443 courtyard",
+            "round_min_diameter_mm": 1.8570614352902435,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 1.6970614352902436,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.4778673151054913,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 2.1808170364632278,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 2.027068018844458,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.1601857002602483,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 1.9577397022209229,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.0599774056446347,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.407009350451651,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.4778673151054913,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 2.4778673151054913,
+            "round_limiter": "C443 courtyard",
+            "round_min_diameter_mm": 2.2124147040204076,
+            "round_required_od_reduction_mm": 0,
+            "bore_diameter_mm": 2.0524147040204075,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.4778673151054913,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 1.8039079774093714,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 1.4940381157492122,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "J2.P8",
+              "round_max_diameter_mm": 1.803907977409371,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 1.4295882825213249,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 1.635640870739556,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.3350582874780828,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C443 courtyard",
+              "round_max_diameter_mm": 2.4778673151054913,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "SHIELD0": {
+      "center_xy_mm": [
+        75.64,
+        12.26
+      ],
+      "drill_mm": 1.700022,
+      "land_inscribed_diameter_mm": 2.159,
+      "pin_envelope_diameter_mm": 1.4,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.6659999999999981,
+            "round_limiter": "C431 courtyard",
+            "round_min_diameter_mm": 2.1,
+            "round_required_od_reduction_mm": 0.43400000000000194,
+            "bore_diameter_mm": 1.94,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.6659999999999981,
+            "round_limiter": "C431 courtyard",
+            "round_min_diameter_mm": 2.1,
+            "round_required_od_reduction_mm": 0.43400000000000194,
+            "bore_diameter_mm": 1.94,
+            "blank_diameter_mm": 2.5989999999999998,
+            "profile_dimensions_mm": [
+              2.5989999999999998,
+              2.132499999999999
+            ],
+            "clipped_sides": [
+              {
+                "obstacle": "C431 courtyard",
+                "normal_xy": [
+                  0.0,
+                  -1.0
+                ],
+                "maximum_support_from_center_mm": 0.8329999999999991,
+                "blank_radial_reduction_mm": 0.4665000000000008
+              },
+              {
+                "obstacle": "C431.2 mask",
+                "normal_xy": [
+                  0.0,
+                  -1.0
+                ],
+                "maximum_support_from_center_mm": 1.1329999999999998,
+                "blank_radial_reduction_mm": 0.1665000000000001
+              }
+            ],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.25,
+            "tip_obstacle": "C431 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.05182233047033643,
+            "nominal_contact_xy_relative_mm": [
+              0.9946558305423301,
+              0.17538465944359963
+            ],
+            "wire": {
+              "azimuth_deg": 60,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                -0.9297375702680059,
+                0.6510092552584371,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                -0.6897375702680058,
+                1.0667014490749676,
+                3.0
+              ],
+              "clearance_mm": 1.5757159423133638,
+              "obstacle": "J2.P10"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 8,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 270,
+            "round_max_diameter_mm": 1.5612696104306925,
+            "round_limiter": "C431 courtyard",
+            "round_min_diameter_mm": 2.1698202597128704,
+            "round_required_od_reduction_mm": 0.608550649282178,
+            "bore_diameter_mm": 2.0098202597128703,
+            "blank_diameter_mm": 2.5989999999999998,
+            "profile_dimensions_mm": [
+              2.5989999999999998,
+              2.080134805215346
+            ],
+            "clipped_sides": [
+              {
+                "obstacle": "C431 courtyard",
+                "normal_xy": [
+                  0.0,
+                  -1.0
+                ],
+                "maximum_support_from_center_mm": 0.7806348052153462,
+                "blank_radial_reduction_mm": 0.5188651947846536
+              },
+              {
+                "obstacle": "C431.2 mask",
+                "normal_xy": [
+                  0.0,
+                  -1.0
+                ],
+                "maximum_support_from_center_mm": 1.080634805215347,
+                "blank_radial_reduction_mm": 0.21886519478465294
+              }
+            ],
+            "start_offset_xyz_mm": [
+              -9.6193302269629e-18,
+              -0.052365194784652756,
+              3.0
+            ],
+            "tip_clearance_mm": 0.2500000000000001,
+            "tip_obstacle": "C431 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.016912200613901272,
+            "nominal_contact_xy_relative_mm": [
+              1.0093056805793947,
+              0.2704426420273935
+            ],
+            "wire": {
+              "azimuth_deg": 60,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                -0.8770520428471497,
+                0.7359340456763235,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                -0.6370520428471496,
+                1.151626239492854,
+                3.0
+              ],
+              "clearance_mm": 1.564348902535764,
+              "obstacle": "NPTH1"
+            }
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.5919444313392335,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.5919444313392335,
+              "failure": null
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.6659999999999981,
+            "round_limiter": "C431 courtyard",
+            "round_min_diameter_mm": 2.449954654103696,
+            "round_required_od_reduction_mm": 0.7839546541036979,
+            "bore_diameter_mm": 2.289954654103696,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.294817036463224,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.1410680188444542,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.294817036463224,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.6659999999999981,
+            "round_limiter": "C431 courtyard",
+            "round_min_diameter_mm": 2.80530792283386,
+            "round_required_od_reduction_mm": 1.1393079228338618,
+            "bore_diameter_mm": 2.64530792283386,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 1.6659999999999981,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 0.9179079774093675,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 0.6080381157492083,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "C431 courtyard",
+              "round_max_diameter_mm": 0.9179079774093672,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    },
+    "SHIELD1": {
+      "center_xy_mm": [
+        75.64,
+        27.74
+      ],
+      "drill_mm": 1.700022,
+      "land_inscribed_diameter_mm": 2.159,
+      "pin_envelope_diameter_mm": 1.4,
+      "hypotheses": {
+        "tonda verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.4459999999999957,
+            "round_limiter": "U23 courtyard",
+            "round_min_diameter_mm": 2.1,
+            "round_required_od_reduction_mm": 0.6540000000000044,
+            "bore_diameter_mm": 1.94,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata verticale": {
+          "azimuths_tested": 1,
+          "azimuths_passed": 1,
+          "result": {
+            "tilt_deg": 0,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.4459999999999957,
+            "round_limiter": "U23 courtyard",
+            "round_min_diameter_mm": 2.1,
+            "round_required_od_reduction_mm": 0.6540000000000044,
+            "bore_diameter_mm": 1.94,
+            "blank_diameter_mm": 2.5989999999999998,
+            "profile_dimensions_mm": [
+              2.5989999999999998,
+              2.0224999999999977
+            ],
+            "clipped_sides": [
+              {
+                "obstacle": "U23 courtyard",
+                "normal_xy": [
+                  0.0,
+                  -1.0
+                ],
+                "maximum_support_from_center_mm": 0.7229999999999979,
+                "blank_radial_reduction_mm": 0.576500000000002
+              },
+              {
+                "obstacle": "U23.8 mask",
+                "normal_xy": [
+                  0.0,
+                  -1.0
+                ],
+                "maximum_support_from_center_mm": 1.0554999999999974,
+                "blank_radial_reduction_mm": 0.24400000000000244
+              },
+              {
+                "obstacle": "U23.7 mask",
+                "normal_xy": [
+                  0.16465572142702808,
+                  -0.986351100471503
+                ],
+                "maximum_support_from_center_mm": 1.0770523265553915,
+                "blank_radial_reduction_mm": 0.22244767344460836
+              },
+              {
+                "obstacle": "U23.9 mask",
+                "normal_xy": [
+                  -0.32757931834114407,
+                  -0.9448236820672687
+                ],
+                "maximum_support_from_center_mm": 1.1464557167239886,
+                "blank_radial_reduction_mm": 0.15304428327601127
+              },
+              {
+                "obstacle": "U23.6 mask",
+                "normal_xy": [
+                  0.4385373139251336,
+                  -0.8987129821557762
+                ],
+                "maximum_support_from_center_mm": 1.2310338282907234,
+                "blank_radial_reduction_mm": 0.06846617170927649
+              }
+            ],
+            "start_offset_xyz_mm": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "tip_clearance_mm": 0.25,
+            "tip_obstacle": "U23 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.05182233047033643,
+            "nominal_contact_xy_relative_mm": [
+              0.9946558305423301,
+              0.17538465944359963
+            ],
+            "wire": {
+              "azimuth_deg": 180,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                -0.9297375702680059,
+                0.6510092552584371,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                -1.409737570268006,
+                0.6510092552584372,
+                3.0
+              ],
+              "clearance_mm": 1.2319907447415643,
+              "obstacle": "limite rilievo y30"
+            }
+          },
+          "other_outcomes": []
+        },
+        "sagomata 1 grado": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 8,
+          "result": {
+            "tilt_deg": 1,
+            "azimuth_deg": 270,
+            "round_max_diameter_mm": 1.34126961043069,
+            "round_limiter": "U23 courtyard",
+            "round_min_diameter_mm": 2.1698202597128704,
+            "round_required_od_reduction_mm": 0.8285506492821804,
+            "bore_diameter_mm": 2.0098202597128703,
+            "blank_diameter_mm": 2.5989999999999998,
+            "profile_dimensions_mm": [
+              2.5989999999999998,
+              1.970134805215345
+            ],
+            "clipped_sides": [
+              {
+                "obstacle": "U23 courtyard",
+                "normal_xy": [
+                  0.0,
+                  -1.0
+                ],
+                "maximum_support_from_center_mm": 0.670634805215345,
+                "blank_radial_reduction_mm": 0.6288651947846549
+              },
+              {
+                "obstacle": "U23.8 mask",
+                "normal_xy": [
+                  0.0,
+                  -1.0
+                ],
+                "maximum_support_from_center_mm": 1.0031348052153446,
+                "blank_radial_reduction_mm": 0.2963651947846553
+              },
+              {
+                "obstacle": "U23.7 mask",
+                "normal_xy": [
+                  0.16465572142702808,
+                  -0.986351100471503
+                ],
+                "maximum_support_from_center_mm": 1.0254018590531446,
+                "blank_radial_reduction_mm": 0.27409814094685525
+              },
+              {
+                "obstacle": "U23.9 mask",
+                "normal_xy": [
+                  -0.32757931834114407,
+                  -0.9448236820672687
+                ],
+                "maximum_support_from_center_mm": 1.0969798405753832,
+                "blank_radial_reduction_mm": 0.20252015942461665
+              },
+              {
+                "obstacle": "U23.6 mask",
+                "normal_xy": [
+                  0.4385373139251336,
+                  -0.8987129821557762
+                ],
+                "maximum_support_from_center_mm": 1.18397254792464,
+                "blank_radial_reduction_mm": 0.11552745207535997
+              }
+            ],
+            "start_offset_xyz_mm": [
+              -9.6193302269629e-18,
+              -0.052365194784652756,
+              3.0
+            ],
+            "tip_clearance_mm": 0.2500000000000001,
+            "tip_obstacle": "U23 courtyard",
+            "contact_cells": 357,
+            "min_contact_witness_inset_mm": 0.016912200613901272,
+            "nominal_contact_xy_relative_mm": [
+              1.0093056805793947,
+              0.2704426420273935
+            ],
+            "wire": {
+              "azimuth_deg": 180,
+              "tilt_deg": 9.090276920822323,
+              "end_xyz_relative_mm": [
+                -0.9583342745062988,
+                0.6710328831340435,
+                0
+              ],
+              "entry_xyz_relative_mm": [
+                -1.4383342745062988,
+                0.6710328831340436,
+                3.0
+              ],
+              "clearance_mm": 1.2115851816105665,
+              "obstacle": "U23.10 mask"
+            }
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.371944431339231,
+              "failure": null
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.371944431339231,
+              "failure": null
+            }
+          ]
+        },
+        "sagomata 5 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 5,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.4459999999999957,
+            "round_limiter": "U23 courtyard",
+            "round_min_diameter_mm": 2.449954654103696,
+            "round_required_od_reduction_mm": 1.0039546541037003,
+            "bore_diameter_mm": 2.289954654103696,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.0748170364632217,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 0.9210680188444518,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.0748170364632217,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        },
+        "sagomata 10 gradi": {
+          "azimuths_tested": 8,
+          "azimuths_passed": 0,
+          "result": {
+            "tilt_deg": 10,
+            "azimuth_deg": 0,
+            "round_max_diameter_mm": 1.4459999999999957,
+            "round_limiter": "U23 courtyard",
+            "round_min_diameter_mm": 2.80530792283386,
+            "round_required_od_reduction_mm": 1.3593079228338643,
+            "bore_diameter_mm": 2.64530792283386,
+            "failure": "alesaggio, parete o contatto nominale"
+          },
+          "other_outcomes": [
+            {
+              "azimuth_deg": 0,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 45,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 90,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 135,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 180,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 1.4459999999999957,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 225,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 0.697907977409365,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 270,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 0.3880381157492059,
+              "failure": "alesaggio, parete o contatto nominale"
+            },
+            {
+              "azimuth_deg": 315,
+              "round_limiter": "U23 courtyard",
+              "round_max_diameter_mm": 0.6979079774093648,
+              "failure": "alesaggio, parete o contatto nominale"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
