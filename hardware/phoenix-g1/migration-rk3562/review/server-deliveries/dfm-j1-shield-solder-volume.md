@@ -1,0 +1,8 @@
+PRONTO
+J1 verificato su 24 pad SMD e 4 asole USB_SHIELD. Nello scenario conservativo serve un passaggio di saldatura separato per le alette. Replay identico byte per byte, 0 chiusure elettriche.
+
+- **Margine per asola con apertura locale** · −0,979 mm³ per ciascuna delle due asole anteriori e −0,747 mm³ per ciascuna delle due posteriori. Le quattro aperture di prova restano ad almeno 0,270 mm dalle aperture SMD.
+- **Verifica congiunta** · Anche usando tutta l’area libera del corridoio, lo stencil da 0,10 mm con trasferimento al 65% e frazione metallica al 48% può fornire al massimo 2,625 mm³ contro 3,805 mm³ richiesti. Il deficit è almeno 1,181 mm³.
+- **Riproducibilità** · Prenotazione, commit padre e hash del manifest e del PCB LCSC verificati. L’analisi geometrica è stata eseguita su copia privata. Lo spessore delle alette è stimato dal disegno. KiCad non era disponibile per un nuovo export CAM o DRC e il riempimento reale resta da misurare.
+
+Risultati locali in [rapporto](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-j1-shield-solder-volume/hardware/phoenix-g1/migration-rk3562/review/dfm-j1-shield-solder-volume/README.md), [dati](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-j1-shield-solder-volume/hardware/phoenix-g1/migration-rk3562/review/dfm-j1-shield-solder-volume/verification.json) e [replay](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-j1-shield-solder-volume/hardware/phoenix-g1/migration-rk3562/review/dfm-j1-shield-solder-volume/replay.py). Nessun commit o push.
