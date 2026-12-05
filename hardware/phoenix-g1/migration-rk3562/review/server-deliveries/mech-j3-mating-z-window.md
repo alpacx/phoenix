@@ -1,0 +1,8 @@
+PRONTO  
+MECH-J3-MATING-Z-WINDOW completato in sola lettura. Verificati J3.1–J3.40 su 32 combinazioni di tolleranza e 33 ingombri sotto la figlia. Zero collegamenti elettrici chiusi.
+
+- **Distanziali H8101/H8102.** Quota media nominale da **3,664 a 3,686 mm**, con **±0,050 mm sulla media**. Al punto di lavoro di **3,675 mm**, il dislivello di studio è al massimo **0,035 mm** e la flessione locale **±0,003 mm**, con pendenza trasversale entro **0,001 mm/mm**.
+- **Gioco verticale.** J3 determina la finestra comune di innesto. J2001 con il coassiale alto è il corpo limitante e conserva **0,538 mm** di gioco contro i **0,300 mm** richiesti. Le prove con dislivello, flessione o altezza del coassiale eccessivi chiudono la finestra.
+- **Verifiche e limiti.** Padre, prenotazione e hash LCSC verificati. L’audit si riproduce byte per byte. Sul campione restano da misurare saldatura, deformazione, ingombri montati e gioco della coppia innestata, oltre a verificare la continuità dei 40 contatti. Il DRC consultato è quello del checkpoint. Le tre evidenze sono locali. Nessun commit o push.
+
+[Relazione e limiti di campione](/home/francesco/.local/state/phoenix-queue/jobs/feature/mech-j3-mating-z-window/hardware/phoenix-g1/migration-rk3562/review/mech-j3-mating-z-window/README.md) · [Audit riproducibile](/home/francesco/.local/state/phoenix-queue/jobs/feature/mech-j3-mating-z-window/hardware/phoenix-g1/migration-rk3562/review/mech-j3-mating-z-window/audit.py) · [Misure per pad e componente](/home/francesco/.local/state/phoenix-queue/jobs/feature/mech-j3-mating-z-window/hardware/phoenix-g1/migration-rk3562/review/mech-j3-mating-z-window/evidence.json)
