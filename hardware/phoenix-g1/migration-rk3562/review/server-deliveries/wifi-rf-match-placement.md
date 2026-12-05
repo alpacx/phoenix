@@ -1,0 +1,8 @@
+PRONTO
+Verificati U25.2, R2001.1/2 e J2001.1/2/3 sul checkpoint LCSC. Confrontate tre posizioni di R2001 in banda 2,4 GHz e riprodotti i risultati byte per byte. Zero chiusure CAD, con WIFI_RF e WIFI_ANT ancora aperte.
+
+- **Prima ipotesi presso J2001.** A 50 Ω, il modello stima una perdita d’inserzione massima di **0,24 dB sul 3313** e **0,19 dB sul 7628**, con return loss minimo di circa **23 dB**. Con un carico di 50−j20 Ω, risulta preferibile la posizione presso U25.
+- **Ritorni e limiti.** Verificati i raccordi GND esistenti di J2001.2/3. Tutte e tre le geometrie rettilinee attraversano aperture nei piani di riferimento. Il rapporto riporta i limiti di lunghezza e dei parassiti PTH per la soglia di 10 dB.
+- **Integrità.** Verificati commit padre, prenotazione e hash LCSC. Le 917 verifiche di coppia, le quattro USB e le 121 firme DRC provengono dal checkpoint archiviato. KiCad non era disponibile per rieseguirle. I tre file di studio restano locali.
+
+[Rapporto](/home/francesco/.local/state/phoenix-queue/jobs/feature/wifi-rf-match-placement/hardware/phoenix-g1/migration-rk3562/review/wifi-rf-match-placement/README.md) · [Replay](/home/francesco/.local/state/phoenix-queue/jobs/feature/wifi-rf-match-placement/hardware/phoenix-g1/migration-rk3562/review/wifi-rf-match-placement/replay.py) · [Dati](/home/francesco/.local/state/phoenix-queue/jobs/feature/wifi-rf-match-placement/hardware/phoenix-g1/migration-rk3562/review/wifi-rf-match-placement/results.json)
