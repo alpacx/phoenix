@@ -1,0 +1,6 @@
+PRONTO  
+Completata l’analisi in sola lettura dei cinque raccordi CMD, CLK e STRB tra U1.M26/M25/L26, R8002.2, R8004.1/2 e U8001.M5/M6/H5. Verificati checkpoint e soglie del modello. Zero chiusure fisiche.
+
+- Nei sei scenari d’esempio, il vincolo più stretto è il setup DAT–STRB in lettura HS400 e HS400ES. Il margine va da −9,1 a −8,3 ps sugli strati esterni e da +49,4 a +56,4 ps nelle ipotesi In2/In3. Il rapporto espone i confini pass/fail in funzione dei tempi ai pin e dei ritardi DAT ancora da confermare. [Rapporto](/home/francesco/.local/state/phoenix-queue/jobs/feature/emmc-cmd-clk-strb-skew/hardware/phoenix-g1/migration-rk3562/review/emmc-cmd-clk-strb-skew/README.md)
+- Due esecuzioni hanno prodotto risultati identici. Verificati quattro valori a cavallo delle soglie. Il DRC e la continuità provengono dal checkpoint LCSC verificato per hash. KiCad non era disponibile per rieseguirli. [Modello riproducibile](/home/francesco/.local/state/phoenix-queue/jobs/feature/emmc-cmd-clk-strb-skew/hardware/phoenix-g1/migration-rk3562/review/emmc-cmd-clk-strb-skew/model.py)
+- Consegna locale in `review/emmc-cmd-clk-strb-skew/`. Zero modifiche a PCB, registro o lock, zero commit o push.
