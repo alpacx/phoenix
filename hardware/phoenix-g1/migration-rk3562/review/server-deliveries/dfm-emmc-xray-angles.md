@@ -1,0 +1,8 @@
+PRONTO  
+Analizzati tutti i 153 pad U8001. Tre pose separano 144 giunti nel modello con metallizzazione, nove restano sotto soglia e il lotto chiude zero connessioni elettriche.
+
+- Le tre pose, quotate come inclinazione e azimut dal datum (38,00; 9,00) mm, sono **6°/15°**, **12°/305°** e **14°/115°**. Il margine minimo dei pad coperti è **0,108774 mm** dopo l’errore di registrazione di 0,05 mm. [Relazione e riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-emmc-xray-angles/hardware/phoenix-g1/migration-rk3562/review/dfm-emmc-xray-angles/README.md)
+- **E7, G5, H5, H10, J5, J10, K5, K8 e P4** restano sotto 0,10 mm per gli anelli delle vie su B.Cu. Il limite vale anche tra le pose campionate nel modello conservativo. Per questi pad lo studio indica una sezione tomografica. [Mappa per pad](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-emmc-xray-angles/hardware/phoenix-g1/migration-rk3562/review/dfm-emmc-xray-angles/pads-plated_annuli.csv)
+- Verificati il padre Git e gli SHA-256 del checkpoint. La seconda esecuzione ha prodotto CSV e JSON identici e il confronto diretto ha confermato tutti i **459 margini** delle tre pose. Le **917 verifiche di continuità**, le **4 USB** e le **121 firme DRC** provengono dalle evidenze archiviate associate al PCB. [Inventario e risultati](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-emmc-xray-angles/hardware/phoenix-g1/migration-rk3562/review/dfm-emmc-xray-angles/study.json)
+
+Le quote interne del rame derivano dal modello 3313 riscalato a 1,60 mm. Le dimensioni dei giunti dopo rifusione e la leggibilità radiografica restano da verificare su campione. Gli artefatti sono locali nella sola directory di lotto.
