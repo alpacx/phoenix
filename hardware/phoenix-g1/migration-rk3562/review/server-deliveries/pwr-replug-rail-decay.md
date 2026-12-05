@@ -1,0 +1,6 @@
+PRONTO  
+TP1.1, TP3.1, TP4.1 e TP6.1 verificati sui sei strati e su B.Mask. Ripristinate le connessioni dopo 19 tagli simulati. Zero unioni di routing chiuse.
+
+- **Candidato limitante.** +3V3_SYS a TP4 è il primo candidato per il reset PMIC. Nello scenario a carico minimo raggiunge 0,5 V in 84.541 ms, contro 58.952 ms su TP6 e 1.547 ms su TP3. Con retroalimentazione persistente, tutti e tre possono restare sopra quella soglia illustrativa.
+- **Decisione sul reinserimento.** Il rapporto ricava l’attesa minima e la resistenza massima di scarica in funzione della soglia. Per fissare l’intervallo operativo serve misurare insieme i tre rail, il riarmo di U15 e VDC/RESETB su un campione con i percorsi di avvio completati. Nessuna prova fisica eseguita.
+- **Evidenze.** KiCad 10.0.7 ha confermato 917 coppie più 4 del selettore USB, 121 firme DRC preesistenti e 289 aperture. Topologia, modello e curve riprodotti byte per byte. Consegna locale in `review/`, PCB adottato, registro e lock intatti. Nessun commit o push. [Rapporto](/home/francesco/.local/state/phoenix-queue/jobs/feature/pwr-replug-rail-decay/hardware/phoenix-g1/migration-rk3562/review/pwr-replug-rail-decay/README.md) · [Curve CSV](/home/francesco/.local/state/phoenix-queue/jobs/feature/pwr-replug-rail-decay/hardware/phoenix-g1/migration-rk3562/review/pwr-replug-rail-decay/curves.csv)
