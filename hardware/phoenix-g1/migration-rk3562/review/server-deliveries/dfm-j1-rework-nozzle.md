@@ -1,0 +1,7 @@
+SOSPESO  
+Verificati 24 pad J1.A1–A12 e B1–B12 e quattro alette J1.SH. L’estrazione lascia 0,10 mm di gioco residuo nelle asole contro i 0,25 mm richiesti. Zero chiusure elettriche.
+
+- **Dissaldatura.** Le punte a capsula proposte lasciano almeno 0,4175 mm di gioco residuo sulle quattro alette. La punta circolare centrata supera l’ingombro ammesso sulle due alette a x = 7,13 mm.
+- **Riscaldamento.** Verificati gli ingombri di uno schermo a U e di una bocca sopraelevata. La copertura termica delle due file sotto il guscio resta da verificare al banco.
+- **Estrazione.** Sono stati valutati sollevamento verticale e traslazione verso il bordo. Il limite è la guida iniziale nelle quattro asole da 0,60 mm. Il punto di ripresa è misurare asole finite e alette e definire il gioco ammissibile durante il disinnesto.
+- **Verifica.** Hash del manifest e del PCB padre verificati. Due replay su copie private hanno prodotto JSON identici. Il DRC archiviato riporta 289 aperture e 121 `via_dangling`. Evidenze salvate solo in locale. [Relazione, replay e misure](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-j1-rework-nozzle/hardware/phoenix-g1/migration-rk3562/review/dfm-j1-rework-nozzle/README.md)
