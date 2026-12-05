@@ -1,0 +1,369 @@
+{
+  "limits": {
+    "length_mm_exclusive": 152.4,
+    "length_skew_mm_exclusive": 0.508,
+    "via_recommended_max": 3,
+    "via_absolute_max": 6,
+    "f_hz": 1000000000.0,
+    "max_abs_s11": 0.2,
+    "via_loop_nh": 0.6,
+    "via_shunt_pf_line": 0.2,
+    "example_j3_pf_line": 0.5
+  },
+  "stacks": {
+    "JLC06161H-3313": {
+      "sections": {
+        "F.Cu": {
+          "width_mm": 0.11731235175314414,
+          "gap_mm": 0.11731235175314414,
+          "effective_er": 3.001676587864103,
+          "target_ohm": 90,
+          "interpolation_fraction": 0.17312351753144128,
+          "ps_mm": 5.779113793430467
+        },
+        "In2.Cu": {
+          "width_mm": 0.3430689801833565,
+          "gap_mm": 0.25,
+          "effective_er": 4.443866613499049,
+          "target_ohm": 90,
+          "interpolation_fraction": 1.076724504583912,
+          "ps_mm": 7.031691429950919
+        },
+        "In3.Cu": {
+          "width_mm": 0.3430689801833565,
+          "gap_mm": 0.25,
+          "effective_er": 4.443866613499049,
+          "target_ohm": 90,
+          "interpolation_fraction": 1.076724504583912,
+          "ps_mm": 7.031691429950919
+        }
+      },
+      "cases": {
+        "F.Cu": {
+          "probe": "front_east",
+          "transitions_per_line": 0,
+          "pth_used_delay_ps": 0,
+          "pth_stub_delay_ps": 0,
+          "trace_length_mm": {
+            "DP": 32.85699991111901,
+            "DM": 33.33137109946936
+          },
+          "travel_delay_ps": {
+            "DP": 189.8843413970915,
+            "DM": 192.625786474893
+          },
+          "raw_delay_skew_ps": 2.741445077801501,
+          "raw_length_skew_mm": 0.47437118835034653,
+          "extra_tuning_allowance_mm": 0.47437118835034847,
+          "tuned_skew_upper_ps": 2.8279113793430466,
+          "c_launch_max_pf_per_line": 0.689855194507162,
+          "c_launch_max_by_transition_count_pf_per_line": {
+            "0": 0.689855194507162,
+            "1": 0.3407872911394291,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null,
+            "6": null
+          },
+          "nominal_90_ohm_c_launch_max_pf_per_line": 1.4438829652475484,
+          "joint_boundary_examples": [
+            {
+              "daughter_abs_s11": 0,
+              "c_launch_max_pf_per_line": 0.689855194507162
+            },
+            {
+              "daughter_abs_s11": 0.02,
+              "c_launch_max_pf_per_line": 0.5478225136119346
+            },
+            {
+              "daughter_abs_s11": 0.05,
+              "c_launch_max_pf_per_line": 0.33491846367790995
+            }
+          ],
+          "daughter_remaining_length_mm": 118.59425771218031,
+          "daughter_remaining_skew_mm": 0.40800000000000003,
+          "daughter_remaining_skew_ps_at_fastest_motherboard_section": 0.10787842771963074,
+          "daughter_remaining_vias_recommended": 3,
+          "daughter_remaining_vias_absolute": 6,
+          "daughter_reflection_at_example_cj3": 0.026738560226558485
+        },
+        "In2.Cu": {
+          "probe": "internal_dogbone",
+          "transitions_per_line": 2,
+          "pth_used_delay_ps": 4.884419863641033,
+          "pth_stub_delay_ps": 5.7280413795438845,
+          "trace_length_mm": {
+            "DP": 32.17740051812051,
+            "DM": 32.61819936315915
+          },
+          "travel_delay_ps": {
+            "DP": 232.27892116726952,
+            "DM": 235.87951368286818
+          },
+          "raw_delay_skew_ps": 3.600592515598663,
+          "raw_length_skew_mm": 0.44079884503864264,
+          "extra_tuning_allowance_mm": 0.5120521216648147,
+          "tuned_skew_upper_ps": 4.953169142995092,
+          "c_launch_max_pf_per_line": null,
+          "c_launch_max_by_transition_count_pf_per_line": {
+            "0": 0.689855194507162,
+            "1": 0.21343326081144343,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null,
+            "6": null
+          },
+          "nominal_90_ohm_c_launch_max_pf_per_line": 0.4836848325846876,
+          "joint_boundary_examples": [
+            {
+              "daughter_abs_s11": 0,
+              "c_launch_max_pf_per_line": null
+            },
+            {
+              "daughter_abs_s11": 0.02,
+              "c_launch_max_pf_per_line": null
+            },
+            {
+              "daughter_abs_s11": 0.05,
+              "c_launch_max_pf_per_line": null
+            }
+          ],
+          "daughter_remaining_length_mm": 119.26974851517605,
+          "daughter_remaining_skew_mm": 0.40800000000000003,
+          "daughter_remaining_skew_ps_at_fastest_motherboard_section": -2.017379335932415,
+          "daughter_remaining_vias_recommended": 1,
+          "daughter_remaining_vias_absolute": 4,
+          "daughter_reflection_at_example_cj3": null
+        },
+        "In3.Cu": {
+          "probe": "internal_dogbone",
+          "transitions_per_line": 2,
+          "pth_used_delay_ps": 5.728041379543885,
+          "pth_stub_delay_ps": 4.884419863641032,
+          "trace_length_mm": {
+            "DP": 32.17740051812051,
+            "DM": 32.61819936315915
+          },
+          "travel_delay_ps": {
+            "DP": 233.96616419907522,
+            "DM": 237.5667567146739
+          },
+          "raw_delay_skew_ps": 3.600592515598663,
+          "raw_length_skew_mm": 0.44079884503864264,
+          "extra_tuning_allowance_mm": 0.5120521216648147,
+          "tuned_skew_upper_ps": 4.953169142995092,
+          "c_launch_max_pf_per_line": null,
+          "c_launch_max_by_transition_count_pf_per_line": {
+            "0": 0.689855194507162,
+            "1": 0.23219167062624887,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null,
+            "6": null
+          },
+          "nominal_90_ohm_c_launch_max_pf_per_line": 0.5212775788448396,
+          "joint_boundary_examples": [
+            {
+              "daughter_abs_s11": 0,
+              "c_launch_max_pf_per_line": null
+            },
+            {
+              "daughter_abs_s11": 0.02,
+              "c_launch_max_pf_per_line": null
+            },
+            {
+              "daughter_abs_s11": 0.05,
+              "c_launch_max_pf_per_line": null
+            }
+          ],
+          "daughter_remaining_length_mm": 119.26974851517605,
+          "daughter_remaining_skew_mm": 0.40800000000000003,
+          "daughter_remaining_skew_ps_at_fastest_motherboard_section": -2.017379335932415,
+          "daughter_remaining_vias_recommended": 1,
+          "daughter_remaining_vias_absolute": 4,
+          "daughter_reflection_at_example_cj3": null
+        }
+      }
+    },
+    "JLC06161H-7628": {
+      "sections": {
+        "F.Cu": {
+          "width_mm": 0.3093780510783461,
+          "gap_mm": 0.25,
+          "effective_er": 3.066902664222935,
+          "target_ohm": 90,
+          "interpolation_fraction": 0.2344512769586525,
+          "ps_mm": 5.841566075341989
+        },
+        "In2.Cu": {
+          "width_mm": 0.3002414760397045,
+          "gap_mm": 0.25,
+          "effective_er": 4.513697101481608,
+          "target_ohm": 90,
+          "interpolation_fraction": 0.00603690099261364,
+          "ps_mm": 7.086723737364514
+        },
+        "In3.Cu": {
+          "width_mm": 0.3002414760397045,
+          "gap_mm": 0.25,
+          "effective_er": 4.513697101481608,
+          "target_ohm": 90,
+          "interpolation_fraction": 0.00603690099261364,
+          "ps_mm": 7.086723737364514
+        }
+      },
+      "cases": {
+        "F.Cu": {
+          "probe": "front_east",
+          "transitions_per_line": 0,
+          "pth_used_delay_ps": 0,
+          "pth_stub_delay_ps": 0,
+          "trace_length_mm": {
+            "DP": 32.85699991111901,
+            "DM": 33.33137109946936
+          },
+          "travel_delay_ps": {
+            "DP": 191.93633601830757,
+            "DM": 194.7074066592946
+          },
+          "raw_delay_skew_ps": 2.771070640987034,
+          "raw_length_skew_mm": 0.47437118835034653,
+          "extra_tuning_allowance_mm": 0.4743711883503439,
+          "tuned_skew_upper_ps": 2.834156607534199,
+          "c_launch_max_pf_per_line": 0.689855194507162,
+          "c_launch_max_by_transition_count_pf_per_line": {
+            "0": 0.689855194507162,
+            "1": 0.3407872911394291,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null,
+            "6": null
+          },
+          "nominal_90_ohm_c_launch_max_pf_per_line": 1.4438829652475484,
+          "joint_boundary_examples": [
+            {
+              "daughter_abs_s11": 0,
+              "c_launch_max_pf_per_line": 0.689855194507162
+            },
+            {
+              "daughter_abs_s11": 0.02,
+              "c_launch_max_pf_per_line": 0.5478225136119346
+            },
+            {
+              "daughter_abs_s11": 0.05,
+              "c_launch_max_pf_per_line": 0.33491846367790995
+            }
+          ],
+          "daughter_remaining_length_mm": 118.59425771218031,
+          "daughter_remaining_skew_mm": 0.40800000000000003,
+          "daughter_remaining_skew_ps_at_fastest_motherboard_section": 0.13335895873953119,
+          "daughter_remaining_vias_recommended": 3,
+          "daughter_remaining_vias_absolute": 6,
+          "daughter_reflection_at_example_cj3": 0.026738560226558485
+        },
+        "In2.Cu": {
+          "probe": "internal_dogbone",
+          "transitions_per_line": 2,
+          "pth_used_delay_ps": 4.618174080834654,
+          "pth_stub_delay_ps": 6.143498169548675,
+          "trace_length_mm": {
+            "DP": 32.17740051812051,
+            "DM": 32.61819936315915
+          },
+          "travel_delay_ps": {
+            "DP": 233.53944902236165,
+            "DM": 237.1613317257089
+          },
+          "raw_delay_skew_ps": 3.6218827033472394,
+          "raw_length_skew_mm": 0.44079884503864264,
+          "extra_tuning_allowance_mm": 0.5110799909203436,
+          "tuned_skew_upper_ps": 4.9586723737364515,
+          "c_launch_max_pf_per_line": null,
+          "c_launch_max_by_transition_count_pf_per_line": {
+            "0": 0.689855194507162,
+            "1": 0.20419417011253646,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null,
+            "6": null
+          },
+          "nominal_90_ohm_c_launch_max_pf_per_line": 0.4651731961730124,
+          "joint_boundary_examples": [
+            {
+              "daughter_abs_s11": 0,
+              "c_launch_max_pf_per_line": null
+            },
+            {
+              "daughter_abs_s11": 0.02,
+              "c_launch_max_pf_per_line": null
+            },
+            {
+              "daughter_abs_s11": 0.05,
+              "c_launch_max_pf_per_line": null
+            }
+          ],
+          "daughter_remaining_length_mm": 119.2707206459205,
+          "daughter_remaining_skew_mm": 0.40800000000000003,
+          "daughter_remaining_skew_ps_at_fastest_motherboard_section": -1.9911568074627213,
+          "daughter_remaining_vias_recommended": 1,
+          "daughter_remaining_vias_absolute": 4,
+          "daughter_reflection_at_example_cj3": null
+        },
+        "In3.Cu": {
+          "probe": "internal_dogbone",
+          "transitions_per_line": 2,
+          "pth_used_delay_ps": 6.143498169548675,
+          "pth_stub_delay_ps": 4.618174080834654,
+          "trace_length_mm": {
+            "DP": 32.17740051812051,
+            "DM": 32.61819936315915
+          },
+          "travel_delay_ps": {
+            "DP": 236.5900971997897,
+            "DM": 240.21197990313695
+          },
+          "raw_delay_skew_ps": 3.6218827033472394,
+          "raw_length_skew_mm": 0.44079884503864264,
+          "extra_tuning_allowance_mm": 0.5110799909203436,
+          "tuned_skew_upper_ps": 4.9586723737364515,
+          "c_launch_max_pf_per_line": null,
+          "c_launch_max_by_transition_count_pf_per_line": {
+            "0": 0.689855194507162,
+            "1": 0.23811126990350756,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null,
+            "6": null
+          },
+          "nominal_90_ohm_c_launch_max_pf_per_line": 0.5331430621493936,
+          "joint_boundary_examples": [
+            {
+              "daughter_abs_s11": 0,
+              "c_launch_max_pf_per_line": null
+            },
+            {
+              "daughter_abs_s11": 0.02,
+              "c_launch_max_pf_per_line": null
+            },
+            {
+              "daughter_abs_s11": 0.05,
+              "c_launch_max_pf_per_line": null
+            }
+          ],
+          "daughter_remaining_length_mm": 119.2707206459205,
+          "daughter_remaining_skew_mm": 0.40800000000000003,
+          "daughter_remaining_skew_ps_at_fastest_motherboard_section": -1.9911568074627213,
+          "daughter_remaining_vias_recommended": 1,
+          "daughter_remaining_vias_absolute": 4,
+          "daughter_reflection_at_example_cj3": null
+        }
+      }
+    }
+  }
+}

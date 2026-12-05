@@ -1,0 +1,6 @@
+PRONTO  
+Studio completato per U1.AE27 → J3.19 e U1.AE26 → J3.21. Verificate 917 coppie del layout e 4 del selettore USB, con 121 firme DRC confermate e 0 chiusure CAD.
+
+- **Geometria.** Con il rame fisso, il varco massimo di AE26 è 0,0976 mm contro i 0,20 mm richiesti. Il vincolo blocca sia il percorso F.Cu sia l’accesso alle PTH per In2 e In3. [Verifica geometrica](/home/francesco/.local/state/phoenix-queue/jobs/feature/addon-usb-channel-budget/hardware/phoenix-g1/migration-rk3562/review/addon-usb-channel-budget/geometry.json)
+- **Budget.** F.Cu con ritorno In1 conserva il margine maggiore nel modello. Con un lancio J3 da 0,50 pF per linea, alla figlia restano circa 118,6 mm di pista e un limite di riflessione differenziale di 0,027 in modulo. Le due topologie interne esauriscono il budget di riflessione agli estremi d’impedenza assunti. La capacità reale del DF40 accoppiato e la conformità USB High-Speed restano da verificare. [Rapporto e riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/addon-usb-channel-budget/hardware/phoenix-g1/migration-rk3562/review/addon-usb-channel-budget/README.md)
+- **Consegna.** Hash del PCB verificato e risultati riprodotti byte per byte. Le sole modifiche locali sono le evidenze del lotto in `review/addon-usb-channel-budget/`. Nessun commit o push.
