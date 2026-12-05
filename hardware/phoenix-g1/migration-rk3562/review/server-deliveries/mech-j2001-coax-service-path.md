@@ -1,0 +1,8 @@
+PRONTO
+J2001.1–3 verificati sul checkpoint LCSC: il cavo raggiunge il bordo sud con la figlia montata nel modello. Per l’estrazione verticale di studio va rimossa prima la figlia. Zero chiusure elettriche.
+
+- **Percorso:** la variante sud-ovest arriva a XYZ **(51,128; 40,000; 3,700) mm** con raggio minimo **4,838 mm** contro **4,50 mm** richiesti. Il gioco residuo con i courtyard è **0,277 mm** dopo l’errore di posa, contro la soglia di **0,250 mm**.
+- **Estrazione:** il primo ostacolo è il lato inferiore della figlia a XYZ **(53,250; 18,000; 3,078) mm**. Nel caso basso restano **0,178 mm** di corsa utile, con un deficit di **0,822 mm** rispetto alla corsa di studio di 1,00 mm. La corsa reale, la presa dell’estrattore e le quote del cavo e dei corpi montati restano da verificare sul campione.
+- **Verifiche:** replay identico byte per byte. Hash del PCB verificato e archivi riconciliati con **289 aperture, 121 firme DRC, 917 coppie e 4 verifiche USB**. Nessuna nuova esecuzione KiCad o prova fisica. PCB adottato, registro e lock intatti. Modifiche solo locali, senza commit o push.
+
+[Rapporto e riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/mech-j2001-coax-service-path/hardware/phoenix-g1/migration-rk3562/review/mech-j2001-coax-service-path/README.md) · [Evidenza numerica](/home/francesco/.local/state/phoenix-queue/jobs/feature/mech-j2001-coax-service-path/hardware/phoenix-g1/migration-rk3562/review/mech-j2001-coax-service-path/evidence.json)
