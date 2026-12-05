@@ -1,0 +1,827 @@
+{
+  "parent": {
+    "sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+    "pads": [
+      {
+        "uuid": "f0fcef7e-7336-4e83-920f-9a2f4fe2ed06",
+        "ref": "C414",
+        "pad": "1",
+        "at_mm": [
+          87.02,
+          33.0
+        ],
+        "size_mm": [
+          0.56,
+          0.62
+        ],
+        "net": "PMIC_1V8A"
+      },
+      {
+        "uuid": "e209cb59-37dd-4c99-9819-71ef543d6c7e",
+        "ref": "C414",
+        "pad": "2",
+        "at_mm": [
+          87.98,
+          33.0
+        ],
+        "size_mm": [
+          0.56,
+          0.62
+        ],
+        "net": "GND"
+      },
+      {
+        "uuid": "18fb5058-a3bc-42a5-888e-bb1a563a29bb",
+        "ref": "U4",
+        "pad": "40",
+        "at_mm": [
+          63.41,
+          10.05
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "GND"
+      },
+      {
+        "uuid": "7d76482d-edd7-42e2-96e5-06ab473e2037",
+        "ref": "U4",
+        "pad": "43",
+        "at_mm": [
+          63.41,
+          9.0
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": ""
+      },
+      {
+        "uuid": "94fef2df-4df4-4d77-81e7-c1a2947e27e5",
+        "ref": "U4",
+        "pad": "44",
+        "at_mm": [
+          63.41,
+          8.65
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "PMIC_1V8A"
+      },
+      {
+        "uuid": "87404d22-f080-44e9-b547-d6d4b67a24ee",
+        "ref": "U4",
+        "pad": "45",
+        "at_mm": [
+          63.41,
+          8.3
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "+3V3_SYS"
+      }
+    ],
+    "u44_shape": "oval",
+    "stub": {
+      "uuid": "796c1f27-8d96-4a3d-8194-b3edae7f89b1",
+      "start_mm": [
+        87.98,
+        33.0
+      ],
+      "end_mm": [
+        88.63,
+        33.0
+      ],
+      "width_mm": 0.3,
+      "net": "GND"
+    },
+    "stub_front_gnd_neighbors": [
+      "e209cb59-37dd-4c99-9819-71ef543d6c7e",
+      "e6bfce13-fa9b-4e8d-b20f-65e807a4083d"
+    ],
+    "via": {
+      "uuid": "e6bfce13-fa9b-4e8d-b20f-65e807a4083d",
+      "at_mm": [
+        88.63,
+        33.0
+      ],
+      "net": "GND",
+      "diameter_mm": 0.6,
+      "drill_mm": 0.3
+    },
+    "via_gnd_plane_overlap_mm2": {
+      "In1.Cu": {
+        "76add5bd-c490-4774-adbf-7fefea59ade0": 0.28250304
+      },
+      "In4.Cu": {
+        "f14085ae-b0dc-4c23-b269-0a9a94c49d26": 0.28250304
+      }
+    },
+    "local_chain": [
+      {
+        "uuid": "07519239-233d-4603-912d-c9badb0ec5f7",
+        "start_mm": [
+          63.41,
+          10.05
+        ],
+        "end_mm": [
+          62.67,
+          10.05
+        ],
+        "width_mm": 0.15,
+        "net": "GND"
+      }
+    ],
+    "local_chain_overlap_mm2": null,
+    "u40_inside_escape_neighbors": [
+      {
+        "uuid": "18fb5058-a3bc-42a5-888e-bb1a563a29bb",
+        "ref": "U4",
+        "pad": "40",
+        "at_mm": [
+          63.41,
+          10.05
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "GND"
+      },
+      {
+        "uuid": "b2f0b628-630f-4fd8-b02a-e7939bbc781a",
+        "ref": "U4",
+        "pad": "69",
+        "at_mm": [
+          60.0,
+          9.0
+        ],
+        "size_mm": [
+          5.5,
+          5.5
+        ],
+        "net": "GND"
+      }
+    ],
+    "return_connected": true,
+    "rail_connected": false,
+    "launch": null,
+    "launch_contact_mm2": null
+  },
+  "historical": {
+    "sha256": "5654ce037581984fc26d5cefc638311e77648060569a26718055c1ad551316b5",
+    "pads": [
+      {
+        "uuid": "f0fcef7e-7336-4e83-920f-9a2f4fe2ed06",
+        "ref": "C414",
+        "pad": "1",
+        "at_mm": [
+          64.625,
+          9.27
+        ],
+        "size_mm": [
+          0.56,
+          0.62
+        ],
+        "net": "PMIC_1V8A"
+      },
+      {
+        "uuid": "e209cb59-37dd-4c99-9819-71ef543d6c7e",
+        "ref": "C414",
+        "pad": "2",
+        "at_mm": [
+          64.625,
+          10.23
+        ],
+        "size_mm": [
+          0.56,
+          0.62
+        ],
+        "net": "GND"
+      },
+      {
+        "uuid": "18fb5058-a3bc-42a5-888e-bb1a563a29bb",
+        "ref": "U4",
+        "pad": "40",
+        "at_mm": [
+          63.41,
+          10.05
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "GND"
+      },
+      {
+        "uuid": "7d76482d-edd7-42e2-96e5-06ab473e2037",
+        "ref": "U4",
+        "pad": "43",
+        "at_mm": [
+          63.41,
+          9.0
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": ""
+      },
+      {
+        "uuid": "94fef2df-4df4-4d77-81e7-c1a2947e27e5",
+        "ref": "U4",
+        "pad": "44",
+        "at_mm": [
+          63.41,
+          8.65
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "PMIC_1V8A"
+      },
+      {
+        "uuid": "87404d22-f080-44e9-b547-d6d4b67a24ee",
+        "ref": "U4",
+        "pad": "45",
+        "at_mm": [
+          63.41,
+          8.3
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "+3V3_SYS"
+      }
+    ],
+    "u44_shape": "oval",
+    "stub": null,
+    "stub_front_gnd_neighbors": [],
+    "via": {
+      "uuid": "e6bfce13-fa9b-4e8d-b20f-65e807a4083d",
+      "at_mm": [
+        88.63,
+        33.0
+      ],
+      "net": "GND",
+      "diameter_mm": 0.6,
+      "drill_mm": 0.3
+    },
+    "via_gnd_plane_overlap_mm2": {
+      "In1.Cu": {
+        "76add5bd-c490-4774-adbf-7fefea59ade0": 0.28250304
+      },
+      "In4.Cu": {
+        "f14085ae-b0dc-4c23-b269-0a9a94c49d26": 0.28250304
+      }
+    },
+    "local_chain": [
+      {
+        "uuid": "bd5e0724-f825-43ed-adc9-53f9fcf66dde",
+        "start_mm": [
+          64.444999,
+          10.05
+        ],
+        "end_mm": [
+          64.625,
+          10.23
+        ],
+        "width_mm": 0.2,
+        "net": "GND"
+      },
+      {
+        "uuid": "5f4dd49f-fefc-4247-b060-7b96e7ea8e33",
+        "start_mm": [
+          63.85,
+          10.05
+        ],
+        "end_mm": [
+          64.444999,
+          10.05
+        ],
+        "width_mm": 0.2,
+        "net": "GND"
+      },
+      {
+        "uuid": "07519239-233d-4603-912d-c9badb0ec5f7",
+        "start_mm": [
+          63.41,
+          10.05
+        ],
+        "end_mm": [
+          62.67,
+          10.05
+        ],
+        "width_mm": 0.15,
+        "net": "GND"
+      }
+    ],
+    "local_chain_overlap_mm2": [
+      0.082214794038,
+      0.031574328727,
+      0.001948248115,
+      0.0618725916
+    ],
+    "u40_inside_escape_neighbors": [
+      {
+        "uuid": "18fb5058-a3bc-42a5-888e-bb1a563a29bb",
+        "ref": "U4",
+        "pad": "40",
+        "at_mm": [
+          63.41,
+          10.05
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "GND"
+      },
+      {
+        "uuid": "b2f0b628-630f-4fd8-b02a-e7939bbc781a",
+        "ref": "U4",
+        "pad": "69",
+        "at_mm": [
+          60.0,
+          9.0
+        ],
+        "size_mm": [
+          5.5,
+          5.5
+        ],
+        "net": "GND"
+      }
+    ],
+    "return_connected": true,
+    "rail_connected": true,
+    "launch": {
+      "uuid": "3cf8e7ce-da80-469f-a5e3-9a38c2eeb5ff",
+      "start_mm": [
+        63.842,
+        8.65
+      ],
+      "end_mm": [
+        64.05,
+        8.71
+      ],
+      "width_mm": 0.2,
+      "net": "PMIC_1V8A"
+    },
+    "launch_contact_mm2": {
+      "0": 0.002761106795,
+      "19": 0.0,
+      "20": 0.0,
+      "25": 0.0
+    }
+  },
+  "fine": {
+    "sha256": "417fb5d766423c2705c0c03283ee79fdb5f54b7f44118153601141185fcc120d",
+    "pads": [
+      {
+        "uuid": "f0fcef7e-7336-4e83-920f-9a2f4fe2ed06",
+        "ref": "C414",
+        "pad": "1",
+        "at_mm": [
+          64.625,
+          9.27
+        ],
+        "size_mm": [
+          0.56,
+          0.62
+        ],
+        "net": "PMIC_1V8A"
+      },
+      {
+        "uuid": "e209cb59-37dd-4c99-9819-71ef543d6c7e",
+        "ref": "C414",
+        "pad": "2",
+        "at_mm": [
+          64.625,
+          10.23
+        ],
+        "size_mm": [
+          0.56,
+          0.62
+        ],
+        "net": "GND"
+      },
+      {
+        "uuid": "18fb5058-a3bc-42a5-888e-bb1a563a29bb",
+        "ref": "U4",
+        "pad": "40",
+        "at_mm": [
+          63.41,
+          10.05
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "GND"
+      },
+      {
+        "uuid": "7d76482d-edd7-42e2-96e5-06ab473e2037",
+        "ref": "U4",
+        "pad": "43",
+        "at_mm": [
+          63.41,
+          9.0
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": ""
+      },
+      {
+        "uuid": "94fef2df-4df4-4d77-81e7-c1a2947e27e5",
+        "ref": "U4",
+        "pad": "44",
+        "at_mm": [
+          63.41,
+          8.65
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "PMIC_1V8A"
+      },
+      {
+        "uuid": "87404d22-f080-44e9-b547-d6d4b67a24ee",
+        "ref": "U4",
+        "pad": "45",
+        "at_mm": [
+          63.41,
+          8.3
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "+3V3_SYS"
+      }
+    ],
+    "u44_shape": "oval",
+    "stub": null,
+    "stub_front_gnd_neighbors": [],
+    "via": {
+      "uuid": "e6bfce13-fa9b-4e8d-b20f-65e807a4083d",
+      "at_mm": [
+        88.63,
+        33.0
+      ],
+      "net": "GND",
+      "diameter_mm": 0.6,
+      "drill_mm": 0.3
+    },
+    "via_gnd_plane_overlap_mm2": {
+      "In1.Cu": {
+        "76add5bd-c490-4774-adbf-7fefea59ade0": 0.28250304
+      },
+      "In4.Cu": {
+        "f14085ae-b0dc-4c23-b269-0a9a94c49d26": 0.28250304
+      }
+    },
+    "local_chain": [
+      {
+        "uuid": "bd5e0724-f825-43ed-adc9-53f9fcf66dde",
+        "start_mm": [
+          64.444999,
+          10.05
+        ],
+        "end_mm": [
+          64.625,
+          10.23
+        ],
+        "width_mm": 0.2,
+        "net": "GND"
+      },
+      {
+        "uuid": "5f4dd49f-fefc-4247-b060-7b96e7ea8e33",
+        "start_mm": [
+          63.85,
+          10.05
+        ],
+        "end_mm": [
+          64.444999,
+          10.05
+        ],
+        "width_mm": 0.2,
+        "net": "GND"
+      },
+      {
+        "uuid": "07519239-233d-4603-912d-c9badb0ec5f7",
+        "start_mm": [
+          63.41,
+          10.05
+        ],
+        "end_mm": [
+          62.67,
+          10.05
+        ],
+        "width_mm": 0.15,
+        "net": "GND"
+      }
+    ],
+    "local_chain_overlap_mm2": [
+      0.082214794038,
+      0.031574328727,
+      0.001948248115,
+      0.0618725916
+    ],
+    "u40_inside_escape_neighbors": [
+      {
+        "uuid": "18fb5058-a3bc-42a5-888e-bb1a563a29bb",
+        "ref": "U4",
+        "pad": "40",
+        "at_mm": [
+          63.41,
+          10.05
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "GND"
+      },
+      {
+        "uuid": "b2f0b628-630f-4fd8-b02a-e7939bbc781a",
+        "ref": "U4",
+        "pad": "69",
+        "at_mm": [
+          60.0,
+          9.0
+        ],
+        "size_mm": [
+          5.5,
+          5.5
+        ],
+        "net": "GND"
+      }
+    ],
+    "return_connected": true,
+    "rail_connected": true,
+    "launch": {
+      "uuid": "3cf8e7ce-da80-469f-a5e3-9a38c2eeb5ff",
+      "start_mm": [
+        63.83975,
+        8.65
+      ],
+      "end_mm": [
+        64.05,
+        8.71
+      ],
+      "width_mm": 0.2,
+      "net": "PMIC_1V8A"
+    },
+    "launch_contact_mm2": {
+      "0": 0.00300430441,
+      "19": 3.1138044e-05,
+      "20": 6.0001e-08,
+      "25": 0.0
+    }
+  },
+  "corridor": {
+    "sha256": "b51744bc8c6fbadf77bf3082dbab143bc649c4badb55a6290e0ab9c59422f27a",
+    "pads": [
+      {
+        "uuid": "f0fcef7e-7336-4e83-920f-9a2f4fe2ed06",
+        "ref": "C414",
+        "pad": "1",
+        "at_mm": [
+          64.625,
+          9.27
+        ],
+        "size_mm": [
+          0.56,
+          0.62
+        ],
+        "net": "PMIC_1V8A"
+      },
+      {
+        "uuid": "e209cb59-37dd-4c99-9819-71ef543d6c7e",
+        "ref": "C414",
+        "pad": "2",
+        "at_mm": [
+          64.625,
+          10.23
+        ],
+        "size_mm": [
+          0.56,
+          0.62
+        ],
+        "net": "GND"
+      },
+      {
+        "uuid": "18fb5058-a3bc-42a5-888e-bb1a563a29bb",
+        "ref": "U4",
+        "pad": "40",
+        "at_mm": [
+          63.41,
+          10.05
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "GND"
+      },
+      {
+        "uuid": "7d76482d-edd7-42e2-96e5-06ab473e2037",
+        "ref": "U4",
+        "pad": "43",
+        "at_mm": [
+          63.41,
+          9.0
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": ""
+      },
+      {
+        "uuid": "94fef2df-4df4-4d77-81e7-c1a2947e27e5",
+        "ref": "U4",
+        "pad": "44",
+        "at_mm": [
+          63.41,
+          8.65
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "PMIC_1V8A"
+      },
+      {
+        "uuid": "87404d22-f080-44e9-b547-d6d4b67a24ee",
+        "ref": "U4",
+        "pad": "45",
+        "at_mm": [
+          63.41,
+          8.3
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "+3V3_SYS"
+      }
+    ],
+    "u44_shape": "oval",
+    "stub": {
+      "uuid": "796c1f27-8d96-4a3d-8194-b3edae7f89b1",
+      "start_mm": [
+        87.98,
+        33.0
+      ],
+      "end_mm": [
+        88.63,
+        33.0
+      ],
+      "width_mm": 0.3,
+      "net": "GND"
+    },
+    "stub_front_gnd_neighbors": [
+      "e6bfce13-fa9b-4e8d-b20f-65e807a4083d"
+    ],
+    "via": {
+      "uuid": "e6bfce13-fa9b-4e8d-b20f-65e807a4083d",
+      "at_mm": [
+        88.63,
+        33.0
+      ],
+      "net": "GND",
+      "diameter_mm": 0.6,
+      "drill_mm": 0.3
+    },
+    "via_gnd_plane_overlap_mm2": {
+      "In1.Cu": {
+        "76add5bd-c490-4774-adbf-7fefea59ade0": 0.28250304
+      },
+      "In4.Cu": {
+        "f14085ae-b0dc-4c23-b269-0a9a94c49d26": 0.28250304
+      }
+    },
+    "local_chain": [
+      {
+        "uuid": "bd5e0724-f825-43ed-adc9-53f9fcf66dde",
+        "start_mm": [
+          64.444999,
+          10.05
+        ],
+        "end_mm": [
+          64.625,
+          10.23
+        ],
+        "width_mm": 0.2,
+        "net": "GND"
+      },
+      {
+        "uuid": "5f4dd49f-fefc-4247-b060-7b96e7ea8e33",
+        "start_mm": [
+          63.85,
+          10.05
+        ],
+        "end_mm": [
+          64.444999,
+          10.05
+        ],
+        "width_mm": 0.2,
+        "net": "GND"
+      },
+      {
+        "uuid": "07519239-233d-4603-912d-c9badb0ec5f7",
+        "start_mm": [
+          63.41,
+          10.05
+        ],
+        "end_mm": [
+          62.67,
+          10.05
+        ],
+        "width_mm": 0.15,
+        "net": "GND"
+      }
+    ],
+    "local_chain_overlap_mm2": [
+      0.082214794038,
+      0.031574328727,
+      0.001948248115,
+      0.0618725916
+    ],
+    "u40_inside_escape_neighbors": [
+      {
+        "uuid": "18fb5058-a3bc-42a5-888e-bb1a563a29bb",
+        "ref": "U4",
+        "pad": "40",
+        "at_mm": [
+          63.41,
+          10.05
+        ],
+        "size_mm": [
+          0.74,
+          0.15
+        ],
+        "net": "GND"
+      },
+      {
+        "uuid": "b2f0b628-630f-4fd8-b02a-e7939bbc781a",
+        "ref": "U4",
+        "pad": "69",
+        "at_mm": [
+          60.0,
+          9.0
+        ],
+        "size_mm": [
+          5.5,
+          5.5
+        ],
+        "net": "GND"
+      }
+    ],
+    "return_connected": true,
+    "rail_connected": true,
+    "launch": {
+      "uuid": "3cf8e7ce-da80-469f-a5e3-9a38c2eeb5ff",
+      "start_mm": [
+        63.842,
+        8.65
+      ],
+      "end_mm": [
+        64.05,
+        8.71
+      ],
+      "width_mm": 0.2,
+      "net": "PMIC_1V8A"
+    },
+    "launch_contact_mm2": {
+      "0": 0.002761106795,
+      "19": 0.0,
+      "20": 0.0,
+      "25": 0.0
+    }
+  },
+  "east_round_launch": {
+    "clearance_mm": 0.2,
+    "pitch_mm": 0.35,
+    "east_cap_center_mm": [
+      63.705,
+      8.65
+    ],
+    "earliest_endpoint_x_mm": 63.83962912,
+    "latest_endpoint_x_at_25um_for_tangency_mm": 63.83,
+    "shortfall_at_25um_mm": 0.00962912,
+    "erosion_bound_um_per_contour": 20.185439911
+  }
+}
