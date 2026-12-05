@@ -1,0 +1,6 @@
+PRONTO  
+U5.41 GND e via Ø0,55/0,30 mm verificati con KiCad 10.0.7. Confermate 121 firme DRC, 917 coppie layout e 4 del selettore USB. Zero chiusure nette.
+
+- **Planarità proposta:** da **−8 a +8 µm** rispetto al pad finito, con obiettivo 0 µm. Il limite deriva da un budget assunto del 10% di variazione del volume locale con stencil da 80 a 150 µm. Il rilievo positivo richiede conferma dell’assemblatore su stampa e quota di posa.
+- **Risultato del modello:** al limite di ±8 µm, fino a **0,001901 mm³** di pasta trattenuta nella depressione o spostata dal rilievo. È lo **0,1833%** del volume nominale dell’apertura nel caso peggiore studiato. L’area geometrica residua a quota nominale è **98,17%**.
+- **Evidenze:** hash del PCB LCSC confermato, 289 aperture su 189 reti e 60 combinazioni riprodotte byte per byte. I quattro file di consegna restano locali in `review/`, senza commit o push. [Rapporto e riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-u5-ep41-cap-planarity/hardware/phoenix-g1/migration-rk3562/review/dfm-u5-ep41-cap-planarity/README.md)
