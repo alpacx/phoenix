@@ -1,0 +1,724 @@
+{
+  "tracks_bbox_by_layer": {
+    "F.Cu": 490,
+    "In1.Cu": 5,
+    "In2.Cu": 67,
+    "In3.Cu": 73,
+    "In4.Cu": 0,
+    "B.Cu": 181
+  },
+  "via_centers": 60,
+  "filled_ground_layers": [
+    "In1.Cu",
+    "In4.Cu"
+  ],
+  "drilled_pads": [
+    {
+      "pad": "H8105.",
+      "kind": "np_thru_hole",
+      "xy": [
+        70.2,
+        34.0
+      ],
+      "net": null,
+      "layers": [
+        "*.Cu",
+        "*.Mask"
+      ],
+      "drill": [
+        "2.2"
+      ]
+    },
+    {
+      "pad": "J2.P1",
+      "kind": "thru_hole",
+      "xy": [
+        69.81,
+        25.72
+      ],
+      "net": "ETH_CENTER_TAP",
+      "layers": [
+        "*.Cu",
+        "*.Mask"
+      ],
+      "drill": [
+        "0.90998"
+      ]
+    },
+    {
+      "pad": "J2.P2",
+      "kind": "thru_hole",
+      "xy": [
+        72.35,
+        24.44
+      ],
+      "net": "ETH_MDI0_P",
+      "layers": [
+        "*.Cu",
+        "*.Mask"
+      ],
+      "drill": [
+        "0.90998"
+      ]
+    },
+    {
+      "pad": "J2.P3",
+      "kind": "thru_hole",
+      "xy": [
+        69.81,
+        23.18
+      ],
+      "net": "ETH_MDI0_N",
+      "layers": [
+        "*.Cu",
+        "*.Mask"
+      ],
+      "drill": [
+        "0.90998"
+      ]
+    },
+    {
+      "pad": "J2.P4",
+      "kind": "thru_hole",
+      "xy": [
+        72.35,
+        21.9
+      ],
+      "net": "ETH_MDI1_P",
+      "layers": [
+        "*.Cu",
+        "*.Mask"
+      ],
+      "drill": [
+        "0.90998"
+      ]
+    },
+    {
+      "pad": "J2.P5",
+      "kind": "thru_hole",
+      "xy": [
+        69.81,
+        20.64
+      ],
+      "net": "ETH_MDI2_P",
+      "layers": [
+        "*.Cu",
+        "*.Mask"
+      ],
+      "drill": [
+        "0.90998"
+      ]
+    },
+    {
+      "pad": "J2.P6",
+      "kind": "thru_hole",
+      "xy": [
+        72.35,
+        19.36
+      ],
+      "net": "ETH_MDI2_N",
+      "layers": [
+        "*.Cu",
+        "*.Mask"
+      ],
+      "drill": [
+        "0.90998"
+      ]
+    },
+    {
+      "pad": "J2.P7",
+      "kind": "thru_hole",
+      "xy": [
+        69.81,
+        18.1
+      ],
+      "net": "ETH_MDI1_N",
+      "layers": [
+        "*.Cu",
+        "*.Mask"
+      ],
+      "drill": [
+        "0.90998"
+      ]
+    },
+    {
+      "pad": "J2.SHIELD1",
+      "kind": "thru_hole",
+      "xy": [
+        75.64,
+        27.74
+      ],
+      "net": "CHASSIS",
+      "layers": [
+        "*.Cu",
+        "*.Mask"
+      ],
+      "drill": [
+        "1.700022"
+      ]
+    }
+  ],
+  "window_mm": [
+    60,
+    78,
+    17,
+    38
+  ],
+  "pairs": {
+    "MDI0": {
+      "pads": {
+        "U5.1": {
+          "xy": [
+            61.2,
+            33.4
+          ],
+          "net": "ETH_MDI0_P",
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": null
+        },
+        "U22.1": {
+          "xy": [
+            65.0,
+            36.4
+          ],
+          "net": "ETH_MDI0_P",
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": null
+        },
+        "J2.P2": {
+          "xy": [
+            72.35,
+            24.44
+          ],
+          "net": "ETH_MDI0_P",
+          "layers": [
+            "*.Cu",
+            "*.Mask"
+          ],
+          "drill": [
+            "0.90998"
+          ]
+        },
+        "U5.2": {
+          "xy": [
+            61.6,
+            33.4
+          ],
+          "net": "ETH_MDI0_N",
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": null
+        },
+        "U22.2": {
+          "xy": [
+            65.5,
+            36.4
+          ],
+          "net": "ETH_MDI0_N",
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": null
+        },
+        "J2.P3": {
+          "xy": [
+            69.81,
+            23.18
+          ],
+          "net": "ETH_MDI0_N",
+          "layers": [
+            "*.Cu",
+            "*.Mask"
+          ],
+          "drill": [
+            "0.90998"
+          ]
+        }
+      },
+      "chord_offset_mm": [
+        4.718823554494585,
+        4.91927363577988
+      ],
+      "chord_tap_fraction": [
+        0.07570718279838948,
+        0.007907944312709997
+      ],
+      "phy_to_clamp_mm": [
+        4.841487374764079,
+        4.920365840057016
+      ],
+      "clamp_to_jack_mm": [
+        14.037952129851412,
+        13.90483728779305
+      ],
+      "coupon_paths": [
+        {
+          "mm": 8.851177821818165,
+          "by_layer_mm": {
+            "B.Cu": 0.8139410298049816,
+            "via": 0,
+            "In3.Cu": 4.343137312004037,
+            "In2.Cu": 3.6940994800091453
+          },
+          "vias": 2
+        },
+        {
+          "mm": 10.41391710334931,
+          "by_layer_mm": {
+            "B.Cu": 0.9156854249492424,
+            "via": 0,
+            "In3.Cu": 3.703623363514717,
+            "In2.Cu": 5.79460831488535
+          },
+          "vias": 2
+        }
+      ],
+      "unconnected": [
+        [
+          "Piazzola 1 [ETH_MDI0_P] di U5 su F.Cu",
+          "Piazzola 1 [ETH_MDI0_P] di U22 su F.Cu"
+        ],
+        [
+          "Piazzola 1 [ETH_MDI0_P] di U22 su F.Cu",
+          "Piazzola PTH  P2 [ETH_MDI0_P] di J2"
+        ],
+        [
+          "Piazzola 2 [ETH_MDI0_N] di U5 su F.Cu",
+          "Piazzola 2 [ETH_MDI0_N] di U22 su F.Cu"
+        ],
+        [
+          "Piazzola PTH  P3 [ETH_MDI0_N] di J2",
+          "Piazzola 2 [ETH_MDI0_N] di U5 su F.Cu"
+        ]
+      ],
+      "matched_screening_trunk_mm": 18.87943950461549,
+      "budgets": {
+        "3313_w020": [
+          {
+            "branch_at_zero_skew_mm": 19.75,
+            "skew_at_zero_branch_mm": 6.25,
+            "joint_branch_and_skew_mm": [
+              19.75,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 250
+          },
+          {
+            "branch_at_zero_skew_mm": 4.25,
+            "skew_at_zero_branch_mm": 2.75,
+            "joint_branch_and_skew_mm": [
+              4.25,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 500
+          }
+        ],
+        "7628_w024_er4.1": [
+          {
+            "branch_at_zero_skew_mm": 33.75,
+            "skew_at_zero_branch_mm": 6.5,
+            "joint_branch_and_skew_mm": [
+              33.75,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 250
+          },
+          {
+            "branch_at_zero_skew_mm": 13.75,
+            "skew_at_zero_branch_mm": 3.0,
+            "joint_branch_and_skew_mm": [
+              13.75,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 500
+          }
+        ],
+        "7628_w024_er4.4": [
+          {
+            "branch_at_zero_skew_mm": 31.25,
+            "skew_at_zero_branch_mm": 6.5,
+            "joint_branch_and_skew_mm": [
+              31.25,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 250
+          },
+          {
+            "branch_at_zero_skew_mm": 12.25,
+            "skew_at_zero_branch_mm": 3.0,
+            "joint_branch_and_skew_mm": [
+              12.25,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 500
+          }
+        ],
+        "7628_w024_er4.7": [
+          {
+            "branch_at_zero_skew_mm": 29.0,
+            "skew_at_zero_branch_mm": 6.25,
+            "joint_branch_and_skew_mm": [
+              29.0,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 250
+          },
+          {
+            "branch_at_zero_skew_mm": 11.0,
+            "skew_at_zero_branch_mm": 2.75,
+            "joint_branch_and_skew_mm": [
+              11.0,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 500
+          }
+        ]
+      }
+    },
+    "MDI1": {
+      "pads": {
+        "U5.4": {
+          "xy": [
+            62.4,
+            33.4
+          ],
+          "net": "ETH_MDI1_P",
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": null
+        },
+        "U22.4": {
+          "xy": [
+            66.5,
+            36.4
+          ],
+          "net": "ETH_MDI1_P",
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": null
+        },
+        "J2.P4": {
+          "xy": [
+            72.35,
+            21.9
+          ],
+          "net": "ETH_MDI1_P",
+          "layers": [
+            "*.Cu",
+            "*.Mask"
+          ],
+          "drill": [
+            "0.90998"
+          ]
+        },
+        "U5.5": {
+          "xy": [
+            62.8,
+            33.4
+          ],
+          "net": "ETH_MDI1_N",
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": null
+        },
+        "U22.5": {
+          "xy": [
+            67.0,
+            36.4
+          ],
+          "net": "ETH_MDI1_N",
+          "layers": [
+            "F.Cu",
+            "F.Mask",
+            "F.Paste"
+          ],
+          "drill": null
+        },
+        "J2.P7": {
+          "xy": [
+            69.81,
+            18.1
+          ],
+          "net": "ETH_MDI1_N",
+          "layers": [
+            "*.Cu",
+            "*.Mask"
+          ],
+          "drill": [
+            "0.90998"
+          ]
+        }
+      },
+      "chord_offset_mm": [
+        5.0634614390171455,
+        5.161395160225578
+      ],
+      "chord_tap_fraction": [
+        0.02722132733700175,
+        0
+      ],
+      "phy_to_clamp_mm": [
+        5.080354318352216,
+        5.161395160225578
+      ],
+      "clamp_to_jack_mm": [
+        15.63561639335015,
+        18.51448351966643
+      ],
+      "coupon_paths": [
+        {
+          "mm": 3.9549471908984777,
+          "by_layer_mm": {
+            "B.Cu": 3.9549471908984777
+          },
+          "vias": 0
+        },
+        {
+          "mm": 5.239999999999995,
+          "by_layer_mm": {
+            "B.Cu": 5.239999999999995
+          },
+          "vias": 0
+        }
+      ],
+      "unconnected": [
+        [
+          "Piazzola 4 [ETH_MDI1_P] di U5 su F.Cu",
+          "Piazzola 4 [ETH_MDI1_P] di U22 su F.Cu"
+        ],
+        [
+          "Piazzola PTH  P4 [ETH_MDI1_P] di J2",
+          "Piazzola 4 [ETH_MDI1_P] di U5 su F.Cu"
+        ],
+        [
+          "Piazzola 5 [ETH_MDI1_N] di U5 su F.Cu",
+          "Piazzola 5 [ETH_MDI1_N] di U22 su F.Cu"
+        ],
+        [
+          "Piazzola PTH  P7 [ETH_MDI1_N] di J2",
+          "Piazzola 5 [ETH_MDI1_N] di U5 su F.Cu"
+        ]
+      ],
+      "matched_screening_trunk_mm": 23.67587867989201,
+      "budgets": {
+        "3313_w020": [
+          {
+            "branch_at_zero_skew_mm": 18.25,
+            "skew_at_zero_branch_mm": 6.25,
+            "joint_branch_and_skew_mm": [
+              18.25,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 250
+          },
+          {
+            "branch_at_zero_skew_mm": 2.75,
+            "skew_at_zero_branch_mm": 3.0,
+            "joint_branch_and_skew_mm": [
+              2.75,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 500
+          }
+        ],
+        "7628_w024_er4.1": [
+          {
+            "branch_at_zero_skew_mm": 34.0,
+            "skew_at_zero_branch_mm": 6.5,
+            "joint_branch_and_skew_mm": [
+              34.0,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 250
+          },
+          {
+            "branch_at_zero_skew_mm": 14.0,
+            "skew_at_zero_branch_mm": 3.0,
+            "joint_branch_and_skew_mm": [
+              14.0,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 500
+          }
+        ],
+        "7628_w024_er4.4": [
+          {
+            "branch_at_zero_skew_mm": 31.25,
+            "skew_at_zero_branch_mm": 6.5,
+            "joint_branch_and_skew_mm": [
+              31.25,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 250
+          },
+          {
+            "branch_at_zero_skew_mm": 12.25,
+            "skew_at_zero_branch_mm": 3.0,
+            "joint_branch_and_skew_mm": [
+              12.25,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 500
+          }
+        ],
+        "7628_w024_er4.7": [
+          {
+            "branch_at_zero_skew_mm": 29.0,
+            "skew_at_zero_branch_mm": 6.25,
+            "joint_branch_and_skew_mm": [
+              29.0,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 250
+          },
+          {
+            "branch_at_zero_skew_mm": 10.75,
+            "skew_at_zero_branch_mm": 2.75,
+            "joint_branch_and_skew_mm": [
+              10.75,
+              0.5
+            ],
+            "step_mm": 0.25,
+            "band_MHz": 500
+          }
+        ]
+      }
+    }
+  },
+  "transfer_mdi_tracks_vias": {
+    "ETH_MDI0_P": 0,
+    "ETH_MDI0_N": 0,
+    "ETH_MDI1_P": 0,
+    "ETH_MDI1_N": 0
+  },
+  "source": {
+    "checkpoint_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+    "coupon_sha256": "05d2292ba389f632b52422d99edf6cdd8d3690acdd8d5db2c1d224cec02cf6aa",
+    "native_archive": {
+      "remaining_minimum_joins": 289,
+      "open_nets": 189,
+      "drc_counts": {
+        "via_dangling": 121
+      }
+    },
+    "archived_layout_pairs": 917,
+    "archived_usb_pairs": 4
+  },
+  "stack_presets": {
+    "3313_w020": {
+      "width_mm": 0.2,
+      "gap_mm": 0.25,
+      "mesh_max_mm": 0.008,
+      "outer_wall_mm": 1.2,
+      "coated": true,
+      "substrate_mm": 0.0994,
+      "substrate_er": 4.1,
+      "odd_cap_pF_per_m": 144.04206958248486,
+      "vacuum_odd_cap_pF_per_m": 46.128143979196885,
+      "effective_er": 3.122650450610926,
+      "differential_ohms": 81.84301617157979
+    },
+    "7628_w024_er4.1": {
+      "width_mm": 0.24,
+      "gap_mm": 0.25,
+      "mesh_max_mm": 0.008,
+      "outer_wall_mm": 1.2,
+      "coated": true,
+      "substrate_mm": 0.2104,
+      "substrate_er": 4.1,
+      "odd_cap_pF_per_m": 109.84579048783901,
+      "vacuum_odd_cap_pF_per_m": 38.13864171855165,
+      "effective_er": 2.8801704921338893,
+      "differential_ohms": 103.07063995048318
+    },
+    "7628_w024_er4.4": {
+      "width_mm": 0.24,
+      "gap_mm": 0.25,
+      "mesh_max_mm": 0.008,
+      "outer_wall_mm": 1.2,
+      "coated": true,
+      "substrate_mm": 0.2104,
+      "substrate_er": 4.4,
+      "odd_cap_pF_per_m": 115.69217607028894,
+      "vacuum_odd_cap_pF_per_m": 38.13864171855165,
+      "effective_er": 3.0334634600794703,
+      "differential_ohms": 100.43259560789839
+    },
+    "7628_w024_er4.7": {
+      "width_mm": 0.24,
+      "gap_mm": 0.25,
+      "mesh_max_mm": 0.008,
+      "outer_wall_mm": 1.2,
+      "coated": true,
+      "substrate_mm": 0.2104,
+      "substrate_er": 4.7,
+      "odd_cap_pF_per_m": 121.52881551384785,
+      "vacuum_odd_cap_pF_per_m": 38.13864171855165,
+      "effective_er": 3.186500883033099,
+      "differential_ohms": 97.99119395228301
+    }
+  },
+  "limits_dB": {
+    "reflection": -15.0,
+    "conversion": -30.0
+  },
+  "clamp_capacitance_corners_pF": [
+    [
+      0.3,
+      0.3
+    ],
+    [
+      0.5,
+      0.5
+    ],
+    [
+      0.8,
+      0.8
+    ],
+    [
+      0.3,
+      0.4
+    ],
+    [
+      0.7,
+      0.8
+    ]
+  ]
+}
