@@ -1,0 +1,544 @@
+{
+  "checkpoint": {
+    "pcb_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+    "manifest_sha256": "f0d655603dd0af84291cf25dcc07998140461684946d1e71ff9e97dfc0e130fe",
+    "pads": {
+      "R412.2": {
+        "xy_mm": [
+          83.53,
+          33.0
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ],
+        "uuid": "be1dfdea-ec34-410a-a1ba-b6d1f796b9a5"
+      },
+      "U16.2": {
+        "xy_mm": [
+          28.8,
+          19.0
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ],
+        "uuid": "6f700afb-6c79-4b1f-b333-840bce3a51b6"
+      },
+      "C411.1": {
+        "xy_mm": [
+          84.52,
+          33.0
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ],
+        "uuid": "4f71790f-7585-4e49-ad2c-e0a254583b7e"
+      },
+      "R1103.1": {
+        "xy_mm": [
+          12.49,
+          2.0
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ],
+        "uuid": "1af4f9ee-e149-4c73-8aa1-e244e8fb7783"
+      },
+      "U1.1P12": {
+        "xy_mm": [
+          45.6,
+          23.9
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ],
+        "uuid": "46dcbe2d-3720-4016-98ef-247392adc61d"
+      },
+      "U4.67": {
+        "xy_mm": [
+          57.55,
+          5.59
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ],
+        "uuid": "67942dcb-5c1e-45ea-918f-5937616cd218"
+      },
+      "R1507.2": {
+        "xy_mm": [
+          31.1,
+          18.71
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ],
+        "uuid": "6b9b8e34-aa7b-4f2b-b60f-4ab1605ce000"
+      },
+      "TP9.1": {
+        "xy_mm": [
+          29.2,
+          15.4
+        ],
+        "layers": [
+          "B.Cu",
+          "B.Mask"
+        ],
+        "uuid": "4d928878-6b4e-4687-8266-d8554ea9f4bd"
+      }
+    },
+    "archived_openings": [
+      [
+        {
+          "description": "Piazzola 1P12 [RESET_N] di U1 su F.Cu",
+          "pos": {
+            "x": 45.6,
+            "y": 23.9
+          },
+          "uuid": "46dcbe2d-3720-4016-98ef-247392adc61d"
+        },
+        {
+          "description": "Pista [RESET_N] su In2.Cu, lung. 8.2024 mm",
+          "pos": {
+            "x": 49.8,
+            "y": 31.4
+          },
+          "uuid": "c1f677ff-5749-4618-a8ff-29c60669f588"
+        }
+      ],
+      [
+        {
+          "description": "Piazzola 67 [RESET_N] di U4 su F.Cu",
+          "pos": {
+            "x": 57.55,
+            "y": 5.59
+          },
+          "uuid": "67942dcb-5c1e-45ea-918f-5937616cd218"
+        },
+        {
+          "description": "Pista [RESET_N] su F.Cu, lung. 0.5657 mm",
+          "pos": {
+            "x": 64.8,
+            "y": 19.2
+          },
+          "uuid": "36ea3d0e-0708-4939-8957-225417674445"
+        }
+      ]
+    ],
+    "verified_reset_pairs": [
+      [
+        "C411.1",
+        "R1103.1"
+      ],
+      [
+        "C411.1",
+        "R412.2"
+      ],
+      [
+        "C411.1",
+        "U16.2"
+      ],
+      [
+        "R1507.2",
+        "U16.2"
+      ],
+      [
+        "TP9.1",
+        "U16.2"
+      ]
+    ],
+    "archived_checks": {
+      "validated_layout_pairs": 917,
+      "validated_selector_pairs": 4,
+      "remaining_minimum_joins": 289,
+      "introduced_drc": []
+    },
+    "archived_drc_version": "10.0.7",
+    "archived_via_dangling": 121,
+    "straight_line_to_named_endpoint_mm": {
+      "U1.1P12": 8.59592926913664,
+      "U4.67": 15.420590131379537
+    },
+    "U4_to_C411_pad_center_mm": 38.45372543720569,
+    "U16_to_TP9_pad_center_mm": 3.6221540552549665,
+    "existing_reset_trace_total_mm_by_layer": {
+      "B.Cu": 3.3105890714493693,
+      "F.Cu": 37.07840635476211,
+      "In2.Cu": 59.1567456883667,
+      "In3.Cu": 28.75634918610405
+    },
+    "existing_reset_vias": 7,
+    "outer_reference_pf_per_mm": 0.1265141719624485
+  },
+  "model": {
+    "route_sensitivity": {
+      "U1.1P12": {
+        "detour_mm": 17.19185853827328,
+        "trace_ohm_at_20C_15p2um_0p2mm": 0.09749593460520767,
+        "delay_ns_at_7p2ps_mm_including_two_full_1p6mm_barrels": 0.1468213814755676
+      },
+      "U4.67": {
+        "detour_mm": 30.841180262759075,
+        "trace_ohm_at_20C_15p2um_0p2mm": 0.17490195649012052,
+        "delay_ns_at_7p2ps_mm_including_two_full_1p6mm_barrels": 0.24509649789186536
+      }
+    },
+    "separate_active_driver_screen": {
+      "driver_high_V": 3.0,
+      "rise_ohm": 50,
+      "fall_ohm": 50,
+      "total_load_pf": 16.5,
+      "worst_local_ns_per_V": 1.03125,
+      "total_load_max_pf": 160.0
+    },
+    "nominal_branch_pf": {
+      "U1.1P12": 1.587506873732597,
+      "U4.67": 1.950923191643787
+    },
+    "detour_sensitivity_branch_pf": {
+      "U1.1P12": 6.29796463456832,
+      "U4.67": 9.710295065689769
+    },
+    "assembly_scenarios": {
+      "nominal_no_probe": {
+        "C_total_pf": 100033.53843006538,
+        "high_V": 3.0,
+        "low_V": 0.03264094955489614,
+        "thresholds": {
+          "U4_input": {
+            "fall_to_VIH_us": 8.73495233301186,
+            "fall_to_VIL_us": 20.67051004967625,
+            "release_to_VIL_us": 120.18657117687947,
+            "release_to_VIH_us": 485.4238720563467,
+            "cold_guaranteed_low_after_rail_valid_us": -879.8134288231204,
+            "guaranteed_low_window_for_25us_reassertion_us": 48.76220366121825,
+            "rise_band_ns_per_V": 424694.5359063572,
+            "fall_band_ns_per_V": 13878.555484493476
+          },
+          "U16_input": {
+            "fall_to_VIH_us": 4.066450298051581,
+            "fall_to_VIL_us": 13.382061432174101,
+            "release_to_VIL_us": 272.1048547955361,
+            "release_to_VIH_us": 989.1246698725099,
+            "cold_guaranteed_low_after_rail_valid_us": -727.8951452044639,
+            "guaranteed_low_window_for_25us_reassertion_us": 207.96893589737704,
+            "rise_band_ns_per_V": 597516.5125641449,
+            "fall_band_ns_per_V": 7763.009278435434
+          },
+          "U1_assumed_screen": {
+            "fall_to_VIH_us": 4.066450298051581,
+            "fall_to_VIL_us": 13.382061432174101,
+            "release_to_VIL_us": 272.1048547955361,
+            "release_to_VIH_us": 989.1246698725099,
+            "cold_guaranteed_low_after_rail_valid_us": -727.8951452044639,
+            "guaranteed_low_window_for_25us_reassertion_us": 207.96893589737704,
+            "rise_band_ns_per_V": 597516.5125641449,
+            "fall_band_ns_per_V": 7763.009278435434
+          }
+        },
+        "U16_rise_worst_local_ns_per_V": 909395.8039096852,
+        "U16_fall_worst_local_ns_per_V": 12894.243159327834,
+        "U16_rise_max_total_pf_local": 1.1,
+        "U16_rise_max_total_pf_band": 1.6741552128959203,
+        "U16_fall_max_total_pf_local": 77.58000000000001,
+        "assumptions": {
+          "probe_pf": 0,
+          "probe_ohm": null,
+          "pullup_ohm": 10000,
+          "pulldown_ohm": 100000,
+          "pullup_V": 3.3,
+          "sink_ohm": 100,
+          "release_us": 8000,
+          "rail_valid_us": 9000
+        }
+      },
+      "nominal_active_probe": {
+        "C_total_pf": 100034.53843006538,
+        "high_V": 2.972972972972973,
+        "low_V": 0.032637721293640586,
+        "thresholds": {
+          "U4_input": {
+            "fall_to_VIH_us": 8.643635400648474,
+            "fall_to_VIL_us": 20.578071048573577,
+            "release_to_VIL_us": 120.27718235430189,
+            "release_to_VIH_us": 486.9187145866348,
+            "cold_guaranteed_low_after_rail_valid_us": -879.7228176456983,
+            "guaranteed_low_window_for_25us_reassertion_us": 49.64455618585925,
+            "rise_band_ns_per_V": 426327.3630608523,
+            "fall_band_ns_per_V": 13877.250753401282
+          },
+          "U16_input": {
+            "fall_to_VIH_us": 3.975558214128825,
+            "fall_to_VIL_us": 13.290315741981027,
+            "release_to_VIL_us": 272.5511677013193,
+            "release_to_VIH_us": 996.670764430664,
+            "cold_guaranteed_low_after_rail_valid_us": -727.4488322986799,
+            "guaranteed_low_window_for_25us_reassertion_us": 209.2062968394693,
+            "rise_band_ns_per_V": 603432.997274454,
+            "fall_band_ns_per_V": 7762.297939876837
+          },
+          "U1_assumed_screen": {
+            "fall_to_VIH_us": 3.975558214128825,
+            "fall_to_VIL_us": 13.290315741981027,
+            "release_to_VIL_us": 272.5511677013193,
+            "release_to_VIH_us": 996.670764430664,
+            "cold_guaranteed_low_after_rail_valid_us": -727.4488322986799,
+            "guaranteed_low_window_for_25us_reassertion_us": 209.2062968394693,
+            "rise_band_ns_per_V": 603432.997274454,
+            "fall_band_ns_per_V": 7762.297939876837
+          }
+        },
+        "U16_rise_worst_local_ns_per_V": 926245.7262043093,
+        "U16_fall_worst_local_ns_per_V": 12893.042536225365,
+        "U16_rise_max_total_pf_local": 1.0799999999999998,
+        "U16_rise_max_total_pf_band": 1.6577571806960298,
+        "U16_fall_max_total_pf_local": 77.58800000000001,
+        "assumptions": {
+          "probe_pf": 1,
+          "probe_ohm": 1000000.0,
+          "pullup_ohm": 10000,
+          "pulldown_ohm": 100000,
+          "pullup_V": 3.3,
+          "sink_ohm": 100,
+          "release_us": 8000,
+          "rail_valid_us": 9000
+        }
+      },
+      "nominal_passive_probe": {
+        "C_total_pf": 100045.53843006538,
+        "high_V": 2.997275204359673,
+        "low_V": 0.03264062670003264,
+        "thresholds": {
+          "U4_input": {
+            "fall_to_VIH_us": 8.726821368981254,
+            "fall_to_VIL_us": 20.663686708666628,
+            "release_to_VIL_us": 120.20992331205876,
+            "release_to_VIH_us": 485.63055581189064,
+            "cold_guaranteed_low_after_rail_valid_us": -879.7900766879411,
+            "guaranteed_low_window_for_25us_reassertion_us": 48.83015131990608,
+            "rise_band_ns_per_V": 424907.71220910683,
+            "fall_band_ns_per_V": 13880.075976378339
+          },
+          "U16_input": {
+            "fall_to_VIH_us": 4.057806462855585,
+            "fall_to_VIL_us": 13.374440403335939,
+            "release_to_VIL_us": 272.1817748884306,
+            "release_to_VIH_us": 989.9894889477407,
+            "cold_guaranteed_low_after_rail_valid_us": -727.8182251115686,
+            "guaranteed_low_window_for_25us_reassertion_us": 208.09124920160843,
+            "rise_band_ns_per_V": 598173.0950494251,
+            "fall_band_ns_per_V": 7763.861617066963
+          },
+          "U1_assumed_screen": {
+            "fall_to_VIH_us": 4.057806462855585,
+            "fall_to_VIL_us": 13.374440403335939,
+            "release_to_VIL_us": 272.1817748884306,
+            "release_to_VIH_us": 989.9894889477407,
+            "cold_guaranteed_low_after_rail_valid_us": -727.8182251115686,
+            "guaranteed_low_window_for_25us_reassertion_us": 208.09124920160843,
+            "rise_band_ns_per_V": 598173.0950494251,
+            "fall_band_ns_per_V": 7763.861617066963
+          }
+        },
+        "U16_rise_worst_local_ns_per_V": 911161.5521863878,
+        "U16_fall_worst_local_ns_per_V": 12895.65697054753,
+        "U16_rise_max_total_pf_local": 1.0979999999999999,
+        "U16_rise_max_total_pf_band": 1.672518193446981,
+        "U16_fall_max_total_pf_local": 77.58080000000001,
+        "assumptions": {
+          "probe_pf": 12,
+          "probe_ohm": 10000000.0,
+          "pullup_ohm": 10000,
+          "pulldown_ohm": 100000,
+          "pullup_V": 3.3,
+          "sink_ohm": 100,
+          "release_us": 8000,
+          "rail_valid_us": 9000
+        }
+      },
+      "fast_low_capacitance": {
+        "C_total_pf": 50047.008259700255,
+        "high_V": 3.300071430117535,
+        "low_V": 0.011423477201261573,
+        "thresholds": {
+          "U4_input": {
+            "fall_to_VIH_us": 1.449040988867928,
+            "fall_to_VIL_us": 3.195524446102972,
+            "release_to_VIL_us": 54.34954220294266,
+            "release_to_VIH_us": 206.38791803537626,
+            "cold_guaranteed_low_after_rail_valid_us": 54.34954220294276,
+            "guaranteed_low_window_for_25us_reassertion_us": 76.1539938150486,
+            "rise_band_ns_per_V": 176788.80910748095,
+            "fall_band_ns_per_V": 2030.7947177151677
+          },
+          "U16_input": {
+            "fall_to_VIH_us": 0.75268110003286,
+            "fall_to_VIL_us": 2.1365956678747353,
+            "release_to_VIL_us": 118.49993977400364,
+            "release_to_VIH_us": 401.13747792362363,
+            "cold_guaranteed_low_after_rail_valid_us": 118.4999397740039,
+            "guaranteed_low_window_for_25us_reassertion_us": 141.3633201643379,
+            "rise_band_ns_per_V": 235531.28179135002,
+            "fall_band_ns_per_V": 1153.2621398682293
+          },
+          "U1_assumed_screen": {
+            "fall_to_VIH_us": 0.75268110003286,
+            "fall_to_VIL_us": 2.1365956678747353,
+            "release_to_VIL_us": 118.49993977400364,
+            "release_to_VIH_us": 401.13747792362363,
+            "cold_guaranteed_low_after_rail_valid_us": 118.4999397740039,
+            "guaranteed_low_window_for_25us_reassertion_us": 141.3633201643379,
+            "rise_band_ns_per_V": 235531.28179135002,
+            "fall_band_ns_per_V": 1153.2621398682293
+          }
+        },
+        "U16_rise_worst_local_ns_per_V": 332469.0535716493,
+        "U16_fall_worst_local_ns_per_V": 1897.3592867602097,
+        "U16_rise_max_total_pf_local": 1.5053132832080198,
+        "U16_rise_max_total_pf_band": 2.1248561073953383,
+        "U16_fall_max_total_pf_local": 263.7719097744361,
+        "assumptions": {
+          "probe_pf": 1,
+          "probe_ohm": 1000000.0,
+          "pullup_ohm": 9500,
+          "pulldown_ohm": 105000,
+          "pullup_V": 3.63,
+          "sink_ohm": 30,
+          "release_us": 8000,
+          "rail_valid_us": 8000
+        }
+      },
+      "slow_high_capacitance": {
+        "C_total_pf": 120058.00825970026,
+        "high_V": 2.671881325476623,
+        "low_V": 0.041765351773541654,
+        "thresholds": {
+          "U4_input": {
+            "fall_to_VIH_us": 13.643298261328086,
+            "fall_to_VIL_us": 35.34085603609441,
+            "release_to_VIL_us": 166.05065350180462,
+            "release_to_VIH_us": 705.5125408596106,
+            "cold_guaranteed_low_after_rail_valid_us": -833.9493464981952,
+            "guaranteed_low_window_for_25us_reassertion_us": 0,
+            "rise_band_ns_per_V": 627281.2643695419,
+            "fall_band_ns_per_V": 25229.718342751534
+          },
+          "U16_input": {
+            "fall_to_VIH_us": 5.229250159671192,
+            "fall_to_VIL_us": 22.04891891577732,
+            "release_to_VIL_us": 385.6801591772303,
+            "release_to_VIH_us": 1547.671608768105,
+            "cold_guaranteed_low_after_rail_valid_us": -614.319840822769,
+            "guaranteed_low_window_for_25us_reassertion_us": 71.29624369758862,
+            "rise_band_ns_per_V": 968326.2079923954,
+            "fall_band_ns_per_V": 14016.390630088443
+          },
+          "U1_assumed_screen": {
+            "fall_to_VIH_us": 5.229250159671192,
+            "fall_to_VIL_us": 22.04891891577732,
+            "release_to_VIL_us": 385.6801591772303,
+            "release_to_VIH_us": 1547.671608768105,
+            "cold_guaranteed_low_after_rail_valid_us": -614.319840822769,
+            "guaranteed_low_window_for_25us_reassertion_us": 71.29624369758862,
+            "rise_band_ns_per_V": 968326.2079923954,
+            "fall_band_ns_per_V": 14016.390630088443
+          }
+        },
+        "U16_rise_worst_local_ns_per_V": 1687907.2485613346,
+        "U16_fall_worst_local_ns_per_V": 23379.569046696484,
+        "U16_rise_max_total_pf_local": 0.7112832080200503,
+        "U16_rise_max_total_pf_band": 1.2398508608851273,
+        "U16_fall_max_total_pf_local": 51.35167719298246,
+        "assumptions": {
+          "probe_pf": 12,
+          "probe_ohm": 10000000.0,
+          "pullup_ohm": 10500,
+          "pulldown_ohm": 95000,
+          "pullup_V": 2.97,
+          "sink_ohm": 150,
+          "release_us": 8000,
+          "rail_valid_us": 9000
+        }
+      },
+      "remove_C411_idealized_4pf_at_U16": {
+        "C_total_pf": 4,
+        "high_V": 3.0,
+        "low_V": 0.03264094955489614,
+        "thresholds": {
+          "U4_input": {
+            "fall_to_VIH_us": 0.00034928094997333593,
+            "fall_to_VIL_us": 0.0008265431923765147,
+            "release_to_VIL_us": 0.004805851040085053,
+            "release_to_VIH_us": 0.019410444923757736,
+            "cold_guaranteed_low_after_rail_valid_us": 0.004805851040146081,
+            "guaranteed_low_window_for_25us_reassertion_us": 25.003979307847708,
+            "rise_band_ns_per_V": 16.982085911247303,
+            "fall_band_ns_per_V": 0.5549560958176497
+          },
+          "U16_input": {
+            "fall_to_VIH_us": 0.00016260347726855566,
+            "fall_to_VIL_us": 0.0005351029921441661,
+            "release_to_VIL_us": 0.01088054502783655,
+            "release_to_VIH_us": 0.03955172176835546,
+            "cold_guaranteed_low_after_rail_valid_us": 0.01088054502815794,
+            "guaranteed_low_window_for_25us_reassertion_us": 25.010345442035693,
+            "rise_band_ns_per_V": 23.89264728376576,
+            "fall_band_ns_per_V": 0.31041626239634196
+          },
+          "U1_assumed_screen": {
+            "fall_to_VIH_us": 0.00016260347726855566,
+            "fall_to_VIL_us": 0.0005351029921441661,
+            "release_to_VIL_us": 0.01088054502783655,
+            "release_to_VIH_us": 0.03955172176835546,
+            "cold_guaranteed_low_after_rail_valid_us": 0.01088054502815794,
+            "guaranteed_low_window_for_25us_reassertion_us": 25.010345442035693,
+            "rise_band_ns_per_V": 23.89264728376576,
+            "fall_band_ns_per_V": 0.31041626239634196
+          }
+        },
+        "U16_rise_worst_local_ns_per_V": 36.36363636363636,
+        "U16_fall_worst_local_ns_per_V": 0.5155968032998194,
+        "U16_rise_max_total_pf_local": 1.1,
+        "U16_rise_max_total_pf_band": 1.6741552128959203,
+        "U16_fall_max_total_pf_local": 77.58000000000001,
+        "assumptions": {
+          "probe_pf": 0,
+          "probe_ohm": null,
+          "pullup_ohm": 10000,
+          "pulldown_ohm": 100000,
+          "pullup_V": 3.3,
+          "sink_ohm": 100,
+          "release_us": 8000,
+          "rail_valid_us": 8000
+        }
+      }
+    },
+    "cold_preclamp_V_at_assert_us_for_1000us_linear_ramp": {
+      "0": 0.0,
+      "250": 0.09425876338580164,
+      "500": 0.3461300747760667,
+      "1000": 1.1802822695180297,
+      "2000": 2.3940451526668047
+    },
+    "U16_existing_topology_additional_pf_each_branch": 0,
+    "U16_existing_topology_signed_pf_before_routing_or_probe": -100028.9,
+    "U1_timing_only_deadline_after_release_us": 1000,
+    "U1_timing_only_total_cap_budget_pf": 101133.3975149552,
+    "timing_only_available_pf_each_with_other_detour_and_12pf_probe": {
+      "U1.1P12": 1081.6872198895092,
+      "U4.67": 1085.0995503206304
+    }
+  }
+}
