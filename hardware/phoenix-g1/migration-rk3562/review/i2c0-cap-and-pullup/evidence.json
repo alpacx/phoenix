@@ -1,0 +1,1181 @@
+{
+  "manifest_sha256": "f0d655603dd0af84291cf25dcc07998140461684946d1e71ff9e97dfc0e130fe",
+  "board_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "previous_board_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "kicad": "10.0.7",
+  "verified_layout_pairs": 917,
+  "verified_usb_selector_pairs": 4,
+  "native_drc_signature_match": true,
+  "violations": 121,
+  "checkpoint_open_joins": 289,
+  "rail_open_U4_pin31_to_pullups": true,
+  "assumptions": {
+    "pullup_tolerance": 0.01,
+    "rail_high_v": 3.465,
+    "dc_sourcing_leakage_uA": 30.0,
+    "series_branch_ohms": 24.22,
+    "dc_main_path_ohms": 1,
+    "rise_max_ns_by_khz": {
+      "100": 1000,
+      "400": 300
+    },
+    "bus_capacitance_limit_pf": 400,
+    "rail_low_v": 3.135,
+    "rise_pmic_sink_leakage_uA": 30.0,
+    "note": "All swept extra capacitance is placed on the main node."
+  },
+  "lot_open_joins": 4,
+  "physical_joins_closed": 0,
+  "window_mm": [
+    47,
+    21,
+    80,
+    35
+  ],
+  "copper_layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "In3.Cu",
+    "In4.Cu",
+    "B.Cu"
+  ],
+  "geometry": {
+    "SDA": {
+      "pads": {
+        "U1.AE23": {
+          "xy_mm": [
+            47.5,
+            25.5
+          ],
+          "uuid": "d8ec3522-b3ed-4c1b-94df-58842c028cee",
+          "layer": "F.Cu",
+          "net": "I2C0_SDA"
+        },
+        "U10.B1": {
+          "xy_mm": [
+            60.6,
+            22.4
+          ],
+          "uuid": "032e1601-f95f-4964-bec9-63a565245e35",
+          "layer": "F.Cu",
+          "net": "I2C0_SDA"
+        },
+        "R417.2": {
+          "xy_mm": [
+            75.51,
+            34.5
+          ],
+          "uuid": "8d850b08-b39d-4968-9fe2-448cde019f53",
+          "layer": "F.Cu",
+          "net": "I2C0_SDA"
+        },
+        "R415.1": {
+          "xy_mm": [
+            74.49,
+            33.0
+          ],
+          "uuid": "89bccf80-3b41-43bc-9511-24db587552e4",
+          "layer": "F.Cu",
+          "net": "I2C0_SDA"
+        },
+        "R415.2": {
+          "xy_mm": [
+            75.51,
+            33.0
+          ],
+          "uuid": "5556d906-2e3f-4096-aed4-7fff98d7b50b",
+          "layer": "F.Cu",
+          "net": "PMIC_SDA"
+        },
+        "U4.2": {
+          "xy_mm": [
+            56.59,
+            6.55
+          ],
+          "uuid": "682c4846-9bf9-4e81-9995-5ecb3d90fd7a",
+          "layer": "F.Cu",
+          "net": "PMIC_SDA"
+        },
+        "R417.1": {
+          "xy_mm": [
+            74.49,
+            34.5
+          ],
+          "uuid": "1a12e7f2-3e77-4159-87bd-bd0970e74d37",
+          "layer": "F.Cu",
+          "net": "+3V3_PMU"
+        }
+      },
+      "opens": [
+        {
+          "pads": [
+            "U1.AE23",
+            "U10.B1"
+          ],
+          "straight_mm": 13.461797799699713
+        },
+        {
+          "pads": [
+            "U10.B1",
+            "R415.1"
+          ],
+          "straight_mm": 17.472609993930497
+        }
+      ],
+      "main_copper": {
+        "traces": [
+          {
+            "layer": "F.Cu",
+            "width_mm": 0.2,
+            "length_mm": 1.8139459749397169
+          }
+        ],
+        "pth": []
+      },
+      "pmic_copper": {
+        "traces": [
+          {
+            "layer": "F.Cu",
+            "width_mm": 0.2,
+            "length_mm": 1.9160207137007952
+          },
+          {
+            "layer": "In2.Cu",
+            "width_mm": 0.2,
+            "length_mm": 31.605157651697898
+          },
+          {
+            "layer": "In3.Cu",
+            "width_mm": 0.2,
+            "length_mm": 33.24582567069313
+          }
+        ],
+        "pth": [
+          {
+            "uuid": "0b5bf82b-4c79-4482-ad9c-126338ec0a2f",
+            "xy_mm": [
+              75.6,
+              33.6
+            ],
+            "diameter_mm": 0.45,
+            "drill_mm": 0.2
+          },
+          {
+            "uuid": "3fb4e36b-f845-4de1-a880-09933bd659eb",
+            "xy_mm": [
+              55.0,
+              6.5
+            ],
+            "diameter_mm": 0.45,
+            "drill_mm": 0.2
+          },
+          {
+            "uuid": "daa19b36-17c0-48d4-98c5-b4a2ee50358c",
+            "xy_mm": [
+              46.4,
+              33.4
+            ],
+            "diameter_mm": 0.45,
+            "drill_mm": 0.2
+          }
+        ]
+      },
+      "pullup": "R417",
+      "series": "R415"
+    },
+    "SCL": {
+      "pads": {
+        "U1.AG23": {
+          "xy_mm": [
+            47.5,
+            26.5
+          ],
+          "uuid": "5109886e-ec4c-4ac3-ab21-c10c5bfff3c9",
+          "layer": "F.Cu",
+          "net": "I2C0_SCL"
+        },
+        "U10.A3": {
+          "xy_mm": [
+            59.8,
+            22.8
+          ],
+          "uuid": "3cc03903-7ea0-43ba-aa46-5a63b4e5e4fa",
+          "layer": "F.Cu",
+          "net": "I2C0_SCL"
+        },
+        "R416.2": {
+          "xy_mm": [
+            79.01,
+            31.5
+          ],
+          "uuid": "d4795663-d461-41c5-8d26-5cf795e7698a",
+          "layer": "F.Cu",
+          "net": "I2C0_SCL"
+        },
+        "R414.1": {
+          "xy_mm": [
+            77.99,
+            30.0
+          ],
+          "uuid": "2a945976-0b18-4bb6-8f53-7fb011c57916",
+          "layer": "F.Cu",
+          "net": "I2C0_SCL"
+        },
+        "R414.2": {
+          "xy_mm": [
+            79.01,
+            30.0
+          ],
+          "uuid": "0e6966ab-ccd9-4bfe-b556-a6bc566a0a9a",
+          "layer": "F.Cu",
+          "net": "PMIC_SCL"
+        },
+        "U4.1": {
+          "xy_mm": [
+            56.59,
+            6.2
+          ],
+          "uuid": "ddfedd38-bea9-445e-bb50-f25babd59b63",
+          "layer": "F.Cu",
+          "net": "PMIC_SCL"
+        },
+        "R416.1": {
+          "xy_mm": [
+            77.99,
+            31.5
+          ],
+          "uuid": "78cea1e4-542c-44a5-acd7-ab7158c58599",
+          "layer": "F.Cu",
+          "net": "+3V3_PMU"
+        }
+      },
+      "opens": [
+        {
+          "pads": [
+            "U1.AG23",
+            "U10.A3"
+          ],
+          "straight_mm": 12.844454056128658
+        },
+        {
+          "pads": [
+            "U10.A3",
+            "R414.1"
+          ],
+          "straight_mm": 19.563131139978587
+        }
+      ],
+      "main_copper": {
+        "traces": [
+          {
+            "layer": "F.Cu",
+            "width_mm": 0.2,
+            "length_mm": 1.8139459749397169
+          }
+        ],
+        "pth": []
+      },
+      "pmic_copper": {
+        "traces": [
+          {
+            "layer": "B.Cu",
+            "width_mm": 0.2,
+            "length_mm": 39.13525577075091
+          },
+          {
+            "layer": "F.Cu",
+            "width_mm": 0.2,
+            "length_mm": 4.267333103602393
+          },
+          {
+            "layer": "In2.Cu",
+            "width_mm": 0.2,
+            "length_mm": 5.208326112068523
+          }
+        ],
+        "pth": [
+          {
+            "uuid": "3b45ffa9-cf1f-412c-a35b-0a567f8d1dd4",
+            "xy_mm": [
+              70.8,
+              11.3
+            ],
+            "diameter_mm": 0.45,
+            "drill_mm": 0.2
+          },
+          {
+            "uuid": "97504b3f-1e2b-4e92-8fe6-4651fefa4dba",
+            "xy_mm": [
+              79.6,
+              30.2
+            ],
+            "diameter_mm": 0.45,
+            "drill_mm": 0.2
+          },
+          {
+            "uuid": "cd13ae2f-1554-4f3c-8047-16e03455fed3",
+            "xy_mm": [
+              67.0,
+              7.9
+            ],
+            "diameter_mm": 0.45,
+            "drill_mm": 0.2
+          },
+          {
+            "uuid": "e1078500-35f6-4890-bca6-1acb0709287c",
+            "xy_mm": [
+              56.0,
+              2.6
+            ],
+            "diameter_mm": 0.45,
+            "drill_mm": 0.2
+          }
+        ]
+      },
+      "pullup": "R416",
+      "series": "R414"
+    }
+  },
+  "rc": {
+    "SDA": {
+      "JLC06161H-3313": [
+        {
+          "case": "short",
+          "raccord_lengths_mm": [
+            13.461797799699713,
+            17.472609993930497
+          ],
+          "inner_length_fraction": 1.0,
+          "future_pth": 4,
+          "assumed_pf_per_pth": 0.2,
+          "assumed_pf_per_ic_node": 5,
+          "raccord_capacitance_pf": 3.7707667807756327,
+          "main_pf": 14.02153632068101,
+          "pmic_pf": 12.092805096152532,
+          "pullups": {
+            "1500": {
+              "rise_main_pmic_ns": [
+                34.7727624541393,
+                34.79157869114644
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 373.8856585831558,
+                "400": 199.82843747172478
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 377.65642536393136,
+                "400": 203.5992042525007
+              }
+            },
+            "2200": {
+              "rise_main_pmic_ns": [
+                51.76222110712664,
+                51.790738947227595
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 373.8856585831558,
+                "400": 125.49806830720401
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 377.65642536393136,
+                "400": 129.2688350879758
+              }
+            },
+            "3300": {
+              "rise_main_pmic_ns": [
+                79.59650949756137,
+                79.64165583945643
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 302.2923116360507,
+                "400": 72.39782998228819
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 306.0630784168245,
+                "400": 76.16859676306584
+              }
+            }
+          }
+        },
+        {
+          "case": "detour",
+          "raccord_lengths_mm": [
+            21.538876479519544,
+            27.9561759902888
+          ],
+          "inner_length_fraction": 0.75,
+          "future_pth": 4,
+          "assumed_pf_per_pth": 0.8,
+          "assumed_pf_per_ic_node": 10,
+          "raccord_capacitance_pf": 8.475534965999579,
+          "main_pf": 28.726304505904956,
+          "pmic_pf": 18.89280509615253,
+          "pullups": {
+            "1500": {
+              "rise_main_pmic_ns": [
+                63.349750153398645,
+                63.38402996981532
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 352.3808903979325,
+                "400": 178.30873659349578
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 360.85642536393186,
+                "400": 186.78427155949072
+              }
+            },
+            "2200": {
+              "rise_main_pmic_ns": [
+                94.32892546168115,
+                94.38089497063325
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 352.3808903979325,
+                "400": 103.97812710764723
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 360.85642536393186,
+                "400": 112.45366207364671
+              }
+            },
+            "3300": {
+              "rise_main_pmic_ns": [
+                145.082868445358,
+                145.16515799326135
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 280.7828788066871,
+                "400": 50.87749399893583
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 289.2584137726934,
+                "400": 59.35302896493872
+              }
+            }
+          }
+        },
+        {
+          "case": "high_load",
+          "raccord_lengths_mm": [
+            21.538876479519544,
+            27.9561759902888
+          ],
+          "inner_length_fraction": 0.75,
+          "future_pth": 4,
+          "assumed_pf_per_pth": 0.8,
+          "assumed_pf_per_ic_node": 50,
+          "raccord_capacitance_pf": 8.475534965999579,
+          "main_pf": 108.72630450590495,
+          "pmic_pf": 58.89280509615253,
+          "pullups": {
+            "1500": {
+              "rise_main_pmic_ns": [
+                222.8695996651967,
+                222.9901988616229
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 232.3808903979359,
+                "400": 58.08760185769031
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 240.85642536393524,
+                "400": 66.56313682369273
+              }
+            },
+            "2200": {
+              "rise_main_pmic_ns": [
+                331.91442269335323,
+                332.0972873817518
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 232.3808903979359,
+                "400": null
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 240.85642536393524,
+                "400": null
+              }
+            },
+            "3300": {
+              "rise_main_pmic_ns": [
+                510.56506913031615,
+                510.8546565169189
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 160.7139354741532,
+                "400": null
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 169.18947044015204,
+                "400": null
+              }
+            }
+          }
+        }
+      ],
+      "JLC06161H-7628": [
+        {
+          "case": "short",
+          "raccord_lengths_mm": [
+            13.461797799699713,
+            17.472609993930497
+          ],
+          "inner_length_fraction": 1.0,
+          "future_pth": 4,
+          "assumed_pf_per_pth": 0.2,
+          "assumed_pf_per_ic_node": 5,
+          "raccord_capacitance_pf": 4.087752743858582,
+          "main_pf": 14.259053632126516,
+          "pmic_pf": 12.673394871984884,
+          "pullups": {
+            "1500": {
+              "rise_main_pmic_ns": [
+                35.866132306910174,
+                35.88554018820538
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 373.067551495878,
+                "400": 199.00931169209775
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 377.15530423973644,
+                "400": 203.0970644359512
+              }
+            },
+            "2200": {
+              "rise_main_pmic_ns": [
+                53.387893762306234,
+                53.417307249306546
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 373.067551495878,
+                "400": 124.67892613905056
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 377.15530423973644,
+                "400": 128.76667888291607
+              }
+            },
+            "3300": {
+              "rise_main_pmic_ns": [
+                82.0942732412258,
+                82.14083628966048
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 301.4738862536962,
+                "400": 71.5786608925745
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 305.56163899755535,
+                "400": 75.6664136364368
+              }
+            }
+          }
+        },
+        {
+          "case": "detour",
+          "raccord_lengths_mm": [
+            21.538876479519544,
+            27.9561759902888
+          ],
+          "inner_length_fraction": 0.75,
+          "future_pth": 4,
+          "assumed_pf_per_pth": 0.8,
+          "assumed_pf_per_ic_node": 10,
+          "raccord_capacitance_pf": 8.313825752791765,
+          "main_pf": 28.4851266410597,
+          "pmic_pf": 19.473394871984887,
+          "pullups": {
+            "1500": {
+              "rise_main_pmic_ns": [
+                63.80891288712954,
+                63.843441165681895
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 352.0414784869454,
+                "400": 177.96774544937125
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 360.35530423973694,
+                "400": 186.28157120216565
+              }
+            },
+            "2200": {
+              "rise_main_pmic_ns": [
+                95.00900814020153,
+                95.06135233340541
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 352.0414784869454,
+                "400": 103.63711053847314
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 360.35530423973694,
+                "400": 111.95093629126767
+              }
+            },
+            "3300": {
+              "rise_main_pmic_ns": [
+                146.1248998611733,
+                146.20778043884485
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 280.44297370216736,
+                "400": 50.53643566255077
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 288.7567994549671,
+                "400": 58.85026141533605
+              }
+            }
+          }
+        },
+        {
+          "case": "high_load",
+          "raccord_lengths_mm": [
+            21.538876479519544,
+            27.9561759902888
+          ],
+          "inner_length_fraction": 0.75,
+          "future_pth": 4,
+          "assumed_pf_per_pth": 0.8,
+          "assumed_pf_per_ic_node": 50,
+          "raccord_capacitance_pf": 8.313825752791765,
+          "main_pf": 108.48512664105971,
+          "pmic_pf": 59.47339487198489,
+          "pullups": {
+            "1500": {
+              "rise_main_pmic_ns": [
+                223.32782340990886,
+                223.44867056035037
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 232.0414784869488,
+                "400": 57.743296951903034
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 240.3553042397403,
+                "400": 66.05712270469184
+              }
+            },
+            "2200": {
+              "rise_main_pmic_ns": [
+                332.59355262514043,
+                332.77679147286375
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 232.0414784869488,
+                "400": null
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 240.3553042397403,
+                "400": null
+              }
+            },
+            "3300": {
+              "rise_main_pmic_ns": [
+                511.6061240404147,
+                511.8963019029213
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 160.37299995448313,
+                "400": null
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 168.68682570727452,
+                "400": null
+              }
+            }
+          }
+        }
+      ]
+    },
+    "SCL": {
+      "JLC06161H-3313": [
+        {
+          "case": "short",
+          "raccord_lengths_mm": [
+            12.844454056128658,
+            19.563131139978587
+          ],
+          "inner_length_fraction": 1.0,
+          "future_pth": 4,
+          "assumed_pf_per_pth": 0.2,
+          "assumed_pf_per_ic_node": 5,
+          "raccord_capacitance_pf": 3.9122424643789664,
+          "main_pf": 14.163012004284344,
+          "pmic_pf": 12.300383130324573,
+          "pullups": {
+            "1500": {
+              "rise_main_pmic_ns": [
+                35.23845590472684,
+                35.25752413777109
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 373.53660486538047,
+                "400": 199.4790250339841
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 377.4488473297593,
+                "400": 203.39126749835933
+              }
+            },
+            "2200": {
+              "rise_main_pmic_ns": [
+                52.45501514346938,
+                52.48391467100484
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 373.53660486538047,
+                "400": 125.14865009856489
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 377.4488473297593,
+                "400": 129.0608925629461
+              }
+            },
+            "3300": {
+              "rise_main_pmic_ns": [
+                80.66136969659598,
+                80.70712001651623
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 301.9431458330375,
+                "400": 72.04840229375739
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 305.8553882974156,
+                "400": 75.96064475812678
+              }
+            }
+          }
+        },
+        {
+          "case": "detour",
+          "raccord_lengths_mm": [
+            20.551126489805853,
+            31.301009823965742
+          ],
+          "inner_length_fraction": 0.75,
+          "future_pth": 4,
+          "assumed_pf_per_pth": 0.8,
+          "assumed_pf_per_ic_node": 10,
+          "raccord_capacitance_pf": 8.726769738287295,
+          "main_pf": 28.977539278192673,
+          "pmic_pf": 19.70038313032457,
+          "pullups": {
+            "1500": {
+              "rise_main_pmic_ns": [
+                64.764952202985,
+                64.79999781352615
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 351.32207759147275,
+                "400": 177.24771411135615
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 360.04884732975984,
+                "400": 185.97448384964247
+              }
+            },
+            "2200": {
+              "rise_main_pmic_ns": [
+                96.43304744655784,
+                96.48617619892568
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 351.32207759147275,
+                "400": 102.9170690501337
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 360.04884732975984,
+                "400": 111.64383878842017
+              }
+            },
+            "3300": {
+              "rise_main_pmic_ns": [
+                148.31567368933872,
+                148.39979685196283
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 279.72337592568033,
+                "400": 49.8163774996484
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 288.450145663958,
+                "400": 58.54314723793374
+              }
+            }
+          }
+        },
+        {
+          "case": "high_load",
+          "raccord_lengths_mm": [
+            20.551126489805853,
+            31.301009823965742
+          ],
+          "inner_length_fraction": 0.75,
+          "future_pth": 4,
+          "assumed_pf_per_pth": 0.8,
+          "assumed_pf_per_ic_node": 50,
+          "raccord_capacitance_pf": 8.726769738287295,
+          "main_pf": 108.97753927819267,
+          "pmic_pf": 59.700383130324575,
+          "pullups": {
+            "1500": {
+              "rise_main_pmic_ns": [
+                224.28396375326162,
+                224.40532829037474
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 231.32207759147616,
+                "400": 57.021969949254036
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 240.0488473297632,
+                "400": 65.74873968754085
+              }
+            },
+            "2200": {
+              "rise_main_pmic_ns": [
+                334.0176944443582,
+                334.20171790775134
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 231.32207759147616,
+                "400": null
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 240.0488473297632,
+                "400": null
+              }
+            },
+            "3300": {
+              "rise_main_pmic_ns": [
+                513.7970029415907,
+                514.0884234486373
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 159.65299931450954,
+                "400": null
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 168.37976905279743,
+                "400": null
+              }
+            }
+          }
+        }
+      ],
+      "JLC06161H-7628": [
+        {
+          "case": "short",
+          "raccord_lengths_mm": [
+            12.844454056128658,
+            19.563131139978587
+          ],
+          "inner_length_fraction": 1.0,
+          "future_pth": 4,
+          "assumed_pf_per_pth": 0.2,
+          "assumed_pf_per_ic_node": 5,
+          "raccord_capacitance_pf": 4.244324128043337,
+          "main_pf": 14.415625016311271,
+          "pmic_pf": 10.452293305501318,
+          "pullups": {
+            "1500": {
+              "rise_main_pmic_ns": [
+                33.093064002504114,
+                33.110971321095356
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 375.13208167817675,
+                "400": 201.077480530929
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 379.37640580621996,
+                "400": 205.32180465896454
+              }
+            },
+            "2200": {
+              "rise_main_pmic_ns": [
+                49.27133175869633,
+                49.29847727004808
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 375.13208167817675,
+                "400": 126.74715351091396
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 379.37640580621996,
+                "400": 130.99147763895587
+              }
+            },
+            "3300": {
+              "rise_main_pmic_ns": [
+                75.77659831293485,
+                75.81957803951676
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 303.5395534161761,
+                "400": 73.646984416788
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 307.7838775442175,
+                "400": 77.89130854482886
+              }
+            }
+          }
+        },
+        {
+          "case": "detour",
+          "raccord_lengths_mm": [
+            20.551126489805853,
+            31.301009823965742
+          ],
+          "inner_length_fraction": 0.75,
+          "future_pth": 4,
+          "assumed_pf_per_pth": 0.8,
+          "assumed_pf_per_ic_node": 10,
+          "raccord_capacitance_pf": 8.557359509425346,
+          "main_pf": 28.728660397693282,
+          "pmic_pf": 17.852293305501316,
+          "pullups": {
+            "1500": {
+              "rise_main_pmic_ns": [
+                61.95819802034279,
+                61.9917248400777
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 353.4190462967954,
+                "400": 179.34960291639595
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 361.9764058062205,
+                "400": 187.9069624258173
+              }
+            },
+            "2200": {
+              "rise_main_pmic_ns": [
+                92.26183604571776,
+                92.31266671394445
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 353.4190462967954,
+                "400": 105.01903706353436
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 361.9764058062205,
+                "400": 113.57639657296616
+              }
+            },
+            "3300": {
+              "rise_main_pmic_ns": [
+                141.90901574064117,
+                141.9895051111219
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 281.8218812192375,
+                "400": 51.91847563303929
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 290.3792407286581,
+                "400": 60.47583514246425
+              }
+            }
+          }
+        },
+        {
+          "case": "high_load",
+          "raccord_lengths_mm": [
+            20.551126489805853,
+            31.301009823965742
+          ],
+          "inner_length_fraction": 0.75,
+          "future_pth": 4,
+          "assumed_pf_per_pth": 0.8,
+          "assumed_pf_per_ic_node": 50,
+          "raccord_capacitance_pf": 8.557359509425346,
+          "main_pf": 108.72866039769329,
+          "pmic_pf": 57.85229330550132,
+          "pullups": {
+            "1500": {
+              "rise_main_pmic_ns": [
+                221.47918717714975,
+                221.59903399356415
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 233.4190462967988,
+                "400": 59.13440595875592
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 241.97640580622385,
+                "400": 67.6917654681821
+              }
+            },
+            "2200": {
+              "rise_main_pmic_ns": [
+                329.8484895524357,
+                330.0302160371248
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 233.4190462967988,
+                "400": null
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 241.97640580622385,
+                "400": null
+              }
+            },
+            "3300": {
+              "rise_main_pmic_ns": [
+                507.3924014859299,
+                507.68018936729584
+              ],
+              "remaining_added_main_pf_at_khz": {
+                "100": 161.75478445965297,
+                "400": null
+              },
+              "raccord_budget_pf_at_khz": {
+                "100": 170.31214396907802,
+                "400": null
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "dc_both_frequencies": {
+    "1500": {
+      "main_mV_at_PMIC_output_400mV": 449.90213554021284,
+      "max_pmic_Ron_ohms_at_main_400mV": 166.80442475599364,
+      "samples": {
+        "main": {
+          "50": {
+            "sink_mA": 2.2848632812500003,
+            "output_mV": 114.2431640625,
+            "main_mV": 116.52802734375001
+          },
+          "133.333": {
+            "sink_mA": 2.167281220107291,
+            "output_mV": 288.9701069205654,
+            "main_mV": 291.13738814067267
+          },
+          "300": {
+            "sink_mA": 1.9650335946248598,
+            "output_mV": 589.510078387458,
+            "main_mV": 591.4751119820828
+          }
+        },
+        "PMIC": {
+          "50": {
+            "sink_mA": 2.2508369569400086,
+            "output_mV": 112.54184784700043,
+            "main_mV": 167.05711894408742
+          },
+          "133.333": {
+            "sink_mA": 2.1366433838055756,
+            "output_mV": 284.8850722929488,
+            "main_mV": 336.63457504871985
+          },
+          "300": {
+            "sink_mA": 1.939813842429334,
+            "output_mV": 581.9441527288002,
+            "main_mV": 628.9264439924386
+          }
+        }
+      },
+      "required_sink_mA_at_main_400mV": 2.0939730639730643,
+      "pmic_pad_max_mV_for_main_400mV": 349.2839723905724,
+      "main_sink_pad_max_mV_for_U4_input_400mV": 397.90602693602693
+    },
+    "2200": {
+      "main_mV_at_PMIC_output_400mV": 434.4274572022777,
+      "max_pmic_Ron_ohms_at_main_400mV": 254.08842656069308,
+      "samples": {
+        "main": {
+          "50": {
+            "sink_mA": 1.5838223418573352,
+            "output_mV": 79.19111709286676,
+            "main_mV": 80.77493943472409
+          },
+          "133.333": {
+            "sink_mA": 1.5267437691716546,
+            "output_mV": 203.56532697496425,
+            "main_mV": 205.09207074413587
+          },
+          "300": {
+            "sink_mA": 1.4240984267849939,
+            "output_mV": 427.2295280354981,
+            "main_mV": 428.6536264622831
+          }
+        },
+        "PMIC": {
+          "50": {
+            "sink_mA": 1.5674934065055812,
+            "output_mV": 78.37467032527906,
+            "main_mV": 116.33936063084424
+          },
+          "133.333": {
+            "sink_mA": 1.5115649270215663,
+            "output_mV": 201.5414864145665,
+            "main_mV": 238.1515889470288
+          },
+          "300": {
+            "sink_mA": 1.4108831357754315,
+            "output_mV": 423.26494073262944,
+            "main_mV": 457.43653028111044
+          }
+        }
+      },
+      "required_sink_mA_at_main_400mV": 1.4372543617998164,
+      "pmic_pad_max_mV_for_main_400mV": 365.18969935720844,
+      "main_sink_pad_max_mV_for_U4_input_400mV": 398.5627456382002
+    },
+    "3300": {
+      "main_mV_at_PMIC_output_400mV": 423.27650603727494,
+      "max_pmic_Ron_ohms_at_main_400mV": 388.9307646197767,
+      "samples": {
+        "main": {
+          "50": {
+            "sink_mA": 1.0738426763110307,
+            "output_mV": 53.69213381555153,
+            "main_mV": 54.76597649186256
+          },
+          "133.333": {
+            "sink_mA": 1.0475334229256588,
+            "output_mV": 139.67077387894685,
+            "main_mV": 140.71830730187253
+          },
+          "300": {
+            "sink_mA": 0.9986014573991032,
+            "output_mV": 299.5804372197309,
+            "main_mV": 300.57903867713003
+          }
+        },
+        "PMIC": {
+          "50": {
+            "sink_mA": 1.0663799450500118,
+            "output_mV": 53.31899725250058,
+            "main_mV": 79.14671952161187
+          },
+          "133.333": {
+            "sink_mA": 1.0404306781060186,
+            "output_mV": 138.72374360390975,
+            "main_mV": 163.92297462763756
+          },
+          "300": {
+            "sink_mA": 0.9921447307600203,
+            "output_mV": 297.64341922800605,
+            "main_mV": 321.67316460701386
+          }
+        }
+      },
+      "required_sink_mA_at_main_400mV": 0.9681695745332108,
+      "pmic_pad_max_mV_for_main_400mV": 376.5509329048057,
+      "main_sink_pad_max_mV_for_U4_input_400mV": 399.0318304254668
+    }
+  }
+}
