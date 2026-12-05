@@ -1,0 +1,7 @@
+PRONTO  
+TP1.1, TP3.1, TP4.1 e TP6.1 sono accessibili simultaneamente nel modello con punte piatte Ø0,45 mm e guide Ø0,90 mm. Verifiche CAD riprodotte su due copie private. Zero chiusure, 289 aperture confermate.
+
+- Con 0,25 mm di disallineamento radiale, restano almeno 0,025 mm alla maschera e 0,050 mm tra guida e ostacoli. TP4.1 è il pad critico per la punta. La faccia piatta scavalca il foro centrale Ø0,40 mm e conserva almeno 0,0334 mm² di sovrapposizione con il rame esposto.
+- Verificati B.Cu, B.Mask, B.CrtYd, Edge.Cuts e 750 fori PTH/NPTH. KiCad 10.0.7 conferma le 121 firme DRC preesistenti e le 917 coppie di continuità del layout. Il JSON è identico byte per byte nelle due copie.
+- Il risultato riguarda la geometria nominale. Restano da verificare al banco il diametro finito di TP4.1, le tolleranze della dima, la corsa e le quote in Z.
+- Evidenze, tabella per pad e script di riproduzione sono locali. PCB adottato, registro e lock sono rimasti intatti. Nessun commit o push. [Rapporto](/home/francesco/.local/state/phoenix-queue/jobs/feature/test-power-pogo-envelope/hardware/phoenix-g1/migration-rk3562/review/test-power-pogo-envelope/README.md) · [Misure e 30 prove](/home/francesco/.local/state/phoenix-queue/jobs/feature/test-power-pogo-envelope/hardware/phoenix-g1/migration-rk3562/review/test-power-pogo-envelope/geometry.json)
