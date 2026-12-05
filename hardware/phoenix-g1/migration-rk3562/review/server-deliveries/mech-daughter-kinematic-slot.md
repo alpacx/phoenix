@@ -1,0 +1,7 @@
+PRONTO  
+Verificati i 40 pad di J3, entrambe le sedi dell’asola e tre orientamenti per sede. Asola preferita su H8101 da 2,95 × 3,55 mm. Zero collegamenti elettrici chiusi.
+
+- Con l’asola lungo X e il foro tondo su H8102, il caso combinato lascia **+0,023 mm all’asola e 0 mm al tondo**. Il gioco radiale sufficiente a J3 è **0,237 mm con assi fissi** o **0,177 mm con assi flottanti**, prima degli errori di posa dei connettori. Il gioco a connettore innestato resta da qualificare.
+- Con J3 vincolato al datum, il foro tondo limita entrambe le configurazioni. A diametri invariati, la registrazione per asse e per scheda deve passare da ±0,075 mm a **±0,0212 mm con assi fissi** o **±0,0424 mm con assi flottanti**.
+- Con contorno regular e asola su H8101, il diametro esterno massimo della rondella entro la figlia è **6,925 mm con assi fissi** o **6,685 mm con assi flottanti**. Al tondo H8102 è **5,330 mm**. La proiezione dell’asola mantiene almeno **0,800 mm** dal rame su entrambi i lati. [Relazione e quote](hardware/phoenix-g1/migration-rk3562/review/mech-daughter-kinematic-slot/README.md)
+- Padre Git, prenotazione e hash del PCB verificati. L’audit precedente e quello nuovo sono stati riprodotti byte per byte. I tre file di consegna restano locali in `review/`, senza commit o push. [Evidenze](hardware/phoenix-g1/migration-rk3562/review/mech-daughter-kinematic-slot/evidence.json) · [Audit](hardware/phoenix-g1/migration-rk3562/review/mech-daughter-kinematic-slot/audit.py)

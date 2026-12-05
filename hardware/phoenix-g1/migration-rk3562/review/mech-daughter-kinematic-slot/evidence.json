@@ -1,0 +1,1367 @@
+{
+  "assumptions": {
+    "absolute_rotation_deg": 0.1,
+    "max_shank_mm": 2,
+    "position_per_axis_mm": 0.075,
+    "round_drill_mm": 2.2,
+    "translation_residual_mm": 0.025,
+    "width_length_tolerance_mm": 0.08
+  },
+  "base_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "daughter_sha256": "e56e9b92ec431b48f40cda4b6fe7c71be7e113979db67110233b8e43fbfdd932",
+  "electrical_joins_closed": 0,
+  "hypotheses": [
+    {
+      "axis_deg": 0.0,
+      "cases": {
+        "fixed": {
+          "axis_segment_ends_xy_mm": [
+            [
+              52.7,
+              4.0
+            ],
+            [
+              53.3,
+              4.0
+            ]
+          ],
+          "j3_combined_sufficient_radial_play": 0.23623998382738406,
+          "j3_zero_angle_minimax_required_radial_play_no_drift": 0.1521320343559642,
+          "j3_zero_angle_minimax_required_radial_play_with_drift": 0.20213203435596422,
+          "mounts": {
+            "H8101": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ],
+                "F.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  2.883210016630768,
+                  "C445"
+                ],
+                "F.CrtYd": [
+                  2.9856322613476705,
+                  "C468"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.3373889516555424,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 5.554287998905572,
+                "F.CrtYd": 5.759132488339377
+              },
+              "max_washer_od_daughter_regular_precision": [
+                6.925222096688914,
+                7.125222096688915
+              ],
+              "role": "slot",
+              "sufficient_od_to_cover_opening": 4.703306040734942
+            },
+            "H8102": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  3.301192604250115,
+                  "C8103.1"
+                ],
+                "F.Cu": [
+                  2.8833851516189264,
+                  "R431.1"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  3.1773731288597538,
+                  "C8103"
+                ],
+                "F.CrtYd": [
+                  2.7699999999999996,
+                  "R431"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.13500000000000006,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 6.142614223363544,
+                "F.CrtYd": 5.327867965644035
+              },
+              "max_washer_od_daughter_regular_precision": [
+                5.329999999999999,
+                5.529999999999999
+              ],
+              "role": "round",
+              "sufficient_od_to_cover_opening": 2.4000000000000004
+            }
+          },
+          "per_board_xy_max_at_neutral_j3_without_drift": 0.021213203435596444,
+          "projected_slot_clearance_to_base_copper_lower_bound": {
+            "B.Cu": 0.8008550715924059,
+            "F.Cu": 0.8008550715924059
+          },
+          "round_margin_combined": 0.0,
+          "slot_margin_combined": 0.022611048344457596,
+          "slot_margin_if_width_and_length_both_reduced_by_0_10_mm": -0.027388951655542407,
+          "slot_min_ligament_daughter_regular_lower_bound": 1.8789339828220177,
+          "slot_width_needed_at_same_straight_length": 2.9047779033110848
+        },
+        "floating": {
+          "axis_segment_ends_xy_mm": [
+            [
+              52.7,
+              4.0
+            ],
+            [
+              53.3,
+              4.0
+            ]
+          ],
+          "j3_combined_sufficient_radial_play": 0.176239983827384,
+          "j3_zero_angle_minimax_required_radial_play_no_drift": 0.09213203435596415,
+          "j3_zero_angle_minimax_required_radial_play_with_drift": 0.14213203435596417,
+          "mounts": {
+            "H8101": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ],
+                "F.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  2.883210016630768,
+                  "C445"
+                ],
+                "F.CrtYd": [
+                  2.9856322613476705,
+                  "C468"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.4573889516555425,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 5.434287998905572,
+                "F.CrtYd": 5.639132488339377
+              },
+              "max_washer_od_daughter_regular_precision": [
+                6.685222096688914,
+                6.885222096688914
+              ],
+              "role": "slot",
+              "sufficient_od_to_cover_opening": 4.943306040734942
+            },
+            "H8102": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  3.301192604250115,
+                  "C8103.1"
+                ],
+                "F.Cu": [
+                  2.8833851516189264,
+                  "R431.1"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  3.1773731288597538,
+                  "C8103"
+                ],
+                "F.CrtYd": [
+                  2.7699999999999996,
+                  "R431"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.13500000000000006,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 6.022614223363544,
+                "F.CrtYd": 5.207867965644035
+              },
+              "max_washer_od_daughter_regular_precision": [
+                5.329999999999999,
+                5.529999999999999
+              ],
+              "role": "round",
+              "sufficient_od_to_cover_opening": 2.4000000000000004
+            }
+          },
+          "per_board_xy_max_at_neutral_j3_without_drift": 0.04242640687119289,
+          "projected_slot_clearance_to_base_copper_lower_bound": {
+            "B.Cu": 0.8608550715924059,
+            "F.Cu": 0.8608550715924059
+          },
+          "round_margin_combined": 0.0,
+          "slot_margin_combined": 0.022611048344457596,
+          "slot_margin_if_width_and_length_both_reduced_by_0_10_mm": -0.027388951655542407,
+          "slot_min_ligament_daughter_regular_lower_bound": 1.8789339828220177,
+          "slot_width_needed_at_same_straight_length": 2.9047779033110848
+        }
+      },
+      "max_span_difference_all_corners": 0.3098243101969942,
+      "round": "H8102",
+      "slot": "H8101"
+    },
+    {
+      "axis_deg": 178.09084756700364,
+      "cases": {
+        "fixed": {
+          "axis_segment_ends_xy_mm": [
+            [
+              52.700166527906255,
+              4.009994449069792
+            ],
+            [
+              53.299833472093745,
+              3.9900055509302086
+            ]
+          ],
+          "j3_combined_sufficient_radial_play": 0.23623998382738406,
+          "j3_zero_angle_minimax_required_radial_play_no_drift": 0.1521320343559642,
+          "j3_zero_angle_minimax_required_radial_play_with_drift": 0.20213203435596422,
+          "mounts": {
+            "H8101": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ],
+                "F.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  2.883210016630768,
+                  "C445"
+                ],
+                "F.CrtYd": [
+                  2.9856322613476705,
+                  "C468"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.3373889516555424,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 5.554287998905572,
+                "F.CrtYd": 5.759132488339377
+              },
+              "max_washer_od_daughter_regular_precision": [
+                6.925222096688914,
+                7.125222096688915
+              ],
+              "role": "slot",
+              "sufficient_od_to_cover_opening": 4.703306040734942
+            },
+            "H8102": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  3.301192604250115,
+                  "C8103.1"
+                ],
+                "F.Cu": [
+                  2.8833851516189264,
+                  "R431.1"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  3.1773731288597538,
+                  "C8103"
+                ],
+                "F.CrtYd": [
+                  2.7699999999999996,
+                  "R431"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.13500000000000006,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 6.142614223363544,
+                "F.CrtYd": 5.327867965644035
+              },
+              "max_washer_od_daughter_regular_precision": [
+                5.329999999999999,
+                5.529999999999999
+              ],
+              "role": "round",
+              "sufficient_od_to_cover_opening": 2.4000000000000004
+            }
+          },
+          "per_board_xy_max_at_neutral_j3_without_drift": 0.021213203435596444,
+          "projected_slot_clearance_to_base_copper_lower_bound": {
+            "B.Cu": 0.8008550715924059,
+            "F.Cu": 0.8008550715924059
+          },
+          "round_margin_combined": 0.0,
+          "slot_margin_combined": 0.012783127180919784,
+          "slot_margin_if_width_and_length_both_reduced_by_0_10_mm": -0.03721687281908022,
+          "slot_min_ligament_daughter_regular_lower_bound": 1.8789339828220177,
+          "slot_width_needed_at_same_straight_length": 2.9244337456381606
+        },
+        "floating": {
+          "axis_segment_ends_xy_mm": [
+            [
+              52.700166527906255,
+              4.009994449069792
+            ],
+            [
+              53.299833472093745,
+              3.9900055509302086
+            ]
+          ],
+          "j3_combined_sufficient_radial_play": 0.176239983827384,
+          "j3_zero_angle_minimax_required_radial_play_no_drift": 0.09213203435596415,
+          "j3_zero_angle_minimax_required_radial_play_with_drift": 0.14213203435596417,
+          "mounts": {
+            "H8101": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ],
+                "F.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  2.883210016630768,
+                  "C445"
+                ],
+                "F.CrtYd": [
+                  2.9856322613476705,
+                  "C468"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.4573889516555425,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 5.434287998905572,
+                "F.CrtYd": 5.639132488339377
+              },
+              "max_washer_od_daughter_regular_precision": [
+                6.685222096688914,
+                6.885222096688914
+              ],
+              "role": "slot",
+              "sufficient_od_to_cover_opening": 4.943306040734942
+            },
+            "H8102": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  3.301192604250115,
+                  "C8103.1"
+                ],
+                "F.Cu": [
+                  2.8833851516189264,
+                  "R431.1"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  3.1773731288597538,
+                  "C8103"
+                ],
+                "F.CrtYd": [
+                  2.7699999999999996,
+                  "R431"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.13500000000000006,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 6.022614223363544,
+                "F.CrtYd": 5.207867965644035
+              },
+              "max_washer_od_daughter_regular_precision": [
+                5.329999999999999,
+                5.529999999999999
+              ],
+              "role": "round",
+              "sufficient_od_to_cover_opening": 2.4000000000000004
+            }
+          },
+          "per_board_xy_max_at_neutral_j3_without_drift": 0.04242640687119289,
+          "projected_slot_clearance_to_base_copper_lower_bound": {
+            "B.Cu": 0.8608550715924059,
+            "F.Cu": 0.8608550715924059
+          },
+          "round_margin_combined": 0.0,
+          "slot_margin_combined": 0.012783127180919784,
+          "slot_margin_if_width_and_length_both_reduced_by_0_10_mm": -0.03721687281908022,
+          "slot_min_ligament_daughter_regular_lower_bound": 1.8789339828220177,
+          "slot_width_needed_at_same_straight_length": 2.9244337456381606
+        }
+      },
+      "max_span_difference_all_corners": 0.3098243101969942,
+      "round": "H8102",
+      "slot": "H8101"
+    },
+    {
+      "axis_deg": 88.09084756700362,
+      "cases": {
+        "fixed": {
+          "axis_segment_ends_xy_mm": [
+            [
+              52.990005550930206,
+              3.700166527906254
+            ],
+            [
+              53.009994449069794,
+              4.299833472093746
+            ]
+          ],
+          "j3_combined_sufficient_radial_play": 0.23623998382738406,
+          "j3_zero_angle_minimax_required_radial_play_no_drift": 0.1521320343559642,
+          "j3_zero_angle_minimax_required_radial_play_with_drift": 0.20213203435596422,
+          "mounts": {
+            "H8101": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ],
+                "F.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  2.883210016630768,
+                  "C445"
+                ],
+                "F.CrtYd": [
+                  2.9856322613476705,
+                  "C468"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.3373889516555424,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 5.554287998905572,
+                "F.CrtYd": 5.759132488339377
+              },
+              "max_washer_od_daughter_regular_precision": [
+                6.925222096688914,
+                7.125222096688915
+              ],
+              "role": "slot",
+              "sufficient_od_to_cover_opening": 4.703306040734942
+            },
+            "H8102": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  3.301192604250115,
+                  "C8103.1"
+                ],
+                "F.Cu": [
+                  2.8833851516189264,
+                  "R431.1"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  3.1773731288597538,
+                  "C8103"
+                ],
+                "F.CrtYd": [
+                  2.7699999999999996,
+                  "R431"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.13500000000000006,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 6.142614223363544,
+                "F.CrtYd": 5.327867965644035
+              },
+              "max_washer_od_daughter_regular_precision": [
+                5.329999999999999,
+                5.529999999999999
+              ],
+              "role": "round",
+              "sufficient_od_to_cover_opening": 2.4000000000000004
+            }
+          },
+          "per_board_xy_max_at_neutral_j3_without_drift": 0.021213203435596444,
+          "projected_slot_clearance_to_base_copper_lower_bound": {
+            "B.Cu": 0.8008550715924059,
+            "F.Cu": 0.8008550715924059
+          },
+          "round_margin_combined": 0.0,
+          "slot_margin_combined": 0.012783127180919784,
+          "slot_margin_if_width_and_length_both_reduced_by_0_10_mm": -0.03721687281908022,
+          "slot_min_ligament_daughter_regular_lower_bound": 1.8789339828220177,
+          "slot_width_needed_at_same_straight_length": 2.9244337456381606
+        },
+        "floating": {
+          "axis_segment_ends_xy_mm": [
+            [
+              52.990005550930206,
+              3.700166527906254
+            ],
+            [
+              53.009994449069794,
+              4.299833472093746
+            ]
+          ],
+          "j3_combined_sufficient_radial_play": 0.176239983827384,
+          "j3_zero_angle_minimax_required_radial_play_no_drift": 0.09213203435596415,
+          "j3_zero_angle_minimax_required_radial_play_with_drift": 0.14213203435596417,
+          "mounts": {
+            "H8101": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ],
+                "F.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  2.883210016630768,
+                  "C445"
+                ],
+                "F.CrtYd": [
+                  2.9856322613476705,
+                  "C468"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.4573889516555425,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 5.434287998905572,
+                "F.CrtYd": 5.639132488339377
+              },
+              "max_washer_od_daughter_regular_precision": [
+                6.685222096688914,
+                6.885222096688914
+              ],
+              "role": "slot",
+              "sufficient_od_to_cover_opening": 4.943306040734942
+            },
+            "H8102": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  3.301192604250115,
+                  "C8103.1"
+                ],
+                "F.Cu": [
+                  2.8833851516189264,
+                  "R431.1"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  3.1773731288597538,
+                  "C8103"
+                ],
+                "F.CrtYd": [
+                  2.7699999999999996,
+                  "R431"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.13500000000000006,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 6.022614223363544,
+                "F.CrtYd": 5.207867965644035
+              },
+              "max_washer_od_daughter_regular_precision": [
+                5.329999999999999,
+                5.529999999999999
+              ],
+              "role": "round",
+              "sufficient_od_to_cover_opening": 2.4000000000000004
+            }
+          },
+          "per_board_xy_max_at_neutral_j3_without_drift": 0.04242640687119289,
+          "projected_slot_clearance_to_base_copper_lower_bound": {
+            "B.Cu": 0.8608550715924059,
+            "F.Cu": 0.8608550715924059
+          },
+          "round_margin_combined": 0.0,
+          "slot_margin_combined": 0.012783127180919784,
+          "slot_margin_if_width_and_length_both_reduced_by_0_10_mm": -0.03721687281908022,
+          "slot_min_ligament_daughter_regular_lower_bound": 1.8789339828220177,
+          "slot_width_needed_at_same_straight_length": 2.9244337456381606
+        }
+      },
+      "max_span_difference_all_corners": 0.3098243101969942,
+      "round": "H8102",
+      "slot": "H8101"
+    },
+    {
+      "axis_deg": 0.0,
+      "cases": {
+        "fixed": {
+          "axis_segment_ends_xy_mm": [
+            [
+              82.7,
+              3.0
+            ],
+            [
+              83.3,
+              3.0
+            ]
+          ],
+          "j3_combined_sufficient_radial_play": 0.2346156363240585,
+          "j3_zero_angle_minimax_required_radial_play_no_drift": 0.1521320343559642,
+          "j3_zero_angle_minimax_required_radial_play_with_drift": 0.20213203435596422,
+          "mounts": {
+            "H8101": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ],
+                "F.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  2.883210016630768,
+                  "C445"
+                ],
+                "F.CrtYd": [
+                  2.9856322613476705,
+                  "C468"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.13500000000000006,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 5.554287998905572,
+                "F.CrtYd": 5.759132488339377
+              },
+              "max_washer_od_daughter_regular_precision": [
+                7.329999999999999,
+                7.529999999999999
+              ],
+              "role": "round",
+              "sufficient_od_to_cover_opening": 2.4000000000000004
+            },
+            "H8102": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  3.301192604250115,
+                  "C8103.1"
+                ],
+                "F.Cu": [
+                  2.8833851516189264,
+                  "R431.1"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  3.1773731288597538,
+                  "C8103"
+                ],
+                "F.CrtYd": [
+                  2.7699999999999996,
+                  "R431"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.3373889516555424,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 6.142614223363544,
+                "F.CrtYd": 5.327867965644035
+              },
+              "max_washer_od_daughter_regular_precision": [
+                4.925222096688914,
+                5.125222096688915
+              ],
+              "role": "slot",
+              "sufficient_od_to_cover_opening": 4.703306040734942
+            }
+          },
+          "per_board_xy_max_at_neutral_j3_without_drift": 0.021213203435596444,
+          "projected_slot_clearance_to_base_copper_lower_bound": {
+            "B.Cu": 1.1254855571260969,
+            "F.Cu": 0.7076781044949081
+          },
+          "round_margin_combined": 0.0,
+          "slot_margin_combined": 0.022611048344457596,
+          "slot_margin_if_width_and_length_both_reduced_by_0_10_mm": -0.027388951655542407,
+          "slot_min_ligament_daughter_regular_lower_bound": 0.878933982822018,
+          "slot_width_needed_at_same_straight_length": 2.9047779033110848
+        },
+        "floating": {
+          "axis_segment_ends_xy_mm": [
+            [
+              82.7,
+              3.0
+            ],
+            [
+              83.3,
+              3.0
+            ]
+          ],
+          "j3_combined_sufficient_radial_play": 0.17461563632405844,
+          "j3_zero_angle_minimax_required_radial_play_no_drift": 0.09213203435596415,
+          "j3_zero_angle_minimax_required_radial_play_with_drift": 0.14213203435596417,
+          "mounts": {
+            "H8101": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ],
+                "F.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  2.883210016630768,
+                  "C445"
+                ],
+                "F.CrtYd": [
+                  2.9856322613476705,
+                  "C468"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.13500000000000006,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 5.434287998905572,
+                "F.CrtYd": 5.639132488339377
+              },
+              "max_washer_od_daughter_regular_precision": [
+                7.329999999999999,
+                7.529999999999999
+              ],
+              "role": "round",
+              "sufficient_od_to_cover_opening": 2.4000000000000004
+            },
+            "H8102": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  3.301192604250115,
+                  "C8103.1"
+                ],
+                "F.Cu": [
+                  2.8833851516189264,
+                  "R431.1"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  3.1773731288597538,
+                  "C8103"
+                ],
+                "F.CrtYd": [
+                  2.7699999999999996,
+                  "R431"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.4573889516555425,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 6.022614223363544,
+                "F.CrtYd": 5.207867965644035
+              },
+              "max_washer_od_daughter_regular_precision": [
+                4.685222096688914,
+                4.885222096688914
+              ],
+              "role": "slot",
+              "sufficient_od_to_cover_opening": 4.943306040734942
+            }
+          },
+          "per_board_xy_max_at_neutral_j3_without_drift": 0.04242640687119289,
+          "projected_slot_clearance_to_base_copper_lower_bound": {
+            "B.Cu": 1.185485557126097,
+            "F.Cu": 0.7676781044949081
+          },
+          "round_margin_combined": 0.0,
+          "slot_margin_combined": 0.022611048344457596,
+          "slot_margin_if_width_and_length_both_reduced_by_0_10_mm": -0.027388951655542407,
+          "slot_min_ligament_daughter_regular_lower_bound": 0.878933982822018,
+          "slot_width_needed_at_same_straight_length": 2.9047779033110848
+        }
+      },
+      "max_span_difference_all_corners": 0.3098243101969942,
+      "round": "H8101",
+      "slot": "H8102"
+    },
+    {
+      "axis_deg": 178.09084756700364,
+      "cases": {
+        "fixed": {
+          "axis_segment_ends_xy_mm": [
+            [
+              82.70016652790625,
+              3.0099944490697914
+            ],
+            [
+              83.29983347209375,
+              2.9900055509302086
+            ]
+          ],
+          "j3_combined_sufficient_radial_play": 0.2346156363240585,
+          "j3_zero_angle_minimax_required_radial_play_no_drift": 0.1521320343559642,
+          "j3_zero_angle_minimax_required_radial_play_with_drift": 0.20213203435596422,
+          "mounts": {
+            "H8101": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ],
+                "F.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  2.883210016630768,
+                  "C445"
+                ],
+                "F.CrtYd": [
+                  2.9856322613476705,
+                  "C468"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.13500000000000006,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 5.554287998905572,
+                "F.CrtYd": 5.759132488339377
+              },
+              "max_washer_od_daughter_regular_precision": [
+                7.329999999999999,
+                7.529999999999999
+              ],
+              "role": "round",
+              "sufficient_od_to_cover_opening": 2.4000000000000004
+            },
+            "H8102": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  3.301192604250115,
+                  "C8103.1"
+                ],
+                "F.Cu": [
+                  2.8833851516189264,
+                  "R431.1"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  3.1773731288597538,
+                  "C8103"
+                ],
+                "F.CrtYd": [
+                  2.7699999999999996,
+                  "R431"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.3373889516555424,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 6.142614223363544,
+                "F.CrtYd": 5.327867965644035
+              },
+              "max_washer_od_daughter_regular_precision": [
+                4.925222096688914,
+                5.125222096688915
+              ],
+              "role": "slot",
+              "sufficient_od_to_cover_opening": 4.703306040734942
+            }
+          },
+          "per_board_xy_max_at_neutral_j3_without_drift": 0.021213203435596444,
+          "projected_slot_clearance_to_base_copper_lower_bound": {
+            "B.Cu": 1.1254855571260969,
+            "F.Cu": 0.7076781044949081
+          },
+          "round_margin_combined": 0.0,
+          "slot_margin_combined": 0.012783127180919784,
+          "slot_margin_if_width_and_length_both_reduced_by_0_10_mm": -0.03721687281908022,
+          "slot_min_ligament_daughter_regular_lower_bound": 0.878933982822018,
+          "slot_width_needed_at_same_straight_length": 2.9244337456381606
+        },
+        "floating": {
+          "axis_segment_ends_xy_mm": [
+            [
+              82.70016652790625,
+              3.0099944490697914
+            ],
+            [
+              83.29983347209375,
+              2.9900055509302086
+            ]
+          ],
+          "j3_combined_sufficient_radial_play": 0.17461563632405844,
+          "j3_zero_angle_minimax_required_radial_play_no_drift": 0.09213203435596415,
+          "j3_zero_angle_minimax_required_radial_play_with_drift": 0.14213203435596417,
+          "mounts": {
+            "H8101": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ],
+                "F.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  2.883210016630768,
+                  "C445"
+                ],
+                "F.CrtYd": [
+                  2.9856322613476705,
+                  "C468"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.13500000000000006,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 5.434287998905572,
+                "F.CrtYd": 5.639132488339377
+              },
+              "max_washer_od_daughter_regular_precision": [
+                7.329999999999999,
+                7.529999999999999
+              ],
+              "role": "round",
+              "sufficient_od_to_cover_opening": 2.4000000000000004
+            },
+            "H8102": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  3.301192604250115,
+                  "C8103.1"
+                ],
+                "F.Cu": [
+                  2.8833851516189264,
+                  "R431.1"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  3.1773731288597538,
+                  "C8103"
+                ],
+                "F.CrtYd": [
+                  2.7699999999999996,
+                  "R431"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.4573889516555425,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 6.022614223363544,
+                "F.CrtYd": 5.207867965644035
+              },
+              "max_washer_od_daughter_regular_precision": [
+                4.685222096688914,
+                4.885222096688914
+              ],
+              "role": "slot",
+              "sufficient_od_to_cover_opening": 4.943306040734942
+            }
+          },
+          "per_board_xy_max_at_neutral_j3_without_drift": 0.04242640687119289,
+          "projected_slot_clearance_to_base_copper_lower_bound": {
+            "B.Cu": 1.185485557126097,
+            "F.Cu": 0.7676781044949081
+          },
+          "round_margin_combined": 0.0,
+          "slot_margin_combined": 0.012783127180919784,
+          "slot_margin_if_width_and_length_both_reduced_by_0_10_mm": -0.03721687281908022,
+          "slot_min_ligament_daughter_regular_lower_bound": 0.878933982822018,
+          "slot_width_needed_at_same_straight_length": 2.9244337456381606
+        }
+      },
+      "max_span_difference_all_corners": 0.3098243101969942,
+      "round": "H8101",
+      "slot": "H8102"
+    },
+    {
+      "axis_deg": 88.09084756700362,
+      "cases": {
+        "fixed": {
+          "axis_segment_ends_xy_mm": [
+            [
+              82.9900055509302,
+              2.700166527906254
+            ],
+            [
+              83.0099944490698,
+              3.299833472093746
+            ]
+          ],
+          "j3_combined_sufficient_radial_play": 0.2346156363240585,
+          "j3_zero_angle_minimax_required_radial_play_no_drift": 0.1521320343559642,
+          "j3_zero_angle_minimax_required_radial_play_with_drift": 0.20213203435596422,
+          "mounts": {
+            "H8101": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ],
+                "F.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  2.883210016630768,
+                  "C445"
+                ],
+                "F.CrtYd": [
+                  2.9856322613476705,
+                  "C468"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.13500000000000006,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 5.554287998905572,
+                "F.CrtYd": 5.759132488339377
+              },
+              "max_washer_od_daughter_regular_precision": [
+                7.329999999999999,
+                7.529999999999999
+              ],
+              "role": "round",
+              "sufficient_od_to_cover_opening": 2.4000000000000004
+            },
+            "H8102": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  3.301192604250115,
+                  "C8103.1"
+                ],
+                "F.Cu": [
+                  2.8833851516189264,
+                  "R431.1"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  3.1773731288597538,
+                  "C8103"
+                ],
+                "F.CrtYd": [
+                  2.7699999999999996,
+                  "R431"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.3373889516555424,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 6.142614223363544,
+                "F.CrtYd": 5.327867965644035
+              },
+              "max_washer_od_daughter_regular_precision": [
+                4.925222096688914,
+                5.125222096688915
+              ],
+              "role": "slot",
+              "sufficient_od_to_cover_opening": 4.703306040734942
+            }
+          },
+          "per_board_xy_max_at_neutral_j3_without_drift": 0.021213203435596444,
+          "projected_slot_clearance_to_base_copper_lower_bound": {
+            "B.Cu": 1.1254855571260969,
+            "F.Cu": 0.7076781044949081
+          },
+          "round_margin_combined": 0.0,
+          "slot_margin_combined": 0.012783127180919784,
+          "slot_margin_if_width_and_length_both_reduced_by_0_10_mm": -0.03721687281908022,
+          "slot_min_ligament_daughter_regular_lower_bound": 0.878933982822018,
+          "slot_width_needed_at_same_straight_length": 2.9244337456381606
+        },
+        "floating": {
+          "axis_segment_ends_xy_mm": [
+            [
+              82.9900055509302,
+              2.700166527906254
+            ],
+            [
+              83.0099944490698,
+              3.299833472093746
+            ]
+          ],
+          "j3_combined_sufficient_radial_play": 0.17461563632405844,
+          "j3_zero_angle_minimax_required_radial_play_no_drift": 0.09213203435596415,
+          "j3_zero_angle_minimax_required_radial_play_with_drift": 0.14213203435596417,
+          "mounts": {
+            "H8101": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ],
+                "F.Cu": [
+                  2.976562118716424,
+                  "3fb4e36b-f845-4de1-a880-09933bd659eb"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  2.883210016630768,
+                  "C445"
+                ],
+                "F.CrtYd": [
+                  2.9856322613476705,
+                  "C468"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.13500000000000006,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 5.434287998905572,
+                "F.CrtYd": 5.639132488339377
+              },
+              "max_washer_od_daughter_regular_precision": [
+                7.329999999999999,
+                7.529999999999999
+              ],
+              "role": "round",
+              "sufficient_od_to_cover_opening": 2.4000000000000004
+            },
+            "H8102": {
+              "base_copper_distance_lower_bound_and_object": {
+                "B.Cu": [
+                  3.301192604250115,
+                  "C8103.1"
+                ],
+                "F.Cu": [
+                  2.8833851516189264,
+                  "R431.1"
+                ]
+              },
+              "base_courtyard_distance_lower_bound_and_ref": {
+                "B.CrtYd": [
+                  3.1773731288597538,
+                  "C8103"
+                ],
+                "F.CrtYd": [
+                  2.7699999999999996,
+                  "R431"
+                ]
+              },
+              "daughter_edge_north_motion_bound": 0.4573889516555425,
+              "max_od_if_coplanar_with_base_courtyard": {
+                "B.CrtYd": 6.022614223363544,
+                "F.CrtYd": 5.207867965644035
+              },
+              "max_washer_od_daughter_regular_precision": [
+                4.685222096688914,
+                4.885222096688914
+              ],
+              "role": "slot",
+              "sufficient_od_to_cover_opening": 4.943306040734942
+            }
+          },
+          "per_board_xy_max_at_neutral_j3_without_drift": 0.04242640687119289,
+          "projected_slot_clearance_to_base_copper_lower_bound": {
+            "B.Cu": 1.185485557126097,
+            "F.Cu": 0.7676781044949081
+          },
+          "round_margin_combined": 0.0,
+          "slot_margin_combined": 0.012783127180919784,
+          "slot_margin_if_width_and_length_both_reduced_by_0_10_mm": -0.03721687281908022,
+          "slot_min_ligament_daughter_regular_lower_bound": 0.878933982822018,
+          "slot_width_needed_at_same_straight_length": 2.9244337456381606
+        }
+      },
+      "max_span_difference_all_corners": 0.3098243101969942,
+      "round": "H8101",
+      "slot": "H8102"
+    }
+  ],
+  "j3_datum_mm": [
+    67.5,
+    2.5
+  ],
+  "j3_farthest_pads": [
+    1,
+    2,
+    39,
+    40
+  ],
+  "j3_pad_centers_relative_mm": {
+    "1": [
+      -3.8,
+      -1.355
+    ],
+    "2": [
+      -3.8,
+      1.355
+    ],
+    "3": [
+      -3.4,
+      -1.355
+    ],
+    "4": [
+      -3.4,
+      1.355
+    ],
+    "5": [
+      -3.0,
+      -1.355
+    ],
+    "6": [
+      -3.0,
+      1.355
+    ],
+    "7": [
+      -2.6,
+      -1.355
+    ],
+    "8": [
+      -2.6,
+      1.355
+    ],
+    "9": [
+      -2.2,
+      -1.355
+    ],
+    "10": [
+      -2.2,
+      1.355
+    ],
+    "11": [
+      -1.8,
+      -1.355
+    ],
+    "12": [
+      -1.8,
+      1.355
+    ],
+    "13": [
+      -1.4,
+      -1.355
+    ],
+    "14": [
+      -1.4,
+      1.355
+    ],
+    "15": [
+      -1.0,
+      -1.355
+    ],
+    "16": [
+      -1.0,
+      1.355
+    ],
+    "17": [
+      -0.6,
+      -1.355
+    ],
+    "18": [
+      -0.6,
+      1.355
+    ],
+    "19": [
+      -0.2,
+      -1.355
+    ],
+    "20": [
+      -0.2,
+      1.355
+    ],
+    "21": [
+      0.2,
+      -1.355
+    ],
+    "22": [
+      0.2,
+      1.355
+    ],
+    "23": [
+      0.6,
+      -1.355
+    ],
+    "24": [
+      0.6,
+      1.355
+    ],
+    "25": [
+      1.0,
+      -1.355
+    ],
+    "26": [
+      1.0,
+      1.355
+    ],
+    "27": [
+      1.4,
+      -1.355
+    ],
+    "28": [
+      1.4,
+      1.355
+    ],
+    "29": [
+      1.8,
+      -1.355
+    ],
+    "30": [
+      1.8,
+      1.355
+    ],
+    "31": [
+      2.2,
+      -1.355
+    ],
+    "32": [
+      2.2,
+      1.355
+    ],
+    "33": [
+      2.6,
+      -1.355
+    ],
+    "34": [
+      2.6,
+      1.355
+    ],
+    "35": [
+      3.0,
+      -1.355
+    ],
+    "36": [
+      3.0,
+      1.355
+    ],
+    "37": [
+      3.4,
+      -1.355
+    ],
+    "38": [
+      3.4,
+      1.355
+    ],
+    "39": [
+      3.8,
+      -1.355
+    ],
+    "40": [
+      3.8,
+      1.355
+    ]
+  },
+  "manifest_sha256": "f0d655603dd0af84291cf25dcc07998140461684946d1e71ff9e97dfc0e130fe",
+  "original_four_round_hole_play_mm": 0.2400000000000002,
+  "original_pitch_difference_mm": 0.29983346793852306,
+  "parent_git": "f29da0a2b674d37a9375e48dedb9b6d2e955e149",
+  "project_min_hole_clearance_mm": 0.25,
+  "project_sha256": "f6ad15a3ffbb7ae009f7c117a4440368acbe1d75942b96ad3e1708bc51ede4bc",
+  "slot_nominal_width_length_mm": [
+    2.95,
+    3.55
+  ],
+  "window_xy_mm": [
+    49,
+    0,
+    87,
+    8
+  ]
+}
