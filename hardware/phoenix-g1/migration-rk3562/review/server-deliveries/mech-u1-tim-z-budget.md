@@ -1,0 +1,7 @@
+PRONTO
+Verificati U1.A1/AG27, Y2001.1–4 e l’accesso a TP11.1 su F.Cu, F.CrtYd e F.Mask. Replay identico, zero chiusure elettriche, 289 aperture al checkpoint LCSC.
+
+- Con TIM da **1,50 ±0,05 mm**, compressione di studio **20–40%** e battuta **±0,025 mm**, l’intervallo nominale comune è **1,902–1,930 mm** sopra il PCB. A **1,916 mm** restano almeno **0,944 mm** d’aria sopra U1 fuori dal TIM, a fronte dei **0,20 mm** richiesti. Lo scarico minimo è **0 mm** nello scenario verificato.
+- Con gli errori di posa assunti, Y2001 conserva **0,114 mm** dal bordo della piastra. TP11.1 resta accessibile verticalmente con una punta fino a **Ø0,80 mm** e un corpo sonda fino a **Ø1,629 mm** vicino al PCB, prima del gioco della dima.
+- Le prove con TIM da 0,50 e 1,00 mm danno intervalli vuoti. Con TIM da 1,50 mm, la tolleranza bilaterale massima della battuta è **±0,039 mm** alle quote package assunte. Restano da confermare l’altezza di U1 dopo rifusione, la flessione sotto precarico e la curva di compressione del TIM scelto.
+- Hash padre, prenotazione e SHA-256 del PCB verificati. DRC e continuità riconciliati con le evidenze archiviate. KiCad assente nell’ambiente. Consegna locale, senza commit o push. [Rapporto e riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/mech-u1-tim-z-budget/hardware/phoenix-g1/migration-rk3562/review/mech-u1-tim-z-budget/README.md) · [Risultati numerici](/home/francesco/.local/state/phoenix-queue/jobs/feature/mech-u1-tim-z-budget/hardware/phoenix-g1/migration-rk3562/review/mech-u1-tim-z-budget/verification.json)
