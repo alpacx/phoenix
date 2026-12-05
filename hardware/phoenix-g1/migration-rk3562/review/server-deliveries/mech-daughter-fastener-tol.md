@@ -1,0 +1,8 @@
+PRONTO  
+Corridoio completato in sola lettura. Verificati i 40 pad di J3, entrambi i fissaggi e i courtyard fronte e retro. Zero chiusure elettriche. Il montaggio simultaneo senza forzare J3 non è garantito nel caso peggiore.
+
+- **Primo vincolo, interasse dei fissaggi.** Il caso peggiore esaminato produce uno scarto di **0,300 mm**. Il gioco disponibile è **0,120 mm** con assi fissi e **0,240 mm** anche con assi liberi nei quattro fori. Nessuna combinazione di traslazione e rotazione recupera il deficit.
+- **J3 e H8102.** Con traslazione di 0,025 mm e rotazione di 0,100°, i pad estremi richiedono **0,032 mm** di gioco radiale prima degli errori di posa. Nello stesso caso, con CNC standard, l’appoggio interamente interno alla figlia limita l’OD a **7,287 mm per H8101** e **5,284 mm per H8102**, sotto la riserva Ø5,40 mm per quest’ultimo.
+- **Evidenze.** Verificati il padre Git, la prenotazione e gli SHA-256 del manifest e del PCB. L’audit riproduce il JSON salvato e il DXF coincide con la verifica preesistente. I limiti usano le tolleranze di fabbricazione come scenario di calcolo. Restano da qualificare la registrazione effettiva, il gioco di J3 a connettore innestato e le quote di serraggio. [Rapporto e riproduzione](hardware/phoenix-g1/migration-rk3562/review/mech-daughter-fastener-tol/README.md) · [Misure](hardware/phoenix-g1/migration-rk3562/review/mech-daughter-fastener-tol/evidence.json)
+
+I tre file del lotto sono locali. Nessun commit o push.
