@@ -1,0 +1,980 @@
+{
+  "access_objects": 40,
+  "baseline_drc": {
+    "via_dangling": 121
+  },
+  "baseline_open_joins": 289,
+  "board_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "copper_objects": 50,
+  "electrical_closures": 0,
+  "manifest_sha256": "f0d655603dd0af84291cf25dcc07998140461684946d1e71ff9e97dfc0e130fe",
+  "radial_xy_tolerance_mm": 0.25,
+  "tabs": [
+    {
+      "edge_only_lip_bound_mm": -0.03,
+      "intact_tenting_sensitivity": {
+        "first_obstacle": {
+          "distance_mm": 2.27,
+          "layer": "Edge.Cuts",
+          "object": "x=0",
+          "uuid": null
+        },
+        "max_outer_diameter_mm": 4.04,
+        "max_radial_lip_mm": -0.03,
+        "min_mask_inner_diameter_mm": 4.1,
+        "min_wet_diameter_mm": 3.6,
+        "nearest_by_layer": [
+          {
+            "distance_mm": 7.32,
+            "layer": "B.CrtYd",
+            "object": "C601",
+            "uuid": null
+          },
+          {
+            "distance_mm": 3.820309,
+            "layer": "B.Mask",
+            "object": "J1.SH",
+            "uuid": "9344295e-7b8a-4f8e-8157-4ae0256a82f3"
+          },
+          {
+            "distance_mm": 4.070309,
+            "layer": "PTH",
+            "object": "J1.SH",
+            "uuid": "9344295e-7b8a-4f8e-8157-4ae0256a82f3"
+          }
+        ],
+        "slot_margin_mm": 0.22,
+        "xy_mm": [
+          2.27,
+          15.38
+        ]
+      },
+      "mask_capsule_swept_xy_mm": [
+        4.1,
+        1.6
+      ],
+      "mask_left_edge_gap_mm": 0.47,
+      "mask_xy_mm": [
+        3.6,
+        1.1
+      ],
+      "nearest_copper": [
+        {
+          "distance_mm": 0,
+          "layer": "B.Cu piste",
+          "object": "USB_SHIELD",
+          "uuid": "5d281196-cc68-425c-a55d-09531696a0dd"
+        },
+        {
+          "distance_mm": 0,
+          "layer": "B.Cu piste",
+          "object": "USB_SHIELD",
+          "uuid": "9f02368e-d4aa-4144-902b-149662da421f"
+        },
+        {
+          "distance_mm": 3.389824,
+          "layer": "B.Cu vie",
+          "object": "VBUS_RAW",
+          "uuid": "48a08630-a636-4137-9174-531ead3b6c3b"
+        },
+        {
+          "distance_mm": 4.31925,
+          "layer": "B.Cu",
+          "object": "J1.SH",
+          "uuid": "9344295e-7b8a-4f8e-8157-4ae0256a82f3"
+        },
+        {
+          "distance_mm": 4.817157,
+          "layer": "B.Cu vie",
+          "object": "VBUS_OVP",
+          "uuid": "0595cf30-7437-4af1-80d9-56361ca89762"
+        }
+      ],
+      "oblong_mask_support": {
+        "inner_capsule_xy_mm": [
+          4.1,
+          1.6
+        ],
+        "limiting_sample": {
+          "distance_mm": 1.02,
+          "layer": "Edge.Cuts",
+          "object": "x=0",
+          "uuid": null
+        },
+        "radial_lip_lower_bound_mm": -0.0325,
+        "radial_lip_upper_bound_mm": -0.03,
+        "sample_pitch_mm": 0.005
+      },
+      "offset_circle": {
+        "first_obstacle": {
+          "distance_mm": 2.27,
+          "layer": "Edge.Cuts",
+          "object": "x=0",
+          "uuid": null
+        },
+        "max_outer_diameter_mm": 4.04,
+        "max_radial_lip_mm": -0.03,
+        "min_mask_inner_diameter_mm": 4.1,
+        "min_wet_diameter_mm": 3.6,
+        "nearest_by_layer": [
+          {
+            "distance_mm": 7.32,
+            "layer": "B.CrtYd",
+            "object": "C601",
+            "uuid": null
+          },
+          {
+            "distance_mm": 3.820309,
+            "layer": "B.Mask",
+            "object": "J1.SH",
+            "uuid": "9344295e-7b8a-4f8e-8157-4ae0256a82f3"
+          },
+          {
+            "distance_mm": 4.070309,
+            "layer": "PTH",
+            "object": "J1.SH",
+            "uuid": "9344295e-7b8a-4f8e-8157-4ae0256a82f3"
+          },
+          {
+            "distance_mm": 3.369204,
+            "layer": "PTH via",
+            "object": "VBUS_RAW",
+            "uuid": "48a08630-a636-4137-9174-531ead3b6c3b"
+          }
+        ],
+        "pitch_mm": 0.025,
+        "search_half_width_mm": 1,
+        "slot_margin_mm": 0.22,
+        "xy_mm": [
+          2.27,
+          15.38
+        ]
+      },
+      "placements": [
+        {
+          "center": "slot_center",
+          "first_obstacle": {
+            "distance_mm": 1.77,
+            "layer": "Edge.Cuts",
+            "object": "x=0",
+            "uuid": null
+          },
+          "max_outer_diameter_mm": 3.04,
+          "max_radial_lip_mm": -1.03,
+          "min_mask_inner_diameter_mm": 5.1,
+          "min_wet_diameter_mm": 2.6,
+          "nearest_by_layer": [
+            {
+              "distance_mm": 7.82,
+              "layer": "B.CrtYd",
+              "object": "C601",
+              "uuid": null
+            },
+            {
+              "distance_mm": 4.31925,
+              "layer": "B.Mask",
+              "object": "J1.SH",
+              "uuid": "9344295e-7b8a-4f8e-8157-4ae0256a82f3"
+            },
+            {
+              "distance_mm": 4.56925,
+              "layer": "PTH",
+              "object": "J1.SH",
+              "uuid": "9344295e-7b8a-4f8e-8157-4ae0256a82f3"
+            },
+            {
+              "distance_mm": 3.539824,
+              "layer": "PTH via",
+              "object": "VBUS_RAW",
+              "uuid": "48a08630-a636-4137-9174-531ead3b6c3b"
+            }
+          ],
+          "slot_margin_mm": 0.22,
+          "xy_mm": [
+            1.77,
+            15.38
+          ]
+        },
+        {
+          "center": "mask_center",
+          "first_obstacle": {
+            "distance_mm": 2.27,
+            "layer": "Edge.Cuts",
+            "object": "x=0",
+            "uuid": null
+          },
+          "max_outer_diameter_mm": 4.04,
+          "max_radial_lip_mm": -0.03,
+          "min_mask_inner_diameter_mm": 4.1,
+          "min_wet_diameter_mm": 3.6,
+          "nearest_by_layer": [
+            {
+              "distance_mm": 7.32,
+              "layer": "B.CrtYd",
+              "object": "C601",
+              "uuid": null
+            },
+            {
+              "distance_mm": 3.820309,
+              "layer": "B.Mask",
+              "object": "J1.SH",
+              "uuid": "9344295e-7b8a-4f8e-8157-4ae0256a82f3"
+            },
+            {
+              "distance_mm": 4.070309,
+              "layer": "PTH",
+              "object": "J1.SH",
+              "uuid": "9344295e-7b8a-4f8e-8157-4ae0256a82f3"
+            },
+            {
+              "distance_mm": 3.369204,
+              "layer": "PTH via",
+              "object": "VBUS_RAW",
+              "uuid": "48a08630-a636-4137-9174-531ead3b6c3b"
+            }
+          ],
+          "slot_margin_mm": 0.22,
+          "xy_mm": [
+            2.27,
+            15.38
+          ]
+        }
+      ],
+      "slot_capsule_swept_xy_mm": [
+        2.6,
+        1.1
+      ],
+      "slot_xy_mm": [
+        2.1,
+        0.6
+      ],
+      "uuid": "02c69b01-4bfd-44dd-a8b1-0a330a9ff6be"
+    },
+    {
+      "edge_only_lip_bound_mm": -0.03,
+      "intact_tenting_sensitivity": {
+        "first_obstacle": {
+          "distance_mm": 1.72,
+          "layer": "B.CrtYd",
+          "object": "C466",
+          "uuid": null
+        },
+        "max_outer_diameter_mm": 2.94,
+        "max_radial_lip_mm": -0.58,
+        "min_mask_inner_diameter_mm": 4.1,
+        "min_wet_diameter_mm": 3.6,
+        "nearest_by_layer": [
+          {
+            "distance_mm": 1.72,
+            "layer": "B.CrtYd",
+            "object": "C466",
+            "uuid": null
+          },
+          {
+            "distance_mm": 1.873008,
+            "layer": "B.Mask",
+            "object": "C466.2",
+            "uuid": "36b02332-738b-482b-9d18-e4462b5ae319"
+          },
+          {
+            "distance_mm": 4.070309,
+            "layer": "PTH",
+            "object": "J1.SH",
+            "uuid": "377caeff-f6d1-4e09-b8a8-38f7ace1dc28"
+          }
+        ],
+        "slot_margin_mm": -0.33,
+        "xy_mm": [
+          2.27,
+          24.62
+        ]
+      },
+      "mask_capsule_swept_xy_mm": [
+        4.1,
+        1.6
+      ],
+      "mask_left_edge_gap_mm": 0.47,
+      "mask_xy_mm": [
+        3.6,
+        1.1
+      ],
+      "nearest_copper": [
+        {
+          "distance_mm": 0,
+          "layer": "B.Cu piste",
+          "object": "USB_SHIELD",
+          "uuid": "9f02368e-d4aa-4144-902b-149662da421f"
+        },
+        {
+          "distance_mm": 1.873008,
+          "layer": "B.Cu",
+          "object": "C466.2",
+          "uuid": "36b02332-738b-482b-9d18-e4462b5ae319"
+        },
+        {
+          "distance_mm": 2.044288,
+          "layer": "B.Cu piste",
+          "object": "GND",
+          "uuid": "3b0d66a6-a79b-402b-9c77-f7bb9f0dc6f5"
+        },
+        {
+          "distance_mm": 2.13706,
+          "layer": "B.Cu",
+          "object": "C466.1",
+          "uuid": "47ec2212-04a5-4637-a965-63e3dbd3810e"
+        },
+        {
+          "distance_mm": 2.35098,
+          "layer": "B.Cu piste",
+          "object": "GND",
+          "uuid": "f13a1d8d-2fbd-4f95-9d68-ac7781fa9046"
+        }
+      ],
+      "oblong_mask_support": {
+        "inner_capsule_xy_mm": [
+          4.1,
+          1.6
+        ],
+        "limiting_sample": {
+          "distance_mm": 1.02,
+          "layer": "Edge.Cuts",
+          "object": "x=0",
+          "uuid": null
+        },
+        "radial_lip_lower_bound_mm": -0.0325,
+        "radial_lip_upper_bound_mm": -0.03,
+        "sample_pitch_mm": 0.005
+      },
+      "offset_circle": {
+        "first_obstacle": {
+          "distance_mm": 2.27,
+          "layer": "B.CrtYd",
+          "object": "C466",
+          "uuid": null
+        },
+        "max_outer_diameter_mm": 4.04,
+        "max_radial_lip_mm": -0.14565,
+        "min_mask_inner_diameter_mm": 4.3313,
+        "min_wet_diameter_mm": 3.8313,
+        "nearest_by_layer": [
+          {
+            "distance_mm": 2.27,
+            "layer": "B.CrtYd",
+            "object": "C466",
+            "uuid": null
+          },
+          {
+            "distance_mm": 2.422362,
+            "layer": "B.Mask",
+            "object": "C466.2",
+            "uuid": "36b02332-738b-482b-9d18-e4462b5ae319"
+          },
+          {
+            "distance_mm": 4.067162,
+            "layer": "PTH",
+            "object": "J1.SH",
+            "uuid": "377caeff-f6d1-4e09-b8a8-38f7ace1dc28"
+          },
+          {
+            "distance_mm": 4.895928,
+            "layer": "PTH via",
+            "object": "GND",
+            "uuid": "2dd1fceb-ac7c-44af-b335-8b19cb59b017"
+          }
+        ],
+        "pitch_mm": 0.025,
+        "search_half_width_mm": 1,
+        "slot_margin_mm": 0.10435,
+        "xy_mm": [
+          2.27,
+          24.07
+        ]
+      },
+      "placements": [
+        {
+          "center": "slot_center",
+          "first_obstacle": {
+            "distance_mm": 1.72,
+            "layer": "B.CrtYd",
+            "object": "C466",
+            "uuid": null
+          },
+          "max_outer_diameter_mm": 2.94,
+          "max_radial_lip_mm": -1.08,
+          "min_mask_inner_diameter_mm": 5.1,
+          "min_wet_diameter_mm": 2.6,
+          "nearest_by_layer": [
+            {
+              "distance_mm": 1.72,
+              "layer": "B.CrtYd",
+              "object": "C466",
+              "uuid": null
+            },
+            {
+              "distance_mm": 1.873008,
+              "layer": "B.Mask",
+              "object": "C466.2",
+              "uuid": "36b02332-738b-482b-9d18-e4462b5ae319"
+            },
+            {
+              "distance_mm": 4.56925,
+              "layer": "PTH",
+              "object": "J1.SH",
+              "uuid": "377caeff-f6d1-4e09-b8a8-38f7ace1dc28"
+            },
+            {
+              "distance_mm": 5.518612,
+              "layer": "PTH via",
+              "object": "GND",
+              "uuid": "2dd1fceb-ac7c-44af-b335-8b19cb59b017"
+            }
+          ],
+          "slot_margin_mm": 0.17,
+          "xy_mm": [
+            1.77,
+            24.62
+          ]
+        },
+        {
+          "center": "mask_center",
+          "first_obstacle": {
+            "distance_mm": 1.72,
+            "layer": "B.CrtYd",
+            "object": "C466",
+            "uuid": null
+          },
+          "max_outer_diameter_mm": 2.94,
+          "max_radial_lip_mm": -0.58,
+          "min_mask_inner_diameter_mm": 4.1,
+          "min_wet_diameter_mm": 3.6,
+          "nearest_by_layer": [
+            {
+              "distance_mm": 1.72,
+              "layer": "B.CrtYd",
+              "object": "C466",
+              "uuid": null
+            },
+            {
+              "distance_mm": 1.873008,
+              "layer": "B.Mask",
+              "object": "C466.2",
+              "uuid": "36b02332-738b-482b-9d18-e4462b5ae319"
+            },
+            {
+              "distance_mm": 4.070309,
+              "layer": "PTH",
+              "object": "J1.SH",
+              "uuid": "377caeff-f6d1-4e09-b8a8-38f7ace1dc28"
+            },
+            {
+              "distance_mm": 5.041867,
+              "layer": "PTH via",
+              "object": "GND",
+              "uuid": "2dd1fceb-ac7c-44af-b335-8b19cb59b017"
+            }
+          ],
+          "slot_margin_mm": -0.33,
+          "xy_mm": [
+            2.27,
+            24.62
+          ]
+        }
+      ],
+      "slot_capsule_swept_xy_mm": [
+        2.6,
+        1.1
+      ],
+      "slot_xy_mm": [
+        2.1,
+        0.6
+      ],
+      "uuid": "9bacbe50-3003-400e-a31f-647c9d8b7717"
+    },
+    {
+      "edge_only_lip_bound_mm": 5.58,
+      "intact_tenting_sensitivity": {
+        "first_obstacle": {
+          "distance_mm": 2.46,
+          "layer": "B.CrtYd",
+          "object": "C601",
+          "uuid": null
+        },
+        "max_outer_diameter_mm": 4.42,
+        "max_radial_lip_mm": 0.91,
+        "min_mask_inner_diameter_mm": 2.6,
+        "min_wet_diameter_mm": 2.1,
+        "nearest_by_layer": [
+          {
+            "distance_mm": 2.46,
+            "layer": "B.CrtYd",
+            "object": "C601",
+            "uuid": null
+          },
+          {
+            "distance_mm": 2.610018,
+            "layer": "B.Mask",
+            "object": "C601.2",
+            "uuid": "8e57fc03-e1fd-474a-937d-8a25ba4f818b"
+          },
+          {
+            "distance_mm": 4.319751,
+            "layer": "PTH",
+            "object": "J1.SH",
+            "uuid": "02c69b01-4bfd-44dd-a8b1-0a330a9ff6be"
+          }
+        ],
+        "slot_margin_mm": 1.16,
+        "xy_mm": [
+          7.13,
+          15.68
+        ]
+      },
+      "mask_capsule_swept_xy_mm": [
+        2.6,
+        1.6
+      ],
+      "mask_left_edge_gap_mm": 6.08,
+      "mask_xy_mm": [
+        2.1,
+        1.1
+      ],
+      "nearest_copper": [
+        {
+          "distance_mm": 0,
+          "layer": "B.Cu piste",
+          "object": "USB_SHIELD",
+          "uuid": "5d281196-cc68-425c-a55d-09531696a0dd"
+        },
+        {
+          "distance_mm": 1.095152,
+          "layer": "B.Cu vie",
+          "object": "GND",
+          "uuid": "0e836e39-7dee-46dc-bb66-5152b51e8048"
+        },
+        {
+          "distance_mm": 1.794109,
+          "layer": "B.Cu vie",
+          "object": "GND",
+          "uuid": "30892d2f-0b16-4856-bb93-e7cf28fde140"
+        },
+        {
+          "distance_mm": 1.802117,
+          "layer": "B.Cu piste",
+          "object": "USB_MAIN_ENABLE",
+          "uuid": "cc9d802a-4bec-4b4d-85c8-bbeaace41112"
+        },
+        {
+          "distance_mm": 1.968647,
+          "layer": "B.Cu piste",
+          "object": "USB_MAIN_ENABLE",
+          "uuid": "48e3379d-216e-4abe-8061-6b26b50bf2c7"
+        }
+      ],
+      "oblong_mask_support": {
+        "inner_capsule_xy_mm": [
+          2.6,
+          1.6
+        ],
+        "limiting_sample": {
+          "distance_mm": 1.22,
+          "layer": "PTH via",
+          "object": "GND",
+          "uuid": "0e836e39-7dee-46dc-bb66-5152b51e8048"
+        },
+        "radial_lip_lower_bound_mm": 0.1675,
+        "radial_lip_upper_bound_mm": 0.17,
+        "sample_pitch_mm": 0.005
+      },
+      "offset_circle": {
+        "first_obstacle": {
+          "distance_mm": 1.595118,
+          "layer": "PTH via",
+          "object": "GND",
+          "uuid": "0e836e39-7dee-46dc-bb66-5152b51e8048"
+        },
+        "max_outer_diameter_mm": 2.690236,
+        "max_radial_lip_mm": -0.079882,
+        "min_mask_inner_diameter_mm": 2.85,
+        "min_wet_diameter_mm": 2.35,
+        "nearest_by_layer": [
+          {
+            "distance_mm": 2.46,
+            "layer": "B.CrtYd",
+            "object": "C601",
+            "uuid": null
+          },
+          {
+            "distance_mm": 2.610114,
+            "layer": "B.Mask",
+            "object": "C601.2",
+            "uuid": "8e57fc03-e1fd-474a-937d-8a25ba4f818b"
+          },
+          {
+            "distance_mm": 4.31061,
+            "layer": "PTH",
+            "object": "J1.SH",
+            "uuid": "02c69b01-4bfd-44dd-a8b1-0a330a9ff6be"
+          },
+          {
+            "distance_mm": 1.595118,
+            "layer": "PTH via",
+            "object": "GND",
+            "uuid": "0e836e39-7dee-46dc-bb66-5152b51e8048"
+          }
+        ],
+        "pitch_mm": 0.025,
+        "search_half_width_mm": 1,
+        "slot_margin_mm": 0.170118,
+        "xy_mm": [
+          7.13,
+          15.305
+        ]
+      },
+      "placements": [
+        {
+          "center": "slot_center",
+          "first_obstacle": {
+            "distance_mm": 1.220152,
+            "layer": "PTH via",
+            "object": "GND",
+            "uuid": "0e836e39-7dee-46dc-bb66-5152b51e8048"
+          },
+          "max_outer_diameter_mm": 1.940303,
+          "max_radial_lip_mm": -0.329848,
+          "min_mask_inner_diameter_mm": 2.6,
+          "min_wet_diameter_mm": 2.1,
+          "nearest_by_layer": [
+            {
+              "distance_mm": 2.46,
+              "layer": "B.CrtYd",
+              "object": "C601",
+              "uuid": null
+            },
+            {
+              "distance_mm": 2.610018,
+              "layer": "B.Mask",
+              "object": "C601.2",
+              "uuid": "8e57fc03-e1fd-474a-937d-8a25ba4f818b"
+            },
+            {
+              "distance_mm": 4.319751,
+              "layer": "PTH",
+              "object": "J1.SH",
+              "uuid": "02c69b01-4bfd-44dd-a8b1-0a330a9ff6be"
+            },
+            {
+              "distance_mm": 1.220152,
+              "layer": "PTH via",
+              "object": "GND",
+              "uuid": "0e836e39-7dee-46dc-bb66-5152b51e8048"
+            }
+          ],
+          "slot_margin_mm": -0.079848,
+          "xy_mm": [
+            7.13,
+            15.68
+          ]
+        },
+        {
+          "center": "mask_center",
+          "first_obstacle": {
+            "distance_mm": 1.220152,
+            "layer": "PTH via",
+            "object": "GND",
+            "uuid": "0e836e39-7dee-46dc-bb66-5152b51e8048"
+          },
+          "max_outer_diameter_mm": 1.940303,
+          "max_radial_lip_mm": -0.329848,
+          "min_mask_inner_diameter_mm": 2.6,
+          "min_wet_diameter_mm": 2.1,
+          "nearest_by_layer": [
+            {
+              "distance_mm": 2.46,
+              "layer": "B.CrtYd",
+              "object": "C601",
+              "uuid": null
+            },
+            {
+              "distance_mm": 2.610018,
+              "layer": "B.Mask",
+              "object": "C601.2",
+              "uuid": "8e57fc03-e1fd-474a-937d-8a25ba4f818b"
+            },
+            {
+              "distance_mm": 4.319751,
+              "layer": "PTH",
+              "object": "J1.SH",
+              "uuid": "02c69b01-4bfd-44dd-a8b1-0a330a9ff6be"
+            },
+            {
+              "distance_mm": 1.220152,
+              "layer": "PTH via",
+              "object": "GND",
+              "uuid": "0e836e39-7dee-46dc-bb66-5152b51e8048"
+            }
+          ],
+          "slot_margin_mm": -0.079848,
+          "xy_mm": [
+            7.13,
+            15.68
+          ]
+        }
+      ],
+      "slot_capsule_swept_xy_mm": [
+        2.1,
+        1.1
+      ],
+      "slot_xy_mm": [
+        1.6,
+        0.6
+      ],
+      "uuid": "9344295e-7b8a-4f8e-8157-4ae0256a82f3"
+    },
+    {
+      "edge_only_lip_bound_mm": 5.58,
+      "intact_tenting_sensitivity": {
+        "first_obstacle": {
+          "distance_mm": 1.86,
+          "layer": "B.CrtYd",
+          "object": "C603",
+          "uuid": null
+        },
+        "max_outer_diameter_mm": 3.22,
+        "max_radial_lip_mm": 0.31,
+        "min_mask_inner_diameter_mm": 2.6,
+        "min_wet_diameter_mm": 2.1,
+        "nearest_by_layer": [
+          {
+            "distance_mm": 1.86,
+            "layer": "B.CrtYd",
+            "object": "C603",
+            "uuid": null
+          },
+          {
+            "distance_mm": 2.01,
+            "layer": "B.Mask",
+            "object": "C603.2",
+            "uuid": "51d8d8b2-7080-4a21-899d-a837dfe85776"
+          },
+          {
+            "distance_mm": 4.319751,
+            "layer": "PTH",
+            "object": "J1.SH",
+            "uuid": "9bacbe50-3003-400e-a31f-647c9d8b7717"
+          }
+        ],
+        "slot_margin_mm": 0.56,
+        "xy_mm": [
+          7.13,
+          24.32
+        ]
+      },
+      "mask_capsule_swept_xy_mm": [
+        2.6,
+        1.6
+      ],
+      "mask_left_edge_gap_mm": 6.08,
+      "mask_xy_mm": [
+        2.1,
+        1.1
+      ],
+      "nearest_copper": [
+        {
+          "distance_mm": 1.095152,
+          "layer": "B.Cu vie",
+          "object": "GND",
+          "uuid": "2dd1fceb-ac7c-44af-b335-8b19cb59b017"
+        },
+        {
+          "distance_mm": 1.926387,
+          "layer": "B.Cu vie",
+          "object": "CC_OUT1_N",
+          "uuid": "0d5767b9-b9b1-46f4-bbc4-f6f58c4475cd"
+        },
+        {
+          "distance_mm": 2.01,
+          "layer": "B.Cu",
+          "object": "C603.2",
+          "uuid": "51d8d8b2-7080-4a21-899d-a837dfe85776"
+        },
+        {
+          "distance_mm": 2.102769,
+          "layer": "B.Cu vie",
+          "object": "+3V3_AON",
+          "uuid": "19e2f2da-77f2-40c6-bbec-21dfb04613dd"
+        },
+        {
+          "distance_mm": 2.1242,
+          "layer": "B.Cu",
+          "object": "C603.1",
+          "uuid": "885865ae-5cc0-4813-85d8-678fecf78105"
+        }
+      ],
+      "oblong_mask_support": {
+        "inner_capsule_xy_mm": [
+          2.6,
+          1.6
+        ],
+        "limiting_sample": {
+          "distance_mm": 1.22,
+          "layer": "PTH via",
+          "object": "GND",
+          "uuid": "2dd1fceb-ac7c-44af-b335-8b19cb59b017"
+        },
+        "radial_lip_lower_bound_mm": 0.1675,
+        "radial_lip_upper_bound_mm": 0.17,
+        "sample_pitch_mm": 0.005
+      },
+      "offset_circle": {
+        "first_obstacle": {
+          "distance_mm": 1.970097,
+          "layer": "PTH via",
+          "object": "GND",
+          "uuid": "2dd1fceb-ac7c-44af-b335-8b19cb59b017"
+        },
+        "max_outer_diameter_mm": 3.440193,
+        "max_radial_lip_mm": 0.018709,
+        "min_mask_inner_diameter_mm": 3.402776,
+        "min_wet_diameter_mm": 2.902776,
+        "nearest_by_layer": [
+          {
+            "distance_mm": 2.61,
+            "layer": "B.CrtYd",
+            "object": "C603",
+            "uuid": null
+          },
+          {
+            "distance_mm": 2.76,
+            "layer": "B.Mask",
+            "object": "C603.2",
+            "uuid": "51d8d8b2-7080-4a21-899d-a837dfe85776"
+          },
+          {
+            "distance_mm": 4.331911,
+            "layer": "PTH",
+            "object": "J1.SH",
+            "uuid": "9bacbe50-3003-400e-a31f-647c9d8b7717"
+          },
+          {
+            "distance_mm": 1.970097,
+            "layer": "PTH via",
+            "object": "GND",
+            "uuid": "2dd1fceb-ac7c-44af-b335-8b19cb59b017"
+          }
+        ],
+        "pitch_mm": 0.025,
+        "search_half_width_mm": 1,
+        "slot_margin_mm": 0.268709,
+        "xy_mm": [
+          7.13,
+          25.07
+        ]
+      },
+      "placements": [
+        {
+          "center": "slot_center",
+          "first_obstacle": {
+            "distance_mm": 1.220152,
+            "layer": "PTH via",
+            "object": "GND",
+            "uuid": "2dd1fceb-ac7c-44af-b335-8b19cb59b017"
+          },
+          "max_outer_diameter_mm": 1.940303,
+          "max_radial_lip_mm": -0.329848,
+          "min_mask_inner_diameter_mm": 2.6,
+          "min_wet_diameter_mm": 2.1,
+          "nearest_by_layer": [
+            {
+              "distance_mm": 1.86,
+              "layer": "B.CrtYd",
+              "object": "C603",
+              "uuid": null
+            },
+            {
+              "distance_mm": 2.01,
+              "layer": "B.Mask",
+              "object": "C603.2",
+              "uuid": "51d8d8b2-7080-4a21-899d-a837dfe85776"
+            },
+            {
+              "distance_mm": 4.319751,
+              "layer": "PTH",
+              "object": "J1.SH",
+              "uuid": "9bacbe50-3003-400e-a31f-647c9d8b7717"
+            },
+            {
+              "distance_mm": 1.220152,
+              "layer": "PTH via",
+              "object": "GND",
+              "uuid": "2dd1fceb-ac7c-44af-b335-8b19cb59b017"
+            }
+          ],
+          "slot_margin_mm": -0.079848,
+          "xy_mm": [
+            7.13,
+            24.32
+          ]
+        },
+        {
+          "center": "mask_center",
+          "first_obstacle": {
+            "distance_mm": 1.220152,
+            "layer": "PTH via",
+            "object": "GND",
+            "uuid": "2dd1fceb-ac7c-44af-b335-8b19cb59b017"
+          },
+          "max_outer_diameter_mm": 1.940303,
+          "max_radial_lip_mm": -0.329848,
+          "min_mask_inner_diameter_mm": 2.6,
+          "min_wet_diameter_mm": 2.1,
+          "nearest_by_layer": [
+            {
+              "distance_mm": 1.86,
+              "layer": "B.CrtYd",
+              "object": "C603",
+              "uuid": null
+            },
+            {
+              "distance_mm": 2.01,
+              "layer": "B.Mask",
+              "object": "C603.2",
+              "uuid": "51d8d8b2-7080-4a21-899d-a837dfe85776"
+            },
+            {
+              "distance_mm": 4.319751,
+              "layer": "PTH",
+              "object": "J1.SH",
+              "uuid": "9bacbe50-3003-400e-a31f-647c9d8b7717"
+            },
+            {
+              "distance_mm": 1.220152,
+              "layer": "PTH via",
+              "object": "GND",
+              "uuid": "2dd1fceb-ac7c-44af-b335-8b19cb59b017"
+            }
+          ],
+          "slot_margin_mm": -0.079848,
+          "xy_mm": [
+            7.13,
+            24.32
+          ]
+        }
+      ],
+      "slot_capsule_swept_xy_mm": [
+        2.1,
+        1.1
+      ],
+      "slot_xy_mm": [
+        1.6,
+        0.6
+      ],
+      "uuid": "377caeff-f6d1-4e09-b8a8-38f7ace1dc28"
+    }
+  ],
+  "window_mm": [
+    0,
+    12,
+    12,
+    28
+  ]
+}

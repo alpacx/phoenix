@@ -1,0 +1,7 @@
+PRONTO  
+Verificate tutte e quattro le alette J1.SH su USB_SHIELD con disallineamento XY di 0,25 mm e replay identico byte per byte. Zero chiusure elettriche.
+
+- A x = 1,770 mm, il bordo esclude l’appoggio completo su entrambe le alette. Per un getto senza appoggio, i diametri geometrici disponibili sono 2,600–3,040 mm a y = 15,380 e 2,600–2,940 mm a y = 24,620.
+- A x = 7,130 mm, entrambe le alette ammettono nel modello un ugello oblungo con apertura interna di 2,60 × 1,60 mm e labbro radiale di 0,10–0,15 mm da sottoporre all’assemblatore. Il miglior ugello circolare decentrato lascia appena 0,019 mm di labbro su una sola aletta.
+- Verificati la prenotazione, il padre Git e gli hash del checkpoint LCSC. Il replay del lotto precedente conferma un deficit complessivo di almeno 1,181 mm³. Il DRC archiviato riporta 121 firme e 289 unioni aperte. KiCad era assente, quindi la verifica locale ha usato il PCB nativo e il DRC archiviato. La qualifica del processo resta aperta.
+- Consegna locale senza commit o push. [Relazione e riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-j1-selective-access/hardware/phoenix-g1/migration-rk3562/review/dfm-j1-selective-access/README.md) · [Misure per aletta](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-j1-selective-access/hardware/phoenix-g1/migration-rk3562/review/dfm-j1-selective-access/verification.json)
