@@ -1,0 +1,8 @@
+PRONTO
+Studio completato su U1.D26, R1504.1/2, TP10.1 e C1636.1. Riprodotte 121 firme DRC, 917 coppie del layout e 4 del selettore USB. Zero chiusure CAD, come previsto dalla prenotazione in sola lettura.
+
+- **Topologia verificata.** R1504.1 raggiunge TP10.1. U1.D26 è isolato e il ramo locale da 1,8 V resta aperto verso U4.3. TP9 raggiunge U16.2, mentre il pad RESET_N del SoC è isolato. [Audit CAD](/home/francesco/.local/state/phoenix-queue/jobs/feature/recovery-adc-acquisition-margin/hardware/phoenix-g1/migration-rk3562/review/recovery-adc-acquisition-margin/cad-audit.json)
+- **Margini simulati.** Con sonda 10×, raccordo da 10 pF e contatto da 100 Ω, lo scenario nominale dà **+266,59 mV** in avvio normale e **+62,16 mV** in recovery. L’assestamento al 99% è rispettivamente **1,242 µs** e **12,32 ns**. Ai corner di studio i limiti sono **47,59 pF a 100 Ω** e **437,49 Ω a 10 pF**. Con soli 10 ns di anticipo del contatto scendono a **12,49 pF** e **108,52 Ω**. [Risultati riproducibili](/home/francesco/.local/state/phoenix-queue/jobs/feature/recovery-adc-acquisition-margin/hardware/phoenix-g1/migration-rk3562/review/recovery-adc-acquisition-margin/model-results.json)
+- **Decisione su R1504 e TP10.** Il rapporto consegna il confine pass/fail in funzione di soglia e istante di campionamento. La decisione finale richiede l’acquisizione simultanea di TP10 e RESET_N su un campione con le connessioni verificate, correlata all’esito effettivo del BootROM. [Rapporto e procedura](/home/francesco/.local/state/phoenix-queue/jobs/feature/recovery-adc-acquisition-margin/hardware/phoenix-g1/migration-rk3562/review/recovery-adc-acquisition-margin/README.md)
+
+Modifiche locali nella sola directory di consegna. Nessun commit o push.

@@ -1,0 +1,243 @@
+{
+  "rail_v": 1.8,
+  "fixed_pf": 5.0,
+  "guard_mv": 20.0,
+  "normal_min_mv": 1500.0,
+  "recovery_max_mv": 100.0,
+  "tp10_and_stub_parallel_plate_pf": 0.4256185340361577,
+  "scenarios": [
+    {
+      "case": "senza sonda",
+      "probe": "none",
+      "route_pf": 10,
+      "contact_ohm": 100,
+      "sample_us_after_ramp_start": 2,
+      "rail_rise_us": 1,
+      "contact_age_us": 1,
+      "normal_mv": 1799.6567998831713,
+      "normal_after_release_on_stable_rail_mv": 1799.9970843370486,
+      "recovery_held_from_power_on_mv": 17.83925070790677,
+      "recovery_late_contact_mv": 17.839250707906817,
+      "normal_margin_mv": 279.6567998831712,
+      "recovery_margin_mv": 62.160749292093186,
+      "normal_t99_after_full_step_us": 0.6907824356534926,
+      "recovery_t99_after_full_step_us": 0.006846133919022853
+    },
+    {
+      "case": "sonda 10x",
+      "probe": "10x",
+      "route_pf": 10,
+      "contact_ohm": 100,
+      "sample_us_after_ramp_start": 2,
+      "rail_rise_us": 1,
+      "contact_age_us": 1,
+      "normal_mv": 1786.5902210504114,
+      "normal_after_release_on_stable_rail_mv": 1797.1187079731756,
+      "recovery_held_from_power_on_mv": 17.8390739085211,
+      "recovery_late_contact_mv": 17.83907390852102,
+      "normal_margin_mv": 266.5902210504114,
+      "recovery_margin_mv": 62.1609260914789,
+      "normal_t99_after_full_step_us": 1.2421662055490756,
+      "recovery_t99_after_full_step_us": 0.01232291892433088
+    },
+    {
+      "case": "sonda 1x",
+      "probe": "1x",
+      "route_pf": 10,
+      "contact_ohm": 100,
+      "sample_us_after_ramp_start": 2,
+      "rail_rise_us": 1,
+      "contact_age_us": 1,
+      "normal_mv": 1289.356172465663,
+      "normal_after_release_on_stable_rail_mv": 1474.4897695325956,
+      "recovery_held_from_power_on_mv": 17.83748287173444,
+      "recovery_late_contact_mv": 17.83748287173448,
+      "normal_margin_mv": -230.6438275343372,
+      "recovery_margin_mv": 62.16251712826552,
+      "normal_t99_after_full_step_us": 5.243562523749695,
+      "recovery_t99_after_full_step_us": 0.05248182534694
+    },
+    {
+      "case": "capacit\u00e0 elevata",
+      "probe": "10x",
+      "route_pf": 100,
+      "contact_ohm": 100,
+      "sample_us_after_ramp_start": 2,
+      "rail_rise_us": 1,
+      "contact_age_us": 1,
+      "normal_mv": 1284.5547157843234,
+      "normal_after_release_on_stable_rail_mv": 1473.3242061342337,
+      "recovery_held_from_power_on_mv": 17.8390739085211,
+      "recovery_late_contact_mv": 17.83907390852102,
+      "normal_margin_mv": -235.44528421567665,
+      "recovery_margin_mv": 62.1609260914789,
+      "normal_t99_after_full_step_us": 5.382720224045996,
+      "recovery_t99_after_full_step_us": 0.05339931533876714
+    },
+    {
+      "case": "rampa lenta",
+      "probe": "10x",
+      "route_pf": 10,
+      "contact_ohm": 100,
+      "sample_us_after_ramp_start": 2,
+      "rail_rise_us": 100,
+      "contact_age_us": 1,
+      "normal_mv": 31.116614041060114,
+      "normal_after_release_on_stable_rail_mv": 1797.1187079731756,
+      "recovery_held_from_power_on_mv": 0.3563041245600632,
+      "recovery_late_contact_mv": 17.83907390852102,
+      "normal_margin_mv": -1488.88338595894,
+      "recovery_margin_mv": 62.160926091478984,
+      "normal_t99_after_full_step_us": 1.2421662055490756,
+      "recovery_t99_after_full_step_us": 0.01232291892433088
+    },
+    {
+      "case": "contatto resistivo",
+      "probe": "10x",
+      "route_pf": 10,
+      "contact_ohm": 1000,
+      "sample_us_after_ramp_start": 2,
+      "rail_rise_us": 1,
+      "contact_age_us": 1,
+      "normal_mv": 1786.5902210504114,
+      "normal_after_release_on_stable_rail_mv": 1797.1187079731756,
+      "recovery_held_from_power_on_mv": 163.634874559139,
+      "recovery_late_contact_mv": 163.63487455913895,
+      "normal_margin_mv": 266.5902210504114,
+      "recovery_margin_mv": -83.63487455913899,
+      "normal_t99_after_full_step_us": 1.2421662055490756,
+      "recovery_t99_after_full_step_us": 0.11303609720581578
+    },
+    {
+      "case": "contatto 10 ns prima del campione",
+      "probe": "10x",
+      "route_pf": 10,
+      "contact_ohm": 100,
+      "sample_us_after_ramp_start": 2,
+      "rail_rise_us": 1,
+      "contact_age_us": 0.01,
+      "normal_mv": 1786.5902210504114,
+      "normal_after_release_on_stable_rail_mv": 1797.1187079731756,
+      "recovery_held_from_power_on_mv": 17.8390739085211,
+      "recovery_late_contact_mv": 60.25377332119164,
+      "normal_margin_mv": 266.5902210504114,
+      "recovery_margin_mv": 19.746226678808366,
+      "normal_t99_after_full_step_us": 1.2421662055490756,
+      "recovery_t99_after_full_step_us": 0.01232291892433088
+    }
+  ],
+  "corner_envelope": [
+    {
+      "probe": "none",
+      "normal_sample_us_after_ramp_start": 2,
+      "ramp_us": 1,
+      "contact_age_at_aperture_us": 1,
+      "fixed_route_pf": 10,
+      "fixed_contact_ohm": 100,
+      "corner_margins_mv": [
+        189.64826115679804,
+        61.08147837043269
+      ],
+      "max_route_pf_at_fixed_contact": 59.77543327934491,
+      "max_contact_ohm_at_fixed_route": 437.47348066298326
+    },
+    {
+      "probe": "10x",
+      "normal_sample_us_after_ramp_start": 2,
+      "ramp_us": 1,
+      "contact_age_at_aperture_us": 1,
+      "fixed_route_pf": 10,
+      "fixed_contact_ohm": 100,
+      "corner_margins_mv": [
+        176.72829721937714,
+        61.08166584737644
+      ],
+      "max_route_pf_at_fixed_contact": 47.59190083928273,
+      "max_contact_ohm_at_fixed_route": 437.4926285559422
+    },
+    {
+      "probe": "10x",
+      "normal_sample_us_after_ramp_start": 2,
+      "ramp_us": 1,
+      "contact_age_at_aperture_us": 1,
+      "fixed_route_pf": 50,
+      "fixed_contact_ohm": 100,
+      "corner_margins_mv": [
+        -14.876134223494857,
+        61.08166584737644
+      ],
+      "max_route_pf_at_fixed_contact": 47.59190083928273,
+      "max_contact_ohm_at_fixed_route": null
+    },
+    {
+      "probe": "10x",
+      "normal_sample_us_after_ramp_start": 2,
+      "ramp_us": 1,
+      "contact_age_at_aperture_us": 1,
+      "fixed_route_pf": 10,
+      "fixed_contact_ohm": 400,
+      "corner_margins_mv": [
+        176.72829721937714,
+        6.587840894014915
+      ],
+      "max_route_pf_at_fixed_contact": 47.59190083928273,
+      "max_contact_ohm_at_fixed_route": 437.4926285559422
+    },
+    {
+      "probe": "1x",
+      "normal_sample_us_after_ramp_start": 2,
+      "ramp_us": 1,
+      "contact_age_at_aperture_us": 1,
+      "fixed_route_pf": 10,
+      "fixed_contact_ohm": 100,
+      "corner_margins_mv": [
+        -301.02409656979034,
+        61.083352972679904
+      ],
+      "max_route_pf_at_fixed_contact": null,
+      "max_contact_ohm_at_fixed_route": null
+    },
+    {
+      "probe": "1x",
+      "normal_sample_us_after_ramp_start": 5,
+      "ramp_us": 1,
+      "contact_age_at_aperture_us": 1,
+      "fixed_route_pf": 10,
+      "fixed_contact_ohm": 100,
+      "corner_margins_mv": [
+        138.0142545682055,
+        61.083352972679904
+      ],
+      "max_route_pf_at_fixed_contact": 91.32985865176899,
+      "max_contact_ohm_at_fixed_route": 437.6650248953803
+    },
+    {
+      "probe": "10x",
+      "normal_sample_us_after_ramp_start": 2,
+      "ramp_us": 100,
+      "contact_age_at_aperture_us": 1,
+      "fixed_route_pf": 10,
+      "fixed_contact_ohm": 100,
+      "corner_margins_mv": [
+        -1490.4853017933256,
+        61.08166584737644
+      ],
+      "max_route_pf_at_fixed_contact": null,
+      "max_contact_ohm_at_fixed_route": null
+    },
+    {
+      "probe": "10x",
+      "normal_sample_us_after_ramp_start": 2,
+      "ramp_us": 1,
+      "contact_age_at_aperture_us": 0.01,
+      "fixed_route_pf": 10,
+      "fixed_contact_ohm": 100,
+      "corner_margins_mv": [
+        176.72829721937714,
+        16.53391192358737
+      ],
+      "max_route_pf_at_fixed_contact": 12.49120119305358,
+      "max_contact_ohm_at_fixed_route": 108.51587064580731
+    }
+  ]
+}
