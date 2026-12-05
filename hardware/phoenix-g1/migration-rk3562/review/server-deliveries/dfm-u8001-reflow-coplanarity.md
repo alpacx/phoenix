@@ -1,0 +1,8 @@
+PRONTO
+Verificati 153 land di U8001 su quattro strati, 121 firme DRC e 917 + 4 coppie di continuità. Zero chiusure, con 289 aperture su 189 reti.
+
+- Lo scenario combinato produce **72,19 µm** di escursione tra i giunti estremi. La finestra utile minima sale a **82,19 µm** con centratura del gap e un budget illustrativo di ±5 µm per land. Con quota al datum fissa servono **160 µm**.
+- A14 e P1 limitano l’apertura in una direzione di torsione, A1 e P14 nell’altra. I margini di tutti i land, le coordinate dei 12 giunti limitanti e i punti di misura a caldo sono nella [relazione](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-u8001-reflow-coplanarity/hardware/phoenix-g1/migration-rk3562/review/dfm-u8001-reflow-coplanarity/README.md).
+- Gli hash del manifest e dei PCB coincidono. La ripetizione degli export e del DRC ha rigenerato [CSV e margini per land](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-u8001-reflow-coplanarity/hardware/phoenix-g1/migration-rk3562/review/dfm-u8001-reflow-coplanarity/lands.csv) e [verifica JSON](/home/francesco/.local/state/phoenix-queue/jobs/feature/dfm-u8001-reflow-coplanarity/hardware/phoenix-g1/migration-rk3562/review/dfm-u8001-reflow-coplanarity/verification.json) identici.
+
+La necessità del sostegno resta da decidere con l’assemblatore misurando la finestra utile sul profilo reale di rifusione. Consegna locale in `review/`, senza modifiche al PCB adottato, al registro o ai lock. Nessun commit o push.
