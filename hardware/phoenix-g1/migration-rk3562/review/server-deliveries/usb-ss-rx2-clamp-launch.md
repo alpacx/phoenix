@@ -1,0 +1,6 @@
+PRONTO
+Verificati i quattro raccordi J1.A11/A10 → U8.4/5 → U6.19/18 sul checkpoint LCSC e confrontate tre topologie su entrambi gli stackup fino a 2,5 GHz. Zero chiusure CAD nel lotto in sola lettura.
+
+- **Il passaggio sui pad di U8 offre il margine migliore.** Con 0,80 pF tipici per linea, la perdita di ritorno minima è 10,20 dB sul 3313 e 10,45 dB sul 7628, sotto la soglia assunta di 12 dB. Le due derivazioni provate danno risultati peggiori. Per conservare la posa con passaggio sui pad, il modello ammette circa 0,637 pF sul 3313 e 0,662 pF sul 7628. Resta da verificare la continuità del riferimento In1.
+- **Evidenze riprodotte.** Verificati prenotazione, commit padre, SHA-256 del manifest e del PCB, coordinate e UUID dei sei pad. JSON e CSV rigenerati byte per byte. DRC e continuità riconciliati con gli artefatti del checkpoint. KiCad era assente sul worker.
+- **Consegna locale**, senza commit o push. [Report e riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/usb-ss-rx2-clamp-launch/hardware/phoenix-g1/migration-rk3562/review/usb-ss-rx2-clamp-launch/README.md)
