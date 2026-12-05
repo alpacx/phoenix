@@ -1,0 +1,6 @@
+PRONTO  
+Analizzati i pad 1 e 2 di C8007, C8005, C8006, C8004 e C8002. Verificati 30 flash CAM, 6 forature PTH e 917 coppie di continuità con entrambi i riempimenti. DRC invariato, zero chiusure.
+
+- **C8002 è il caso limitante.** Il rapporto termico stimato G1/G2 è 3,87 nello scenario nominale e 2,89–6,02 negli scenari con piani. Propongo all’assemblatore un coupon A/B con aperture simmetriche come controllo e apertura del pad 2 ridotta al 97% lineare nella variante.
+- A 100 µm di spessore e ±50 µm di offset per asse, il coupon conserva **84,69% e 81,90%** di copertura sui pad 1 e 2 e rapporti area-pareti di **1,559 e 1,512**. A ±75 µm entrambi i pad scendono sotto l’80%. L’effetto sulla saldatura resta da misurare.
+- La seconda copia privata ha riprodotto il JSON byte per byte. Restano 121 firme `via_dangling` e 289 unioni aperte su 189 reti. Le tre consegne sono locali in `review/`, con PCB adottato, registro e lock invariati. [Report e riproduzione](hardware/phoenix-g1/migration-rk3562/review/dfm-emmc-0402-paste-balance/README.md) · [Dati numerici](hardware/phoenix-g1/migration-rk3562/review/dfm-emmc-0402-paste-balance/verification.json)
