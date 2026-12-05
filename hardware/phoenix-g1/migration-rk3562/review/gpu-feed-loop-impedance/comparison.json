@@ -1,0 +1,3096 @@
+{
+  "manifest_sha256": "f0d655603dd0af84291cf25dcc07998140461684946d1e71ff9e97dfc0e130fe",
+  "pcb_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "parent_pcb_sha256": "dc7fbeb486fe8db6358663bd47525a5f36d613aa9aaecd767cd7f02f0dedc6c0",
+  "dru_sha256": "035c7c3516340ec49e3dc6d5763792287975c563258b1d0aee3e9d08cc8ed17a",
+  "native_saved_checks": {
+    "open_joins": 289,
+    "open_nets": 189,
+    "via_dangling": 121,
+    "layout_pairs": 917,
+    "selector_pairs": 4
+  },
+  "geometry": {
+    "open_vdd_gpu_joins": [
+      [
+        {
+          "description": "Piazzola 1 [VDD_GPU] di C1616 su B.Cu",
+          "pos": {
+            "x": 49.02,
+            "y": 16.0
+          },
+          "uuid": "65854704-0e56-488d-8517-b4b26445c331"
+        },
+        {
+          "description": "Pista [VDD_GPU] su F.Cu, lung. 0.6500 mm",
+          "pos": {
+            "x": 45.6,
+            "y": 18.7
+          },
+          "uuid": "bb0b1994-8ff5-4377-83c9-99bc4f3bc387"
+        }
+      ],
+      [
+        {
+          "description": "Piazzola 2 [VDD_GPU] di L402 su F.Cu",
+          "pos": {
+            "x": 53.7,
+            "y": 14.0
+          },
+          "uuid": "2524ee95-2d2c-415e-9ece-15728a3aa42a"
+        },
+        {
+          "description": "Piazzola 1 [VDD_GPU] di C1616 su B.Cu",
+          "pos": {
+            "x": 49.02,
+            "y": 16.0
+          },
+          "uuid": "65854704-0e56-488d-8517-b4b26445c331"
+        }
+      ]
+    ],
+    "C1616_value": "100n / 10V",
+    "straight_chord_screen": {
+      "SC/F.Cu": {
+        "chord_mm": 5.089440047785217,
+        "plane": "In1.Cu",
+        "samples": 103,
+        "samples_over_plane": 103,
+        "min_sample_trace_gap_mm": -0.49084920636111407,
+        "limiting_foreign_segment": {
+          "net": "GND",
+          "uuid": "c2afaed7-8799-429c-9057-1cb64cf1c0d9"
+        }
+      },
+      "SC/In2.Cu": {
+        "chord_mm": 5.089440047785217,
+        "plane": "In1.Cu",
+        "samples": 103,
+        "samples_over_plane": 103,
+        "min_sample_trace_gap_mm": -0.2328978740478228,
+        "limiting_foreign_segment": {
+          "net": "+3V3_IO",
+          "uuid": "4aada019-5400-494a-bfe5-cbb5fa7661e3"
+        }
+      },
+      "SC/In3.Cu": {
+        "chord_mm": 5.089440047785217,
+        "plane": "In4.Cu",
+        "samples": 103,
+        "samples_over_plane": 77,
+        "min_sample_trace_gap_mm": -0.34861351611532254,
+        "limiting_foreign_segment": {
+          "net": "EXP_SPI_CS0_N",
+          "uuid": "e324053e-0dba-4941-afae-8e243587aadd"
+        }
+      },
+      "SC/B.Cu": {
+        "chord_mm": 5.089440047785217,
+        "plane": "In4.Cu",
+        "samples": 103,
+        "samples_over_plane": 77,
+        "min_sample_trace_gap_mm": -0.38705882352940935,
+        "limiting_foreign_segment": {
+          "net": "GND",
+          "uuid": "91d41b1b-2b7e-4ef7-b387-720e65186977"
+        }
+      },
+      "CT/F.Cu": {
+        "chord_mm": 4.357338637287675,
+        "plane": "In1.Cu",
+        "samples": 89,
+        "samples_over_plane": 89,
+        "min_sample_trace_gap_mm": -0.4903576348020004,
+        "limiting_foreign_segment": {
+          "net": "GND",
+          "uuid": "587a9149-6b70-4beb-9787-78599e855f77"
+        }
+      },
+      "CT/In2.Cu": {
+        "chord_mm": 4.357338637287675,
+        "plane": "In1.Cu",
+        "samples": 89,
+        "samples_over_plane": 89,
+        "min_sample_trace_gap_mm": -0.021274531129242186,
+        "limiting_foreign_segment": {
+          "net": "EXP_GPIO0",
+          "uuid": "d1d152fa-1bd1-41a2-8f89-e53c0ad38ab5"
+        }
+      },
+      "CT/In3.Cu": {
+        "chord_mm": 4.357338637287675,
+        "plane": "In4.Cu",
+        "samples": 89,
+        "samples_over_plane": 89,
+        "min_sample_trace_gap_mm": -0.3484983767538738,
+        "limiting_foreign_segment": {
+          "net": "PMIC_SDA",
+          "uuid": "4804bdb9-6b41-4306-9f4f-e45b8fe830a8"
+        }
+      },
+      "CT/B.Cu": {
+        "chord_mm": 4.357338637287675,
+        "plane": "In4.Cu",
+        "samples": 89,
+        "samples_over_plane": 89,
+        "min_sample_trace_gap_mm": -0.39545454545454606,
+        "limiting_foreign_segment": {
+          "net": "VCCA_1V8",
+          "uuid": "b0913ad6-584a-4f17-ac4b-54704807ea6f"
+        }
+      },
+      "ST/F.Cu": {
+        "chord_mm": 9.364827814754525,
+        "plane": "In1.Cu",
+        "samples": 189,
+        "samples_over_plane": 189,
+        "min_sample_trace_gap_mm": -0.5,
+        "limiting_foreign_segment": {
+          "net": "GND",
+          "uuid": "7cf683e1-589e-4f87-9112-8bee9fa6a4d2"
+        }
+      },
+      "ST/In2.Cu": {
+        "chord_mm": 9.364827814754525,
+        "plane": "In1.Cu",
+        "samples": 189,
+        "samples_over_plane": 189,
+        "min_sample_trace_gap_mm": -0.31541610947263193,
+        "limiting_foreign_segment": {
+          "net": "+3V3_IO",
+          "uuid": "6f47cbcb-d409-4f42-bb36-9aa671a2b8a3"
+        }
+      },
+      "ST/In3.Cu": {
+        "chord_mm": 9.364827814754525,
+        "plane": "In4.Cu",
+        "samples": 189,
+        "samples_over_plane": 161,
+        "min_sample_trace_gap_mm": -0.3477432762302539,
+        "limiting_foreign_segment": {
+          "net": "EXP_SPI_CLK",
+          "uuid": "8504103a-edad-4d52-8f50-e5d77ed8cc71"
+        }
+      },
+      "ST/B.Cu": {
+        "chord_mm": 9.364827814754525,
+        "plane": "In4.Cu",
+        "samples": 189,
+        "samples_over_plane": 161,
+        "min_sample_trace_gap_mm": -0.4999999999999998,
+        "limiting_foreign_segment": {
+          "net": "GND",
+          "uuid": "edceb50c-b46d-4282-b1ac-288c8daa6e0e"
+        }
+      }
+    },
+    "nominal_antipad_radius_mm": 0.42500000000000004,
+    "projected_DDR_antipad_screen": {
+      "SC": {
+        "samples_with_ddr_overlap": 0,
+        "samples": 103,
+        "worst_gap_mm": 0.20119545546497164,
+        "limiting_ddr_net": "+1V1_LPDDR4",
+        "limiting_ddr_uuid": "02a3427a-9843-4611-9785-2bb9c1119821"
+      },
+      "CT": {
+        "samples_with_ddr_overlap": 0,
+        "samples": 89,
+        "worst_gap_mm": 0.3695831692370054,
+        "limiting_ddr_net": "LPDDR4_DQS1N_B",
+        "limiting_ddr_uuid": "edb2bbf1-8973-46ea-b7fd-b82b1bab63d5"
+      },
+      "ST": {
+        "samples_with_ddr_overlap": 0,
+        "samples": 189,
+        "worst_gap_mm": 0.20119545546497164,
+        "limiting_ddr_net": "+1V1_LPDDR4",
+        "limiting_ddr_uuid": "02a3427a-9843-4611-9785-2bb9c1119821"
+      }
+    }
+  },
+  "historical_bulk_proxy_mohm": 38.39342777818485,
+  "scenarios": {
+    "outer": {
+      "edges": {
+        "SC": {
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "chord_mm": 5.089440047785217,
+          "pth_travel_mm": [
+            1.6
+          ],
+          "R_mohm": 6.574760603353507,
+          "L_nH": 3.061304016724826
+        },
+        "CT": {
+          "layer": "B.Cu",
+          "width_mm": 0.5,
+          "chord_mm": 4.357338637287675,
+          "pth_travel_mm": [
+            1.6
+          ],
+          "R_mohm": 5.853536128097642,
+          "L_nH": 2.805068523050686
+        },
+        "ST": {
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "chord_mm": 9.364827814754525,
+          "pth_travel_mm": [],
+          "R_mohm": 9.225693230078171,
+          "L_nH": 3.2776897351640835
+        }
+      },
+      "results": [
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 50,
+            "hold": 0,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 5.111504313662477,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 17.81693544107148,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 35.561278266756496,
+                "transient_R_max_mohm_with_trial_L": 355.45971746672865,
+                "transient_L_max_nH_with_trial_R": 6980.760441284229
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 35.48787464176254,
+                "transient_R_max_mohm_with_trial_L": 354.7384929914728,
+                "transient_L_max_nH_with_trial_R": 6980.504205790555
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 4.778300549502123,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 16.68308080156788,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 36.16065722218151,
+                "transient_R_max_mohm_with_trial_L": 361.4426877350569,
+                "transient_L_max_nH_with_trial_R": 7047.6175798347385
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 35.22169945049787,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 50,
+            "hold": 0,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 5.140836176361356,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 17.846267303770354,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 35.54725292414124,
+                "transient_R_max_mohm_with_trial_L": 355.16639883973994,
+                "transient_L_max_nH_with_trial_R": 3488.977686380589
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 35.47256812167891,
+                "transient_R_max_mohm_with_trial_L": 354.44517436448405,
+                "transient_L_max_nH_with_trial_R": 3488.7214508869147
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 4.794688998177944,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 16.6994692502437,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 36.16065722218151,
+                "transient_R_max_mohm_with_trial_L": 361.27880324829874,
+                "transient_L_max_nH_with_trial_R": 3523.8087899173693
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 35.205311001822054,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 50,
+            "hold": 10,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 10.223008627324955,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 22.928439754733954,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 31.12255653351299,
+                "transient_R_max_mohm_with_trial_L": 155.4597174667287,
+                "transient_L_max_nH_with_trial_R": 2980.7604412842293
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 30.975749283525076,
+                "transient_R_max_mohm_with_trial_L": 154.73849299147284,
+                "transient_L_max_nH_with_trial_R": 2980.504205790555
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 9.556601099004245,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 21.461381351070003,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 32.321314444363026,
+                "transient_R_max_mohm_with_trial_L": 161.44268773505692,
+                "transient_L_max_nH_with_trial_R": 3047.617579834739
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 30.44339890099575,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 50,
+            "hold": 0,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 16.02636302345299,
+            "capacitive_droop_mV": 10.0,
+            "dc_plus_incremental_mV": 28.73179415086199,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 24.310028266756497,
+                "transient_R_max_mohm_with_trial_L": 486.04750013429367,
+                "transient_L_max_nH_with_trial_R": 9592.516094635528
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 24.573015931972026,
+                "transient_R_max_mohm_with_trial_L": 245.58990589356773,
+                "transient_L_max_nH_with_trial_R": 4797.532463832452
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 15.859761141372815,
+            "capacitive_droop_mV": 10.0,
+            "dc_plus_incremental_mV": 27.76454139343857,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 24.609717744469005,
+                "transient_R_max_mohm_with_trial_L": 492.0304704026219,
+                "transient_L_max_nH_with_trial_R": 9659.37323318604
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 24.439928336339694,
+                "transient_R_max_mohm_with_trial_L": 488.6583133006413,
+                "transient_L_max_nH_with_trial_R": 9658.900611973924
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 50,
+            "hold": 0,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 11.049291626110055,
+            "capacitive_droop_mV": 5.0,
+            "dc_plus_incremental_mV": 23.754722753519054,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 29.294752924141243,
+                "transient_R_max_mohm_with_trial_L": 585.5889280811524,
+                "transient_L_max_nH_with_trial_R": 5793.202978794714
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 29.564112671930214,
+                "transient_R_max_mohm_with_trial_L": 295.36061986699707,
+                "transient_L_max_nH_with_trial_R": 2897.875905912045
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 10.876218037018349,
+            "capacitive_droop_mV": 5.0,
+            "dc_plus_incremental_mV": 22.780998289084103,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 29.60145507316138,
+                "transient_R_max_mohm_with_trial_L": 591.7013324897111,
+                "transient_L_max_nH_with_trial_R": 5828.034082331495
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 29.430484112001785,
+                "transient_R_max_mohm_with_trial_L": 588.3291753877306,
+                "transient_L_max_nH_with_trial_R": 5827.5614611193805
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 50,
+            "hold": 10,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 52.05272604690598,
+            "capacitive_droop_mV": 40.0,
+            "dc_plus_incremental_mV": 64.75815717431499,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": -11.379943466487008,
+                "transient_R_max_mohm_with_trial_L": -113.95249986570633,
+                "transient_L_max_nH_with_trial_R": -2407.4839053644714
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": -10.853968136055947,
+                "transient_R_max_mohm_with_trial_L": -54.41009410643227,
+                "transient_L_max_nH_with_trial_R": -1202.4675361675475
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 51.71952228274563,
+            "capacitive_droop_mV": 40.0,
+            "dc_plus_incremental_mV": 63.624302534811385,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": -10.78056451106199,
+                "transient_R_max_mohm_with_trial_L": -107.9695295973781,
+                "transient_L_max_nH_with_trial_R": -2340.6267668139612
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": -11.12014332732061,
+                "transient_R_max_mohm_with_trial_L": -111.34168669935863,
+                "transient_L_max_nH_with_trial_R": -2341.099388026075
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 50,
+            "hold": 0,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 26.941221733243506,
+            "capacitive_droop_mV": 20.0,
+            "dc_plus_incremental_mV": 39.64665286065251,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 13.058778266756494,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 13.658157222181512,
+                "transient_R_max_mohm_with_trial_L": 136.44131879566257,
+                "transient_L_max_nH_with_trial_R": 2614.5607218743494
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 26.941221733243506,
+            "capacitive_droop_mV": 20.0,
+            "dc_plus_incremental_mV": 38.84600198530926,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 13.058778266756494,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 13.658157222181512,
+                "transient_R_max_mohm_with_trial_L": 136.44131879566257,
+                "transient_L_max_nH_with_trial_R": 2614.5607218743494
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 50,
+            "hold": 0,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 16.95774707585876,
+            "capacitive_droop_mV": 10.0,
+            "dc_plus_incremental_mV": 29.66317820326776,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 23.04225292414124,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 23.655657222181514,
+                "transient_R_max_mohm_with_trial_L": 236.27606536951006,
+                "transient_L_max_nH_with_trial_R": 2307.030360937175
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 16.95774707585876,
+            "capacitive_droop_mV": 10.0,
+            "dc_plus_incremental_mV": 28.862527327924514,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 23.04225292414124,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 23.655657222181514,
+                "transient_R_max_mohm_with_trial_L": 236.27606536951006,
+                "transient_L_max_nH_with_trial_R": 2307.030360937175
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 50,
+            "hold": 10,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 93.882443466487,
+            "capacitive_droop_mV": 80.0,
+            "dc_plus_incremental_mV": 106.587874593896,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": -53.882443466487004,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": -52.68368555563697,
+                "transient_R_max_mohm_with_trial_L": -263.55868120433735,
+                "transient_L_max_nH_with_trial_R": -5385.43927812565
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 93.882443466487,
+            "capacitive_droop_mV": 80.0,
+            "dc_plus_incremental_mV": 105.78722371855275,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": -53.882443466487004,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": -52.68368555563697,
+                "transient_R_max_mohm_with_trial_L": -263.55868120433735,
+                "transient_L_max_nH_with_trial_R": -5385.43927812565
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 75,
+            "hold": 0,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 5.111504313662477,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 17.81693544107148,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 35.561278266756496,
+                "transient_R_max_mohm_with_trial_L": 355.45971746672865,
+                "transient_L_max_nH_with_trial_R": 6980.760441284229
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 35.48787464176254,
+                "transient_R_max_mohm_with_trial_L": 354.7384929914728,
+                "transient_L_max_nH_with_trial_R": 6980.504205790555
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 4.778300549502123,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 16.68308080156788,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 36.16065722218151,
+                "transient_R_max_mohm_with_trial_L": 361.4426877350569,
+                "transient_L_max_nH_with_trial_R": 7047.6175798347385
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 35.22169945049787,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 75,
+            "hold": 0,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 5.140836176361356,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 17.846267303770354,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 35.54725292414124,
+                "transient_R_max_mohm_with_trial_L": 355.16639883973994,
+                "transient_L_max_nH_with_trial_R": 3488.977686380589
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 35.47256812167891,
+                "transient_R_max_mohm_with_trial_L": 354.44517436448405,
+                "transient_L_max_nH_with_trial_R": 3488.7214508869147
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 4.794688998177944,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 16.6994692502437,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 36.16065722218151,
+                "transient_R_max_mohm_with_trial_L": 361.27880324829874,
+                "transient_L_max_nH_with_trial_R": 3523.8087899173693
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 35.205311001822054,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 75,
+            "hold": 10,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 10.223008627324955,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 22.928439754733954,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 31.12255653351299,
+                "transient_R_max_mohm_with_trial_L": 155.4597174667287,
+                "transient_L_max_nH_with_trial_R": 2980.7604412842293
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 30.975749283525076,
+                "transient_R_max_mohm_with_trial_L": 154.73849299147284,
+                "transient_L_max_nH_with_trial_R": 2980.504205790555
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 9.556601099004245,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 21.461381351070003,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 32.321314444363026,
+                "transient_R_max_mohm_with_trial_L": 161.44268773505692,
+                "transient_L_max_nH_with_trial_R": 3047.617579834739
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 30.44339890099575,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 75,
+            "hold": 0,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 12.693029690119657,
+            "capacitive_droop_mV": 6.666666666666667,
+            "dc_plus_incremental_mV": 25.398460817528658,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 27.643361600089833,
+                "transient_R_max_mohm_with_trial_L": 552.7141668009604,
+                "transient_L_max_nH_with_trial_R": 10925.849427968864
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 27.906349265305362,
+                "transient_R_max_mohm_with_trial_L": 278.9232392269011,
+                "transient_L_max_nH_with_trial_R": 5464.199130499119
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 12.526427808039479,
+            "capacitive_droop_mV": 6.666666666666667,
+            "dc_plus_incremental_mV": 24.431208060105234,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 27.94305107780234,
+                "transient_R_max_mohm_with_trial_L": 558.6971370692886,
+                "transient_L_max_nH_with_trial_R": 10992.706566519373
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 27.77326166967303,
+                "transient_R_max_mohm_with_trial_L": 555.324979967308,
+                "transient_L_max_nH_with_trial_R": 10992.23394530726
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 75,
+            "hold": 0,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 9.38262495944339,
+            "capacitive_droop_mV": 3.3333333333333335,
+            "dc_plus_incremental_mV": 22.08805608685239,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 30.961419590807907,
+                "transient_R_max_mohm_with_trial_L": 618.9222614144857,
+                "transient_L_max_nH_with_trial_R": 6126.536312128046
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 31.23077933859688,
+                "transient_R_max_mohm_with_trial_L": 312.0272865336637,
+                "transient_L_max_nH_with_trial_R": 3064.5425725787113
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 9.209551370351683,
+            "capacitive_droop_mV": 3.3333333333333335,
+            "dc_plus_incremental_mV": 21.11433162241744,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 31.268121739828043,
+                "transient_R_max_mohm_with_trial_L": 625.0346658230444,
+                "transient_L_max_nH_with_trial_R": 6161.367415664827
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 31.09715077866845,
+                "transient_R_max_mohm_with_trial_L": 621.6625087210639,
+                "transient_L_max_nH_with_trial_R": 6160.8947944527135
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 75,
+            "hold": 10,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 38.719392713572645,
+            "capacitive_droop_mV": 26.666666666666668,
+            "dc_plus_incremental_mV": 51.424823840981645,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 1.9533898668463283,
+                "transient_R_max_mohm_with_trial_L": 19.38083346762704,
+                "transient_L_max_nH_with_trial_R": 259.1827613021955
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 2.4793651972773887,
+                "transient_R_max_mohm_with_trial_L": 12.256572560234408,
+                "transient_L_max_nH_with_trial_R": 130.86579716578603
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 38.38618894941229,
+            "capacitive_droop_mV": 26.666666666666668,
+            "dc_plus_incremental_mV": 50.29096920147805,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 2.552768822271346,
+                "transient_R_max_mohm_with_trial_L": 25.363803735955255,
+                "transient_L_max_nH_with_trial_R": 326.0398998527058
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 2.213190006012726,
+                "transient_R_max_mohm_with_trial_L": 21.991646633974725,
+                "transient_L_max_nH_with_trial_R": 325.5672786405923
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 75,
+            "hold": 0,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 20.274555066576838,
+            "capacitive_droop_mV": 13.333333333333334,
+            "dc_plus_incremental_mV": 32.97998619398584,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 19.725444933423162,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 20.32482388884818,
+                "transient_R_max_mohm_with_trial_L": 203.10798546232925,
+                "transient_L_max_nH_with_trial_R": 3947.894055207683
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 20.274555066576838,
+            "capacitive_droop_mV": 13.333333333333334,
+            "dc_plus_incremental_mV": 32.17933531864259,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 19.725444933423162,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 20.32482388884818,
+                "transient_R_max_mohm_with_trial_L": 203.10798546232925,
+                "transient_L_max_nH_with_trial_R": 3947.894055207683
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 75,
+            "hold": 0,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 13.624413742525421,
+            "capacitive_droop_mV": 6.666666666666667,
+            "dc_plus_incremental_mV": 26.32984486993442,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 26.375586257474577,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 26.98899055551485,
+                "transient_R_max_mohm_with_trial_L": 269.6093987028434,
+                "transient_L_max_nH_with_trial_R": 2640.3636942705084
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 13.624413742525421,
+            "capacitive_droop_mV": 6.666666666666667,
+            "dc_plus_incremental_mV": 25.529193994591175,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 26.375586257474577,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 26.98899055551485,
+                "transient_R_max_mohm_with_trial_L": 269.6093987028434,
+                "transient_L_max_nH_with_trial_R": 2640.3636942705084
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 75,
+            "hold": 10,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 67.21577679982033,
+            "capacitive_droop_mV": 53.333333333333336,
+            "dc_plus_incremental_mV": 79.92120792722933,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": -27.215776799820333,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": -26.0170188889703,
+                "transient_R_max_mohm_with_trial_L": -130.22534787100403,
+                "transient_L_max_nH_with_trial_R": -2718.7726114589823
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 67.21577679982033,
+            "capacitive_droop_mV": 53.333333333333336,
+            "dc_plus_incremental_mV": 79.1205570518861,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": -27.215776799820333,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": -26.0170188889703,
+                "transient_R_max_mohm_with_trial_L": -130.22534787100403,
+                "transient_L_max_nH_with_trial_R": -2718.7726114589823
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 100,
+            "hold": 0,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 5.111504313662477,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 17.81693544107148,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 35.561278266756496,
+                "transient_R_max_mohm_with_trial_L": 355.45971746672865,
+                "transient_L_max_nH_with_trial_R": 6980.760441284229
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 35.48787464176254,
+                "transient_R_max_mohm_with_trial_L": 354.7384929914728,
+                "transient_L_max_nH_with_trial_R": 6980.504205790555
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 4.778300549502123,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 16.68308080156788,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 36.16065722218151,
+                "transient_R_max_mohm_with_trial_L": 361.4426877350569,
+                "transient_L_max_nH_with_trial_R": 7047.6175798347385
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 35.22169945049787,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 100,
+            "hold": 0,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 5.140836176361356,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 17.846267303770354,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 35.54725292414124,
+                "transient_R_max_mohm_with_trial_L": 355.16639883973994,
+                "transient_L_max_nH_with_trial_R": 3488.977686380589
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 35.47256812167891,
+                "transient_R_max_mohm_with_trial_L": 354.44517436448405,
+                "transient_L_max_nH_with_trial_R": 3488.7214508869147
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 4.794688998177944,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 16.6994692502437,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 36.16065722218151,
+                "transient_R_max_mohm_with_trial_L": 361.27880324829874,
+                "transient_L_max_nH_with_trial_R": 3523.8087899173693
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 35.205311001822054,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 100,
+            "hold": 10,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 10.223008627324955,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 22.928439754733954,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 31.12255653351299,
+                "transient_R_max_mohm_with_trial_L": 155.4597174667287,
+                "transient_L_max_nH_with_trial_R": 2980.7604412842293
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 30.975749283525076,
+                "transient_R_max_mohm_with_trial_L": 154.73849299147284,
+                "transient_L_max_nH_with_trial_R": 2980.504205790555
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 9.556601099004245,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 21.461381351070003,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 32.321314444363026,
+                "transient_R_max_mohm_with_trial_L": 161.44268773505692,
+                "transient_L_max_nH_with_trial_R": 3047.617579834739
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 30.44339890099575,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 100,
+            "hold": 0,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 11.02636302345299,
+            "capacitive_droop_mV": 5.0,
+            "dc_plus_incremental_mV": 23.73179415086199,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 29.310028266756497,
+                "transient_R_max_mohm_with_trial_L": 586.0475001342936,
+                "transient_L_max_nH_with_trial_R": 11592.516094635528
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 29.573015931972026,
+                "transient_R_max_mohm_with_trial_L": 295.58990589356773,
+                "transient_L_max_nH_with_trial_R": 5797.532463832452
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 10.859761141372815,
+            "capacitive_droop_mV": 5.0,
+            "dc_plus_incremental_mV": 22.76454139343857,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 29.609717744469005,
+                "transient_R_max_mohm_with_trial_L": 592.0304704026219,
+                "transient_L_max_nH_with_trial_R": 11659.37323318604
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 29.439928336339694,
+                "transient_R_max_mohm_with_trial_L": 588.6583133006413,
+                "transient_L_max_nH_with_trial_R": 11658.900611973924
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 100,
+            "hold": 0,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 8.549291626110055,
+            "capacitive_droop_mV": 2.5,
+            "dc_plus_incremental_mV": 21.254722753519054,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 31.794752924141243,
+                "transient_R_max_mohm_with_trial_L": 635.5889280811524,
+                "transient_L_max_nH_with_trial_R": 6293.202978794714
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 32.06411267193022,
+                "transient_R_max_mohm_with_trial_L": 320.3606198669971,
+                "transient_L_max_nH_with_trial_R": 3147.8759059120453
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 8.376218037018349,
+            "capacitive_droop_mV": 2.5,
+            "dc_plus_incremental_mV": 20.280998289084103,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 32.10145507316138,
+                "transient_R_max_mohm_with_trial_L": 641.7013324897113,
+                "transient_L_max_nH_with_trial_R": 6328.034082331495
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 31.930484112001785,
+                "transient_R_max_mohm_with_trial_L": 638.3291753877306,
+                "transient_L_max_nH_with_trial_R": 6327.5614611193805
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 100,
+            "hold": 10,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 32.05272604690598,
+            "capacitive_droop_mV": 20.0,
+            "dc_plus_incremental_mV": 44.75815717431498,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 8.620056533512992,
+                "transient_R_max_mohm_with_trial_L": 86.04750013429367,
+                "transient_L_max_nH_with_trial_R": 1592.5160946355281
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 9.146031863944053,
+                "transient_R_max_mohm_with_trial_L": 45.589905893567725,
+                "transient_L_max_nH_with_trial_R": 797.5324638324524
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 31.71952228274563,
+            "capacitive_droop_mV": 20.0,
+            "dc_plus_incremental_mV": 43.624302534811385,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 9.21943548893801,
+                "transient_R_max_mohm_with_trial_L": 92.03047040262189,
+                "transient_L_max_nH_with_trial_R": 1659.3732331860388
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 8.87985667267939,
+                "transient_R_max_mohm_with_trial_L": 88.65831330064135,
+                "transient_L_max_nH_with_trial_R": 1658.9006119739252
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 100,
+            "hold": 0,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 16.941221733243502,
+            "capacitive_droop_mV": 10.0,
+            "dc_plus_incremental_mV": 29.6466528606525,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 23.058778266756498,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 23.658157222181515,
+                "transient_R_max_mohm_with_trial_L": 236.44131879566262,
+                "transient_L_max_nH_with_trial_R": 4614.56072187435
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 16.941221733243502,
+            "capacitive_droop_mV": 10.0,
+            "dc_plus_incremental_mV": 28.846001985309258,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 23.058778266756498,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 23.658157222181515,
+                "transient_R_max_mohm_with_trial_L": 236.44131879566262,
+                "transient_L_max_nH_with_trial_R": 4614.56072187435
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 100,
+            "hold": 0,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 11.957747075858757,
+            "capacitive_droop_mV": 5.0,
+            "dc_plus_incremental_mV": 24.663178203267755,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": 28.04225292414124,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": 28.655657222181514,
+                "transient_R_max_mohm_with_trial_L": 286.27606536951004,
+                "transient_L_max_nH_with_trial_R": 2807.030360937175
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 11.957747075858757,
+            "capacitive_droop_mV": 5.0,
+            "dc_plus_incremental_mV": 23.86252732792451,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 28.04225292414124,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 28.655657222181514,
+                "transient_R_max_mohm_with_trial_L": 286.27606536951004,
+                "transient_L_max_nH_with_trial_R": 2807.030360937175
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 100,
+            "hold": 10,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 12.705431127409,
+            "incremental_envelope_mV": 53.88244346648701,
+            "capacitive_droop_mV": 40.0,
+            "dc_plus_incremental_mV": 66.587874593896,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 35.753036093717505,
+                "transient_headroom_mV_before_this_edge": -13.882443466487013,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 35.031811618461646,
+                "transient_headroom_mV_before_this_edge": -12.683685555636977,
+                "transient_R_max_mohm_with_trial_L": -63.55868120433742,
+                "transient_L_max_nH_with_trial_R": -1385.4392781256506
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 11.904780252065756,
+            "incremental_envelope_mV": 53.88244346648701,
+            "capacitive_droop_mV": 40.0,
+            "dc_plus_incremental_mV": 65.78722371855277,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": -13.882443466487013,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": -12.683685555636977,
+                "transient_R_max_mohm_with_trial_L": -63.55868120433742,
+                "transient_L_max_nH_with_trial_R": -1385.4392781256506
+              }
+            }
+          }
+        }
+      ]
+    },
+    "inner": {
+      "edges": {
+        "SC": {
+          "layer": "In2.Cu",
+          "width_mm": 0.5,
+          "chord_mm": 5.089440047785217,
+          "pth_travel_mm": [
+            0.26,
+            1.34
+          ],
+          "R_mohm": 11.588586113285915,
+          "L_nH": 3.061304016724826
+        },
+        "CT": {
+          "layer": "In3.Cu",
+          "width_mm": 0.5,
+          "chord_mm": 4.357338637287675,
+          "pth_travel_mm": [
+            0.26,
+            1.34
+          ],
+          "R_mohm": 10.146137162774185,
+          "L_nH": 2.805068523050686
+        },
+        "ST": {
+          "layer": "In2.Cu",
+          "width_mm": 0.5,
+          "chord_mm": 9.364827814754525,
+          "pth_travel_mm": [
+            0.26,
+            0.26
+          ],
+          "R_mohm": 18.958690365518198,
+          "L_nH": 3.6936897351640834
+        }
+      },
+      "results": [
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 50,
+            "hold": 0,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 6.042146968123373,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 21.07418473168461,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 35.13201816328884,
+                "transient_R_max_mohm_with_trial_L": 351.1671164320521,
+                "transient_L_max_nH_with_trial_R": 6794.63191039205
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 34.986492090769296,
+                "transient_R_max_mohm_with_trial_L": 349.7246674815404,
+                "transient_L_max_nH_with_trial_R": 6794.375674898376
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 5.7536802630461255,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 20.091709798971888,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 36.16065722218151,
+                "transient_R_max_mohm_with_trial_L": 361.42188773505694,
+                "transient_L_max_nH_with_trial_R": 6852.957637125938
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 34.24631973695387,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 50,
+            "hold": 0,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 6.071478830822251,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 21.10351659438349,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 35.117992820673585,
+                "transient_R_max_mohm_with_trial_L": 350.87379780506336,
+                "transient_L_max_nH_with_trial_R": 3395.9134209344993
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 34.97118557068568,
+                "transient_R_max_mohm_with_trial_L": 349.4313488545517,
+                "transient_L_max_nH_with_trial_R": 3395.6571854408257
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 5.772148711721946,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 20.11017824764771,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 36.16065722218151,
+                "transient_R_max_mohm_with_trial_L": 361.2372032482987,
+                "transient_L_max_nH_with_trial_R": 3426.478818562969
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 34.22785128827805,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 50,
+            "hold": 10,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 12.084293936246747,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 27.116331699807986,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 30.26403632657768,
+                "transient_R_max_mohm_with_trial_L": 151.16711643205215,
+                "transient_L_max_nH_with_trial_R": 2794.6319103920496
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 29.972984181538592,
+                "transient_R_max_mohm_with_trial_L": 149.72466748154042,
+                "transient_L_max_nH_with_trial_R": 2794.3756748983756
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 11.507360526092251,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 25.845390062018012,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 32.321314444363026,
+                "transient_R_max_mohm_with_trial_L": 161.42188773505694,
+                "transient_L_max_nH_with_trial_R": 2852.9576371259386
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 28.492639473907744,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 50,
+            "hold": 0,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 16.706314402417267,
+            "capacitive_droop_mV": 10.0,
+            "dc_plus_incremental_mV": 31.738352165978505,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 23.880768163288842,
+                "transient_R_max_mohm_with_trial_L": 477.46229806494057,
+                "transient_L_max_nH_with_trial_R": 9320.535543049818
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 24.322324656475406,
+                "transient_R_max_mohm_with_trial_L": 243.08299313860152,
+                "transient_L_max_nH_with_trial_R": 4661.542188039597
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 16.562081049878643,
+            "capacitive_droop_mV": 10.0,
+            "dc_plus_incremental_mV": 30.900110585804406,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 24.395087692735178,
+                "transient_R_max_mohm_with_trial_L": 487.7170693679453,
+                "transient_L_max_nH_with_trial_R": 9378.861269783707
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 23.952238479567693,
+                "transient_R_max_mohm_with_trial_L": 478.9045161652013,
+                "transient_L_max_nH_with_trial_R": 9377.972648571595
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 50,
+            "hold": 0,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 11.72924300507433,
+            "capacitive_droop_mV": 5.0,
+            "dc_plus_incremental_mV": 26.76128076863557,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 28.86549282067359,
+                "transient_R_max_mohm_with_trial_L": 577.0037260117994,
+                "transient_L_max_nH_with_trial_R": 5657.212703001859
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 29.313421396433597,
+                "transient_R_max_mohm_with_trial_L": 292.85370711203086,
+                "transient_L_max_nH_with_trial_R": 2829.880768015618
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 11.579577945524179,
+            "capacitive_droop_mV": 5.0,
+            "dc_plus_incremental_mV": 25.91760748144994,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 29.38682502142755,
+                "transient_R_max_mohm_with_trial_L": 587.3671314550346,
+                "transient_L_max_nH_with_trial_R": 5687.778100630328
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 28.941754255229785,
+                "transient_R_max_mohm_with_trial_L": 578.5545782522906,
+                "transient_L_max_nH_with_trial_R": 5686.889479418215
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 50,
+            "hold": 10,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 53.41262880483453,
+            "capacitive_droop_mV": 40.0,
+            "dc_plus_incremental_mV": 68.44466656839577,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": -12.238463673422316,
+                "transient_R_max_mohm_with_trial_L": -122.5377019350594,
+                "transient_L_max_nH_with_trial_R": -2679.4644569501816
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": -11.355350687049189,
+                "transient_R_max_mohm_with_trial_L": -56.91700686139848,
+                "transient_L_max_nH_with_trial_R": -1338.4578119604025
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 53.124162099757285,
+            "capacitive_droop_mV": 40.0,
+            "dc_plus_incremental_mV": 67.46219163568304,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": -11.209824614529644,
+                "transient_R_max_mohm_with_trial_L": -112.28293063205464,
+                "transient_L_max_nH_with_trial_R": -2621.138730216293
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": -12.095523040864613,
+                "transient_R_max_mohm_with_trial_L": -121.09548383479866,
+                "transient_L_max_nH_with_trial_R": -2622.0273514284063
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 50,
+            "hold": 0,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 27.37048183671116,
+            "capacitive_droop_mV": 20.0,
+            "dc_plus_incremental_mV": 42.4025196002724,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 12.62951816328884,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 13.658157222181512,
+                "transient_R_max_mohm_with_trial_L": 136.44131879566257,
+                "transient_L_max_nH_with_trial_R": 2528.7087011808185
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 27.37048183671116,
+            "capacitive_droop_mV": 20.0,
+            "dc_plus_incremental_mV": 41.70851137263692,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 12.62951816328884,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 13.658157222181512,
+                "transient_R_max_mohm_with_trial_L": 136.44131879566257,
+                "transient_L_max_nH_with_trial_R": 2528.7087011808185
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 50,
+            "hold": 0,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 17.38700717932641,
+            "capacitive_droop_mV": 10.0,
+            "dc_plus_incremental_mV": 32.41904494288765,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 22.61299282067359,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 23.655657222181514,
+                "transient_R_max_mohm_with_trial_L": 236.27606536951006,
+                "transient_L_max_nH_with_trial_R": 2264.1043505904095
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 17.38700717932641,
+            "capacitive_droop_mV": 10.0,
+            "dc_plus_incremental_mV": 31.725036715252173,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 22.61299282067359,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 23.655657222181514,
+                "transient_R_max_mohm_with_trial_L": 236.27606536951006,
+                "transient_L_max_nH_with_trial_R": 2264.1043505904095
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 50,
+            "hold": 10,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 94.74096367342231,
+            "capacitive_droop_mV": 80.0,
+            "dc_plus_incremental_mV": 109.77300143698355,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": -54.740963673422314,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": -52.68368555563697,
+                "transient_R_max_mohm_with_trial_L": -263.55868120433735,
+                "transient_L_max_nH_with_trial_R": -5471.29129881918
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 94.74096367342231,
+            "capacitive_droop_mV": 80.0,
+            "dc_plus_incremental_mV": 109.07899320934808,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": -54.740963673422314,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": -52.68368555563697,
+                "transient_R_max_mohm_with_trial_L": -263.55868120433735,
+                "transient_L_max_nH_with_trial_R": -5471.29129881918
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 75,
+            "hold": 0,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 6.042146968123373,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 21.07418473168461,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 35.13201816328884,
+                "transient_R_max_mohm_with_trial_L": 351.1671164320521,
+                "transient_L_max_nH_with_trial_R": 6794.63191039205
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 34.986492090769296,
+                "transient_R_max_mohm_with_trial_L": 349.7246674815404,
+                "transient_L_max_nH_with_trial_R": 6794.375674898376
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 5.7536802630461255,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 20.091709798971888,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 36.16065722218151,
+                "transient_R_max_mohm_with_trial_L": 361.42188773505694,
+                "transient_L_max_nH_with_trial_R": 6852.957637125938
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 34.24631973695387,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 75,
+            "hold": 0,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 6.071478830822251,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 21.10351659438349,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 35.117992820673585,
+                "transient_R_max_mohm_with_trial_L": 350.87379780506336,
+                "transient_L_max_nH_with_trial_R": 3395.9134209344993
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 34.97118557068568,
+                "transient_R_max_mohm_with_trial_L": 349.4313488545517,
+                "transient_L_max_nH_with_trial_R": 3395.6571854408257
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 5.772148711721946,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 20.11017824764771,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 36.16065722218151,
+                "transient_R_max_mohm_with_trial_L": 361.2372032482987,
+                "transient_L_max_nH_with_trial_R": 3426.478818562969
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 34.22785128827805,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 75,
+            "hold": 10,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 12.084293936246747,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 27.116331699807986,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 30.26403632657768,
+                "transient_R_max_mohm_with_trial_L": 151.16711643205215,
+                "transient_L_max_nH_with_trial_R": 2794.6319103920496
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 29.972984181538592,
+                "transient_R_max_mohm_with_trial_L": 149.72466748154042,
+                "transient_L_max_nH_with_trial_R": 2794.3756748983756
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 11.507360526092251,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 25.845390062018012,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 32.321314444363026,
+                "transient_R_max_mohm_with_trial_L": 161.42188773505694,
+                "transient_L_max_nH_with_trial_R": 2852.9576371259386
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 28.492639473907744,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 75,
+            "hold": 0,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 13.372981069083933,
+            "capacitive_droop_mV": 6.666666666666667,
+            "dc_plus_incremental_mV": 28.40501883264517,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 27.214101496622177,
+                "transient_R_max_mohm_with_trial_L": 544.1289647316072,
+                "transient_L_max_nH_with_trial_R": 10653.868876383152
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 27.65565798980874,
+                "transient_R_max_mohm_with_trial_L": 276.4163264719349,
+                "transient_L_max_nH_with_trial_R": 5328.208854706264
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 13.228747716545309,
+            "capacitive_droop_mV": 6.666666666666667,
+            "dc_plus_incremental_mV": 27.56677725247107,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 27.728421026068514,
+                "transient_R_max_mohm_with_trial_L": 554.3837360346121,
+                "transient_L_max_nH_with_trial_R": 10712.194603117041
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 27.28557181290103,
+                "transient_R_max_mohm_with_trial_L": 545.571182831868,
+                "transient_L_max_nH_with_trial_R": 10711.305981904929
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 75,
+            "hold": 0,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 10.062576338407665,
+            "capacitive_droop_mV": 3.3333333333333335,
+            "dc_plus_incremental_mV": 25.0946141019689,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 30.532159487340255,
+                "transient_R_max_mohm_with_trial_L": 610.3370593451326,
+                "transient_L_max_nH_with_trial_R": 5990.546036335192
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 30.98008806310026,
+                "transient_R_max_mohm_with_trial_L": 309.52037377869755,
+                "transient_L_max_nH_with_trial_R": 2996.5474346822843
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 9.912911278857512,
+            "capacitive_droop_mV": 3.3333333333333335,
+            "dc_plus_incremental_mV": 24.250940814783277,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 31.053491688094216,
+                "transient_R_max_mohm_with_trial_L": 620.7004647883679,
+                "transient_L_max_nH_with_trial_R": 6021.111433963661
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 30.60842092189645,
+                "transient_R_max_mohm_with_trial_L": 611.8879115856239,
+                "transient_L_max_nH_with_trial_R": 6020.222812751548
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 75,
+            "hold": 10,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 40.0792954715012,
+            "capacitive_droop_mV": 26.666666666666668,
+            "dc_plus_incremental_mV": 55.11133323506243,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 1.0948696599110197,
+                "transient_R_max_mohm_with_trial_L": 10.795631398273954,
+                "transient_L_max_nH_with_trial_R": -12.797790283514354
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 1.9779826462841479,
+                "transient_R_max_mohm_with_trial_L": 9.749659805268204,
+                "transient_L_max_nH_with_trial_R": -5.124478627068907
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 39.79082876642395,
+            "capacitive_droop_mV": 26.666666666666668,
+            "dc_plus_incremental_mV": 54.12885830234971,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 2.1235087188036914,
+                "transient_R_max_mohm_with_trial_L": 21.05040270127871,
+                "transient_L_max_nH_with_trial_R": 45.52793645037432
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 1.2378102924687233,
+                "transient_R_max_mohm_with_trial_L": 12.237849498534699,
+                "transient_L_max_nH_with_trial_R": 44.63931523826097
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 75,
+            "hold": 0,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 20.703815170044493,
+            "capacitive_droop_mV": 13.333333333333334,
+            "dc_plus_incremental_mV": 35.73585293360573,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 19.296184829955507,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 20.32482388884818,
+                "transient_R_max_mohm_with_trial_L": 203.10798546232925,
+                "transient_L_max_nH_with_trial_R": 3862.0420345141524
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 20.703815170044493,
+            "capacitive_droop_mV": 13.333333333333334,
+            "dc_plus_incremental_mV": 35.041844705970256,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 19.296184829955507,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 20.32482388884818,
+                "transient_R_max_mohm_with_trial_L": 203.10798546232925,
+                "transient_L_max_nH_with_trial_R": 3862.0420345141524
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 75,
+            "hold": 0,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 14.053673845993076,
+            "capacitive_droop_mV": 6.666666666666667,
+            "dc_plus_incremental_mV": 29.085711609554316,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 25.946326154006925,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 26.98899055551485,
+                "transient_R_max_mohm_with_trial_L": 269.6093987028434,
+                "transient_L_max_nH_with_trial_R": 2597.437683923743
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 14.053673845993076,
+            "capacitive_droop_mV": 6.666666666666667,
+            "dc_plus_incremental_mV": 28.391703381918838,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 25.946326154006925,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 26.98899055551485,
+                "transient_R_max_mohm_with_trial_L": 269.6093987028434,
+                "transient_L_max_nH_with_trial_R": 2597.437683923743
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 75,
+            "hold": 10,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 68.07429700675564,
+            "capacitive_droop_mV": 53.333333333333336,
+            "dc_plus_incremental_mV": 83.10633477031688,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": -28.074297006755643,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": -26.0170188889703,
+                "transient_R_max_mohm_with_trial_L": -130.22534787100403,
+                "transient_L_max_nH_with_trial_R": -2804.6246321525136
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 68.07429700675564,
+            "capacitive_droop_mV": 53.333333333333336,
+            "dc_plus_incremental_mV": 82.4123265426814,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": -28.074297006755643,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": -26.0170188889703,
+                "transient_R_max_mohm_with_trial_L": -130.22534787100403,
+                "transient_L_max_nH_with_trial_R": -2804.6246321525136
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 100,
+            "hold": 0,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 6.042146968123373,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 21.07418473168461,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 35.13201816328884,
+                "transient_R_max_mohm_with_trial_L": 351.1671164320521,
+                "transient_L_max_nH_with_trial_R": 6794.63191039205
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 34.986492090769296,
+                "transient_R_max_mohm_with_trial_L": 349.7246674815404,
+                "transient_L_max_nH_with_trial_R": 6794.375674898376
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 5.7536802630461255,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 20.091709798971888,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 36.16065722218151,
+                "transient_R_max_mohm_with_trial_L": 361.42188773505694,
+                "transient_L_max_nH_with_trial_R": 6852.957637125938
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 34.24631973695387,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 100,
+            "hold": 0,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 6.071478830822251,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 21.10351659438349,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 35.117992820673585,
+                "transient_R_max_mohm_with_trial_L": 350.87379780506336,
+                "transient_L_max_nH_with_trial_R": 3395.9134209344993
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 34.97118557068568,
+                "transient_R_max_mohm_with_trial_L": 349.4313488545517,
+                "transient_L_max_nH_with_trial_R": 3395.6571854408257
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 5.772148711721946,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 20.11017824764771,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 36.16065722218151,
+                "transient_R_max_mohm_with_trial_L": 361.2372032482987,
+                "transient_L_max_nH_with_trial_R": 3426.478818562969
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 34.22785128827805,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 100,
+            "hold": 10,
+            "alpha": 0.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 12.084293936246747,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 27.116331699807986,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 30.26403632657768,
+                "transient_R_max_mohm_with_trial_L": 151.16711643205215,
+                "transient_L_max_nH_with_trial_R": 2794.6319103920496
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 29.972984181538592,
+                "transient_R_max_mohm_with_trial_L": 149.72466748154042,
+                "transient_L_max_nH_with_trial_R": 2794.3756748983756
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 11.507360526092251,
+            "capacitive_droop_mV": 0.0,
+            "dc_plus_incremental_mV": 25.845390062018012,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 32.321314444363026,
+                "transient_R_max_mohm_with_trial_L": 161.42188773505694,
+                "transient_L_max_nH_with_trial_R": 2852.9576371259386
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 28.492639473907744,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 100,
+            "hold": 0,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 11.706314402417267,
+            "capacitive_droop_mV": 5.0,
+            "dc_plus_incremental_mV": 26.738352165978505,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 28.880768163288842,
+                "transient_R_max_mohm_with_trial_L": 577.4622980649406,
+                "transient_L_max_nH_with_trial_R": 11320.535543049818
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 29.322324656475406,
+                "transient_R_max_mohm_with_trial_L": 293.0829931386015,
+                "transient_L_max_nH_with_trial_R": 5661.542188039597
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 11.562081049878643,
+            "capacitive_droop_mV": 5.0,
+            "dc_plus_incremental_mV": 25.900110585804406,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 29.395087692735178,
+                "transient_R_max_mohm_with_trial_L": 587.7170693679453,
+                "transient_L_max_nH_with_trial_R": 11378.861269783707
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 28.952238479567693,
+                "transient_R_max_mohm_with_trial_L": 578.9045161652012,
+                "transient_L_max_nH_with_trial_R": 11377.972648571595
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 100,
+            "hold": 0,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 9.22924300507433,
+            "capacitive_droop_mV": 2.5,
+            "dc_plus_incremental_mV": 24.26128076863557,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 31.36549282067359,
+                "transient_R_max_mohm_with_trial_L": 627.0037260117994,
+                "transient_L_max_nH_with_trial_R": 6157.212703001859
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 31.813421396433597,
+                "transient_R_max_mohm_with_trial_L": 317.85370711203086,
+                "transient_L_max_nH_with_trial_R": 3079.880768015618
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 9.079577945524179,
+            "capacitive_droop_mV": 2.5,
+            "dc_plus_incremental_mV": 23.41760748144994,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 31.88682502142755,
+                "transient_R_max_mohm_with_trial_L": 637.3671314550346,
+                "transient_L_max_nH_with_trial_R": 6187.778100630328
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 31.441754255229785,
+                "transient_R_max_mohm_with_trial_L": 628.5545782522906,
+                "transient_L_max_nH_with_trial_R": 6186.889479418215
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 100,
+            "hold": 10,
+            "alpha": 0.5,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 33.41262880483453,
+            "capacitive_droop_mV": 20.0,
+            "dc_plus_incremental_mV": 48.444666568395775,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 7.7615363265776836,
+                "transient_R_max_mohm_with_trial_L": 77.4622980649406,
+                "transient_L_max_nH_with_trial_R": 1320.5355430498184
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 8.644649312950811,
+                "transient_R_max_mohm_with_trial_L": 43.082993138601516,
+                "transient_L_max_nH_with_trial_R": 661.5421880395975
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 33.124162099757285,
+            "capacitive_droop_mV": 20.0,
+            "dc_plus_incremental_mV": 47.46219163568305,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 8.790175385470356,
+                "transient_R_max_mohm_with_trial_L": 87.71706936794534,
+                "transient_L_max_nH_with_trial_R": 1378.8612697837073
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 7.904476959135388,
+                "transient_R_max_mohm_with_trial_L": 78.90451616520134,
+                "transient_L_max_nH_with_trial_R": 1377.972648571594
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.005,
+            "ceff": 100,
+            "hold": 0,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 17.370481836711157,
+            "capacitive_droop_mV": 10.0,
+            "dc_plus_incremental_mV": 32.4025196002724,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 22.629518163288843,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 23.658157222181515,
+                "transient_R_max_mohm_with_trial_L": 236.44131879566262,
+                "transient_L_max_nH_with_trial_R": 4528.70870118082
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 17.370481836711157,
+            "capacitive_droop_mV": 10.0,
+            "dc_plus_incremental_mV": 31.70851137263692,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 22.629518163288843,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 23.658157222181515,
+                "transient_R_max_mohm_with_trial_L": 236.44131879566262,
+                "transient_L_max_nH_with_trial_R": 4528.70870118082
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.1,
+            "slew": 0.01,
+            "ceff": 100,
+            "hold": 0,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 12.387007179326412,
+            "capacitive_droop_mV": 5.0,
+            "dc_plus_incremental_mV": 27.419044942887652,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": 27.61299282067359,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": 28.655657222181514,
+                "transient_R_max_mohm_with_trial_L": 286.27606536951004,
+                "transient_L_max_nH_with_trial_R": 2764.1043505904095
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 12.387007179326412,
+            "capacitive_droop_mV": 5.0,
+            "dc_plus_incremental_mV": 26.725036715252173,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": 27.61299282067359,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": 28.655657222181514,
+                "transient_R_max_mohm_with_trial_L": 286.27606536951004,
+                "transient_L_max_nH_with_trial_R": 2764.1043505904095
+              }
+            }
+          }
+        },
+        {
+          "inputs": {
+            "step": 0.2,
+            "slew": 0.01,
+            "ceff": 100,
+            "hold": 10,
+            "alpha": 1.0,
+            "i_dc": 0.25,
+            "dc_budget": 20,
+            "transient_budget": 40
+          },
+          "via_C1616": {
+            "dc_mV": 15.032037763561238,
+            "incremental_envelope_mV": 54.74096367342232,
+            "capacitive_droop_mV": 40.0,
+            "dc_plus_incremental_mV": 69.77300143698356,
+            "limits": {
+              "SC": {
+                "dc_R_max_mohm": 31.46043505904096,
+                "transient_headroom_mV_before_this_edge": -14.740963673422321,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": 30.017986108529236,
+                "transient_headroom_mV_before_this_edge": -12.683685555636977,
+                "transient_R_max_mohm_with_trial_L": -63.55868120433742,
+                "transient_L_max_nH_with_trial_R": -1471.2912988191813
+              }
+            }
+          },
+          "direct_with_shunt": {
+            "dc_mV": 14.338029535925763,
+            "incremental_envelope_mV": 54.74096367342232,
+            "capacitive_droop_mV": 40.0,
+            "dc_plus_incremental_mV": 69.07899320934808,
+            "limits": {
+              "ST": {
+                "dc_R_max_mohm": 41.60657222181515,
+                "transient_headroom_mV_before_this_edge": -14.740963673422321,
+                "transient_R_max_mohm_with_trial_L": null,
+                "transient_L_max_nH_with_trial_R": null
+              },
+              "CT": {
+                "dc_R_max_mohm": null,
+                "transient_headroom_mV_before_this_edge": -12.683685555636977,
+                "transient_R_max_mohm_with_trial_L": -63.55868120433742,
+                "transient_L_max_nH_with_trial_R": -1471.2912988191813
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
