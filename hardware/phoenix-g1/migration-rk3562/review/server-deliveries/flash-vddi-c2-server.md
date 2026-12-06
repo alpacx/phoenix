@@ -1,0 +1,7 @@
+SOSPESO  
+C8001.1–U8001.C2 e i ritorni C4, N2 e N5 restano aperti. C8001.2 è stato ripristinato sulla copia e verificato verso otto pad GND. KiCad ha confermato 917 coppie del layout e quattro del selettore USB. Zero chiusure accettate.
+
+- **Uscita da C2.** I land fissi lasciano 0,057 mm utili per una pista da 0,200 mm. La via passante centrata ha 0,150 mm di clearance contro 0,200 mm richiesti. Le prove su B.Cu e In3.Cu, inclusa la via sfalsata, hanno introdotto violazioni DRC. Anche le tre vie di ritorno sono state respinte. [Firme DRC per UUID e coordinate](/home/francesco/.local/state/phoenix-queue/jobs/feature/flash-vddi-c2-server/hardware/phoenix-g1/migration-rk3562/review/flash-vddi-c2-server/native.json)
+- **Posa verificata.** C8001 a x30,45 / y13,55 mm conserva il raccordo GND, i piani In1/In4 e il selettore USB. Restano le 289 aperture e le 121 firme DRC del checkpoint. [Verifiche dei piani e USB](/home/francesco/.local/state/phoenix-queue/jobs/feature/flash-vddi-c2-server/hardware/phoenix-g1/migration-rk3562/review/flash-vddi-c2-server/pose-verification.json)
+
+Prove esclusivamente CAD. Le evidenze sono locali su `feature/flash-vddi-c2-server`. PCB adottato, registro e lock sono rimasti intatti. Nessun commit o push. [Relazione e riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/flash-vddi-c2-server/hardware/phoenix-g1/migration-rk3562/review/flash-vddi-c2-server/README.md)
