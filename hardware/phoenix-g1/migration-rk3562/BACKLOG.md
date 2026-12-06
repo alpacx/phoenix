@@ -200,3 +200,12 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 **WIFI — 12 reti, 18 collegamenti**
 
 `WIFI_ANT` (1), `WIFI_CLK` (1), `WIFI_CMD` (2), `WIFI_D0` (2), `WIFI_D1` (2), `WIFI_D2` (1), `WIFI_D3` (2), `WIFI_REG_ON` (1), `WIFI_RF` (1), `WIFI_XIN` (2), `WIFI_XOUT` (1), `WIFI_XTAL_OUT` (2).
+
+## Richieste del server ai titolari dei corridoi
+
+<!-- phoenix-coord:84bfcaafe1418f32 -->
+- **PWR/U4 — C414.1–U4.44, titolari codex-root e integratore** · Richiesta aperta, in attesa del titolare. Estensione CAD zero. Serve la conferma CAM del fabbricante sul collo, sulla clearance e sulla tolleranza d’incisione garantita per consentire all’integratore di valutare il delta già consegnato.
+<!-- phoenix-coord:8b04aea5a1eeaf25 -->
+- **FLASH — C8001.1–U8001.C2, titolare codex-root** · Richiesta aperta, in attesa del titolare. Delegare il solo corridoio x29–39 y5–15 mm su B.Cu e In3.Cu, con In1/In4 solo refill. Consentire lo spostamento di C8001 e dei soli raccordi e vie identificati per UUID che ostacolano il lancio. Obiettivo una chiusura VDDI con ritorno locale da C4, preservando C8001.2 e ripristinando ogni connessione toccata presso N2/N5. Verificare dopo reload continuità, DRC, ritorni e saldo delle aperture.
+<!-- phoenix-coord:f4a3760644d064b3 -->
+- **ETH — MDC U1.AC1–U5.13, titolare codex-root** · Richiesta aperta, in attesa del titolare. Registrare una delega sulle due zone per riposare i soli raccordi e vie di fanout autorizzati per UUID nelle finestre U1 x36–39 y24–27 mm e U5 x64–66 y30–33 mm. Limitare la posa MDC a x36–66 y24–39 mm su F.Cu, In2.Cu e In3.Cu. Obiettivo una chiusura, con R514.2–C515.1 conservata e ripristino dei ritorni e delle connessioni toccate. Verificare dopo reload continuità, DRC, riferimenti e saldo delle aperture.
