@@ -1,0 +1,237 @@
+{
+  "sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "kicad": "10.0.7",
+  "before": {
+    "apertures": 289,
+    "open_nets": 189,
+    "drc": {
+      "via_dangling": 121
+    },
+    "pairs": 917,
+    "archived_drc_signatures_match": true
+  },
+  "phy_geometry": {
+    "enclosed_rectangle_mm": [
+      65.0,
+      31.8,
+      65.75,
+      32.2
+    ],
+    "pad_uuids": {
+      "U5.12": "5c73ccea-03a9-4060-bcce-3cedc67b3bf5",
+      "U5.13": "45d205dd-b90c-47f6-be71-78ac8b7cb519",
+      "U5.14": "0ba08366-0987-4e82-8d75-bc2d508b1eb0",
+      "U5.41": "5b133c03-ce04-49aa-bf82-19339991d435"
+    },
+    "fixed_reset_uuid": "d07609f3-aed3-43c6-b085-263dfb28f009",
+    "max_distance_to_foreign_copper_on_rectangle_sides_mm": {
+      "left_U5.41": 0.2,
+      "right_reset": 0.2,
+      "lower_U5.14": 0.141421,
+      "upper_U5.12": 0.141421
+    },
+    "required_distance_track_centre_mm": 0.3,
+    "max_distance_to_nearest_foreign_pad_inside_mm": 0.316228,
+    "required_distance_via_centre_mm": 0.425
+  },
+  "trials": {
+    "txd3_retreat": {
+      "introduced_drc": [],
+      "removed_drc": [],
+      "apertures": 289,
+      "open_nets": 189,
+      "openings_changed_by_net": {},
+      "reference_zones_byte_identical": {
+        "In1.Cu": true,
+        "In4.Cu": true
+      },
+      "prior_pair_failures": [],
+      "mdc_connected": false
+    },
+    "reset_retreat": {
+      "introduced_drc": [],
+      "removed_drc": [],
+      "apertures": 289,
+      "open_nets": 189,
+      "openings_changed_by_net": {},
+      "reference_zones_byte_identical": {
+        "In1.Cu": true,
+        "In4.Cu": true
+      },
+      "prior_pair_failures": [],
+      "mdc_connected": false
+    },
+    "front_coupled": {
+      "introduced_drc": [
+        [
+          "shorting_items",
+          "error",
+          [
+            [
+              "2f01bbe9-42da-571a-bf45-05b73177ac31",
+              65.4,
+              32.0
+            ],
+            [
+              "d07609f3-aed3-43c6-b085-263dfb28f009",
+              66.05,
+              32.375
+            ]
+          ]
+        ]
+      ],
+      "removed_drc": [],
+      "apertures": 289,
+      "open_nets": 189,
+      "openings_changed_by_net": {},
+      "reference_zones_byte_identical": {
+        "In1.Cu": true,
+        "In4.Cu": true
+      },
+      "prior_pair_failures": [],
+      "mdc_connected": false
+    },
+    "pth_coupled": {
+      "introduced_drc": [
+        [
+          "clearance",
+          "error",
+          [
+            [
+              "21404021-8810-49cb-bb64-716988cacc22",
+              66.2,
+              31.2
+            ],
+            [
+              "652f2b15-3598-5e31-97d6-be1ad8e16237",
+              65.775,
+              32.0
+            ]
+          ]
+        ],
+        [
+          "clearance",
+          "error",
+          [
+            [
+              "60af8114-0e6c-5b2b-8c26-60153e1c2879",
+              65.4,
+              32.4
+            ],
+            [
+              "652f2b15-3598-5e31-97d6-be1ad8e16237",
+              65.775,
+              32.0
+            ]
+          ]
+        ],
+        [
+          "clearance",
+          "error",
+          [
+            [
+              "652f2b15-3598-5e31-97d6-be1ad8e16237",
+              65.775,
+              32.0
+            ],
+            [
+              "edb36441-5d3a-469b-9efd-147a15c47d13",
+              66.0,
+              32.4
+            ]
+          ]
+        ],
+        [
+          "clearance",
+          "error",
+          [
+            [
+              "af241495-a957-59d4-8d0f-e05103030912",
+              65.4,
+              32.0
+            ],
+            [
+              "d07609f3-aed3-43c6-b085-263dfb28f009",
+              66.05,
+              32.375
+            ]
+          ]
+        ],
+        [
+          "hole_clearance",
+          "error",
+          [
+            [
+              "0ba08366-0987-4e82-8d75-bc2d508b1eb0",
+              65.4,
+              31.6
+            ],
+            [
+              "652f2b15-3598-5e31-97d6-be1ad8e16237",
+              65.775,
+              32.0
+            ]
+          ]
+        ],
+        [
+          "hole_clearance",
+          "error",
+          [
+            [
+              "5c73ccea-03a9-4060-bcce-3cedc67b3bf5",
+              65.4,
+              32.4
+            ],
+            [
+              "652f2b15-3598-5e31-97d6-be1ad8e16237",
+              65.775,
+              32.0
+            ]
+          ]
+        ],
+        [
+          "shorting_items",
+          "error",
+          [
+            [
+              "652f2b15-3598-5e31-97d6-be1ad8e16237",
+              65.775,
+              32.0
+            ],
+            [
+              "8e12e1ec-7e49-4206-bfed-75dbe66d653d",
+              64.95,
+              29.05
+            ]
+          ]
+        ],
+        [
+          "shorting_items",
+          "error",
+          [
+            [
+              "652f2b15-3598-5e31-97d6-be1ad8e16237",
+              65.775,
+              32.0
+            ],
+            [
+              "baf35b38-ece7-43d2-8deb-1bab984e229d",
+              66.9,
+              32.0
+            ]
+          ]
+        ]
+      ],
+      "removed_drc": [],
+      "apertures": 289,
+      "open_nets": 189,
+      "openings_changed_by_net": {},
+      "reference_zones_byte_identical": {
+        "In1.Cu": false,
+        "In4.Cu": false
+      },
+      "prior_pair_failures": [],
+      "mdc_connected": false
+    }
+  }
+}
