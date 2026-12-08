@@ -1,0 +1,6 @@
+SOSPESO  
+C1613.1–L401.2 e C1613.2–GND restano da realizzare. Verificati hash, lock e geometria del padre. Zero chiusure, 289 aperture al checkpoint.
+
+- I tre lock corrispondono al lotto e al padre Git `3830e3d56b9e90a76cfb52eb885e766551efe269`. La prenotazione risulta **In lavorazione** nel riferimento locale `origin/hardware`. Il registro operativo su disco è due commit indietro e la riga del lotto è assente. Il BACKLOG richiede che il supervisore verifichi quella riga prima dell’avvio CAD.
+- Lo SHA-256 del PCB coincide con il manifest LCSC (`8718a38e…`). Le prove archiviate del padre riportano 121 segnalazioni `via_dangling`, 917 coppie di continuità e quattro controlli USB. Il candidato e le verifiche post-refill restano da eseguire.
+- Ho lasciato localmente il [rapporto riproducibile con geometria e punti di ripresa](/home/francesco/.local/state/phoenix-queue/jobs/feature/vdd-logic-c1613-l401-fcu/hardware/phoenix-g1/migration-rk3562/review/vdd-logic-c1613-l401-fcu/README.md). Nessun commit o push.
