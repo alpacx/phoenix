@@ -412,3 +412,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:f018de0c845ec18d -->
 - **I²C0 U10–pull-up · codex-root per IO ed ETH con il referente PWR** · Richiesta aperta, in attesa del titolare. Registrare la sola delega per chiudere almeno uno fra U10.B1–R415.1 e U10.A3–R414.1 entro x59–80 e y22–35 mm su F.Cu, In2.Cu, In3.Cu e B.Cu, con In1/In4 solo refill. Concordare per UUID i soli raccordi e le vie indispensabili e ripristinare nello stesso delta le continuità e i ritorni interessati. Dopo reload verificare saldo di almeno una chiusura, 917+4 controlli, DRC per UUID e XY e capacità aggiunta entro il budget verificato.
+
+<!-- phoenix-coord:458296c6ea7e1bad -->
+- **VDD_GPU R422/C452–C432/C442 · phoenix-server, referente PWR e titolare IO/J3** · Richiesta aperta, in attesa del titolare. Estendere la delega dello stesso lotto alla sola mobilità di C442 e dei suoi due raccordi nella sede nord già riservata su F.Cu, x72,70–76,40 e y4,65–7,25 mm. Tenere fissi J3, C432, fori e rame estraneo. Connettere R422.1 e C452.1 al banco, ricostruire il ramo di compensazione e ripristinare C442.2 a GND nello stesso delta. Dopo refill e reload verificare isolamento, ritorni, 917+4 controlli, DRC per UUID e XY e saldo 289→288.
