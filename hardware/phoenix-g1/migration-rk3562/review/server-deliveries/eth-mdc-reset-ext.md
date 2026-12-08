@@ -1,0 +1,6 @@
+SOSPESO  
+U1.AC1–U5.13 resta aperto. Ripristinato il reset U5.12–R515.2 in copia privata e conservato R514.2–C515.1. Verificate 917 coppie, quattro controlli USB e 121 firme DRC storiche. Zero chiusure nette, con 289 aperture su 189 reti.
+
+- Tre geometrie con lancio MDC sono state respinte dal DRC. Il rame fisso +3V3_PHY limita la riposa del reset e lascia al massimo 0,249609 mm dalla mezzeria MDC al rame estraneo, contro 0,300 mm richiesti. I land fissi escludono una via passante da Ø0,45 mm nella stessa tasca. [Prove e limite geometrico](hardware/phoenix-g1/migration-rk3562/review/eth-mdc-reset-ext/README.md)
+- Il replay da una copia estratta da Git ha riprodotto gli hash dopo ricarica. La variante con il solo reset ripristinato conserva i ritorni GND su In1/In4 e supera la verifica del selettore USB senza nuove firme DRC. [DRC e continuità](hardware/phoenix-g1/migration-rk3562/review/eth-mdc-reset-ext/verification.json) · [USB](hardware/phoenix-g1/migration-rk3562/review/eth-mdc-reset-ext/usb.json)
+- Le evidenze restano locali in `review/eth-mdc-reset-ext`. PCB adottato, registro e lock sono rimasti intatti. Nessun commit o push.

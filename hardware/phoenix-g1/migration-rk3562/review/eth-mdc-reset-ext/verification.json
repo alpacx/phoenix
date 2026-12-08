@@ -1,0 +1,393 @@
+{
+  "parent_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "manifest_sha256": "f0d655603dd0af84291cf25dcc07998140461684946d1e71ff9e97dfc0e130fe",
+  "kicad": "10.0.7",
+  "baseline": [
+    289,
+    189,
+    121,
+    917
+  ],
+  "front_certificate": {
+    "rectangle_mm": [
+      65.0,
+      31.8,
+      65.75,
+      32.2
+    ],
+    "fixed_pad_uuids": {
+      "U5.12": "5c73ccea-03a9-4060-bcce-3cedc67b3bf5",
+      "U5.13": "45d205dd-b90c-47f6-be71-78ac8b7cb519",
+      "U5.14": "0ba08366-0987-4e82-8d75-bc2d508b1eb0",
+      "U5.41": "5b133c03-ce04-49aa-bf82-19339991d435"
+    },
+    "fixed_power_uuid": "f8340131-9a64-4b0a-b9f7-ebd0bf201f6f",
+    "max_reset_center_x_mm": 66.099609,
+    "east_max_distance_to_reset_copper_mm": 0.249609,
+    "other_sides_mm": {
+      "left_U5.41": 0.2,
+      "lower_U5.14": 0.141421,
+      "upper_U5.12": 0.141421
+    },
+    "required_distance_to_foreign_copper_mm": 0.3,
+    "pth_max_distance_to_nearest_foreign_pad_inside_mm": 0.316228,
+    "pth_required_distance_mm": 0.425
+  },
+  "trials": {
+    "power_margin": {
+      "sha256_after_reload": "7bbd8753e6a9e6fe30110c9fd1b3694d684e2145dbb2c1579895f246d5ea0548",
+      "new_drc": [
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1200 mm)",
+          "items": [
+            {
+              "uuid": "1fea0d02-2316-527f-96cb-346ac1fa8348",
+              "pos": {
+                "x": 65.4,
+                "y": 32.0
+              },
+              "description": "Track [ETH_MDC] on F.Cu, length 0.3500 mm"
+            },
+            {
+              "uuid": "e1f1afc5-de2d-597c-a284-611960a1138c",
+              "pos": {
+                "x": 66.069999,
+                "y": 32.354999
+              },
+              "description": "Track [PHY_RESET_N] on F.Cu, length 0.7100 mm"
+            }
+          ]
+        }
+      ],
+      "lost_drc": [],
+      "openings": 289,
+      "open_nets": 189,
+      "opening_delta": {},
+      "failed_prior_pairs": [],
+      "local_status": {
+        "U1.AC1--U5.13": false,
+        "U5.12--R515.2": true,
+        "R514.2--C515.1": true
+      },
+      "ground_zone_records_identical": true
+    },
+    "parallel": {
+      "sha256_after_reload": "262c7d90f9873fdfc750984c235ff98f15e899acb95458fb04d253c97e3b2306",
+      "new_drc": [
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets PHY_RESET_N and +3V3_PHY)",
+          "items": [
+            {
+              "uuid": "b0aafca3-cb23-5959-873f-b1ecc9c8e36f",
+              "pos": {
+                "x": 66.05,
+                "y": 32.375
+              },
+              "description": "Track [PHY_RESET_N] on F.Cu, length 0.2500 mm"
+            },
+            {
+              "uuid": "f8340131-9a64-4b0a-b9f7-ebd0bf201f6f",
+              "pos": {
+                "x": 66.9,
+                "y": 32.52
+              },
+              "description": "Track [+3V3_PHY] on F.Cu, length 0.5200 mm"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0825 mm)",
+          "items": [
+            {
+              "uuid": "4a705014-7895-5e60-bbf7-4a2a5adbb95d",
+              "pos": {
+                "x": 66.3,
+                "y": 31.625
+              },
+              "description": "Track [PHY_RESET_N] on F.Cu, length 0.2500 mm"
+            },
+            {
+              "uuid": "f8340131-9a64-4b0a-b9f7-ebd0bf201f6f",
+              "pos": {
+                "x": 66.9,
+                "y": 32.52
+              },
+              "description": "Track [+3V3_PHY] on F.Cu, length 0.5200 mm"
+            }
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets PHY_RESET_N and +3V3_PHY)",
+          "items": [
+            {
+              "uuid": "39333732-5fe0-56d1-92fe-a173e6117f2a",
+              "pos": {
+                "x": 66.3,
+                "y": 32.375
+              },
+              "description": "Track [PHY_RESET_N] on F.Cu, length 0.7500 mm"
+            },
+            {
+              "uuid": "f8340131-9a64-4b0a-b9f7-ebd0bf201f6f",
+              "pos": {
+                "x": 66.9,
+                "y": 32.52
+              },
+              "description": "Track [+3V3_PHY] on F.Cu, length 0.5200 mm"
+            }
+          ]
+        },
+        {
+          "type": "track_dangling",
+          "description": "Track has unconnected end",
+          "items": [
+            {
+              "uuid": "48bcf36f-0eae-5068-9f1c-de3e1885b59c",
+              "pos": {
+                "x": 65.4,
+                "y": 32.0
+              },
+              "description": "Track [ETH_MDC] on F.Cu, length 0.5000 mm"
+            }
+          ]
+        }
+      ],
+      "lost_drc": [],
+      "openings": 289,
+      "open_nets": 189,
+      "opening_delta": {},
+      "failed_prior_pairs": [],
+      "local_status": {
+        "U1.AC1--U5.13": false,
+        "U5.12--R515.2": true,
+        "R514.2--C515.1": true
+      },
+      "ground_zone_records_identical": true
+    },
+    "chamfer": {
+      "sha256_after_reload": "7e79bfa3b90a9dea936e8076bd358218a4a44b4ec5dad7bfcaa7d3c8e1cc8c76",
+      "new_drc": [
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0915 mm)",
+          "items": [
+            {
+              "uuid": "8b1484f2-8224-50ee-b6e5-36f298723ac2",
+              "pos": {
+                "x": 36.5,
+                "y": 24.5
+              },
+              "description": "Track [ETH_MDC] on F.Cu, length 0.2500 mm"
+            },
+            {
+              "uuid": "f3d8a062-73d0-5d03-bd53-76343e95e844",
+              "pos": {
+                "x": 36.3,
+                "y": 24.05
+              },
+              "description": "Track [ETH_TXD3] on F.Cu, length 0.2828 mm"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1712 mm)",
+          "items": [
+            {
+              "uuid": "ae2713c0-62a1-551a-a989-c124a16bed0b",
+              "pos": {
+                "x": 65.4,
+                "y": 32.0
+              },
+              "description": "Track [ETH_MDC] on F.Cu, length 0.5000 mm"
+            },
+            {
+              "uuid": "cc9903f4-940d-5647-b692-0bf43a6f3f95",
+              "pos": {
+                "x": 66.05,
+                "y": 32.375
+              },
+              "description": "Track [PHY_RESET_N] on F.Cu, length 0.3536 mm"
+            }
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets ETH_TXD3 and ETH_MDC)",
+          "items": [
+            {
+              "uuid": "5a076763-6c79-5e4c-b123-464fd084c344",
+              "pos": {
+                "x": 36.1,
+                "y": 24.25
+              },
+              "description": "Track [ETH_TXD3] on F.Cu, length 0.6000 mm"
+            },
+            {
+              "uuid": "8b1484f2-8224-50ee-b6e5-36f298723ac2",
+              "pos": {
+                "x": 36.5,
+                "y": 24.5
+              },
+              "description": "Track [ETH_MDC] on F.Cu, length 0.2500 mm"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1808 mm)",
+          "items": [
+            {
+              "uuid": "5507334a-8ea0-5ced-b962-5714de3698a1",
+              "pos": {
+                "x": 36.1,
+                "y": 24.85
+              },
+              "description": "Track [ETH_TXD3] on F.Cu, length 0.0707 mm"
+            },
+            {
+              "uuid": "8b1484f2-8224-50ee-b6e5-36f298723ac2",
+              "pos": {
+                "x": 36.5,
+                "y": 24.5
+              },
+              "description": "Track [ETH_MDC] on F.Cu, length 0.2500 mm"
+            }
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets PHY_RESET_N and +3V3_PHY)",
+          "items": [
+            {
+              "uuid": "cc9903f4-940d-5647-b692-0bf43a6f3f95",
+              "pos": {
+                "x": 66.05,
+                "y": 32.375
+              },
+              "description": "Track [PHY_RESET_N] on F.Cu, length 0.3536 mm"
+            },
+            {
+              "uuid": "f8340131-9a64-4b0a-b9f7-ebd0bf201f6f",
+              "pos": {
+                "x": 66.9,
+                "y": 32.52
+              },
+              "description": "Track [+3V3_PHY] on F.Cu, length 0.5200 mm"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1712 mm)",
+          "items": [
+            {
+              "uuid": "75d08b29-2665-5f36-8e88-1e7038b88ac4",
+              "pos": {
+                "x": 66.3,
+                "y": 31.875
+              },
+              "description": "Track [PHY_RESET_N] on F.Cu, length 0.3536 mm"
+            },
+            {
+              "uuid": "ae2713c0-62a1-551a-a989-c124a16bed0b",
+              "pos": {
+                "x": 65.4,
+                "y": 32.0
+              },
+              "description": "Track [ETH_MDC] on F.Cu, length 0.5000 mm"
+            }
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets +3V3_PHY and PHY_RESET_N)",
+          "items": [
+            {
+              "uuid": "f8340131-9a64-4b0a-b9f7-ebd0bf201f6f",
+              "pos": {
+                "x": 66.9,
+                "y": 32.52
+              },
+              "description": "Track [+3V3_PHY] on F.Cu, length 0.5200 mm"
+            },
+            {
+              "uuid": "fc184392-0180-5f04-ae67-27a500fe59d9",
+              "pos": {
+                "x": 66.3,
+                "y": 32.125
+              },
+              "description": "Track [PHY_RESET_N] on F.Cu, length 0.2500 mm"
+            }
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets +3V3_PHY and PHY_RESET_N)",
+          "items": [
+            {
+              "uuid": "bd629004-f2e3-4a6a-abe2-7a2f0c389f47",
+              "pos": {
+                "x": 66.9,
+                "y": 32.0
+              },
+              "description": "Track [+3V3_PHY] on F.Cu, length 0.8062 mm"
+            },
+            {
+              "uuid": "fc184392-0180-5f04-ae67-27a500fe59d9",
+              "pos": {
+                "x": 66.3,
+                "y": 32.125
+              },
+              "description": "Track [PHY_RESET_N] on F.Cu, length 0.2500 mm"
+            }
+          ]
+        },
+        {
+          "type": "track_dangling",
+          "description": "Track has unconnected end",
+          "items": [
+            {
+              "uuid": "ae2713c0-62a1-551a-a989-c124a16bed0b",
+              "pos": {
+                "x": 65.4,
+                "y": 32.0
+              },
+              "description": "Track [ETH_MDC] on F.Cu, length 0.5000 mm"
+            }
+          ]
+        }
+      ],
+      "lost_drc": [],
+      "openings": 289,
+      "open_nets": 189,
+      "opening_delta": {},
+      "failed_prior_pairs": [],
+      "local_status": {
+        "U1.AC1--U5.13": false,
+        "U5.12--R515.2": true,
+        "R514.2--C515.1": true
+      },
+      "ground_zone_records_identical": true
+    },
+    "restored_reset": {
+      "sha256_after_reload": "b3844a953425dff0938346339a5c592d69f9456c8eb5f6b81c7fe1461d76e5e6",
+      "new_drc": [],
+      "lost_drc": [],
+      "openings": 289,
+      "open_nets": 189,
+      "opening_delta": {},
+      "failed_prior_pairs": [],
+      "local_status": {
+        "U1.AC1--U5.13": false,
+        "U5.12--R515.2": true,
+        "R514.2--C515.1": true
+      },
+      "ground_zone_records_identical": true
+    }
+  }
+}
