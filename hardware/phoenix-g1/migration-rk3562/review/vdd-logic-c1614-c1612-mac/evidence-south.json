@@ -1,0 +1,678 @@
+{
+  "parent_c1614_to_c1612": false,
+  "parent_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "parent_opens": 289,
+  "parent_drc": 121,
+  "trials": {
+    "south-cross-at-22-9": {
+      "target_marker": [
+        [
+          "4c270112-7536-4976-884c-7026eed82e25",
+          50.98,
+          22.0
+        ],
+        [
+          "59464fc7-38eb-4196-b403-1c6e6d4b4511",
+          52.89,
+          19.88
+        ]
+      ],
+      "removed_target_marker": true,
+      "sha256": "12283d1afc1ba9b1cd470614128fa148ac26364a2487f08f47e773ffdd98bae8",
+      "added_copper": {
+        "2293425a-8e71-521b-8996-87a5212741ca": [
+          "track",
+          "VDD_LOGIC",
+          2,
+          [
+            53430000,
+            20420000
+          ],
+          [
+            53430000,
+            22020000
+          ],
+          200000
+        ],
+        "97eec74f-56f3-5996-8e24-27ac41797485": [
+          "track",
+          "VDD_LOGIC",
+          2,
+          [
+            50980000,
+            22660000
+          ],
+          [
+            50980000,
+            22000000
+          ],
+          200000
+        ],
+        "af80a8e9-03a3-5794-bcc7-028e27ac45ca": [
+          "track",
+          "VDD_LOGIC",
+          2,
+          [
+            52890000,
+            19880000
+          ],
+          [
+            53430000,
+            20420000
+          ],
+          200000
+        ],
+        "b0639559-d342-5c26-9e48-1674fbace51e": [
+          "track",
+          "VDD_LOGIC",
+          2,
+          [
+            52550000,
+            22900000
+          ],
+          [
+            51220000,
+            22900000
+          ],
+          200000
+        ],
+        "b1a9a090-8343-55fe-9943-419cefe5c5af": [
+          "track",
+          "VDD_LOGIC",
+          2,
+          [
+            53430000,
+            22020000
+          ],
+          [
+            52550000,
+            22900000
+          ],
+          200000
+        ],
+        "d3e7bffa-1cfd-534c-9c1d-d7535cec066b": [
+          "track",
+          "VDD_LOGIC",
+          2,
+          [
+            51220000,
+            22900000
+          ],
+          [
+            50980000,
+            22660000
+          ],
+          200000
+        ]
+      },
+      "length_mm": 5.937594513539338,
+      "width_mm": 0.2,
+      "resistance_mohm_at_35um_20C": 14.623447059059743,
+      "open_joins": 288,
+      "retained_drc_signatures": 121,
+      "missing_drc_signatures": [],
+      "added_drc": [
+        {
+          "description": "Elementi che cortocircuitano (coll VDD_LOGIC e +3V3_IO)",
+          "items": [
+            {
+              "description": "Pista [VDD_LOGIC] su B.Cu, lung. 1.3300 mm",
+              "pos": {
+                "x": 52.55,
+                "y": 22.9
+              },
+              "uuid": "b0639559-d342-5c26-9e48-1674fbace51e"
+            },
+            {
+              "description": "Pista [+3V3_IO] su B.Cu, lung. 0.1414 mm",
+              "pos": {
+                "x": 51.8,
+                "y": 23.3
+              },
+              "uuid": "d56022ab-4893-447d-ae47-cec540eac8cd"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0113 mm)",
+          "items": [
+            {
+              "description": "Via [WIFI_HOST_WAKE] su F.Cu - B.Cu",
+              "pos": {
+                "x": 50.65,
+                "y": 22.725
+              },
+              "uuid": "072d45d2-7ef6-4f97-966c-0f743140c914"
+            },
+            {
+              "description": "Pista [VDD_LOGIC] su B.Cu, lung. 0.6600 mm",
+              "pos": {
+                "x": 50.98,
+                "y": 22.66
+              },
+              "uuid": "97eec74f-56f3-5996-8e24-27ac41797485"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0500 mm)",
+          "items": [
+            {
+              "description": "Pista [+3V3_IO] su B.Cu, lung. 0.4000 mm",
+              "pos": {
+                "x": 51.8,
+                "y": 23.7
+              },
+              "uuid": "a9a6adc7-a2fd-4e0e-8013-5f93dd8b1800"
+            },
+            {
+              "description": "Pista [VDD_LOGIC] su B.Cu, lung. 1.3300 mm",
+              "pos": {
+                "x": 52.55,
+                "y": 22.9
+              },
+              "uuid": "b0639559-d342-5c26-9e48-1674fbace51e"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1300 mm)",
+          "items": [
+            {
+              "description": "Pista [VDD_LOGIC] su B.Cu, lung. 0.3394 mm",
+              "pos": {
+                "x": 51.22,
+                "y": 22.9
+              },
+              "uuid": "d3e7bffa-1cfd-534c-9c1d-d7535cec066b"
+            },
+            {
+              "description": "Pista [+3V3_IO] su B.Cu, lung. 0.9000 mm",
+              "pos": {
+                "x": 51.7,
+                "y": 23.2
+              },
+              "uuid": "d550b80f-333f-44d0-9c2f-8c418eeb56d0"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1700 mm)",
+          "items": [
+            {
+              "description": "Pista [VDD_LOGIC] su B.Cu, lung. 1.6000 mm",
+              "pos": {
+                "x": 53.43,
+                "y": 20.42
+              },
+              "uuid": "2293425a-8e71-521b-8996-87a5212741ca"
+            },
+            {
+              "description": "Via [WIFI_VBAT] su F.Cu - B.Cu",
+              "pos": {
+                "x": 54.0,
+                "y": 20.8
+              },
+              "uuid": "84a79118-2e60-4dcc-b8d2-3dba04081739"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        }
+      ],
+      "previous_pairs": 917,
+      "c1614_to_c1612": true,
+      "usb_selector_pairs": 4,
+      "saved_ground_plane_delta": {
+        "In1.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        },
+        "In4.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        }
+      },
+      "refilled_ground_plane_delta": {
+        "In1.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        },
+        "In4.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        }
+      },
+      "refilled_open_joins": 288,
+      "refilled_base_open_joins": 289,
+      "refilled_added_drc": [
+        [
+          "clearance",
+          "error",
+          [
+            [
+              "072d45d2-7ef6-4f97-966c-0f743140c914",
+              50.65,
+              22.725
+            ],
+            [
+              "97eec74f-56f3-5996-8e24-27ac41797485",
+              50.98,
+              22.66
+            ]
+          ]
+        ],
+        [
+          "clearance",
+          "error",
+          [
+            [
+              "2293425a-8e71-521b-8996-87a5212741ca",
+              53.43,
+              20.42
+            ],
+            [
+              "84a79118-2e60-4dcc-b8d2-3dba04081739",
+              54.0,
+              20.8
+            ]
+          ]
+        ],
+        [
+          "clearance",
+          "error",
+          [
+            [
+              "a9a6adc7-a2fd-4e0e-8013-5f93dd8b1800",
+              51.8,
+              23.7
+            ],
+            [
+              "b0639559-d342-5c26-9e48-1674fbace51e",
+              52.55,
+              22.9
+            ]
+          ]
+        ],
+        [
+          "clearance",
+          "error",
+          [
+            [
+              "d3e7bffa-1cfd-534c-9c1d-d7535cec066b",
+              51.22,
+              22.9
+            ],
+            [
+              "d550b80f-333f-44d0-9c2f-8c418eeb56d0",
+              51.7,
+              23.2
+            ]
+          ]
+        ],
+        [
+          "shorting_items",
+          "error",
+          [
+            [
+              "b0639559-d342-5c26-9e48-1674fbace51e",
+              52.55,
+              22.9
+            ],
+            [
+              "d56022ab-4893-447d-ae47-cec540eac8cd",
+              51.8,
+              23.3
+            ]
+          ]
+        ]
+      ],
+      "refilled_missing_drc": [],
+      "new_route_in4_centerline_covered": 390,
+      "new_route_in4_centerline_samples": 599
+    },
+    "south-cross-at-23-45": {
+      "target_marker": [
+        [
+          "4c270112-7536-4976-884c-7026eed82e25",
+          50.98,
+          22.0
+        ],
+        [
+          "59464fc7-38eb-4196-b403-1c6e6d4b4511",
+          52.89,
+          19.88
+        ]
+      ],
+      "removed_target_marker": true,
+      "sha256": "53eb4b1e941cee57e36b85011db2a2208d7124e981bfa742b1b1f279df81e77e",
+      "added_copper": {
+        "3ca0ce28-1499-5edc-a34a-7825110139e5": [
+          "track",
+          "VDD_LOGIC",
+          2,
+          [
+            53430000,
+            22580000
+          ],
+          [
+            52560000,
+            23450000
+          ],
+          200000
+        ],
+        "3cb8424d-3d30-5df9-95a4-45b6679228f5": [
+          "track",
+          "VDD_LOGIC",
+          2,
+          [
+            51320000,
+            23450000
+          ],
+          [
+            50980000,
+            23110000
+          ],
+          200000
+        ],
+        "44ddaf49-32e3-5f27-b3df-68c97276b86a": [
+          "track",
+          "VDD_LOGIC",
+          2,
+          [
+            53430000,
+            20420000
+          ],
+          [
+            53430000,
+            22580000
+          ],
+          200000
+        ],
+        "57a82472-bf8a-5249-8ac1-0226b45efce8": [
+          "track",
+          "VDD_LOGIC",
+          2,
+          [
+            52890000,
+            19880000
+          ],
+          [
+            53430000,
+            20420000
+          ],
+          200000
+        ],
+        "675c31f7-6703-504a-ba04-2d5c025ecad6": [
+          "track",
+          "VDD_LOGIC",
+          2,
+          [
+            52560000,
+            23450000
+          ],
+          [
+            51320000,
+            23450000
+          ],
+          200000
+        ],
+        "a6277175-c9da-5a72-8e9a-173e9b36b868": [
+          "track",
+          "VDD_LOGIC",
+          2,
+          [
+            50980000,
+            23110000
+          ],
+          [
+            50980000,
+            22000000
+          ],
+          200000
+        ]
+      },
+      "length_mm": 6.9848737341529175,
+      "width_mm": 0.2,
+      "resistance_mohm_at_35um_20C": 17.202746168113755,
+      "open_joins": 288,
+      "retained_drc_signatures": 121,
+      "missing_drc_signatures": [],
+      "added_drc": [
+        {
+          "description": "Elementi che cortocircuitano (coll +3V3_IO e VDD_LOGIC)",
+          "items": [
+            {
+              "description": "Pista [+3V3_IO] su B.Cu, lung. 0.2000 mm",
+              "pos": {
+                "x": 51.7,
+                "y": 24.0
+              },
+              "uuid": "2c40c37f-706c-4626-8ca4-243fff40126e"
+            },
+            {
+              "description": "Pista [VDD_LOGIC] su B.Cu, lung. 1.2400 mm",
+              "pos": {
+                "x": 52.56,
+                "y": 23.45
+              },
+              "uuid": "675c31f7-6703-504a-ba04-2d5c025ecad6"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Elementi che cortocircuitano (coll VDD_LOGIC e +3V3_IO)",
+          "items": [
+            {
+              "description": "Pista [VDD_LOGIC] su B.Cu, lung. 1.2400 mm",
+              "pos": {
+                "x": 52.56,
+                "y": 23.45
+              },
+              "uuid": "675c31f7-6703-504a-ba04-2d5c025ecad6"
+            },
+            {
+              "description": "Pista [+3V3_IO] su B.Cu, lung. 0.1414 mm",
+              "pos": {
+                "x": 51.7,
+                "y": 23.8
+              },
+              "uuid": "a3a274d4-fc39-466e-8f3e-e4602a429f5c"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1666 mm)",
+          "items": [
+            {
+              "description": "Pista [VDD_LOGIC] su B.Cu, lung. 0.4808 mm",
+              "pos": {
+                "x": 51.32,
+                "y": 23.45
+              },
+              "uuid": "3cb8424d-3d30-5df9-95a4-45b6679228f5"
+            },
+            {
+              "description": "Pista [+3V3_IO] su B.Cu, lung. 0.1414 mm",
+              "pos": {
+                "x": 51.7,
+                "y": 23.8
+              },
+              "uuid": "a3a274d4-fc39-466e-8f3e-e4602a429f5c"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1700 mm)",
+          "items": [
+            {
+              "description": "Pista [VDD_LOGIC] su B.Cu, lung. 2.1600 mm",
+              "pos": {
+                "x": 53.43,
+                "y": 20.42
+              },
+              "uuid": "44ddaf49-32e3-5f27-b3df-68c97276b86a"
+            },
+            {
+              "description": "Via [WIFI_VBAT] su F.Cu - B.Cu",
+              "pos": {
+                "x": 54.0,
+                "y": 20.8
+              },
+              "uuid": "84a79118-2e60-4dcc-b8d2-3dba04081739"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1821 mm)",
+          "items": [
+            {
+              "description": "Via [WIFI_HOST_WAKE] su F.Cu - B.Cu",
+              "pos": {
+                "x": 50.65,
+                "y": 22.725
+              },
+              "uuid": "072d45d2-7ef6-4f97-966c-0f743140c914"
+            },
+            {
+              "description": "Pista [VDD_LOGIC] su B.Cu, lung. 0.4808 mm",
+              "pos": {
+                "x": 51.32,
+                "y": 23.45
+              },
+              "uuid": "3cb8424d-3d30-5df9-95a4-45b6679228f5"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        }
+      ],
+      "previous_pairs": 917,
+      "c1614_to_c1612": true,
+      "usb_selector_pairs": 4,
+      "saved_ground_plane_delta": {
+        "In1.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        },
+        "In4.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        }
+      },
+      "refilled_ground_plane_delta": {
+        "In1.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        },
+        "In4.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        }
+      },
+      "refilled_open_joins": 288,
+      "refilled_base_open_joins": 289,
+      "refilled_added_drc": [
+        [
+          "clearance",
+          "error",
+          [
+            [
+              "072d45d2-7ef6-4f97-966c-0f743140c914",
+              50.65,
+              22.725
+            ],
+            [
+              "3cb8424d-3d30-5df9-95a4-45b6679228f5",
+              51.32,
+              23.45
+            ]
+          ]
+        ],
+        [
+          "clearance",
+          "error",
+          [
+            [
+              "3cb8424d-3d30-5df9-95a4-45b6679228f5",
+              51.32,
+              23.45
+            ],
+            [
+              "a3a274d4-fc39-466e-8f3e-e4602a429f5c",
+              51.7,
+              23.8
+            ]
+          ]
+        ],
+        [
+          "clearance",
+          "error",
+          [
+            [
+              "44ddaf49-32e3-5f27-b3df-68c97276b86a",
+              53.43,
+              20.42
+            ],
+            [
+              "84a79118-2e60-4dcc-b8d2-3dba04081739",
+              54.0,
+              20.8
+            ]
+          ]
+        ],
+        [
+          "shorting_items",
+          "error",
+          [
+            [
+              "2c40c37f-706c-4626-8ca4-243fff40126e",
+              51.7,
+              24.0
+            ],
+            [
+              "675c31f7-6703-504a-ba04-2d5c025ecad6",
+              52.56,
+              23.45
+            ]
+          ]
+        ],
+        [
+          "shorting_items",
+          "error",
+          [
+            [
+              "675c31f7-6703-504a-ba04-2d5c025ecad6",
+              52.56,
+              23.45
+            ],
+            [
+              "a3a274d4-fc39-466e-8f3e-e4602a429f5c",
+              51.7,
+              23.8
+            ]
+          ]
+        ]
+      ],
+      "refilled_missing_drc": [],
+      "new_route_in4_centerline_covered": 476,
+      "new_route_in4_centerline_samples": 704
+    }
+  }
+}

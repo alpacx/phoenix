@@ -11,7 +11,9 @@ import uuid
 
 import pcbnew as pcb
 
-source, output = (Path(arg).resolve() for arg in sys.argv[1:])
+source, output = (Path(arg).resolve() for arg in sys.argv[1:3])
+south = sys.argv[3:] == ["--south"]
+assert not sys.argv[3:] or south
 assert not output.is_relative_to(source), "Use a separate directory for the coupons"
 board_name = "phy-joint.kicad_pcb"
 source_board = source / board_name
@@ -23,6 +25,18 @@ trials = {
     "east": (.20, [(53.35, 20.34), (53.35, 21.20), (52.55, 22.00)]),
     "west": (.20, [(52.29, 20.48), (51.55, 20.48), (50.98, 21.05)]),
 }
+if south:
+    trials = {
+        "south-cross-at-22-9": (.20, [
+            (53.43, 20.42), (53.43, 22.02), (52.55, 22.90),
+            (51.22, 22.90), (50.98, 22.66),
+        ]),
+        "south-cross-at-23-45": (.20, [
+            (53.43, 20.42), (53.43, 22.58), (52.56, 23.45),
+            (51.32, 23.45), (50.98, 23.11),
+        ]),
+    }
+south_edge = 23.60 if south else 22.55
 for name, (width, bends) in trials.items():
     folder = output / name
     folder.mkdir(parents=True, exist_ok=True)
@@ -41,7 +55,7 @@ for name, (width, bends) in trials.items():
         x, y = pcb.ToMM(point.x), pcb.ToMM(point.y)
         radius = width / 2
         assert 50.70 <= x - radius <= x + radius <= 53.60
-        assert 19.30 <= y - radius <= y + radius <= 22.55
+        assert 19.30 <= y - radius <= y + radius <= south_edge
     allocated = {}
     for index, (start, end) in enumerate(zip(points, points[1:])):
         track = pcb.PCB_TRACK(board)

@@ -59,3 +59,38 @@ ki_python=/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Ver
   "$p/experiments/phy-power-parallel/runs/eth-cfg-ext-lcsc" "$out" > "$out/evidence.json"
 cmp "$r/evidence.json" "$out/evidence.json"
 ```
+
+## Ripresa verso sud
+
+Due provini aggiungono piste da 0,20 mm su B.Cu nella finestra estesa
+fino a y23,60 mm. Componenti, fori e rame preesistente sono fissi.
+
+| Attraversamento | Lunghezza | Nuove firme DRC prima e dopo refill | Copertura del centro pista su GND In4 | Resistenza stimata a 35 µm e 20 °C |
+|---|---:|---:|---:|---:|
+| y22,90 mm | 5,938 mm | 5 | 390/599 | 14,62 mΩ |
+| y23,45 mm | 6,985 mm | 5 | 476/704 | 17,20 mΩ |
+
+L'estremo a (51,70; 22,30) individuato nella prima prova è una
+giunzione del tronco +3V3_IO. Da lì il rame da 0,50 mm continua
+fino a y24,00 mm e oltre il bordo sud della finestra. Il passaggio
+richiede 0,55 mm fra le mezzerie con clearance da 0,20 mm.
+Il DRC associa i corti rispettivamente al raccordo
+`d56022ab-4893-447d-ae47-cec540eac8cd` e ai raccordi
+`2c40c37f-706c-4626-8ca4-243fff40126e` e
+`a3a274d4-fc39-466e-8f3e-e4602a429f5c`. La via WIFI_HOST_WAKE
+riduce inoltre il margine a 0,0113 e 0,1821 mm nelle due pose,
+rispetto a 0,20 mm richiesti.
+
+Dopo il salvataggio e la ricarica, entrambe le pose conservano
+121 firme DRC per UUID e XY, 917 coppie pregresse e le quattro
+verifiche USB sulla copia composta. La nuova continuità
+C1614.1–C1612.1 riduce le aperture grezze da 289 a 288 in ciascun
+provino. In1 e In4 conservano i poligoni GND anche dopo refill,
+con riferimento locale discontinuo come indicato in tabella.
+I corti e le violazioni di distanza respingono entrambe le pose.
+Saldo adottato zero. Per riprendere serve coordinare un riassetto
+del tronco +3V3_IO o un passaggio su un altro strato. La qualifica
+di corrente, caduta e disaccoppiamento resta aperta.
+
+Per riprodurre le due pose, aggiungere `--south` dopo la directory
+di output nel comando sopra e confrontare con `evidence-south.json`.
