@@ -423,3 +423,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:458296c6ea7e1bad -->
 - **VDD_GPU R422/C452–C432/C442 · phoenix-server, referente PWR e titolare IO/J3** · Richiesta aperta, in attesa del titolare. Estendere la delega dello stesso lotto alla sola mobilità di C442 e dei suoi due raccordi nella sede nord già riservata su F.Cu, x72,70–76,40 e y4,65–7,25 mm. Tenere fissi J3, C432, fori e rame estraneo. Connettere R422.1 e C452.1 al banco, ricostruire il ramo di compensazione e ripristinare C442.2 a GND nello stesso delta. Dopo refill e reload verificare isolamento, ritorni, 917+4 controlli, DRC per UUID e XY e saldo 289→288.
+
+<!-- phoenix-coord:6f1af632bc891efc -->
+- **VDD_GPU R422.1/C452.1–C432.1/C442.1 · phoenix-server, referente PWR e titolare IO/J3** · Richiesta aperta, in attesa del titolare. Estendere la delega dello stesso lotto alla sola mobilità di C442 e dei suoi due raccordi nella finestra F.Cu già riservata x72,70–76,40 y4,65–7,25 mm. Tenere fissi J3, C432, fori e rame estraneo, ricostruire entrambe le connessioni R422–C452 e ripristinare C442.1 al banco e C442.2 a GND. Dopo refill e reload verificare ingombri, isolamento, ritorni, 289→288, 917+4 controlli e DRC per UUID e XY.
