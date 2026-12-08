@@ -1,0 +1,6 @@
+SOSPESO  
+U2.B5 raggiunge L403.2 su +1V1_LPDDR4, mentre U2.D5 resta isolato. Verificati entrambi i fanout DDR, il DRC e il selettore USB. Zero chiusure nette, con 289 aperture su 189 reti.
+
+- **Ovest:** anche escludendo dal modello entrambi i tratti mobili DQ6/DQ7, fra le corone fisse restano 0,200 mm a fronte dei 0,3524 mm necessari. **Est:** il rame GND fisso di U2.C5 completa una barriera continua fino al bordo della finestra. La sola riposa autorizzata dei fanout non può aprire il passaggio.
+- **Verifiche:** hash del padre e due lock del lotto confermati. KiCad 10.0.7 ha riprodotto le 121 firme DRC per UUID e posizione. La copia combinata ha superato 917 verifiche di continuità del layout e quattro del selettore USB. La revisione Mac `c36b49b6` manca dagli oggetti Git locali. La prova geometrica è riproducibile dal checkpoint LCSC.
+- **Consegna locale:** PCB adottato, registro e lock intatti. Nessun commit o push. [Relazione e riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/mem-b5-d5-fanout-rework/hardware/phoenix-g1/migration-rk3562/review/mem-b5-d5-fanout-rework/README.md) · [Esito JSON](/home/francesco/.local/state/phoenix-queue/jobs/feature/mem-b5-d5-fanout-rework/hardware/phoenix-g1/migration-rk3562/review/mem-b5-d5-fanout-rework/verification.json)

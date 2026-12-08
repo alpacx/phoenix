@@ -1,0 +1,309 @@
+{
+  "kicad": "10.0.7",
+  "manifest_sha256": "f0d655603dd0af84291cf25dcc07998140461684946d1e71ff9e97dfc0e130fe",
+  "parent_pcb_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "window_mm": [
+    27.9,
+    2.0,
+    29.7,
+    4.8
+  ],
+  "segments_excluded_from_barrier_model": [
+    "bf243471-71ff-40c5-adf0-6396910af4d0",
+    "47800494-6965-4ff0-bcae-71be21f2fcb4"
+  ],
+  "both_fanouts_verified_on_reloaded_parent": true,
+  "width_mm": 0.2,
+  "optimistic_clearance_mm": 0.0762,
+  "fanout": {
+    "DQ6": {
+      "segment": {
+        "uuid": "bf243471-71ff-40c5-adf0-6396910af4d0",
+        "net": "LPDDR4_DQ6_A",
+        "locked": false,
+        "start_mm": [
+          28.0,
+          3.475
+        ],
+        "end_mm": [
+          28.4,
+          3.8
+        ],
+        "width_mm": 0.1
+      },
+      "fixed_via": [
+        "a565e466-2d94-439a-b635-f4fa52044d2d",
+        [
+          28.4,
+          3.8
+        ],
+        0.225
+      ],
+      "pad_group": [
+        "U2.C4"
+      ]
+    },
+    "DQ7": {
+      "segment": {
+        "uuid": "47800494-6965-4ff0-bcae-71be21f2fcb4",
+        "net": "LPDDR4_DQ7_A",
+        "locked": false,
+        "start_mm": [
+          28.0,
+          2.825
+        ],
+        "end_mm": [
+          28.4,
+          3.15
+        ],
+        "width_mm": 0.1
+      },
+      "fixed_via": [
+        "468f9b90-a47f-495a-a9f5-1ed06b7529c8",
+        [
+          28.4,
+          3.15
+        ],
+        0.225
+      ],
+      "pad_group": [
+        "U2.B4"
+      ]
+    }
+  },
+  "west_cut": {
+    "y_mm": 3.475,
+    "x_intervals_mm": [
+      [
+        27.6738,
+        28.3262,
+        "782bd1bc-f156-405f-a7db-f43b524ce1b7"
+      ],
+      [
+        28.164763013112307,
+        28.63523698688769,
+        "468f9b90-a47f-495a-a9f5-1ed06b7529c8"
+      ],
+      [
+        28.164763013112307,
+        28.63523698688769,
+        "a565e466-2d94-439a-b635-f4fa52044d2d"
+      ],
+      [
+        28.4738,
+        29.1262,
+        "8abe20cb-f759-46de-bc99-2ce2ea9ddf91"
+      ]
+    ],
+    "fixed_via_copper_gap_mm": 0.2,
+    "minimum_channel_mm": 0.3524,
+    "channel_deficit_mm": 0.1524
+  },
+  "east_cut": {
+    "segments": [
+      {
+        "uuid": "fc462761-7011-45b7-8b1f-17b700870164",
+        "net": "GND",
+        "locked": false,
+        "start_mm": [
+          28.9,
+          3.475
+        ],
+        "end_mm": [
+          29.52,
+          2.855
+        ],
+        "width_mm": 0.3
+      },
+      {
+        "uuid": "2b1b4e0d-c346-476c-a79a-c552911c0e69",
+        "net": "GND",
+        "locked": false,
+        "start_mm": [
+          29.52,
+          2.855
+        ],
+        "end_mm": [
+          29.52,
+          2.8
+        ],
+        "width_mm": 0.3
+      },
+      {
+        "uuid": "5b0c085d-c334-48f0-a764-1e63d830ee32",
+        "net": "GND",
+        "locked": false,
+        "start_mm": [
+          30.48,
+          2.855
+        ],
+        "end_mm": [
+          29.52,
+          2.855
+        ],
+        "width_mm": 0.3
+      }
+    ],
+    "fixed_ground_via": [
+      "281d4f37-007c-406e-8621-c6b44da85fee",
+      [
+        29.52,
+        2.8
+      ],
+      0.3
+    ],
+    "clipped_east_x_mm": 29.7
+  },
+  "power": {
+    "source_pad": "L403.2",
+    "B5_group": [
+      "C1646.1",
+      "C1647.1",
+      "C1648.1",
+      "C1649.1",
+      "C1650.1",
+      "C1651.1",
+      "C1652.1",
+      "C1653.1",
+      "C1654.1",
+      "C1655.1",
+      "C1656.1",
+      "C1657.1",
+      "C1658.1",
+      "C1659.1",
+      "C1660.1",
+      "C1661.1",
+      "C1662.1",
+      "C1663.1",
+      "C1664.1",
+      "C1665.1",
+      "C1666.1",
+      "C1667.1",
+      "C1668.1",
+      "C1669.1",
+      "C1670.1",
+      "C1671.1",
+      "C1672.1",
+      "C1673.1",
+      "C1674.1",
+      "C1675.1",
+      "C1676.1",
+      "C1677.1",
+      "C1678.1",
+      "C433.1",
+      "C443.1",
+      "L403.2",
+      "R201.2",
+      "R431.1",
+      "TP7.1",
+      "U2.A4",
+      "U2.A9",
+      "U2.AA10",
+      "U2.AA3",
+      "U2.AA5",
+      "U2.AA8",
+      "U2.AB4",
+      "U2.AB9",
+      "U2.B10",
+      "U2.B3",
+      "U2.B5",
+      "U2.B8",
+      "U2.D1",
+      "U2.D12",
+      "U2.G2",
+      "U2.H1",
+      "U2.H12",
+      "U2.H5",
+      "U2.H8",
+      "U2.K1",
+      "U2.K10",
+      "U2.K12",
+      "U2.N1",
+      "U2.N10",
+      "U2.N12",
+      "U2.R1",
+      "U2.R12",
+      "U2.R5",
+      "U2.R8",
+      "U2.T2",
+      "U2.W1",
+      "U2.W12"
+    ],
+    "D5_group": [
+      "U2.D5"
+    ],
+    "B5_to_source": true,
+    "D5_to_source": false,
+    "B5_to_D5": false,
+    "net_joins_closed": 0
+  },
+  "drc_reloaded_parent": {
+    "violations": {
+      "count": 121,
+      "added": 0,
+      "removed": 0
+    },
+    "remaining_joins": 289,
+    "open_net_counts_match": true
+  },
+  "open_nets": 189,
+  "usb": {
+    "layout_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+    "selector_sha256": "3b39cf42dd30dd5c18a20fcce554d182d98656b10774aeb05a910601d339f05f",
+    "shared_parent_sha256": "02a1533baeddff4eacdbcbc8b6e6ea209aa1dd280f7ff08d73bccf7d0e228c8d",
+    "changed_footprint_poses": [
+      "C1011",
+      "C1305",
+      "C1602",
+      "C1610",
+      "C1614",
+      "C1618",
+      "C1619",
+      "C1622",
+      "C1625",
+      "C1626",
+      "C1629",
+      "C1632",
+      "C1633",
+      "C1645",
+      "C1681",
+      "C1682",
+      "C1683",
+      "C415",
+      "C424",
+      "C433",
+      "C443",
+      "C454",
+      "C512",
+      "C514",
+      "C517",
+      "C8003",
+      "L501",
+      "R1507",
+      "R1602",
+      "R2011",
+      "R2103",
+      "R2104",
+      "R424",
+      "R507",
+      "R508",
+      "R509",
+      "R514",
+      "R521",
+      "R524",
+      "R525",
+      "R526",
+      "R527",
+      "R528",
+      "TP11",
+      "U22",
+      "U23",
+      "U26"
+    ],
+    "validated_layout_pairs": 917,
+    "validated_selector_pairs": 4,
+    "remaining_minimum_joins": 289,
+    "introduced_drc": [],
+    "scope": "Reloaded temporary combined PCB; source boards retained."
+  }
+}
