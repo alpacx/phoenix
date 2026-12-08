@@ -1,0 +1,123 @@
+--- phy-joint.kicad_pcb
++++ west3.kicad_pcb
+@@ -30016,11 +30016,11 @@
+ 	(footprint "Phoenix_Passives:R_0402_1005Metric"
+ 		(layer "F.Cu")
+ 		(uuid "e6c4c22b-35f2-4bc2-8b67-d1d0c7333105")
+-		(at 40.5 37.5)
++		(at 32.9 26.27 -90)
+ 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+ 		(tags "resistor")
+ 		(property "Reference" "R1503"
+-			(at 0 -1.17 0)
++			(at 0 -1.17 270)
+ 			(layer "F.SilkS")
+ 			(hide yes)
+ 			(uuid "a7e33ea4-7ad8-4f4a-bfda-7856a1481730")
+@@ -30032,7 +30032,7 @@
+ 			)
+ 		)
+ 		(property "Value" "120R 1%"
+-			(at 0 1.17 0)
++			(at 0 1.17 270)
+ 			(layer "F.Fab")
+ 			(hide yes)
+ 			(uuid "cd4fed5e-5d39-46f5-8ffe-9db6ddd2857f")
+@@ -30044,7 +30044,7 @@
+ 			)
+ 		)
+ 		(property "Datasheet" ""
+-			(at 0 0 0)
++			(at 0 0 270)
+ 			(layer "F.Fab")
+ 			(hide yes)
+ 			(uuid "451d1576-e329-488e-9b7c-c37c5e23371e")
+@@ -30055,7 +30055,7 @@
+ 			)
+ 		)
+ 		(property "Description" ""
+-			(at 0 0 0)
++			(at 0 0 270)
+ 			(layer "F.Fab")
+ 			(hide yes)
+ 			(uuid "0f274565-dd7b-4f0a-be78-a91068922637")
+@@ -30066,7 +30066,7 @@
+ 			)
+ 		)
+ 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+-			(at 0 0 0)
++			(at 0 0 270)
+ 			(layer "F.SilkS")
+ 			(hide yes)
+ 			(uuid "d6acdaba-9b9b-4c48-98ab-cda7408644ab")
+@@ -30081,24 +30081,24 @@
+ 		(attr smd)
+ 		(duplicate_pad_numbers_are_jumpers no)
+ 		(fp_line
+-			(start -0.153641 -0.38)
+-			(end 0.153641 -0.38)
++			(start -0.153641 0.38)
++			(end 0.153641 0.38)
+ 			(stroke
+ 				(width 0.12)
+ 				(type solid)
+ 			)
+ 			(layer "F.SilkS")
+-			(uuid "028e5c83-9724-4e19-81ee-ef8ac47e0682")
++			(uuid "b7896abd-1813-4352-b826-47a11170dae7")
+ 		)
+ 		(fp_line
+-			(start -0.153641 0.38)
+-			(end 0.153641 0.38)
++			(start -0.153641 -0.38)
++			(end 0.153641 -0.38)
+ 			(stroke
+ 				(width 0.12)
+ 				(type solid)
+ 			)
+ 			(layer "F.SilkS")
+-			(uuid "b7896abd-1813-4352-b826-47a11170dae7")
++			(uuid "028e5c83-9724-4e19-81ee-ef8ac47e0682")
+ 		)
+ 		(fp_rect
+ 			(start -0.93 -0.47)
+@@ -30123,7 +30123,7 @@
+ 			(uuid "9cd03e16-9239-486b-b4e8-e996599ff762")
+ 		)
+ 		(fp_text user "${REFERENCE}"
+-			(at 0 0 0)
++			(at 0 0 270)
+ 			(layer "F.Fab")
+ 			(uuid "81259e3e-193d-4881-9de0-e539c5e9337e")
+ 			(effects
+@@ -30134,7 +30134,7 @@
+ 			)
+ 		)
+ 		(pad "1" smd roundrect
+-			(at -0.51 0)
++			(at -0.51 0 270)
+ 			(size 0.54 0.64)
+ 			(layers "F.Cu" "F.Mask" "F.Paste")
+ 			(roundrect_rratio 0.25)
+@@ -30142,7 +30142,7 @@
+ 			(uuid "6ccd4478-5534-4432-83f5-299ffa31c777")
+ 		)
+ 		(pad "2" smd roundrect
+-			(at 0.51 0)
++			(at 0.51 0 270)
+ 			(size 0.54 0.64)
+ 			(layers "F.Cu" "F.Mask" "F.Paste")
+ 			(roundrect_rratio 0.25)
+@@ -142040,4 +142040,12 @@
+ 		)
+ 	)
+ 	(embedded_fonts no)
++	(segment
++		(start 32.9 26.78)
++		(end 33.34 27.66)
++		(width 0.4)
++		(layer "F.Cu")
++		(net "+1V1_LPDDR4")
++		(uuid "08bc2f86-fda3-50ac-a19a-dd3b99811b87")
++	)
+ )

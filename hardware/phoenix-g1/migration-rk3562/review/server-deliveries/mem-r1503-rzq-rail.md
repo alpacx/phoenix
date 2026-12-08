@@ -1,0 +1,8 @@
+PRONTO  
+R1503.2 raggiunge L403.2 nel candidato, con una chiusura netta da 289 a 288 aperture. R1503.1 resta isolato dal pad 2 e accessibile da nord-ovest. Dopo il reload passano le 917 coppie pregresse, le quattro verifiche USB e tutte le 121 firme DRC per UUID e posizione.
+
+- Provate sei geometrie. La posa diagonale supera il DRC con un raccordo F.Cu da 0,40 mm lungo 0,734 mm, senza nuove vie. I piani di massa In1/In4 sono identici e coprono per intero il nuovo raccordo. [Verifica CAD](hardware/phoenix-g1/migration-rk3562/review/mem-r1503-rzq-rail/verification.json)
+- L’uscita locale di R1503.1 conserva almeno 0,338 mm verso il rame di altre reti. Il collegamento DDR_RZQ a U1.1D4 resta aperto nel perimetro del titolare U1. [Geometrie e riproduzione](hardware/phoenix-g1/migration-rk3562/review/mem-r1503-rzq-rail/README.md)
+- Il replay su KiCad 10.0.7 ARM64 ha rigenerato il candidato byte per byte. SHA-256 padre `8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255`, candidato `82505f4579e38383a50bb3c9c818170434ff49ceb6dbcf2e18f1bc4d5768a890`. [Delta](hardware/phoenix-g1/migration-rk3562/review/mem-r1503-rzq-rail/diagonal.patch) · [Verifica USB](hardware/phoenix-g1/migration-rk3562/review/mem-r1503-rzq-rail/usb.json)
+
+Consegna locale per revisione indipendente. Il PCB adottato conserva 289 aperture. Registro e lock intatti, nessun commit o push. Qualifica elettrica e produttiva ancora aperta.
