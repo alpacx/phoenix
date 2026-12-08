@@ -50,3 +50,45 @@ ki_python=/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Ver
   "$p/experiments/phy-power-parallel/runs/eth-cfg-ext-lcsc" "$out" > "$out/evidence.json"
 cmp "$r/evidence.json" "$out/evidence.json"
 ```
+
+## Ripresa multistrato
+
+Nel rettangolo già prenotato sono state posate tre varianti nel PCB nativo.
+Ciascuna usa una via PTH da 0,45/0,20 mm e raggiunge l'anello della via
+`82312c2d` del rail preesistente presso (25,650; 8,875) mm. Il raccordo
+è largo 0,20 mm. La via decentrata a (27,225; 10,315) mm è comune alle
+varianti In3 e retro. La terza posa mette la via al centro di N3
+(27,200; 9,975 mm) come prova geometrica di via-in-pad.
+
+| Posa | Lunghezza | Nuove firme al reload / dopo refill | Firme pregresse conservate dopo refill | Campioni coperti dopo refill |
+|---|---:|---:|---:|---|
+| Sud, In3.Cu | 2,425 mm | 19 / 15 | 120/121 | In1 0/35, In4 115/209 |
+| Sud, B.Cu | 2,425 mm | 25 / 21 | 120/121 | In1 0/35, In4 115/209 |
+| Centro land, In3.Cu | 1,858 mm | 32 / 28 | 121/121 | In4 105/187 |
+
+Entrambe le pose sud cortocircuitano la via di LPDDR4_A1_B a
+(26,800; 10,300) mm e ne fanno sparire la firma `via_dangling`.
+Il foro di N3 al centro del land evita quel corto, ma viola la
+clearance dallo stesso fanout DDR e dalla via GND a (26,725; 9,625) mm.
+La pista In3 incrocia anche la via GND a (26,370; 9,000) mm.
+Il refill sottrae circa 0,412 mm² di rame da ciascun piano di
+riferimento per le pose sud e 0,468 mm² per la posa nel land.
+
+In ogni coupon ricaricato la continuità N3–L403.2 compare nel modello
+e le aperture passano da 289 a 288. Passano tutte le 917 coppie pregresse
+e le quattro coppie del selettore USB nella copia combinata.
+La stima dei soli tratti nuovi è 4,58–5,97 mΩ con rame da 35 µm a 20 °C,
+esclusa la resistenza della via. Le tre pose sono respinte per DRC e
+per i disimpegni sui ritorni. La posa nel land richiederebbe inoltre
+qualifica CAM della via riempita e ricoperta. Il margine di
+alimentazione al carico e il timing DDR restano da verificare.
+Saldo idoneo e adottato pari a zero.
+
+Per proseguire serve un perimetro che consenta un nuovo accesso a N3
+oppure il riposizionamento dei raccordi GND e del fanout A1_B, con
+ripristino documentato dei ritorni. La consegna include UUID,
+coordinate, delta DRC e SHA-256 prima e dopo refill.
+
+Per riprodurre le tre pose multistrato si usa il comando precedente con
+l'opzione finale `--multilayer`, confrontando l'output con
+`multilayer-evidence.json`.

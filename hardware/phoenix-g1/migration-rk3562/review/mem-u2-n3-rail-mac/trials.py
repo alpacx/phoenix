@@ -1,4 +1,4 @@
-"""Replay three native F.Cu coupons against the adopted LCSC checkpoint."""
+"""Replay native U2.N3 coupons against the adopted LCSC checkpoint."""
 from collections import Counter
 import hashlib
 import json
@@ -11,7 +11,8 @@ import uuid
 
 import pcbnew as pcb
 
-source, output = (Path(arg).resolve() for arg in sys.argv[1:])
+source, output = (Path(arg).resolve() for arg in sys.argv[1:3])
+multilayer = sys.argv[3:] == ["--multilayer"]
 assert not output.is_relative_to(source), "Use a separate directory for the coupons"
 board_name = "phy-joint.kicad_pcb"
 source_board = source / board_name
@@ -23,6 +24,17 @@ trials = {
     "south-offset": (.20, [(26.825, 10.35), (26.625, 10.35)]),
     "north-offset": (.20, [(27.20, 9.40), (26.825, 9.025), (26.15, 9.025)]),
 }
+# A single PTH transition to the existing rail via, with F.Cu at N3.
+via_sites = {
+    "south-in3": ((27.225, 10.315), pcb.In3_Cu),
+    "south-back": ((27.225, 10.315), pcb.B_Cu),
+    "land-in3": ((27.200, 9.975), pcb.In3_Cu),
+}
+if multilayer:
+    trials = {name: (.20, []) for name in via_sites}
+def point(x, y):
+    return pcb.VECTOR2I(pcb.FromMM(x), pcb.FromMM(y))
+
 for name, (width, bends) in trials.items():
     folder = output / name
     folder.mkdir(parents=True, exist_ok=True)
@@ -38,16 +50,38 @@ for name, (width, bends) in trials.items():
     points = [first.GetPosition(), *(
         pcb.VECTOR2I(pcb.FromMM(x), pcb.FromMM(y)) for x, y in bends
     ), last.GetStart()]
-    for point in points:
-        x, y = pcb.ToMM(point.x), pcb.ToMM(point.y)
-        radius = width / 2
-        assert 25.55 <= x - radius <= x + radius <= 28.85
-        assert 8.85 <= y - radius <= y + radius <= 10.55
+    layers = [pcb.F_Cu] * (len(points) - 1)
     allocated = {}
-    for index, (start, end) in enumerate(zip(points, points[1:])):
+    if multilayer:
+        site, layer = via_sites[name]
+        via = pcb.PCB_VIA(board)
+        via.SetPosition(point(*site))
+        via.SetViaType(pcb.VIATYPE_THROUGH)
+        via.SetLayerPair(pcb.F_Cu, pcb.B_Cu)
+        via.SetWidth(pcb.FromMM(.45))
+        via.SetDrill(pcb.FromMM(.20))
+        via.SetNet(first.GetNet())
+        assert 25.775 <= site[0] <= 27.225
+        assert 9.075 <= site[1] <= 10.325
+        board.Add(via)
+        allocated[via.m_Uuid.AsString()] = str(
+            uuid.uuid5(uuid.NAMESPACE_URL, f"phoenix/MEM-U2-N3-RAIL-MAC/{name}/via")
+        )
+        rail_via = tracks["82312c2d-47cd-4acf-8dfa-b2c72bf50ac0"]
+        assert rail_via.GetNetname() == first.GetNetname()
+        points = [first.GetPosition(), via.GetPosition(), point(25.65, 8.95)]
+        layers = [pcb.F_Cu, layer]
+    for location in points:
+        x, y = pcb.ToMM(location.x), pcb.ToMM(location.y)
+        radius = width / 2
+        assert 25.55 <= round(x - radius, 6) <= round(x + radius, 6) <= (27.45 if multilayer else 28.85)
+        assert 8.85 <= round(y - radius, 6) <= round(y + radius, 6) <= 10.55
+    for index, (start, end, layer) in enumerate(zip(points, points[1:], layers)):
+        if start == end:
+            continue
         track = pcb.PCB_TRACK(board)
         track.SetNet(first.GetNet())
-        track.SetLayer(pcb.F_Cu)
+        track.SetLayer(layer)
         track.SetWidth(pcb.FromMM(width))
         track.SetStart(start)
         track.SetEnd(end)
@@ -150,13 +184,18 @@ for name in trials:
     new_tracks = copper(board)
     assert all(new_tracks[key] == value for key, value in parent_tracks.items())
     added = sorted(new_tracks.keys() - parent_tracks.keys())
-    assert len(added) == len(trials[name][1]) + 1
-    assert all(new_tracks[key][:3] == ("track", "+1V1_LPDDR4", pcb.F_Cu) for key in added)
+    assert all(new_tracks[key][1] == "+1V1_LPDDR4" for key in added)
+    if multilayer:
+        assert len(added) == (2 if name.startswith("land") else 3)
+    else:
+        assert len(added) == len(trials[name][1]) + 1
+        assert all(new_tracks[key][:3] == ("track", "+1V1_LPDDR4", pcb.F_Cu) for key in added)
     added_ids = set(added)
-    route = [t for t in board.GetTracks() if t.m_Uuid.AsString() in added_ids]
-    plane = ground(board, pcb.In1_Cu)
+    route = [t for t in board.GetTracks() if t.m_Uuid.AsString() in added_ids and not isinstance(t, pcb.PCB_VIA)]
     covered, samples = 0, 0
     for track in route:
+        reference = pcb.In4_Cu if track.GetLayer() in (pcb.B_Cu, pcb.In3_Cu) else pcb.In1_Cu
+        plane = ground(board, reference)
         start, end = track.GetStart(), track.GetEnd()
         steps = max(1, round(pcb.ToMM(track.GetLength()) / .01))
         for index in range(steps + 1):
@@ -224,4 +263,24 @@ for name in trials:
         "new_route_in1_centerline_covered": covered,
         "new_route_in1_centerline_samples": samples,
     }
+    if multilayer:
+        trial = evidence["trials"][name]
+        trial["refilled_sha256"] = hashlib.sha256((folder / "refill" / board_name).read_bytes()).hexdigest()
+        trial["refilled_reference_coverage"] = {}
+        refilled_plane_cache = {layer: ground(refilled_board, layer) for layer in (pcb.In1_Cu, pcb.In4_Cu)}
+        for track in route:
+            reference = pcb.In1_Cu if track.GetLayer() == pcb.F_Cu else pcb.In4_Cu
+            plane = refilled_plane_cache[reference]
+            start, end = track.GetStart(), track.GetEnd()
+            steps = max(1, round(pcb.ToMM(track.GetLength()) / .01))
+            coverage = trial["refilled_reference_coverage"].setdefault(board.GetLayerName(reference), [0, 0])
+            for index in range(steps + 1):
+                fraction = index / steps
+                coverage[0] += plane.Contains(pcb.VECTOR2I(
+                    round(start.x + fraction * (end.x - start.x)),
+                    round(start.y + fraction * (end.y - start.y)),
+                ))
+                coverage[1] += 1
+        trial["saved_reference_centerline_covered"] = trial.pop("new_route_in1_centerline_covered")
+        trial["saved_reference_centerline_samples"] = trial.pop("new_route_in1_centerline_samples")
 print(json.dumps(evidence, indent=2), flush=True)
