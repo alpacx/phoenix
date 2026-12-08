@@ -1,0 +1,6 @@
+SOSPESO  
+R422.1–C452.1 e R422.2–C452.2 ripristinati in due copie di prova, con i pad 1 collegati al banco C432.1–C442.1. Dopo refill e reload, verificate 917 coppie pregresse e 4 verifiche USB per posa. Aperture da 289 a 288 nelle copie, zero chiusure ammissibili.
+
+- Entrambe le pose conservano le 121 firme DRC per UUID e coordinate, i ritorni di C432.2 e C442.2 e i riferimenti In1/In4. Le pose aggiungono rispettivamente 5 e 7 violazioni, fra cui corti VDD_GPU–VDD_GPU_COM e sovrapposizioni con C442.
+- Considerando la finestra prenotata come limite dei courtyard, la verifica geometrica esclude il piazzamento con C442 fisso anche variando le rotazioni. Restano aperti VDD_GPU_COM verso U4.8 e VDD_GPU verso L402.2.
+- Il replay da archivio pulito ha riprodotto gli hash delle due copie con KiCad 10.0.7. Procedura, delta per UUID e verifiche sono salvati localmente. PCB adottato, registro e lock sono rimasti intatti. Nessun commit o push. [Relazione e riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/gpu-r422-c452-banco-nord/hardware/phoenix-g1/migration-rk3562/review/gpu-r422-c452-banco-nord/README.md) · [Dati di verifica](/home/francesco/.local/state/phoenix-queue/jobs/feature/gpu-r422-c452-banco-nord/hardware/phoenix-g1/migration-rk3562/review/gpu-r422-c452-banco-nord/verification.json)
