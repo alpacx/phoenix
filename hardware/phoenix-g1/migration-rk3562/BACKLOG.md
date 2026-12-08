@@ -364,3 +364,8 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:3d830a0a8a21a299 -->
 - **I²C0 U10–pull-up, codex-root per IO ed ETH con il referente PWR** · Richiesta aperta, in attesa del titolare. Registrare la sola delega U10–pull-up entro x59–80 y22–35 mm su F.Cu, In2.Cu, In3.Cu e B.Cu, con In1/In4 solo refill. Identificare per UUID gli eventuali raccordi e via mobili. Chiudere almeno uno dei due rami e ripristinare nello stesso delta le continuità e i ritorni toccati. Dopo reload verificare saldo, DRC, continuità verso U4 e budget di capacità.
+
+<!-- phoenix-coord:5acdd41fa43f15ee -->
+- **VDD_GPU R422/C452 verso C432/C442, phoenix-server con il referente PWR e il titolare IO/J3** · Richiesta aperta, in attesa del titolare. Estendere la delega alla sola mobilità di C442 e dei suoi due raccordi nella sede nord già riservata su F.Cu, x72,70–76,40 y4,65–7,25 mm. Tenere fissi J3, C432, fori e rame estraneo. Ricostruire entrambe le connessioni R422–C452, il ramo C442.1 e il ritorno C442.2. Dopo refill e reload verificare separazione delle reti, ingombri, ritorni, 917+4 controlli, DRC per UUID e XY e una chiusura netta.
+<!-- phoenix-coord:f25f9abca7ca1f6f -->
+- **+1V1_LPDDR4 U2.G2–F3, codex-mac con codex-root per il fanout DDR** · Richiesta aperta, in attesa del titolare. Consentire nella finestra F.Cu già provata, x25,95–27,55 y5,05–6,50 mm, la riposa dei soli raccordi DQ3_A e GND G3 identificati per UUID, con land, fori e passivi fissi. Riunire G2–F3 e ripristinare DQ3_A e G3 nello stesso delta. Dopo refill e reload verificare continuità fino a L403.2, ritorni DDR, 917+4 controlli, DRC per UUID e XY e saldo 289→288.
