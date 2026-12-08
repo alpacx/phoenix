@@ -1,0 +1,32 @@
+via (25.05, 30.35) 0.45 0.2 ['F.Cu', 'B.Cu']
+via (35.9, 19.175) 0.45 0.2 ['F.Cu', 'B.Cu']
+via (31.075, 21.425) 0.45 0.2 ['F.Cu', 'B.Cu']
+pads {"R1814.1": {"xy": [23.25, 32.24], "shape": "roundrect", "size": [0.54, 0.64], "layer": "F.Cu"}, "U21.5": {"xy": [24.68, 27.87], "shape": "oval", "size": [0.364, 1.742], "layer": "F.Cu"}, "U1.N2": {"xy": [37.0, 19.5], "shape": "circle", "size": [0.25, 0.25], "layer": "F.Cu"}}
+plan vs board coordinate deviations [('In3.Cu', (33.6, 19.625), (33.175, 19.625), (33.6, 19.625), (33.174999, 19.625)), ('In3.Cu', (33.175, 19.625), (33.15, 19.65), (33.174999, 19.625), (33.15, 19.65)), ('In3.Cu', (32.35, 20.375), (32.3, 20.425), (32.35, 20.375), (32.299999, 20.425)), ('In3.Cu', (32.3, 20.425), (32.275, 20.425), (32.299999, 20.425), (32.275, 20.425))]
+launch (36.85, 19.375) pad_center_offset_mm=0.195256 circle_overlap_mm=0.029744
+raccordo F.Cu length=1.632843 gap=0.851000 batch10=0.851000 batch9=0.000000 parent_only=0.000000 batch10_only=0.000000 transition=0.850000 transition_old=0.000000 preexisting_outside_transition=0.000000 edge_minus=0.827431 edge_plus=0.827431 unique=9.000000 raw=9.000000 already_batch9=0.000000
+raccordo In2.Cu length=11.420637 gap=0.851000 batch10=0.851000 batch9=0.000000 parent_only=0.000000 batch10_only=0.000000 transition=0.850000 transition_old=0.000000 preexisting_outside_transition=0.000000 edge_minus=0.827431 edge_plus=0.827431 unique=21.000000 raw=21.000000 already_batch9=0.000000
+raccordo In3.Cu length=5.756981 gap=1.732163 batch10=1.732163 batch9=0.849943 parent_only=0.000000 batch10_only=0.000000 transition=0.881141 transition_old=0.000000 preexisting_outside_transition=0.849943 edge_minus=1.716290 edge_plus=1.915010 unique=30.000000 raw=30.000000 already_batch9=0.000000
+resto F.Cu length=5.172706 gap=0.000000 batch10=0.000000 batch9=0.000000 parent_only=0.000000 batch10_only=0.000000 transition=0.000000 transition_old=0.000000 preexisting_outside_transition=0.000000 edge_minus=0.000000 edge_plus=0.000000 unique=60.000000 raw=60.000000 already_batch9=60.000000
+duplicate endpoints []
+ordered gaps by segment
+raccordo F.Cu [(36.3255, 19.175), (35.9, 19.175)] [0.607343, 1.032843] 0.425500 prev_overlap_mm 0.000000
+raccordo In3.Cu [(35.9, 19.175), (35.65, 19.175)] [1.032843, 1.282843] 0.250000 prev_overlap_mm 0.000000
+raccordo In3.Cu [(35.65, 19.175), (35.575, 19.25)] [1.282843, 1.388909] 0.106066 prev_overlap_mm 0.000000
+raccordo In3.Cu [(35.575, 19.25), (35.55, 19.25)] [1.388909, 1.413909] 0.025000 prev_overlap_mm 0.000000
+raccordo In3.Cu [(35.55, 19.25), (35.525, 19.275)] [1.413909, 1.449264] 0.035355 prev_overlap_mm 0.000000
+raccordo In3.Cu [(35.525, 19.275), (35.5, 19.275)] [1.449264, 1.474264] 0.025000 prev_overlap_mm 0.000000
+raccordo In3.Cu [(35.5, 19.275), (35.489183, 19.285817)] [1.474264, 1.489562] 0.015298 prev_overlap_mm 0.000000
+raccordo In3.Cu [(35.149971, 19.325), (34.300028, 19.325)] [1.845004, 2.694947] 0.849943 prev_overlap_mm 0.849943
+raccordo In3.Cu [(31.375874, 21.124126), (31.075, 21.425)] [6.364323, 6.789823] 0.425500 prev_overlap_mm 0.000000
+raccordo In2.Cu [(31.075, 21.425), (30.774126, 21.725874)] [6.789823, 7.215323] 0.425500 prev_overlap_mm 0.000000
+raccordo In2.Cu [(25.350874, 30.049126), (25.05, 30.35)] [17.78496, 18.21046] 0.425500 prev_overlap_mm 0.000000
+raccordo F.Cu [(25.05, 30.35), (24.6245, 30.35)] [18.21046, 18.63596] 0.425500 prev_overlap_mm 0.000000
+historical ordered length 18.810459941122588
+flank voids not under centerline, on In3
+flank 1 [(35.475, 19.2), (35.45, 19.2)] 0.025000 batch9_overlap_mm=0.000000
+flank 1 [(33.481173, 19.525), (33.358826, 19.525)] 0.122348 batch9_overlap_mm=0.122348
+trunk splice (24.275, 30.35) tip (24.45, 30.35) separation_mm=0.175000 copper_overlap_mm=0.025000
+path U1.N2 -> R1814.1 sum_track_axes_mm=21.335409 preexisting_mm=2.524949
+path U1.N2 -> U21.5 sum_track_axes_mm=21.458216 preexisting_mm=2.647756
+terminal plane points {'R1814.1': True, 'U21.5': True, 'U1.N2': True}

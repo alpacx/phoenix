@@ -1,0 +1,162 @@
+{
+  "parent_checkpoint": "layout-batch13.json",
+  "parent_sha256": "c0f5cbd0d09839608ac64f4faee5bc33324c5e2d9c1dd30c5398b45004ef4d90",
+  "adopted": false,
+  "display_groups_from_reloaded_pcb": {
+    "U1.N3": [
+      "R1812.1",
+      "U1.N3",
+      "U21.3"
+    ],
+    "U1.T3": [
+      "R1811.1",
+      "U1.T3",
+      "U21.2"
+    ],
+    "U1.N2": [
+      "R1814.1",
+      "U1.N2",
+      "U21.5"
+    ],
+    "U1.N1": [
+      "R1813.1",
+      "U1.N1",
+      "U21.4"
+    ]
+  },
+  "alternate_adjacent_net": "ETH_RESET_GPIO_N",
+  "endpoint_pair": [
+    "U1.T2",
+    "R515.1"
+  ],
+  "width_mm": 0.2,
+  "grid_mm": 0.025,
+  "margin_mm": 3,
+  "via_guard_mm": 0.55,
+  "baseline": {
+    "result": "no_path",
+    "F_reachable_cells": [
+      629,
+      1609
+    ],
+    "reachable_via_cells": [
+      0,
+      0
+    ]
+  },
+  "isolated_target_relief": {
+    "result": "no_path",
+    "F_reachable_cells": [
+      629,
+      47064
+    ],
+    "reachable_via_cells": [
+      0,
+      3276
+    ],
+    "temporarily_removed_phy_reset": [
+      "3f6fe7d4-75e4-45a3-8b76-3fc9890c29cc",
+      "9d3bc171-155c-421c-a359-1654077529d4"
+    ]
+  },
+  "footprint_movements": {
+    "R515": {
+      "result": "no_path",
+      "F_reachable_cells": [
+        629,
+        1617
+      ],
+      "reachable_via_cells": [
+        0,
+        0
+      ],
+      "sampled_copper_and_courtyard_passes": 17,
+      "center_old_mm": [
+        70,
+        30
+      ],
+      "center_test_mm": [
+        70,
+        29.75
+      ],
+      "layer": "F.Cu"
+    },
+    "C1603": {
+      "result": "no_path",
+      "F_reachable_cells": [
+        629,
+        1609
+      ],
+      "reachable_via_cells": [
+        0,
+        0
+      ],
+      "sampled_copper_and_courtyard_passes": 24,
+      "center_old_mm": [
+        36,
+        20
+      ],
+      "center_test_mm": [
+        35.625,
+        20.225
+      ],
+      "layer": "B.Cu"
+    }
+  },
+  "combined_optimistic_relief": {
+    "result": "no_path",
+    "F_reachable_cells": [
+      4074,
+      47064
+    ],
+    "reachable_via_cells": [
+      0,
+      3276
+    ],
+    "c1603_moved": true,
+    "removed_prefixes": [
+      "00dea52d",
+      "00ec06eb",
+      "057d1fe0",
+      "0832c84c",
+      "1507ffb5",
+      "1a5e67ab",
+      "31d20a9b",
+      "4327882d",
+      "43e67379",
+      "453c102e",
+      "4cc5ec68",
+      "4d87a10f",
+      "57b778cd",
+      "58c45159",
+      "5b6eed60",
+      "5bf3455d",
+      "696daa04",
+      "6d0de896",
+      "76fdfc9a",
+      "77f76300",
+      "78fc7c80",
+      "79549c29",
+      "870dfb2b",
+      "9ebe205a",
+      "a771efca",
+      "b4883a36",
+      "bd9f0fd2",
+      "c55991d4",
+      "d69b1db1",
+      "d7445fcc",
+      "db9f0566",
+      "de03bf04",
+      "e6594ac2",
+      "e799098b",
+      "edbf8c0d",
+      "f3cd40a1",
+      "fa056d39",
+      "ff04ba3e",
+      "3f6fe7d4",
+      "9d3bc171"
+    ],
+    "kept_ground_and_lcd_mosi": true
+  },
+  "scope": "The reloaded PCB already connects the four display groups shown. The neighboring Ethernet-reset net has an isolated target escape with two temporary releases. Its SoC end still has no reachable through-via after moving C1603 and opening local portions of VDD_CPU, VDD_GPU and EXP_GPIO1. The PCB itself was unmodified."
+}

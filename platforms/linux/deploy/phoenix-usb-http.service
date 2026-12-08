@@ -1,0 +1,22 @@
+[Unit]
+Description=Phoenix USB HTTP redirect to HTTPS
+
+[Service]
+User=phoenix-web
+Group=phoenix-web
+WorkingDirectory=/opt/phoenix
+ExecStart=/opt/phoenix/bin/phoenix usb-redirect
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_UNIX AF_INET
+CapabilityBoundingSet=
+RestrictSUIDSGID=true
+LockPersonality=true

@@ -1,0 +1,44 @@
+{
+  "parent_checkpoint": "layout-batch4.json",
+  "parent_sha256": "1d85a8580428da643fd7b39c7b855a985a4c1fea3b6b5c6587e11f6ea7395457",
+  "method": "place_passive.py on temporary copies, radius-limited single-component search, default copper clearances",
+  "trials": [
+    {
+      "pads": [
+        "R2104.1",
+        "J3.35"
+      ],
+      "net": "EXP_SPI_CS1_N",
+      "radius_mm": 2,
+      "grid_mm": 0.2,
+      "layers": "F.Cu",
+      "poses_clear": 0,
+      "poses_routed": 0
+    },
+    {
+      "pads": [
+        "C415.1",
+        "U4.48"
+      ],
+      "net": "PMIC_1V8D",
+      "radius_mm": 2,
+      "grid_mm": 0.125,
+      "layers": "both sides",
+      "poses_clear": 391,
+      "poses_routed": 16
+    },
+    {
+      "pads": [
+        "C414.1",
+        "U4.44"
+      ],
+      "net": "PMIC_1V8A",
+      "radius_mm": 1.75,
+      "grid_mm": 0.125,
+      "layers": "both sides",
+      "poses_clear": 632,
+      "poses_routed": 12
+    }
+  ],
+  "result": "No candidate route. For PMIC pins, do not infer exhaustion of all mechanically admissible poses from the nearest-first sample."
+}

@@ -1,0 +1,66 @@
+{
+  "status": "ETHERNET_CLOCK_PLACEMENT_CONNECTED",
+  "sha256": "020edab4e6b70aae84e17b68239702302858653b3055a705a06a92be3c12ef39",
+  "source_sha256": "b3fff654f5c1e62b68511c09fc4f431de5b30ae184ffa45e69ceef5a2a39cc44",
+  "checks": [
+    {
+      "from": "C520.1",
+      "to": "Y501.1",
+      "connected": true
+    },
+    {
+      "from": "C521.1",
+      "to": "Y501.3",
+      "connected": true
+    },
+    {
+      "from": "C520.2",
+      "to": "U20.2",
+      "connected": true
+    },
+    {
+      "from": "C521.2",
+      "to": "U20.2",
+      "connected": true
+    }
+  ],
+  "new_violations": [],
+  "assembly_ready": false,
+  "moved_refs_mm": {
+    "C1014": [
+      62,
+      36
+    ],
+    "U23": [
+      75.5,
+      25.5
+    ],
+    "L501": [
+      57.4,
+      30.8
+    ],
+    "Y501": [
+      57.75,
+      34.8
+    ],
+    "C520": [
+      60.5,
+      35.0
+    ],
+    "C521": [
+      57.0,
+      37.25
+    ]
+  },
+  "limitations": [
+    "L501 on front; switching loop and primary power routing remain open. C1014 and U23 moved to back; CPU decoupling and ESD paths unqualified.",
+    "Crystal loading, drive, frequency and PHY clock-pin connections remain unqualified."
+  ],
+  "preservation": {
+    "existing_pad_instances_preserved": 2006,
+    "existing_tracks_vias_preserved": 5426,
+    "explicitly_replaced_copper": {},
+    "added_tracks_vias": 48,
+    "existing_connected_pad_groups_preserved": 63
+  }
+}

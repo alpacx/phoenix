@@ -1,0 +1,85 @@
+{
+  "parent_checkpoint": "layout-batch10.json",
+  "parent_sha256": "1fe6896052b0771863760eadd5e8562b5b30747fc8ce7b2e832145d4bc7fabf4",
+  "net": "EXP_GPIO3",
+  "terminals": [
+    "U1.L2",
+    "J3.30"
+  ],
+  "routing_grid_mm": 0.025,
+  "width_mm": 0.2,
+  "via_guard_mm": 0.55,
+  "margin_mm": 8,
+  "launch_repack": {
+    "removed_track_prefixes": [
+      "5f41d518",
+      "a5725b50",
+      "e9ab9573"
+    ],
+    "result": "no_path",
+    "reachable_via_sites": {
+      "soc": 15,
+      "connector": 39540
+    }
+  },
+  "closest_inner_layer_frontiers": {
+    "layer": "In2.Cu",
+    "from_mm": [
+      34.8,
+      15.58
+    ],
+    "to_mm": [
+      34.55,
+      13.08
+    ],
+    "distance_mm": 2.5124689053,
+    "crossings": [
+      {
+        "type": "PCB_TRACK",
+        "net": "EMMC_D0",
+        "uuid": "53535aa0-ff55-4a98-9cc7-bad4ee403056",
+        "xy": [
+          34.8,
+          13.4
+        ],
+        "pad": null
+      },
+      {
+        "type": "PCB_TRACK",
+        "net": "EMMC_D0",
+        "uuid": "77b081d0-83f8-431d-8176-1eb988f066b3",
+        "xy": [
+          34.2,
+          16.6
+        ],
+        "pad": null
+      }
+    ]
+  },
+  "emmc_branch_removed": {
+    "result": "path",
+    "length_mm": 48.836,
+    "vias_mm": [
+      [
+        35.825,
+        18.405
+      ],
+      [
+        48.9,
+        5.155
+      ],
+      [
+        69.05,
+        3.13
+      ]
+    ],
+    "emmc_d0_restore": {
+      "result": "no_path",
+      "src": 249,
+      "dst": 2414
+    }
+  },
+  "result": "rejected",
+  "scope": "Temporary routing only. EMMC_D0 cannot be restored on its original layer within the tested 5 mm window. The accepted PCB is unchanged.",
+  "assembly_ready": false
+}

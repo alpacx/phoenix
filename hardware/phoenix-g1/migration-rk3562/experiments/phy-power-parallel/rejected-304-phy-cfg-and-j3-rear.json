@@ -1,0 +1,113 @@
+{
+  "parent_checkpoint": "layout-batch4.json",
+  "parent_sha256": "1d85a8580428da643fd7b39c7b855a985a4c1fea3b6b5c6587e11f6ea7395457",
+  "remaining_minimum_joins": 304,
+  "passive_trials": [
+    {
+      "ref": "R527",
+      "target": "U5.32",
+      "radius_mm": 2.5,
+      "poses_clear": 1,
+      "poses_tried": 1
+    },
+    {
+      "ref": "R2104",
+      "target": "J3.35",
+      "side": "B.Cu",
+      "radius_mm": 3,
+      "poses_clear": 186,
+      "poses_tried": 18
+    }
+  ],
+  "fine_grid_attempts": [
+    {
+      "net": "ETH_MDIO",
+      "a": "e73e18ec-ce57-4b7e-930a-23dba11eccd1",
+      "b": "d8ac6b47-f8b1-41d3-81a1-6564dd92f55a",
+      "attempts": [
+        {
+          "opts": "--grid .025 --guard .45 --margin 3",
+          "result": "no_path"
+        }
+      ]
+    },
+    {
+      "net": "ETH_MDIO",
+      "a": "d8ac6b47-f8b1-41d3-81a1-6564dd92f55a",
+      "b": "0ba08366-0987-4e82-8d75-bc2d508b1eb0",
+      "attempts": [
+        {
+          "opts": "--grid .025 --guard .45 --margin 3",
+          "result": "no_path"
+        }
+      ]
+    },
+    {
+      "net": "EXP_SPI_CS1_N",
+      "a": "bf2899a9-7aba-4f84-9298-00ccc567dee6",
+      "b": "8555a404-5239-4bcd-ac2d-31f027111621",
+      "attempts": [
+        {
+          "opts": "--grid .025 --guard .45 --margin 3",
+          "result": "no_path"
+        }
+      ]
+    },
+    {
+      "net": "EXP_SPI_CS1_N",
+      "a": "8555a404-5239-4bcd-ac2d-31f027111621",
+      "b": "cf0fd0d0-72ce-401a-b4e2-727678f40d7e",
+      "attempts": [
+        {
+          "opts": "--grid .025 --guard .45 --margin 3",
+          "result": "no_path"
+        }
+      ]
+    },
+    {
+      "net": "PMIC_1V8D",
+      "a": "76eaf0fd-6b7b-46b7-9f17-368dda260a1f",
+      "b": "2ab588e7-cdcc-4f69-bc58-c59220296137",
+      "attempts": [
+        {
+          "opts": "--grid .025 --guard .45 --margin 3",
+          "result": "no_path"
+        }
+      ]
+    },
+    {
+      "net": "ETH_MDC",
+      "a": "25f32623-d177-42c9-bb60-54a162d191b5",
+      "b": "45d205dd-b90c-47f6-be71-78ac8b7cb519",
+      "attempts": [
+        {
+          "opts": "--grid .025 --guard .45 --margin 3",
+          "result": "no_path"
+        }
+      ]
+    },
+    {
+      "net": "PMIC_1V8A",
+      "a": "94fef2df-4df4-4d77-81e7-c1a2947e27e5",
+      "b": "f0fcef7e-7336-4e83-920f-9a2f4fe2ed06",
+      "attempts": [
+        {
+          "opts": "--grid .025 --guard .45 --margin 3",
+          "result": "blocked_endpoint"
+        }
+      ]
+    },
+    {
+      "net": "PHY_CFG_EXT",
+      "a": "ace9bfb7-a29f-45bf-a17e-83a06fa3827d",
+      "b": "c681cf80-a76d-4271-9d09-6de4e7cb6e8a",
+      "attempts": [
+        {
+          "opts": "--grid .025 --guard .45 --margin 3",
+          "result": "no_path"
+        }
+      ]
+    }
+  ],
+  "result": "No routes accepted. Passive samples were bounded. PCB remains at the parent hash."
+}

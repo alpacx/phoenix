@@ -1,0 +1,220 @@
+{
+  "parent_checkpoint": "layout-batch7.json",
+  "parent_sha256": "72caf1e589a58c4388c1a7002f96f0ce32db6c42a9396b8df7dec40698f4f240",
+  "terminal": "U1.AG15",
+  "adopted": false,
+  "scope": "Ablation of the local EXP_SPI_CLK launch to test reachability of the existing near-side ground-via groups. Signal track dimensions and via process preserved in the subsequent restoration screen.",
+  "baseline_frontiers": {
+    "result": "no_path",
+    "src": 39,
+    "dst": 15954,
+    "from_a": {
+      "layer_cells": {
+        "F": 56,
+        "In1": 0,
+        "In2": 0,
+        "In3": 0,
+        "In4": 0,
+        "B": 0
+      },
+      "via_cells": 0,
+      "sites_mm": []
+    },
+    "from_b": {
+      "layer_cells": {
+        "F": 32215,
+        "In1": 0,
+        "In2": 0,
+        "In3": 0,
+        "In4": 0,
+        "B": 0
+      },
+      "via_cells": 0,
+      "sites_mm": []
+    },
+    "border": {}
+  },
+  "ground_ablation": [
+    {
+      "removed": [
+        "39eb05d7",
+        "273233db",
+        "8e6a4fa0",
+        "1e7042c6"
+      ],
+      "route": {
+        "result": "path",
+        "net": "GND",
+        "a": "U1.AG15",
+        "b": "7f5ccf14-18c1-4c70-ad35-6f5b154d77a9",
+        "width": 0.2,
+        "clearance": 0.2,
+        "lpddr_clearance": 0.0762,
+        "guard": 0.7,
+        "grid": 0.025,
+        "cost": 1.259,
+        "length_mm": 1.259,
+        "vias": [],
+        "segments": [
+          [
+            "F.Cu",
+            [
+              43.35,
+              26.625
+            ],
+            [
+              43.225,
+              26.75
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              43.225,
+              26.75
+            ],
+            [
+              43.2,
+              26.75
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              43.2,
+              26.75
+            ],
+            [
+              43.0,
+              26.95
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              43.0,
+              26.95
+            ],
+            [
+              42.8,
+              26.95
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              42.8,
+              26.95
+            ],
+            [
+              42.575,
+              27.175
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              42.575,
+              27.175
+            ],
+            [
+              42.425,
+              27.175
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              42.425,
+              27.175
+            ],
+            [
+              42.35,
+              27.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "removed": [
+        "39eb05d7",
+        "273233db",
+        "8e6a4fa0"
+      ],
+      "route": {
+        "result": "no_path",
+        "src": 189,
+        "dst": 16037
+      }
+    },
+    {
+      "removed": [
+        "39eb05d7",
+        "273233db"
+      ],
+      "route": {
+        "result": "no_path",
+        "src": 189,
+        "dst": 16037
+      }
+    },
+    {
+      "removed": [
+        "39eb05d7"
+      ],
+      "route": {
+        "result": "no_path",
+        "src": 189,
+        "dst": 15954
+      }
+    }
+  ],
+  "spi_restoration": {
+    "initial": {
+      "result": "no_path",
+      "src": 82,
+      "dst": 1824
+    },
+    "alternatives": {
+      "clk-0.45-0.45": {
+        "result": "no_path",
+        "src": 82,
+        "dst": 1824
+      },
+      "clk-0.45-0.5": {
+        "result": "no_path",
+        "src": 82,
+        "dst": 1824
+      },
+      "clk-0.6-0.425": {
+        "result": "no_path",
+        "src": 82,
+        "dst": 2227
+      }
+    }
+  },
+  "result": "The ground path reaches an existing via only when the SPI_CLK via is removed. In the screened region the clock cannot be restored at its existing widths with either tested through-via diameter while preserving the ground path.",
+  "clock_first_trials": {
+    "clock-first-0.45-0.45": {
+      "result": "no_path",
+      "src": 82,
+      "dst": 2227
+    },
+    "clock-first-0.45-0.7": {
+      "result": "no_path",
+      "src": 82,
+      "dst": 2227
+    },
+    "clock-first-0.6-0.45": {
+      "result": "no_path",
+      "src": 82,
+      "dst": 2227
+    },
+    "clock-first-0.6-0.7": {
+      "result": "no_path",
+      "src": 82,
+      "dst": 2227
+    }
+  }
+}

@@ -1,0 +1,10 @@
+[Unit]
+Description=Recover interrupted Phoenix application update
+Before=phoenix.service phoenix-control.service phoenix-update.service
+ConditionPathExists=/etc/phoenix/updates.json
+
+[Service]
+Type=oneshot
+RemainAfterExit=true
+ExecStart=/opt/phoenix-bootstrap/bin/phoenix update recover
+UMask=0077

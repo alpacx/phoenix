@@ -1,0 +1,227 @@
+{
+  "parent_sha256": "1fe6896052b0771863760eadd5e8562b5b30747fc8ce7b2e832145d4bc7fabf4",
+  "board_sha256": "32e3a14ece767288b65216d05329e4d06f148bbb75ea2bcc7218c0b8ac62dcd1",
+  "open_joins": 297,
+  "open_nets": 193,
+  "verified_pairs": 909,
+  "drc_signature_count": 121,
+  "preservation": {
+    "existing_pad_instances_preserved": 2008,
+    "existing_tracks_vias_preserved": 8629,
+    "explicitly_replaced_copper": {
+      "2a97fc07-2a80-4190-b0f1-613587ad123e": [
+        "GND",
+        0,
+        44300000,
+        21950000,
+        43650000,
+        21950000,
+        300000,
+        null
+      ],
+      "5f94c633-3904-4f93-9643-e4825a446078": [
+        "GND",
+        0,
+        43650000,
+        21950000,
+        43650000,
+        21300000,
+        300000,
+        null
+      ]
+    },
+    "added_tracks_vias": 3,
+    "existing_connected_pad_groups_preserved": 136
+  },
+  "new_pad_pair": [
+    "U1.1L8",
+    "U1.1M9"
+  ],
+  "protected_ground_pads": [
+    "U1.1K9",
+    "U1.1L9",
+    "U1.1L10"
+  ],
+  "plane_difference": {
+    "In1.Cu": {
+      "lost_mm2": 0,
+      "gained_mm2": 0
+    },
+    "In4.Cu": {
+      "lost_mm2": 0,
+      "gained_mm2": 0
+    }
+  },
+  "new_copper_reference": {
+    "GND": {
+      "copper_mm": 1.1684177335182824,
+      "projected_area_mm2": 0.4187294561015,
+      "uncovered_area_mm2": 0.0
+    },
+    "VDDA0V9_IMAGE": {
+      "copper_mm": 0.9443331144334591,
+      "projected_area_mm2": 0.220352070713,
+      "uncovered_area_mm2": 0.0
+    }
+  },
+  "pad_contact_geometry": {
+    "U1.1K9": {
+      "center_offset_mm": 0.0,
+      "clipped_copper_contact_chord_mm": 0.25,
+      "track_center_mm": [
+        43.65,
+        21.3
+      ]
+    },
+    "U1.1L9": {
+      "center_offset_mm": 0.09899494936611666,
+      "clipped_copper_contact_chord_mm": 0.24824781376845262,
+      "track_center_mm": [
+        43.72,
+        21.88
+      ]
+    },
+    "U1.1L10": {
+      "center_offset_mm": 0.0,
+      "clipped_copper_contact_chord_mm": 0.25,
+      "track_center_mm": [
+        44.3,
+        21.95
+      ]
+    },
+    "U1.1L8": {
+      "center_offset_mm": 0.0,
+      "clipped_copper_contact_chord_mm": 0.2,
+      "track_center_mm": [
+        43.0,
+        21.95
+      ]
+    },
+    "U1.1M9": {
+      "center_offset_mm": 0.09192388155425119,
+      "clipped_copper_contact_chord_mm": 0.1976247639777923,
+      "track_center_mm": [
+        43.715,
+        22.535
+      ]
+    }
+  },
+  "foreign_copper_clearances": [
+    {
+      "uuid": "2e6c9919-066e-4b26-a486-4e6060e23ec2",
+      "net": "GND",
+      "nearest": {
+        "foreign copper": {
+          "lower_bound_mm": 0.209619,
+          "neighbor_uuid": "704fe537-52a6-4448-afb6-954eecf99c56",
+          "neighbor_net": "VDDA0V9_IMAGE"
+        },
+        "U1 pad": {
+          "lower_bound_mm": 0.370317,
+          "neighbor_uuid": "6eedea92-d4d8-4e60-a87f-28927144e04c",
+          "neighbor_net": "VDD_LOGIC"
+        }
+      }
+    },
+    {
+      "uuid": "79ba451e-7f0a-4ea2-bb31-7e577f040037",
+      "net": "GND",
+      "nearest": {
+        "foreign copper": {
+          "lower_bound_mm": 0.209619,
+          "neighbor_uuid": "704fe537-52a6-4448-afb6-954eecf99c56",
+          "neighbor_net": "VDDA0V9_IMAGE"
+        },
+        "U1 pad": {
+          "lower_bound_mm": 0.370317,
+          "neighbor_uuid": "6eedea92-d4d8-4e60-a87f-28927144e04c",
+          "neighbor_net": "VDD_LOGIC"
+        }
+      }
+    },
+    {
+      "uuid": "05544467-b8f0-4292-a180-e636c624ed04",
+      "net": "VDDA0V9_IMAGE",
+      "nearest": {
+        "foreign copper": {
+          "lower_bound_mm": 0.272586,
+          "neighbor_uuid": "e8d1d728-c5d3-4706-aa3d-7ef32401d73b",
+          "neighbor_net": "VCCA1V8_IMAGE"
+        },
+        "U1 pad": {
+          "lower_bound_mm": 0.228982,
+          "neighbor_uuid": "5e20de0d-a9cc-406e-8c2e-c28d540fa116",
+          "neighbor_net": "GND"
+        }
+      }
+    },
+    {
+      "uuid": "704fe537-52a6-4448-afb6-954eecf99c56",
+      "net": "VDDA0V9_IMAGE",
+      "nearest": {
+        "foreign copper": {
+          "lower_bound_mm": 0.208614,
+          "neighbor_uuid": "e8d1d728-c5d3-4706-aa3d-7ef32401d73b",
+          "neighbor_net": "VCCA1V8_IMAGE"
+        },
+        "U1 pad": {
+          "lower_bound_mm": 0.135624,
+          "neighbor_uuid": "5e20de0d-a9cc-406e-8c2e-c28d540fa116",
+          "neighbor_net": "GND"
+        }
+      }
+    },
+    {
+      "uuid": "f35b408e-150a-4a59-861a-8e886371a4dd",
+      "net": "VDDA0V9_IMAGE",
+      "nearest": {
+        "foreign copper": {
+          "lower_bound_mm": 0.213154,
+          "neighbor_uuid": "395250c4-4aaf-4e0b-af25-9405fd6bf66f",
+          "neighbor_net": "VCCA1V8_IMAGE"
+        },
+        "U1 pad": {
+          "lower_bound_mm": 0.228982,
+          "neighbor_uuid": "5e20de0d-a9cc-406e-8c2e-c28d540fa116",
+          "neighbor_net": "GND"
+        }
+      }
+    }
+  ],
+  "ground_restoration": [
+    [
+      "F.Cu",
+      [
+        43.72,
+        21.88
+      ],
+      [
+        44.3,
+        21.95
+      ]
+    ],
+    [
+      "F.Cu",
+      [
+        43.65,
+        21.3
+      ],
+      [
+        43.72,
+        21.88
+      ]
+    ]
+  ],
+  "cut_test": {
+    "removed": [
+      "05544467-b8f0-4292-a180-e636c624ed04",
+      "704fe537-52a6-4448-afb6-954eecf99c56",
+      "f35b408e-150a-4a59-861a-8e886371a4dd"
+    ],
+    "broken_pair": [
+      "U1.1L8",
+      "U1.1M9"
+    ],
+    "previous_verified_pairs": 908
+  }
+}

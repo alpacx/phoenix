@@ -1,0 +1,376 @@
+{
+  "parent_checkpoint": "layout-batch11.json",
+  "parent_sha256": "32e3a14ece767288b65216d05329e4d06f148bbb75ea2bcc7218c0b8ac62dcd1",
+  "candidates": {
+    "ground_d25_e25": {
+      "new_ground_bridge_mm": 0.5,
+      "new_ground_width_mm": 0.2,
+      "temporarily_removed_ddr_segments": [
+        "05b1e227-c277-45d8-a182-2e0054e25bbb",
+        "1a0fe9e3-2264-4745-9ebf-584c0bb10b49",
+        "208b41d4-85d2-4bc2-931c-a948de41ae03",
+        "2f5f1766-534d-4a93-8993-2a2b341eb486",
+        "462607a5-2056-4fa5-9466-8776f13c6df0",
+        "5b65536e-281e-4498-a058-20b0e72c1b43",
+        "778cefc6-04f1-4f32-9b18-deee81ae54e7",
+        "7a2d6648-e187-49f0-8a47-781945ab43e0",
+        "812d38b4-874d-4a0f-9027-986aed0f839e",
+        "874a522b-f68d-4f1f-bceb-4218205e0081",
+        "a4656dcd-0370-4ff5-8be2-413c5b443323",
+        "ae41b79c-ac60-47cf-8c25-1fbce89aee85",
+        "de91128f-21b5-4df1-9e0b-39e0be68de03",
+        "e0f7632c-373c-40d1-b37f-a2f8f9f4d2fb",
+        "e25cc94c-701f-4a41-bbf5-7e6aa88f34a8",
+        "f573258e-4673-4d47-95ad-0c62b7150e63",
+        "f5d45971-c84e-4bcc-814c-28a5b399e258"
+      ],
+      "restoration": {
+        "result": "no_path",
+        "src": 5254,
+        "dst": 6309
+      },
+      "closest_ddr_frontiers_mm": {
+        "from": [
+          48.715,
+          15.265
+        ],
+        "to": [
+          48.285,
+          15.265
+        ],
+        "distance": 0.43
+      },
+      "alternative_barrel_sites": [
+        {
+          "guard": 0.45,
+          "count": 0,
+          "selected": []
+        },
+        {
+          "guard": 0.35,
+          "count": 0,
+          "selected": []
+        },
+        {
+          "guard": 0.0,
+          "count": 0,
+          "selected": []
+        }
+      ]
+    },
+    "vdda0v9_pmu_m11_m13": {
+      "radiating_geometry": {
+        "base": {
+          "result": "no_path",
+          "src": 668,
+          "dst": 912
+        },
+        "top": {
+          "result": "no_path",
+          "src": 917,
+          "dst": 912
+        },
+        "bottom": {
+          "result": "no_path",
+          "src": 847,
+          "dst": 1098
+        },
+        "duo": {
+          "result": "path",
+          "length_mm": 1.107,
+          "width": 0.2,
+          "vias": []
+        }
+      },
+      "width_preserving_local_routes": [
+        {
+          "open_joins": 296,
+          "new_violations": [
+            {
+              "description": "Elementi che cortocircuitano (coll GND e +3V3_PMU)",
+              "items": [
+                {
+                  "description": "Pista [GND] su F.Cu, lung. 0.4500 mm",
+                  "pos": {
+                    "x": 45.05,
+                    "y": 21.3
+                  },
+                  "uuid": "53ca2622-81cf-4a50-91d3-f31e6038d764"
+                },
+                {
+                  "description": "Pista [+3V3_PMU] su F.Cu, lung. 0.4300 mm",
+                  "pos": {
+                    "x": 45.06,
+                    "y": 21.74
+                  },
+                  "uuid": "84b323b4-cf7f-4c94-9918-8cd95352678b"
+                }
+              ],
+              "severity": "error",
+              "type": "shorting_items"
+            },
+            {
+              "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0375 mm)",
+              "items": [
+                {
+                  "description": "Pista [GND] su F.Cu, lung. 0.4500 mm",
+                  "pos": {
+                    "x": 45.7,
+                    "y": 21.3
+                  },
+                  "uuid": "5614505e-e4ee-423d-a26a-54b972ad8f0d"
+                },
+                {
+                  "description": "Pista [+3V3_PMU] su F.Cu, lung. 0.4300 mm",
+                  "pos": {
+                    "x": 45.06,
+                    "y": 21.74
+                  },
+                  "uuid": "84b323b4-cf7f-4c94-9918-8cd95352678b"
+                }
+              ],
+              "severity": "error",
+              "type": "clearance"
+            }
+          ],
+          "geometry": {
+            "VDDA0V9_PMU": {
+              "width_mm": 0.2,
+              "points_mm": [
+                [
+                  44.95,
+                  22.6
+                ],
+                [
+                  45.02,
+                  22.44
+                ],
+                [
+                  45.26,
+                  22.293
+                ],
+                [
+                  45.94,
+                  22.293
+                ],
+                [
+                  46.18,
+                  22.44
+                ],
+                [
+                  46.25,
+                  22.6
+                ]
+              ]
+            },
+            "GND": {
+              "width_mm": 0.5,
+              "points_mm": [
+                [
+                  45.6,
+                  22.852
+                ],
+                [
+                  45.6,
+                  23.25
+                ]
+              ]
+            },
+            "+3V3_PMU": {
+              "width_mm": 0.5,
+              "points_mm": [
+                [
+                  45.06,
+                  21.74
+                ],
+                [
+                  45.49,
+                  21.74
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "open_joins": 296,
+          "new_violations": [
+            {
+              "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0871 mm)",
+              "items": [
+                {
+                  "description": "Pista [VDD_LOGIC] su F.Cu, lung. 0.6500 mm",
+                  "pos": {
+                    "x": 44.95,
+                    "y": 20.65
+                  },
+                  "uuid": "4ffbc8fb-a055-4326-a3ac-97dbe7bdd6d8"
+                },
+                {
+                  "description": "Pista [GND] su F.Cu, lung. 0.4588 mm",
+                  "pos": {
+                    "x": 45.82,
+                    "y": 21.14
+                  },
+                  "uuid": "670762ed-0e07-4b7a-94c1-270a6fdb9476"
+                }
+              ],
+              "severity": "error",
+              "type": "clearance"
+            },
+            {
+              "description": "Elementi che cortocircuitano (coll GND e VDD_LOGIC)",
+              "items": [
+                {
+                  "description": "Pista [GND] su F.Cu, lung. 0.3700 mm",
+                  "pos": {
+                    "x": 45.09,
+                    "y": 21.078
+                  },
+                  "uuid": "3e9ece9b-fed1-4c52-bc8b-43dc648b51ee"
+                },
+                {
+                  "description": "Pista [VDD_LOGIC] su F.Cu, lung. 0.6500 mm",
+                  "pos": {
+                    "x": 44.95,
+                    "y": 20.65
+                  },
+                  "uuid": "4ffbc8fb-a055-4326-a3ac-97dbe7bdd6d8"
+                }
+              ],
+              "severity": "error",
+              "type": "shorting_items"
+            },
+            {
+              "description": "Elementi che cortocircuitano (coll GND e VDD_LOGIC)",
+              "items": [
+                {
+                  "description": "Pista [GND] su F.Cu, lung. 0.1410 mm",
+                  "pos": {
+                    "x": 44.95,
+                    "y": 21.095
+                  },
+                  "uuid": "187e1e3f-ae24-4a01-8809-af01db6044fb"
+                },
+                {
+                  "description": "Pista [VDD_LOGIC] su F.Cu, lung. 0.6500 mm",
+                  "pos": {
+                    "x": 44.95,
+                    "y": 20.65
+                  },
+                  "uuid": "4ffbc8fb-a055-4326-a3ac-97dbe7bdd6d8"
+                }
+              ],
+              "severity": "error",
+              "type": "shorting_items"
+            }
+          ],
+          "geometry": {
+            "VDDA0V9_PMU": {
+              "width_mm": 0.2,
+              "points_mm": [
+                [
+                  44.95,
+                  22.6
+                ],
+                [
+                  45.02,
+                  22.44
+                ],
+                [
+                  45.26,
+                  22.293
+                ],
+                [
+                  45.94,
+                  22.293
+                ],
+                [
+                  46.18,
+                  22.44
+                ],
+                [
+                  46.25,
+                  22.6
+                ]
+              ]
+            },
+            "GND": {
+              "width_mm": 0.4,
+              "points_mm": [
+                [
+                  44.95,
+                  21.095
+                ],
+                [
+                  45.09,
+                  21.078
+                ],
+                [
+                  45.46,
+                  21.078
+                ],
+                [
+                  45.6,
+                  21.095
+                ],
+                [
+                  45.82,
+                  21.14
+                ],
+                [
+                  46.25,
+                  21.3
+                ]
+              ]
+            },
+            "+3V3_PMU": {
+              "width_mm": 0.5,
+              "points_mm": [
+                [
+                  45.06,
+                  21.74
+                ],
+                [
+                  45.49,
+                  21.74
+                ]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "u2_y8_supply_crossing": {
+      "power_after_ground_ablation": {
+        "result": "path",
+        "length_mm": 0.5,
+        "width": 0.35,
+        "vias": []
+      },
+      "ground_restore": {
+        "ab": {
+          "result": "no_path",
+          "src": 144,
+          "dst": 33991
+        },
+        "v": {
+          "result": "no_path",
+          "src": 144,
+          "dst": 41731
+        },
+        "w": {
+          "result": "no_path",
+          "src": 144,
+          "dst": 36725
+        },
+        "stitch": {
+          "result": "no_path",
+          "src": 144,
+          "dst": 34788
+        }
+      }
+    }
+  },
+  "result": "not_adopted",
+  "assembly_ready": false
+}

@@ -1,0 +1,222 @@
+{
+  "parent_sha256": "72caf1e589a58c4388c1a7002f96f0ce32db6c42a9396b8df7dec40698f4f240",
+  "board_sha256": "fd775e58e28a3e900c2bdaef2cd67b38f5b8b1910d39bd8c25a106ab74a90d40",
+  "drc_signature_count": 121,
+  "open_joins": 300,
+  "verified_pairs": 906,
+  "preservation": {
+    "existing_pad_instances_preserved": 2008,
+    "existing_tracks_vias_preserved": 8540,
+    "explicitly_replaced_copper": {
+      "354d5b9b-b3d0-4861-b930-1f35726353d9": [
+        "LPDDR4_DQ3_A",
+        0,
+        40000000,
+        14500000,
+        40000000,
+        14650000,
+        76200,
+        null
+      ],
+      "5bbc61c5-9bf8-475e-9c74-ffa76a832d7d": [
+        "LPDDR4_DQ3_A",
+        0,
+        40000000,
+        14650000,
+        40000000,
+        14650000,
+        450000,
+        200000
+      ],
+      "6694d2c6-bf0a-4166-a565-a6b05f26e14b": [
+        "GND",
+        0,
+        40500000,
+        14600000,
+        40500000,
+        14950000,
+        200000,
+        null
+      ],
+      "ddeeb572-162c-430c-8e45-8ff1320c4d07": [
+        "GND",
+        0,
+        40500000,
+        14950000,
+        40500000,
+        14950000,
+        450000,
+        200000
+      ]
+    },
+    "added_tracks_vias": 5,
+    "existing_connected_pad_groups_preserved": 135
+  },
+  "repositioned": {
+    "354d5b9b-b3d0-4861-b930-1f35726353d9": {
+      "net": "LPDDR4_DQ3_A",
+      "before_mm": [
+        40.0,
+        14.5
+      ],
+      "after_mm": [
+        40.0,
+        14.5
+      ],
+      "width_mm": 0.0762,
+      "length_before_mm": 0.15,
+      "length_after_mm": 0.1499996232028601
+    },
+    "5bbc61c5-9bf8-475e-9c74-ffa76a832d7d": {
+      "net": "LPDDR4_DQ3_A",
+      "before_mm": [
+        40.0,
+        14.65
+      ],
+      "after_mm": [
+        40.03,
+        14.646969
+      ],
+      "diameter_mm": 0.45,
+      "drill_mm": 0.2,
+      "shift_mm": 0.03015272725641911
+    },
+    "6694d2c6-bf0a-4166-a565-a6b05f26e14b": {
+      "net": "GND",
+      "before_mm": [
+        40.5,
+        14.6
+      ],
+      "after_mm": [
+        40.5,
+        14.6
+      ],
+      "width_mm": 0.2,
+      "length_before_mm": 0.35,
+      "length_after_mm": 0.375532954612508
+    },
+    "ddeeb572-162c-430c-8e45-8ff1320c4d07": {
+      "net": "GND",
+      "before_mm": [
+        40.5,
+        14.95
+      ],
+      "after_mm": [
+        40.52,
+        14.975
+      ],
+      "diameter_mm": 0.45,
+      "drill_mm": 0.2,
+      "shift_mm": 0.032015621187164243
+    }
+  },
+  "ground_fill_difference": {
+    "In1.Cu": {
+      "lost_mm2": 0.02125310474,
+      "gained_mm2": 0.0212530881625,
+      "outline_count": 1
+    },
+    "In4.Cu": {
+      "lost_mm2": 0.02125310474,
+      "gained_mm2": 0.0212530881625,
+      "outline_count": 1
+    }
+  },
+  "copper_reference": {
+    "old_dq3_stub": {
+      "length_mm": 0.15,
+      "area_mm2": 0.016016654552,
+      "uncovered_mm2": 0.016016654552
+    },
+    "new_dq3_stub": {
+      "length_mm": 0.1499996232028601,
+      "area_mm2": 0.016016573414,
+      "uncovered_mm2": 0.016016573414
+    },
+    "new_gnd": {
+      "length_mm": 0.9411085795608808,
+      "area_mm2": 0.2195440991885,
+      "uncovered_mm2": 1.0655575e-06
+    }
+  },
+  "closest_foreign_hole_clearance": {
+    "mm_lower_bound": 0.252889,
+    "net": "LPDDR4_DQ3_A",
+    "uuid": "5bbc61c5-9bf8-475e-9c74-ffa76a832d7d"
+  },
+  "reused_gnd_via": "ddeeb572-162c-430c-8e45-8ff1320c4d07",
+  "cut_test": {
+    "removed": [
+      "a2cc01d7-5a70-45b7-a410-f9f5e9b2c4ca",
+      "c88fd861-2341-4499-b611-074bdfd2e2a0",
+      "d643ae66-7a62-44bd-8580-b4d78aff6840",
+      "d8eabe19-6878-4121-9423-3d74a331a60c",
+      "ead9aefa-71ca-4b1c-9ed9-fe53633bc6a5"
+    ],
+    "broken_pair": [
+      "U1.C7",
+      "U1.C9"
+    ],
+    "parent_pairs_preserved": 905
+  },
+  "via_return_samples": {
+    "changed_via_centers_nm": [
+      [
+        40000000,
+        14650000
+      ],
+      [
+        40030000,
+        14646969
+      ],
+      [
+        40500000,
+        14950000
+      ],
+      [
+        40520000,
+        14975000
+      ]
+    ],
+    "samples_by_net_and_layer": {
+      "LPDDR4_A2_A F.Cu": {
+        "sampled": 42,
+        "lost": 0,
+        "gained": 0,
+        "lost_in_same_rail_antipad": 0,
+        "lost_examples": []
+      },
+      "LPDDR4_DM0_A F.Cu": {
+        "sampled": 42,
+        "lost": 0,
+        "gained": 0,
+        "lost_in_same_rail_antipad": 0,
+        "lost_examples": []
+      },
+      "LPDDR4_DQ7_A F.Cu": {
+        "sampled": 71,
+        "lost": 0,
+        "gained": 0,
+        "lost_in_same_rail_antipad": 0,
+        "lost_examples": []
+      },
+      "LPDDR4_DQS0P_A F.Cu": {
+        "sampled": 42,
+        "lost": 0,
+        "gained": 0,
+        "lost_in_same_rail_antipad": 0,
+        "lost_examples": []
+      }
+    },
+    "sample_pitch_mm": 0.012,
+    "via_window_radius_mm": 1.0,
+    "scope": "Center and edges of unchanged straight copper only. Local ground-fill comparison; no field or impedance simulation."
+  },
+  "existing_copper_projection": {
+    "lost_ground_area_mm2": {
+      "In4.Cu": 0.02125310474,
+      "In1.Cu": 0.02125310474
+    },
+    "preexisting_copper_losses": []
+  }
+}

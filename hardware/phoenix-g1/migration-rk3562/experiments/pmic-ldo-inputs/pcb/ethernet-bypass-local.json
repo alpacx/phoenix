@@ -1,0 +1,73 @@
+{
+  "status": "ETHERNET_BYPASS_LOCAL_CONNECTED",
+  "sha256": "1914f1eaeae0e1ed5986a3a5bd00f6bd7739c80d7850dd1fd193f07d86d93845",
+  "source_sha256": "7e3c76e5f33632d51e32e91f9b0f463ed9ff0b43078c491763ba73107e35504f",
+  "checks": [
+    {
+      "from": "C514.1",
+      "to": "U5.21",
+      "connected": true
+    },
+    {
+      "from": "C514.2",
+      "to": "U20.2",
+      "connected": true
+    }
+  ],
+  "new_violations": [],
+  "introduced_mechanical_conflicts": [],
+  "assembly_ready": false,
+  "moved_refs_mm": {
+    "C514": [
+      66.75,
+      28.5
+    ]
+  },
+  "replaced_copper": [
+    "97a4bc2f-360f-4a6d-9c84-806c22f12085",
+    "d87b6169-f663-404f-ac63-1c9bd8de9fde",
+    "3e69be06-0c57-44d5-8041-e748a79728ee"
+  ],
+  "limitations": [
+    "Only C514 bypass for U5.21 relocated. Supply sources and other bypass branches remain incomplete.",
+    "Continuity and geometry are not PI, regulator stability or manufacturing qualification."
+  ],
+  "preservation": {
+    "existing_pad_instances_preserved": 2006,
+    "existing_tracks_vias_preserved": 5585,
+    "explicitly_replaced_copper": {
+      "3e69be06-0c57-44d5-8041-e748a79728ee": [
+        "GND",
+        0,
+        80200000,
+        36000000,
+        80200000,
+        36000000,
+        450000,
+        200000
+      ],
+      "97a4bc2f-360f-4a6d-9c84-806c22f12085": [
+        "GND",
+        0,
+        79500000,
+        36000000,
+        80200000,
+        36000000,
+        200000,
+        null
+      ],
+      "d87b6169-f663-404f-ac63-1c9bd8de9fde": [
+        "GND",
+        0,
+        79480000,
+        36000000,
+        79500000,
+        36000000,
+        200000,
+        null
+      ]
+    },
+    "added_tracks_vias": 31,
+    "existing_connected_pad_groups_preserved": 65
+  }
+}

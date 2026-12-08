@@ -1,0 +1,1391 @@
+{
+  "batch13_sha256": "c0f5cbd0d09839608ac64f4faee5bc33324c5e2d9c1dd30c5398b45004ef4d90",
+  "kicad": "10.0.7",
+  "scope": "Fixed placement, unchanged board, single-leg geometric access probes only",
+  "grid_mm": 0.05,
+  "foreign_copper_clearance_mm": 0.2,
+  "via_reference_guard_mm": 0.7,
+  "drc_types": {
+    "via_dangling": 121
+  },
+  "open_joins": 295,
+  "selector": {
+    "layout_sha256": "c0f5cbd0d09839608ac64f4faee5bc33324c5e2d9c1dd30c5398b45004ef4d90",
+    "selector_sha256": "3b39cf42dd30dd5c18a20fcce554d182d98656b10774aeb05a910601d339f05f",
+    "shared_parent_sha256": "02a1533baeddff4eacdbcbc8b6e6ea209aa1dd280f7ff08d73bccf7d0e228c8d",
+    "changed_footprint_poses": [
+      "C1011",
+      "C1305",
+      "C1602",
+      "C1610",
+      "C1614",
+      "C1618",
+      "C1619",
+      "C1622",
+      "C1625",
+      "C1626",
+      "C1629",
+      "C1632",
+      "C1633",
+      "C1645",
+      "C1681",
+      "C1682",
+      "C1683",
+      "C433",
+      "C443",
+      "C454",
+      "C512",
+      "C514",
+      "C8003",
+      "L501",
+      "R1507",
+      "R1602",
+      "R2011",
+      "R2103",
+      "R2104",
+      "R424",
+      "R514",
+      "R521",
+      "R525",
+      "R528",
+      "TP11"
+    ],
+    "validated_layout_pairs": 911,
+    "validated_selector_pairs": 4,
+    "remaining_minimum_joins": 295,
+    "introduced_drc": [],
+    "scope": "Reloaded temporary combined PCB; source boards retained."
+  },
+  "local_signal_pin_map": [
+    {
+      "pads": [
+        "J1.B6",
+        "J1.A6"
+      ],
+      "net": "USB_DP"
+    },
+    {
+      "pads": [
+        "J1.A6",
+        "U9.1"
+      ],
+      "net": "USB_DP"
+    },
+    {
+      "pads": [
+        "J1.A7",
+        "U9.2"
+      ],
+      "net": "USB_DM"
+    },
+    {
+      "pads": [
+        "J1.A2",
+        "U7.1"
+      ],
+      "net": "USB_TX1_P"
+    },
+    {
+      "pads": [
+        "J1.A3",
+        "U7.2"
+      ],
+      "net": "USB_TX1_N"
+    },
+    {
+      "pads": [
+        "J1.A2",
+        "C601.2"
+      ],
+      "net": "USB_TX1_P"
+    },
+    {
+      "pads": [
+        "J1.A3",
+        "C602.2"
+      ],
+      "net": "USB_TX1_N"
+    },
+    {
+      "pads": [
+        "J1.B11",
+        "U7.4"
+      ],
+      "net": "USB_RX1_P"
+    },
+    {
+      "pads": [
+        "J1.B10",
+        "U7.5"
+      ],
+      "net": "USB_RX1_N"
+    },
+    {
+      "pads": [
+        "U7.4",
+        "U6.15"
+      ],
+      "net": "USB_RX1_P"
+    },
+    {
+      "pads": [
+        "U7.5",
+        "U6.14"
+      ],
+      "net": "USB_RX1_N"
+    },
+    {
+      "pads": [
+        "J1.B2",
+        "U8.1"
+      ],
+      "net": "USB_TX2_P"
+    },
+    {
+      "pads": [
+        "J1.B3",
+        "U8.2"
+      ],
+      "net": "USB_TX2_N"
+    },
+    {
+      "pads": [
+        "J1.B2",
+        "C603.2"
+      ],
+      "net": "USB_TX2_P"
+    },
+    {
+      "pads": [
+        "J1.B3",
+        "C604.2"
+      ],
+      "net": "USB_TX2_N"
+    },
+    {
+      "pads": [
+        "J1.A11",
+        "U8.4"
+      ],
+      "net": "USB_RX2_P"
+    },
+    {
+      "pads": [
+        "J1.A10",
+        "U8.5"
+      ],
+      "net": "USB_RX2_N"
+    },
+    {
+      "pads": [
+        "U8.4",
+        "U6.19"
+      ],
+      "net": "USB_RX2_P"
+    },
+    {
+      "pads": [
+        "U8.5",
+        "U6.18"
+      ],
+      "net": "USB_RX2_N"
+    },
+    {
+      "pads": [
+        "U6.17",
+        "C601.1"
+      ],
+      "net": "MUX_TX1_P"
+    },
+    {
+      "pads": [
+        "U6.16",
+        "C602.1"
+      ],
+      "net": "MUX_TX1_N"
+    },
+    {
+      "pads": [
+        "U6.21",
+        "C603.1"
+      ],
+      "net": "MUX_TX2_P"
+    },
+    {
+      "pads": [
+        "U6.20",
+        "C604.1"
+      ],
+      "net": "MUX_TX2_N"
+    }
+  ],
+  "local_power": {
+    "VBUS_RAW": {
+      "net": "VBUS_RAW",
+      "pads": [
+        "C1901.1",
+        "J1.A4",
+        "J1.A9",
+        "J1.B4",
+        "J1.B9",
+        "R1901.1",
+        "R1903.1",
+        "TP2.1",
+        "U24.10",
+        "U24.11",
+        "U24.12",
+        "U24.13",
+        "U24.9"
+      ],
+      "missing": [],
+      "trace_inventory_at_20c": [
+        {
+          "layer": "F.Cu",
+          "width_mm": 0.2,
+          "length_mm": 3.85,
+          "copper_um": 35,
+          "sum_segment_resistance_mohm": 9.482
+        },
+        {
+          "layer": "F.Cu",
+          "width_mm": 0.25,
+          "length_mm": 2.56066,
+          "copper_um": 35,
+          "sum_segment_resistance_mohm": 5.0452
+        },
+        {
+          "layer": "F.Cu",
+          "width_mm": 0.3,
+          "length_mm": 6.99202,
+          "copper_um": 35,
+          "sum_segment_resistance_mohm": 11.4802
+        },
+        {
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 3.87171,
+          "copper_um": 35,
+          "sum_segment_resistance_mohm": 3.8142
+        },
+        {
+          "layer": "In2.Cu",
+          "width_mm": 1.5,
+          "length_mm": 36.68259,
+          "copper_um": 15.2,
+          "sum_segment_resistance_mohm": 27.7372
+        },
+        {
+          "layer": "In3.Cu",
+          "width_mm": 0.2,
+          "length_mm": 33.21468,
+          "copper_um": 15.2,
+          "sum_segment_resistance_mohm": 188.3622
+        }
+      ],
+      "via_sizes": [
+        {
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "count": 10
+        }
+      ]
+    },
+    "VBUS_PROTECTED": {
+      "net": "VBUS_PROTECTED",
+      "pads": [
+        "C1101.1",
+        "C1201.1",
+        "C1902.1",
+        "C605.1",
+        "R601.1",
+        "U11.1",
+        "U11.3",
+        "U15.3",
+        "U15.4",
+        "U24.4",
+        "U24.5",
+        "U24.6",
+        "U24.7",
+        "U24.8",
+        "U6.30"
+      ],
+      "missing": [],
+      "trace_inventory_at_20c": [
+        {
+          "layer": "B.Cu",
+          "width_mm": 0.2,
+          "length_mm": 0.82,
+          "copper_um": 35,
+          "sum_segment_resistance_mohm": 2.0195
+        },
+        {
+          "layer": "F.Cu",
+          "width_mm": 0.2,
+          "length_mm": 18.19673,
+          "copper_um": 35,
+          "sum_segment_resistance_mohm": 44.8159
+        },
+        {
+          "layer": "F.Cu",
+          "width_mm": 0.25,
+          "length_mm": 4.76914,
+          "copper_um": 35,
+          "sum_segment_resistance_mohm": 9.3966
+        },
+        {
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 6.90787,
+          "copper_um": 35,
+          "sum_segment_resistance_mohm": 6.8052
+        },
+        {
+          "layer": "In2.Cu",
+          "width_mm": 1.5,
+          "length_mm": 37.67426,
+          "copper_um": 15.2,
+          "sum_segment_resistance_mohm": 28.487
+        },
+        {
+          "layer": "In3.Cu",
+          "width_mm": 0.2,
+          "length_mm": 47.12117,
+          "copper_um": 15.2,
+          "sum_segment_resistance_mohm": 267.2266
+        }
+      ],
+      "via_sizes": [
+        {
+          "diameter_mm": 0.45,
+          "drill_mm": 0.2,
+          "count": 1
+        },
+        {
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "count": 7
+        }
+      ]
+    },
+    "+5V_MAIN_local": {
+      "net": "+5V_MAIN",
+      "pads": [
+        "C1203.1",
+        "U15.5"
+      ],
+      "missing": []
+    }
+  },
+  "ground": {
+    "net": "GND",
+    "pads": [
+      "C1201.2",
+      "C1203.2",
+      "C1901.2",
+      "C1902.2",
+      "J1.A1",
+      "J1.A12",
+      "J1.B1",
+      "J1.B12",
+      "U15.8",
+      "U15.9",
+      "U24.1",
+      "U24.16",
+      "U24.21",
+      "U24.3",
+      "U6.13",
+      "U6.28",
+      "U6.3",
+      "U6.31",
+      "U6.4",
+      "U7.3",
+      "U7.8",
+      "U8.3",
+      "U8.8",
+      "U9.3",
+      "U9.8"
+    ],
+    "missing": [],
+    "ground_planes": [
+      {
+        "layer": "In1.Cu",
+        "filled_outlines": 1
+      },
+      {
+        "layer": "In4.Cu",
+        "filled_outlines": 1
+      }
+    ],
+    "pads_without_connected_track_or_via": []
+  },
+  "b6_launch_barriers": {
+    "parent_sha256": "c0f5cbd0d09839608ac64f4faee5bc33324c5e2d9c1dd30c5398b45004ef4d90",
+    "base": {
+      "nodes": 24,
+      "max_displacement_mm": 0.5024937810560445,
+      "via_sites": 0,
+      "touch_A6": false
+    },
+    "individual": [
+      {
+        "id": "3cb304d2-bf00-4617-99f6-513d449adfd2",
+        "net": "USB_CC2",
+        "kind": "PAD",
+        "label": "J1.B5",
+        "unique_blocked_edges": 51
+      },
+      {
+        "id": "91edcce5-9029-478a-af1b-3fb165abfa5d",
+        "net": "USB_DM",
+        "kind": "PAD",
+        "label": "J1.B7",
+        "unique_blocked_edges": 51
+      },
+      {
+        "id": "8d7af7aa-0eed-440e-8f83-52f34269749a",
+        "kind": "ZONE",
+        "label": "",
+        "net": "",
+        "unique_blocked_edges": 9
+      },
+      {
+        "id": "4b352c41-58d4-4276-a34f-6cade39070fc",
+        "net": "USB_CC2",
+        "kind": "PCB_VIA",
+        "label": null,
+        "unique_blocked_edges": 2,
+        "with_object_removed": {
+          "nodes": 29,
+          "max_displacement_mm": 0.5024937810560445,
+          "via_sites": 0,
+          "touch_A6": false
+        }
+      },
+      {
+        "id": "560473ef-2f78-4d9d-a757-c8d4d162496d",
+        "net": "USB_DM",
+        "kind": "PCB_TRACK",
+        "label": null,
+        "unique_blocked_edges": 1,
+        "with_object_removed": {
+          "nodes": 25,
+          "max_displacement_mm": 0.5024937810560445,
+          "via_sites": 0,
+          "touch_A6": false
+        }
+      }
+    ]
+  },
+  "probes": [
+    {
+      "scenario": "USB2",
+      "pair": [
+        "J1.B6",
+        "J1.A6"
+      ],
+      "width_mm": 0.2,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 48,
+      "dst": 99
+    },
+    {
+      "scenario": "USB2",
+      "pair": [
+        "J1.B6",
+        "J1.A6"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 48,
+      "dst": 99
+    },
+    {
+      "scenario": "USB2",
+      "pair": [
+        "J1.A6",
+        "U9.1"
+      ],
+      "width_mm": 0.2,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 99,
+      "dst": 36
+    },
+    {
+      "scenario": "USB2",
+      "pair": [
+        "J1.A6",
+        "U9.1"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 99,
+      "dst": 36
+    },
+    {
+      "scenario": "USB2",
+      "pair": [
+        "J1.A7",
+        "U9.2"
+      ],
+      "width_mm": 0.2,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 278,
+      "dst": 36
+    },
+    {
+      "scenario": "USB2",
+      "pair": [
+        "J1.A7",
+        "U9.2"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 278,
+      "dst": 36
+    },
+    {
+      "scenario": "7628-outer",
+      "pair": [
+        "J1.A2",
+        "U7.1"
+      ],
+      "width_mm": 0.3,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 13
+    },
+    {
+      "scenario": "3313-outer-screen",
+      "pair": [
+        "J1.A2",
+        "U7.1"
+      ],
+      "width_mm": 0.1,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 75,
+      "dst": 50
+    },
+    {
+      "scenario": "7628-outer",
+      "pair": [
+        "J1.A3",
+        "U7.2"
+      ],
+      "width_mm": 0.3,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 7
+    },
+    {
+      "scenario": "3313-outer-screen",
+      "pair": [
+        "J1.A3",
+        "U7.2"
+      ],
+      "width_mm": 0.1,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 75,
+      "dst": 44
+    },
+    {
+      "scenario": "7628-outer",
+      "pair": [
+        "J1.B11",
+        "U7.4"
+      ],
+      "width_mm": 0.3,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 12
+    },
+    {
+      "scenario": "3313-outer-screen",
+      "pair": [
+        "J1.B11",
+        "U7.4"
+      ],
+      "width_mm": 0.1,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 75,
+      "dst": 48
+    },
+    {
+      "scenario": "7628-outer",
+      "pair": [
+        "J1.B10",
+        "U7.5"
+      ],
+      "width_mm": 0.3,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 71
+    },
+    {
+      "scenario": "3313-outer-screen",
+      "pair": [
+        "J1.B10",
+        "U7.5"
+      ],
+      "width_mm": 0.1,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 75,
+      "dst": 60
+    },
+    {
+      "scenario": "7628-outer",
+      "pair": [
+        "U7.4",
+        "U6.15"
+      ],
+      "width_mm": 0.3,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 12,
+      "dst": 28
+    },
+    {
+      "scenario": "3313-outer-screen",
+      "pair": [
+        "U7.4",
+        "U6.15"
+      ],
+      "width_mm": 0.1,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 48,
+      "dst": 34
+    },
+    {
+      "scenario": "7628-outer",
+      "pair": [
+        "U7.5",
+        "U6.14"
+      ],
+      "width_mm": 0.3,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "blocked_endpoint",
+      "src": 71,
+      "dst": 0
+    },
+    {
+      "scenario": "3313-outer-screen",
+      "pair": [
+        "U7.5",
+        "U6.14"
+      ],
+      "width_mm": 0.1,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 60,
+      "dst": 22
+    },
+    {
+      "scenario": "7628-outer",
+      "pair": [
+        "J1.B2",
+        "U8.1"
+      ],
+      "width_mm": 0.3,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 42
+    },
+    {
+      "scenario": "3313-outer-screen",
+      "pair": [
+        "J1.B2",
+        "U8.1"
+      ],
+      "width_mm": 0.1,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 75,
+      "dst": 55
+    },
+    {
+      "scenario": "7628-outer",
+      "pair": [
+        "J1.B3",
+        "U8.2"
+      ],
+      "width_mm": 0.3,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 7
+    },
+    {
+      "scenario": "3313-outer-screen",
+      "pair": [
+        "J1.B3",
+        "U8.2"
+      ],
+      "width_mm": 0.1,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 75,
+      "dst": 44
+    },
+    {
+      "scenario": "7628-outer",
+      "pair": [
+        "J1.A11",
+        "U8.4"
+      ],
+      "width_mm": 0.3,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 12
+    },
+    {
+      "scenario": "3313-outer-screen",
+      "pair": [
+        "J1.A11",
+        "U8.4"
+      ],
+      "width_mm": 0.1,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 75,
+      "dst": 48
+    },
+    {
+      "scenario": "7628-outer",
+      "pair": [
+        "J1.A10",
+        "U8.5"
+      ],
+      "width_mm": 0.3,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 71
+    },
+    {
+      "scenario": "3313-outer-screen",
+      "pair": [
+        "J1.A10",
+        "U8.5"
+      ],
+      "width_mm": 0.1,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 75,
+      "dst": 60
+    },
+    {
+      "scenario": "7628-outer",
+      "pair": [
+        "U8.4",
+        "U6.19"
+      ],
+      "width_mm": 0.3,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "blocked_endpoint",
+      "src": 12,
+      "dst": 0
+    },
+    {
+      "scenario": "3313-outer-screen",
+      "pair": [
+        "U8.4",
+        "U6.19"
+      ],
+      "width_mm": 0.1,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 48,
+      "dst": 33
+    },
+    {
+      "scenario": "7628-outer",
+      "pair": [
+        "U8.5",
+        "U6.18"
+      ],
+      "width_mm": 0.3,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "blocked_endpoint",
+      "src": 71,
+      "dst": 0
+    },
+    {
+      "scenario": "3313-outer-screen",
+      "pair": [
+        "U8.5",
+        "U6.18"
+      ],
+      "width_mm": 0.1,
+      "layers": "F",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 60,
+      "dst": 33
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "J1.A2",
+        "U7.1"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 13
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "J1.A2",
+        "U7.1"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 51,
+      "dst": 37
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "J1.A3",
+        "U7.2"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 7
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "J1.A3",
+        "U7.2"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 51,
+      "dst": 27
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "J1.A2",
+        "C601.2"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 247
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "J1.A2",
+        "C601.2"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 51,
+      "dst": 202
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "J1.A3",
+        "C602.2"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 247
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "J1.A3",
+        "C602.2"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 51,
+      "dst": 202
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "J1.B11",
+        "U7.4"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 12
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "J1.B11",
+        "U7.4"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 51,
+      "dst": 36
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "J1.B10",
+        "U7.5"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 71
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "J1.B10",
+        "U7.5"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 51,
+      "dst": 72
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "U7.4",
+        "U6.15"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 12,
+      "dst": 28
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "U7.4",
+        "U6.15"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 36,
+      "dst": 31
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "U7.5",
+        "U6.14"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "blocked_endpoint",
+      "src": 71,
+      "dst": 0
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "U7.5",
+        "U6.14"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 72,
+      "dst": 2
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "J1.B2",
+        "U8.1"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 42
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "J1.B2",
+        "U8.1"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 51,
+      "dst": 54
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "J1.B3",
+        "U8.2"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 7
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "J1.B3",
+        "U8.2"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 51,
+      "dst": 27
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "J1.B2",
+        "C603.2"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 247
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "J1.B2",
+        "C603.2"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 51,
+      "dst": 202
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "J1.B3",
+        "C604.2"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 247
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "J1.B3",
+        "C604.2"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 51,
+      "dst": 202
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "J1.A11",
+        "U8.4"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 12
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "J1.A11",
+        "U8.4"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 51,
+      "dst": 36
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "J1.A10",
+        "U8.5"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 19,
+      "dst": 71
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "J1.A10",
+        "U8.5"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 51,
+      "dst": 72
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "U8.4",
+        "U6.19"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "blocked_endpoint",
+      "src": 12,
+      "dst": 0
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "U8.4",
+        "U6.19"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 36,
+      "dst": 13
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "U8.5",
+        "U6.18"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "blocked_endpoint",
+      "src": 71,
+      "dst": 0
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "U8.5",
+        "U6.18"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 72,
+      "dst": 13
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "U6.17",
+        "C601.1"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "blocked_endpoint",
+      "src": 0,
+      "dst": 247
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "U6.17",
+        "C601.1"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 2,
+      "dst": 202
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "U6.16",
+        "C602.1"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 28,
+      "dst": 247
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "U6.16",
+        "C602.1"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 31,
+      "dst": 202
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "U6.21",
+        "C603.1"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "blocked_endpoint",
+      "src": 0,
+      "dst": 247
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "U6.21",
+        "C603.1"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 13,
+      "dst": 202
+    },
+    {
+      "scenario": "7628-layer-access",
+      "pair": [
+        "U6.20",
+        "C604.1"
+      ],
+      "width_mm": 0.3,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "blocked_endpoint",
+      "src": 0,
+      "dst": 247
+    },
+    {
+      "scenario": "3313-layer-access",
+      "pair": [
+        "U6.20",
+        "C604.1"
+      ],
+      "width_mm": 0.2,
+      "layers": "F,In2,In3,B",
+      "margin_mm": 3,
+      "result": "no_path",
+      "src": 13,
+      "dst": 202
+    }
+  ]
+}

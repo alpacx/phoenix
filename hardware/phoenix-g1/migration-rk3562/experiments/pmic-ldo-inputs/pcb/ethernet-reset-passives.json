@@ -1,0 +1,36 @@
+{
+  "status": "ETHERNET_RESET_PASSIVES_CONNECTED",
+  "sha256": "6b4e1b205ac8c794f540d9e571e2b02625ee9b170bafd62e142e95256b71e7e9",
+  "source_sha256": "d95acc46592831405e45a7d8e8f3e56e930e01faf6c107421bd1542d6b8b9eb5",
+  "checks": [
+    {
+      "from": "R515.2",
+      "to": "R516.1",
+      "connected": true
+    },
+    {
+      "from": "R516.1",
+      "to": "C501.1",
+      "connected": true
+    },
+    {
+      "from": "R516.2",
+      "to": "U20.2",
+      "connected": true
+    },
+    {
+      "from": "C501.2",
+      "to": "U20.2",
+      "connected": true
+    }
+  ],
+  "new_violations": [],
+  "assembly_ready": false,
+  "preservation": {
+    "existing_pad_instances_preserved": 2006,
+    "existing_tracks_vias_preserved": 5242,
+    "explicitly_replaced_copper": {},
+    "added_tracks_vias": 126,
+    "existing_connected_pad_groups_preserved": 61
+  }
+}

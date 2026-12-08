@@ -1,0 +1,58 @@
+{
+  "checkpoint": "layout-batch12.json",
+  "sha256": "0f5732823dea6904a40d38cbd3bb02828acd9d90433c1f5cb05d5b38df58ea9d",
+  "net": "VDD_GPU",
+  "adopted": false,
+  "search_grid_mm": 0.025,
+  "via_guard_mm": 0.55,
+  "clearance_mm": 0.2,
+  "baseline_frontiers": [
+    {"pads": ["L402.2", "C432.1"], "width_mm": 0.5, "reachable_via_cells": [0, 0], "nearest_same_layer_gap_mm": 11.825, "layer": "F.Cu"},
+    {"pads": ["L402.2", "C1616.1"], "width_mm": 0.5, "reachable_via_cells": [0, 0], "nearest_projected_frontier_gap_mm": 2.468, "layers": ["F.Cu", "B.Cu"]}
+  ],
+  "repack": {
+    "pads": ["L402.2", "C432.1"],
+    "released": [
+      {"net": "+3V3_SYS", "layer": "In4.Cu", "uuid_prefix": "30c3de9b", "purpose": "source escape"},
+      {"net": "+1V1_LPDDR4", "layer": "In3.Cu", "uuid_prefix": "bfdefa33", "purpose": "source escape"},
+      {"net": "GND", "layer": "B.Cu", "uuid_prefix": "44dc24dd", "purpose": "target escape"},
+      {"net": "GND", "layer": "B.Cu", "uuid_prefix": "90089a9e", "purpose": "target escape"},
+      {"net": "+5V_ADDON", "layer": "In3.Cu", "uuid_prefix": "51b526d0", "purpose": "trial opening"},
+      {"net": "+3V3_IO", "layer": "In2.Cu", "uuid_prefix": "92496bdc", "purpose": "crossing between the reachable frontiers"}
+    ],
+    "ablation": [
+      "Retaining +1V1_LPDDR4 eliminates all reachable source vias.",
+      "Retaining the B.Cu ground strip eliminates all reachable target vias.",
+      "With both pad escapes open, the near frontiers remain 1.156 mm apart across the +3V3_IO track on In2.Cu.",
+      "At 0.65 mm with the six releases the source has no reachable via.",
+      "At 0.50 mm the path requires both In2.Cu and In3.Cu.",
+      "With the source opened toward C1616.1, the C1616.1 B.Cu island still has no reachable via and a 2.89 mm back-layer gap."
+    ],
+    "width_mm": 0.5,
+    "length_mm": 24.983,
+    "length_by_layer_mm": {"F.Cu": 2.102, "In3.Cu": 6.162, "In2.Cu": 16.719},
+    "via_mm": {"diameter": 0.45, "drill": 0.2, "locations": [[56.375, 13.55], [61.325, 16.475], [68.925, 8.15]]},
+    "dc_trace_resistance_milliohm_20c": 53.98,
+    "resistance_assumptions": "35 um outer copper and 15.2 um inner copper, excluding vias, contact and spreading resistance.",
+    "restoration": {
+      "local_detours": ["+3V3_SYS In4.Cu 0.60 mm", "+1V1_LPDDR4 In3.Cu 0.60 mm", "+3V3_IO In2.Cu 0.25 mm", "+5V_ADDON In3.Cu 1.00 mm", "GND B.Cu 0.80 mm", "EXP_SPI_MOSI In3.Cu 0.20 mm"],
+      "sys_opposite_side": "No path in the local In4.Cu window for +3V3_SYS at 0.60 mm with the north crossing masked. Shortening the mask yields a farther north route at y=11.775 mm."
+    }
+  },
+  "native_trial": {
+    "unconnected": 295,
+    "baseline_unconnected": 296,
+    "unchanged_via_dangling_signatures": 121,
+    "introduced_signatures": [
+      {"type": "track_dangling", "severity": "warning", "items": ["0bbe747b-956b-4f46-a770-cf8cc05fc412"], "net": "+3V3_IO", "length_mm": 2.3371}
+    ],
+    "preexisting_reference_copper_loss": {
+      "net": "+1V1_LPDDR4",
+      "track_uuid": "6c28961c-e8d9-4413-bb68-88d821d889d3",
+      "track_layer": "In3.Cu",
+      "ground_layer": "In4.Cu",
+      "area_mm2": 0.4769743
+    },
+    "disposition": "Rejected at native DRC and adjacent ground coverage. The native trial was stopped before acceptance testing. Only the screen is saved."
+  }
+}
