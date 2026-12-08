@@ -1,0 +1,7 @@
+SOSPESO
+U2.U8 raggiunge L403.2 solo nella prova che interrompe T8–U4.69 o introduce violazioni DRC. Ripristino verificato con 121 firme DRC, 917+4 controlli e 289→289 aperture. Zero chiusure valide.
+
+- Registro operativo, `origin/hardware` e lock di `phoenix-server` concordano sul padre CAD `0edf28ce66ba` e sul checkpoint LCSC `8718a38e`.
+- La deviazione a ovest da 0,20 mm incrocia il ritorno originale di T8. I riposizionamenti a nord e a sud introducono corti o violazioni di distanza. Le prove a est e a sudovest incontrano il fanout DDR e il rame GND fisso.
+- Dopo refill e reload, la copia ripristinata coincide byte per byte con il checkpoint. R8–L403.2 e T8–U4.69 sono continui, i riferimenti GND In1/In4 sono identici e il DRC conserva tutte le 121 firme per UUID e coordinate. Due esecuzioni hanno rigenerato gli stessi PCB di prova.
+- [Relazione](/home/francesco/.local/state/phoenix-queue/jobs/feature/mem-u2-u8-r8-ret-fcu/hardware/phoenix-g1/migration-rk3562/review/mem-u2-u8-r8-ret-fcu/README.md) · [Evidenze e hash](/home/francesco/.local/state/phoenix-queue/jobs/feature/mem-u2-u8-r8-ret-fcu/hardware/phoenix-g1/migration-rk3562/review/mem-u2-u8-r8-ret-fcu/evidence.json) · [Script di riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/mem-u2-u8-r8-ret-fcu/hardware/phoenix-g1/migration-rk3562/review/mem-u2-u8-r8-ret-fcu/replay.py). Consegna locale, senza commit o push.

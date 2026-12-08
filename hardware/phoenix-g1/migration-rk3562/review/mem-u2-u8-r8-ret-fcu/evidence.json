@@ -1,0 +1,1052 @@
+{
+  "parent_git": "0edf28ce66ba51f1edb5830e1b743b03b7f81de5",
+  "parent_pcb_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "kicad": "10.0.7",
+  "baseline_openings": 289,
+  "baseline_open_nets": 189,
+  "trials": {
+    "ovest-ritorno-originale": {
+      "rail_points_mm": [
+        [
+          31.2,
+          12.53
+        ],
+        [
+          31.14,
+          12.46
+        ],
+        [
+          31.0,
+          12.33
+        ],
+        [
+          30.75,
+          12.21
+        ],
+        [
+          30.75,
+          11.02
+        ],
+        [
+          30.85,
+          11.075
+        ]
+      ],
+      "ground_intermediate_points_mm": null,
+      "pcb_sha256": "e1fd559f05f2231fdaa441bbfd11b14aa544b585aaa1c11c2dc7549f81e24c42",
+      "edited_records": [],
+      "added_records": [
+        "0bbf6154-53b8-5cd4-977e-0b5a7295e42a",
+        "1d23beb8-acf8-5a80-95e2-bac4416bbaf4",
+        "352242f5-ee1a-5741-8387-e3945dc1bf62",
+        "44365890-1e24-5ab0-aac0-2a51bf8fd6d6",
+        "b3031e23-0138-58f6-b4fa-b79b4a5d8bf5"
+      ],
+      "opening_count": 288,
+      "open_nets": 189,
+      "opening_delta_by_net": {
+        "+1V1_LPDDR4": -1
+      },
+      "drc_preserved_uuid_xy": 121,
+      "drc_new": [
+        {
+          "type": "tracks_crossing",
+          "description": "Tracks crossing",
+          "items": [
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 1.1900 mm",
+              "pos": {
+                "x": 30.75,
+                "y": 12.21
+              },
+              "uuid": "352242f5-ee1a-5741-8387-e3945dc1bf62"
+            },
+            {
+              "description": "Track [GND] on F.Cu, length 1.3290 mm",
+              "pos": {
+                "x": 31.095,
+                "y": 11.825
+              },
+              "uuid": "a94f4d0f-9e8d-4886-b32c-e1a5a05f3eac"
+            }
+          ]
+        }
+      ],
+      "U8_L403_2": true,
+      "R8_L403_2": true,
+      "T8_U4_69": true,
+      "ground_plane_changes": {
+        "In1.Cu": {
+          "xor_mm2": 0.0,
+          "outlines_before_after": [
+            1,
+            1
+          ]
+        },
+        "In4.Cu": {
+          "xor_mm2": 0.0,
+          "outlines_before_after": [
+            1,
+            1
+          ]
+        }
+      },
+      "rail_length_mm": 1.8646807909007321,
+      "rail_width_mm": 0.2,
+      "rail_section_mm2_at_35um": 0.007000000000000001,
+      "rail_resistance_mohm_at_35um_20C": 4.592442405018374,
+      "previous_layout_pairs_with_usb": 917,
+      "usb_pairs": 4,
+      "usb_or_layout_connectivity_failure": null
+    },
+    "ovest-ritorno-sud": {
+      "rail_points_mm": [
+        [
+          31.2,
+          12.53
+        ],
+        [
+          31.14,
+          12.46
+        ],
+        [
+          31.0,
+          12.33
+        ],
+        [
+          30.75,
+          12.21
+        ],
+        [
+          30.75,
+          11.02
+        ],
+        [
+          30.85,
+          11.075
+        ]
+      ],
+      "ground_intermediate_points_mm": [
+        [
+          30.96,
+          12.24
+        ],
+        [
+          30.58,
+          12.31
+        ],
+        [
+          29.98,
+          11.9
+        ]
+      ],
+      "pcb_sha256": "944aefce6585eabdd3614d99f664502b2692128efcbcb4274670f1793dc93b3a",
+      "edited_records": [
+        "a94f4d0f-9e8d-4886-b32c-e1a5a05f3eac"
+      ],
+      "added_records": [
+        "0ad92dd6-e25d-583e-8557-387039abd81c",
+        "0bbf6154-53b8-5cd4-977e-0b5a7295e42a",
+        "1ba517a2-5562-5a02-b51c-392fcc0c2d42",
+        "1d23beb8-acf8-5a80-95e2-bac4416bbaf4",
+        "352242f5-ee1a-5741-8387-e3945dc1bf62",
+        "44365890-1e24-5ab0-aac0-2a51bf8fd6d6",
+        "63cb2cad-3891-5c41-ae52-692e3e637c9e",
+        "734bd6da-e7be-58f3-a5bc-09017a75b730",
+        "b3031e23-0138-58f6-b4fa-b79b4a5d8bf5"
+      ],
+      "opening_count": 288,
+      "open_nets": 189,
+      "opening_delta_by_net": {
+        "+1V1_LPDDR4": -1
+      },
+      "drc_preserved_uuid_xy": 121,
+      "drc_new": [
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets +1V1_LPDDR4 and GND)",
+          "items": [
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.2773 mm",
+              "pos": {
+                "x": 31.0,
+                "y": 12.33
+              },
+              "uuid": "44365890-1e24-5ab0-aac0-2a51bf8fd6d6"
+            },
+            {
+              "description": "Track [GND] on F.Cu, length 0.7267 mm",
+              "pos": {
+                "x": 30.58,
+                "y": 12.31
+              },
+              "uuid": "63cb2cad-3891-5c41-ae52-692e3e637c9e"
+            }
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets +1V1_LPDDR4 and GND)",
+          "items": [
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 1.1900 mm",
+              "pos": {
+                "x": 30.75,
+                "y": 12.21
+              },
+              "uuid": "352242f5-ee1a-5741-8387-e3945dc1bf62"
+            },
+            {
+              "description": "Track [GND] on F.Cu, length 0.7267 mm",
+              "pos": {
+                "x": 30.58,
+                "y": 12.31
+              },
+              "uuid": "63cb2cad-3891-5c41-ae52-692e3e637c9e"
+            }
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets +1V1_LPDDR4 and GND)",
+          "items": [
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.1910 mm",
+              "pos": {
+                "x": 31.14,
+                "y": 12.46
+              },
+              "uuid": "0bbf6154-53b8-5cd4-977e-0b5a7295e42a"
+            },
+            {
+              "description": "Track [GND] on F.Cu, length 0.3864 mm",
+              "pos": {
+                "x": 30.96,
+                "y": 12.24
+              },
+              "uuid": "1ba517a2-5562-5a02-b51c-392fcc0c2d42"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0343 mm)",
+          "items": [
+            {
+              "description": "Track [GND] on F.Cu, length 0.3864 mm",
+              "pos": {
+                "x": 30.96,
+                "y": 12.24
+              },
+              "uuid": "1ba517a2-5562-5a02-b51c-392fcc0c2d42"
+            },
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.0922 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 12.53
+              },
+              "uuid": "b3031e23-0138-58f6-b4fa-b79b4a5d8bf5"
+            }
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets GND and +1V1_LPDDR4)",
+          "items": [
+            {
+              "description": "Track [GND] on F.Cu, length 0.4364 mm",
+              "pos": {
+                "x": 31.095,
+                "y": 11.825
+              },
+              "uuid": "0ad92dd6-e25d-583e-8557-387039abd81c"
+            },
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.1910 mm",
+              "pos": {
+                "x": 31.14,
+                "y": 12.46
+              },
+              "uuid": "0bbf6154-53b8-5cd4-977e-0b5a7295e42a"
+            }
+          ]
+        }
+      ],
+      "U8_L403_2": true,
+      "R8_L403_2": true,
+      "T8_U4_69": true,
+      "ground_plane_changes": {
+        "In1.Cu": {
+          "xor_mm2": 0.0,
+          "outlines_before_after": [
+            1,
+            1
+          ]
+        },
+        "In4.Cu": {
+          "xor_mm2": 0.0,
+          "outlines_before_after": [
+            1,
+            1
+          ]
+        }
+      },
+      "rail_length_mm": 1.8646807909007321,
+      "rail_width_mm": 0.2,
+      "rail_section_mm2_at_35um": 0.007000000000000001,
+      "rail_resistance_mohm_at_35um_20C": 4.592442405018374,
+      "previous_layout_pairs_with_usb": 917,
+      "usb_pairs": 4,
+      "usb_or_layout_connectivity_failure": null
+    },
+    "ovest-ritorno-nord": {
+      "rail_points_mm": [
+        [
+          31.2,
+          12.53
+        ],
+        [
+          31.14,
+          12.46
+        ],
+        [
+          31.0,
+          12.33
+        ],
+        [
+          30.75,
+          12.21
+        ],
+        [
+          30.75,
+          11.02
+        ],
+        [
+          30.85,
+          11.075
+        ]
+      ],
+      "ground_intermediate_points_mm": [
+        [
+          31.51,
+          11.61
+        ],
+        [
+          31.49,
+          10.88
+        ],
+        [
+          30.9,
+          10.88
+        ],
+        [
+          30.18,
+          11.24
+        ]
+      ],
+      "pcb_sha256": "d79fd10d545305ea571874a7a03dbe84532ffb1ae920bfd60340a7460c210cb8",
+      "edited_records": [
+        "a94f4d0f-9e8d-4886-b32c-e1a5a05f3eac"
+      ],
+      "added_records": [
+        "0ad92dd6-e25d-583e-8557-387039abd81c",
+        "0bbf6154-53b8-5cd4-977e-0b5a7295e42a",
+        "1ba517a2-5562-5a02-b51c-392fcc0c2d42",
+        "1d23beb8-acf8-5a80-95e2-bac4416bbaf4",
+        "1fd94c65-fa0c-501d-8775-4578d3ff9563",
+        "352242f5-ee1a-5741-8387-e3945dc1bf62",
+        "44365890-1e24-5ab0-aac0-2a51bf8fd6d6",
+        "63cb2cad-3891-5c41-ae52-692e3e637c9e",
+        "734bd6da-e7be-58f3-a5bc-09017a75b730",
+        "b3031e23-0138-58f6-b4fa-b79b4a5d8bf5"
+      ],
+      "opening_count": 288,
+      "open_nets": 189,
+      "opening_delta_by_net": {
+        "+1V1_LPDDR4": -1
+      },
+      "drc_preserved_uuid_xy": 121,
+      "drc_new": [
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets LPDDR4_A2_B and GND)",
+          "items": [
+            {
+              "description": "Via [LPDDR4_A2_B] on F.Cu - B.Cu",
+              "pos": {
+                "x": 31.6,
+                "y": 10.95
+              },
+              "uuid": "0deb44db-30a5-4f9e-b57f-a0b4cdb7239d"
+            },
+            {
+              "description": "Track [GND] on F.Cu, length 0.7303 mm",
+              "pos": {
+                "x": 31.51,
+                "y": 11.61
+              },
+              "uuid": "1ba517a2-5562-5a02-b51c-392fcc0c2d42"
+            }
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets LPDDR4_A2_B and GND)",
+          "items": [
+            {
+              "description": "Track [LPDDR4_A2_B] on F.Cu, length 0.5154 mm",
+              "pos": {
+                "x": 32.0,
+                "y": 11.275
+              },
+              "uuid": "57740804-68e0-4075-9604-9e0cb44b66c6"
+            },
+            {
+              "description": "Track [GND] on F.Cu, length 0.5900 mm",
+              "pos": {
+                "x": 31.49,
+                "y": 10.88
+              },
+              "uuid": "63cb2cad-3891-5c41-ae52-692e3e637c9e"
+            }
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets +1V1_LPDDR4 and GND)",
+          "items": [
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 1.1900 mm",
+              "pos": {
+                "x": 30.75,
+                "y": 12.21
+              },
+              "uuid": "352242f5-ee1a-5741-8387-e3945dc1bf62"
+            },
+            {
+              "description": "Track [GND] on F.Cu, length 0.8050 mm",
+              "pos": {
+                "x": 30.9,
+                "y": 10.88
+              },
+              "uuid": "734bd6da-e7be-58f3-a5bc-09017a75b730"
+            }
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets +1V1_LPDDR4 and GND)",
+          "items": [
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.1141 mm",
+              "pos": {
+                "x": 30.75,
+                "y": 11.02
+              },
+              "uuid": "1d23beb8-acf8-5a80-95e2-bac4416bbaf4"
+            },
+            {
+              "description": "Track [GND] on F.Cu, length 0.8050 mm",
+              "pos": {
+                "x": 30.9,
+                "y": 10.88
+              },
+              "uuid": "734bd6da-e7be-58f3-a5bc-09017a75b730"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0198 mm)",
+          "items": [
+            {
+              "description": "Track [GND] on F.Cu, length 0.8050 mm",
+              "pos": {
+                "x": 30.9,
+                "y": 10.88
+              },
+              "uuid": "734bd6da-e7be-58f3-a5bc-09017a75b730"
+            },
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.0500 mm",
+              "pos": {
+                "x": 31.025,
+                "y": 11.2
+              },
+              "uuid": "9b768393-31e1-4176-b2f2-db0487033d1f"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (rule 'Experimental DDR copper spacing' clearance 0.0762 mm; actual 0.0550 mm)",
+          "items": [
+            {
+              "description": "Track [GND] on F.Cu, length 0.5900 mm",
+              "pos": {
+                "x": 31.49,
+                "y": 10.88
+              },
+              "uuid": "63cb2cad-3891-5c41-ae52-692e3e637c9e"
+            },
+            {
+              "description": "Track [LPDDR4_CLKP_B] on F.Cu, length 0.5154 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 10.625
+              },
+              "uuid": "db94947a-2a26-4e1b-978a-78a72af4f256"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1736 mm)",
+          "items": [
+            {
+              "description": "Track [GND] on F.Cu, length 0.7303 mm",
+              "pos": {
+                "x": 31.51,
+                "y": 11.61
+              },
+              "uuid": "1ba517a2-5562-5a02-b51c-392fcc0c2d42"
+            },
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.0500 mm",
+              "pos": {
+                "x": 31.025,
+                "y": 11.2
+              },
+              "uuid": "9b768393-31e1-4176-b2f2-db0487033d1f"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0950 mm)",
+          "items": [
+            {
+              "description": "Track [GND] on F.Cu, length 0.4674 mm",
+              "pos": {
+                "x": 31.095,
+                "y": 11.825
+              },
+              "uuid": "0ad92dd6-e25d-583e-8557-387039abd81c"
+            },
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 1.1900 mm",
+              "pos": {
+                "x": 30.75,
+                "y": 12.21
+              },
+              "uuid": "352242f5-ee1a-5741-8387-e3945dc1bf62"
+            }
+          ]
+        },
+        {
+          "type": "solder_mask_bridge",
+          "description": "Front solder mask aperture bridges items with different nets",
+          "items": [
+            {
+              "description": "Track [GND] on F.Cu, length 0.5900 mm",
+              "pos": {
+                "x": 31.49,
+                "y": 10.88
+              },
+              "uuid": "63cb2cad-3891-5c41-ae52-692e3e637c9e"
+            },
+            {
+              "description": "Pad P8 [LPDDR4_CLKP_B] of U2 on F.Cu",
+              "pos": {
+                "x": 31.2,
+                "y": 10.625
+              },
+              "uuid": "c325d562-3a0e-48ee-935b-f0940206f2e4"
+            }
+          ]
+        }
+      ],
+      "U8_L403_2": true,
+      "R8_L403_2": true,
+      "T8_U4_69": true,
+      "ground_plane_changes": {
+        "In1.Cu": {
+          "xor_mm2": 0.0,
+          "outlines_before_after": [
+            1,
+            1
+          ]
+        },
+        "In4.Cu": {
+          "xor_mm2": 0.0,
+          "outlines_before_after": [
+            1,
+            1
+          ]
+        }
+      },
+      "rail_length_mm": 1.8646807909007321,
+      "rail_width_mm": 0.2,
+      "rail_section_mm2_at_35um": 0.007000000000000001,
+      "rail_resistance_mohm_at_35um_20C": 4.592442405018374,
+      "previous_layout_pairs_with_usb": 917,
+      "usb_pairs": 4,
+      "usb_or_layout_connectivity_failure": null
+    },
+    "ovest-isolamento-diagnostico": {
+      "rail_points_mm": [
+        [
+          31.2,
+          12.53
+        ],
+        [
+          31.14,
+          12.46
+        ],
+        [
+          31.0,
+          12.33
+        ],
+        [
+          30.75,
+          12.21
+        ],
+        [
+          30.75,
+          11.02
+        ],
+        [
+          30.85,
+          11.075
+        ]
+      ],
+      "ground_intermediate_points_mm": [],
+      "pcb_sha256": "8f583b1f600ebd9850deb0b39483a784bfd25ccf6206823c0ad9283b424aef40",
+      "edited_records": [
+        "a94f4d0f-9e8d-4886-b32c-e1a5a05f3eac"
+      ],
+      "added_records": [
+        "0bbf6154-53b8-5cd4-977e-0b5a7295e42a",
+        "1d23beb8-acf8-5a80-95e2-bac4416bbaf4",
+        "352242f5-ee1a-5741-8387-e3945dc1bf62",
+        "44365890-1e24-5ab0-aac0-2a51bf8fd6d6",
+        "b3031e23-0138-58f6-b4fa-b79b4a5d8bf5"
+      ],
+      "opening_count": 289,
+      "open_nets": 189,
+      "opening_delta_by_net": {
+        "+1V1_LPDDR4": -1,
+        "GND": 1
+      },
+      "drc_preserved_uuid_xy": 121,
+      "drc_new": [],
+      "U8_L403_2": true,
+      "R8_L403_2": true,
+      "T8_U4_69": false,
+      "ground_plane_changes": {
+        "In1.Cu": {
+          "xor_mm2": 0.0,
+          "outlines_before_after": [
+            1,
+            1
+          ]
+        },
+        "In4.Cu": {
+          "xor_mm2": 0.0,
+          "outlines_before_after": [
+            1,
+            1
+          ]
+        }
+      },
+      "rail_length_mm": 1.8646807909007321,
+      "rail_width_mm": 0.2,
+      "rail_section_mm2_at_35um": 0.007000000000000001,
+      "rail_resistance_mohm_at_35um_20C": 4.592442405018374,
+      "previous_layout_pairs_with_usb": null,
+      "usb_pairs": null,
+      "usb_or_layout_connectivity_failure": [
+        [
+          "U2.T8",
+          "U4.69"
+        ]
+      ]
+    },
+    "est-ritorno-originale": {
+      "rail_points_mm": [
+        [
+          31.2,
+          12.53
+        ],
+        [
+          31.48,
+          12.39
+        ],
+        [
+          31.53,
+          11.82
+        ],
+        [
+          31.2,
+          11.275
+        ]
+      ],
+      "ground_intermediate_points_mm": null,
+      "pcb_sha256": "c6e13d931abbf5e727e7a86ac679542845106559119f15aed8d6f2fcc4c9c061",
+      "edited_records": [],
+      "added_records": [
+        "0bbf6154-53b8-5cd4-977e-0b5a7295e42a",
+        "44365890-1e24-5ab0-aac0-2a51bf8fd6d6",
+        "b3031e23-0138-58f6-b4fa-b79b4a5d8bf5"
+      ],
+      "opening_count": 288,
+      "open_nets": 189,
+      "opening_delta_by_net": {
+        "+1V1_LPDDR4": -1
+      },
+      "drc_preserved_uuid_xy": 121,
+      "drc_new": [
+        {
+          "type": "clearance",
+          "description": "Clearance violation (rule 'Experimental DDR copper spacing' clearance 0.0762 mm; actual 0.0344 mm)",
+          "items": [
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.3130 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 12.53
+              },
+              "uuid": "b3031e23-0138-58f6-b4fa-b79b4a5d8bf5"
+            },
+            {
+              "description": "Track [LPDDR4_DQ12_B] on F.Cu, length 0.5154 mm",
+              "pos": {
+                "x": 32.0,
+                "y": 12.575
+              },
+              "uuid": "c8c2d2b3-1cb6-4ef3-970a-bf053081d7e0"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1247 mm)",
+          "items": [
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.6371 mm",
+              "pos": {
+                "x": 31.53,
+                "y": 11.82
+              },
+              "uuid": "44365890-1e24-5ab0-aac0-2a51bf8fd6d6"
+            },
+            {
+              "description": "Track [GND] on F.Cu, length 1.3290 mm",
+              "pos": {
+                "x": 31.095,
+                "y": 11.825
+              },
+              "uuid": "a94f4d0f-9e8d-4886-b32c-e1a5a05f3eac"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1829 mm)",
+          "items": [
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.5722 mm",
+              "pos": {
+                "x": 31.48,
+                "y": 12.39
+              },
+              "uuid": "0bbf6154-53b8-5cd4-977e-0b5a7295e42a"
+            },
+            {
+              "description": "Track [GND] on F.Cu, length 1.3290 mm",
+              "pos": {
+                "x": 31.095,
+                "y": 11.825
+              },
+              "uuid": "a94f4d0f-9e8d-4886-b32c-e1a5a05f3eac"
+            }
+          ]
+        }
+      ],
+      "U8_L403_2": true,
+      "R8_L403_2": true,
+      "T8_U4_69": true,
+      "ground_plane_changes": {
+        "In1.Cu": {
+          "xor_mm2": 0.0,
+          "outlines_before_after": [
+            1,
+            1
+          ]
+        },
+        "In4.Cu": {
+          "xor_mm2": 0.0,
+          "outlines_before_after": [
+            1,
+            1
+          ]
+        }
+      },
+      "rail_length_mm": 1.522360734099588,
+      "rail_width_mm": 0.2,
+      "rail_section_mm2_at_35um": 0.007000000000000001,
+      "rail_resistance_mohm_at_35um_20C": 3.7493570079824132,
+      "previous_layout_pairs_with_usb": 917,
+      "usb_pairs": 4,
+      "usb_or_layout_connectivity_failure": null
+    },
+    "sudovest-via-fissa": {
+      "rail_points_mm": [
+        [
+          31.2,
+          12.53
+        ],
+        [
+          30.97,
+          12.4
+        ],
+        [
+          30.48,
+          12.34
+        ],
+        [
+          29.6,
+          12.22
+        ],
+        [
+          29.51,
+          11.82
+        ],
+        [
+          29.51,
+          11.01
+        ],
+        [
+          29.62,
+          10.81
+        ]
+      ],
+      "ground_intermediate_points_mm": null,
+      "pcb_sha256": "a72d59ddc6bc19e7e638c4283bbd803de64ed65221ca030b5274f10ab2eb6356",
+      "edited_records": [],
+      "added_records": [
+        "0bbf6154-53b8-5cd4-977e-0b5a7295e42a",
+        "1d23beb8-acf8-5a80-95e2-bac4416bbaf4",
+        "352242f5-ee1a-5741-8387-e3945dc1bf62",
+        "44365890-1e24-5ab0-aac0-2a51bf8fd6d6",
+        "6cfec94e-f9f5-5692-86bc-d4f1864bb4db",
+        "b3031e23-0138-58f6-b4fa-b79b4a5d8bf5"
+      ],
+      "opening_count": 288,
+      "open_nets": 189,
+      "opening_delta_by_net": {
+        "+1V1_LPDDR4": -1
+      },
+      "drc_preserved_uuid_xy": 121,
+      "drc_new": [
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1849 mm)",
+          "items": [
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.8881 mm",
+              "pos": {
+                "x": 30.48,
+                "y": 12.34
+              },
+              "uuid": "44365890-1e24-5ab0-aac0-2a51bf8fd6d6"
+            },
+            {
+              "description": "Track [GND] on F.Cu, length 0.6718 mm",
+              "pos": {
+                "x": 31.1,
+                "y": 13.225
+              },
+              "uuid": "47616d2e-64f8-45d6-9236-3257ea5d0191"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0827 mm)",
+          "items": [
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.4100 mm",
+              "pos": {
+                "x": 29.6,
+                "y": 12.22
+              },
+              "uuid": "352242f5-ee1a-5741-8387-e3945dc1bf62"
+            },
+            {
+              "description": "Via [GND] on F.Cu - B.Cu",
+              "pos": {
+                "x": 29.82,
+                "y": 11.45
+              },
+              "uuid": "4b16744a-fa86-44ce-a039-deaa85be8088"
+            }
+          ]
+        },
+        {
+          "type": "shorting_items",
+          "description": "Items shorting two nets (nets +1V1_LPDDR4 and GND)",
+          "items": [
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.8100 mm",
+              "pos": {
+                "x": 29.51,
+                "y": 11.82
+              },
+              "uuid": "1d23beb8-acf8-5a80-95e2-bac4416bbaf4"
+            },
+            {
+              "description": "Via [GND] on F.Cu - B.Cu",
+              "pos": {
+                "x": 29.82,
+                "y": 11.45
+              },
+              "uuid": "4b16744a-fa86-44ce-a039-deaa85be8088"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1393 mm)",
+          "items": [
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.4937 mm",
+              "pos": {
+                "x": 30.97,
+                "y": 12.4
+              },
+              "uuid": "0bbf6154-53b8-5cd4-977e-0b5a7295e42a"
+            },
+            {
+              "description": "Track [GND] on F.Cu, length 0.6718 mm",
+              "pos": {
+                "x": 31.1,
+                "y": 13.225
+              },
+              "uuid": "47616d2e-64f8-45d6-9236-3257ea5d0191"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1382 mm)",
+          "items": [
+            {
+              "description": "Via [GND] on F.Cu - B.Cu",
+              "pos": {
+                "x": 29.82,
+                "y": 11.45
+              },
+              "uuid": "4b16744a-fa86-44ce-a039-deaa85be8088"
+            },
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.2283 mm",
+              "pos": {
+                "x": 29.51,
+                "y": 11.01
+              },
+              "uuid": "6cfec94e-f9f5-5692-86bc-d4f1864bb4db"
+            }
+          ]
+        },
+        {
+          "type": "clearance",
+          "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1188 mm)",
+          "items": [
+            {
+              "description": "Via [GND] on F.Cu - B.Cu",
+              "pos": {
+                "x": 30.65,
+                "y": 12.75
+              },
+              "uuid": "0f67d6b0-1283-4386-b811-b62392c16220"
+            },
+            {
+              "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.8881 mm",
+              "pos": {
+                "x": 30.48,
+                "y": 12.34
+              },
+              "uuid": "44365890-1e24-5ab0-aac0-2a51bf8fd6d6"
+            }
+          ]
+        }
+      ],
+      "U8_L403_2": true,
+      "R8_L403_2": true,
+      "T8_U4_69": true,
+      "ground_plane_changes": {
+        "In1.Cu": {
+          "xor_mm2": 0.0,
+          "outlines_before_after": [
+            1,
+            1
+          ]
+        },
+        "In4.Cu": {
+          "xor_mm2": 0.0,
+          "outlines_before_after": [
+            1,
+            1
+          ]
+        }
+      },
+      "rail_length_mm": 3.094255074817602,
+      "rail_width_mm": 0.2,
+      "rail_section_mm2_at_35um": 0.007000000000000001,
+      "rail_resistance_mohm_at_35um_20C": 7.620708212836492,
+      "previous_layout_pairs_with_usb": 917,
+      "usb_pairs": 4,
+      "usb_or_layout_connectivity_failure": null
+    },
+    "ripristino": {
+      "rail_points_mm": [],
+      "ground_intermediate_points_mm": null,
+      "pcb_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+      "edited_records": [],
+      "added_records": [],
+      "opening_count": 289,
+      "open_nets": 189,
+      "opening_delta_by_net": {},
+      "drc_preserved_uuid_xy": 121,
+      "drc_new": [],
+      "U8_L403_2": false,
+      "R8_L403_2": true,
+      "T8_U4_69": true,
+      "ground_plane_changes": {
+        "In1.Cu": {
+          "xor_mm2": 0.0,
+          "outlines_before_after": [
+            1,
+            1
+          ]
+        },
+        "In4.Cu": {
+          "xor_mm2": 0.0,
+          "outlines_before_after": [
+            1,
+            1
+          ]
+        }
+      },
+      "rail_length_mm": 0,
+      "rail_width_mm": null,
+      "rail_section_mm2_at_35um": null,
+      "rail_resistance_mohm_at_35um_20C": null,
+      "previous_layout_pairs_with_usb": 917,
+      "usb_pairs": 4,
+      "usb_or_layout_connectivity_failure": null
+    }
+  }
+}
