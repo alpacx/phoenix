@@ -1,0 +1,691 @@
+{
+  "parent_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "parent_opens": 289,
+  "parent_drc": 121,
+  "trials": {
+    "direct": {
+      "sha256": "909662a7d6f66ff3af3f5425e02370c609a6b41e818d59370a456ce3b3cae965",
+      "open_joins": 288,
+      "retained_drc_signatures": 121,
+      "added_drc": [
+        {
+          "description": "Elementi che cortocircuitano (coll +1V1_LPDDR4 e LPDDR4_DQ13_A)",
+          "items": [
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 1.3000 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "a84e287e-f90d-5152-a8d5-40ed282cbc5f"
+            },
+            {
+              "description": "Via [LPDDR4_DQ13_A] su F.Cu - B.Cu",
+              "pos": {
+                "x": 31.6,
+                "y": 5.1
+              },
+              "uuid": "f803a150-df94-4fba-b8c3-28a0a6765a90"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+          "items": [
+            {
+              "description": "Piazzola E8 [GND] di U2 su F.Cu",
+              "pos": {
+                "x": 31.2,
+                "y": 4.775
+              },
+              "uuid": "79e29b7a-be6c-4bb1-a4ee-4a5d7a4f9bbd"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 1.3000 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "a84e287e-f90d-5152-a8d5-40ed282cbc5f"
+            }
+          ],
+          "severity": "error",
+          "type": "solder_mask_bridge"
+        },
+        {
+          "description": "Tracks crossing",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 1.3081 mm",
+              "pos": {
+                "x": 31.725,
+                "y": 4.25
+              },
+              "uuid": "328e3acf-2d34-4ba2-b7bb-2d7340570f3f"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 1.3000 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "a84e287e-f90d-5152-a8d5-40ed282cbc5f"
+            }
+          ],
+          "severity": "error",
+          "type": "tracks_crossing"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1250 mm)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.0250 mm",
+              "pos": {
+                "x": 30.8,
+                "y": 5.175
+              },
+              "uuid": "81dd5b9e-8894-4a77-84d2-82d95398cca0"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 1.3000 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "a84e287e-f90d-5152-a8d5-40ed282cbc5f"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1250 mm)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.0354 mm",
+              "pos": {
+                "x": 30.8,
+                "y": 5.2
+              },
+              "uuid": "87bcf3c5-a5d8-4c0d-8a4f-476f993915e3"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 1.3000 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "a84e287e-f90d-5152-a8d5-40ed282cbc5f"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1500 mm)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.0354 mm",
+              "pos": {
+                "x": 30.775,
+                "y": 5.25
+              },
+              "uuid": "4887d124-ac62-4868-bca2-35e2605819ff"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 1.3000 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "a84e287e-f90d-5152-a8d5-40ed282cbc5f"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1750 mm)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.1000 mm",
+              "pos": {
+                "x": 30.75,
+                "y": 5.275
+              },
+              "uuid": "05483832-959a-40a7-925a-b57620a56206"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 1.3000 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "a84e287e-f90d-5152-a8d5-40ed282cbc5f"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance foro (vincoli impostazioni scheda fori clearance 0.2500 mm; reale 0.2404 mm)",
+          "items": [
+            {
+              "description": "Via [LPDDR4_DQ12_A] su F.Cu - B.Cu",
+              "pos": {
+                "x": 31.6,
+                "y": 5.75
+              },
+              "uuid": "9b320e69-ccd1-4cf2-9d00-233b006c0c0f"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 1.3000 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "a84e287e-f90d-5152-a8d5-40ed282cbc5f"
+            }
+          ],
+          "severity": "error",
+          "type": "hole_clearance"
+        }
+      ],
+      "previous_pairs": 917,
+      "d8_to_f8": true,
+      "d8_to_l403_2": false,
+      "usb_selector_pairs": 4,
+      "saved_ground_plane_delta": {
+        "In1.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        },
+        "In4.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        }
+      }
+    },
+    "west": {
+      "sha256": "93f7b76d5809d6cf224da86052c9c893c14049ffc2e09f13eb55be5e77d6c7a5",
+      "open_joins": 288,
+      "retained_drc_signatures": 121,
+      "added_drc": [
+        {
+          "description": "Elementi che cortocircuitano (coll +1V1_LPDDR4 e GND)",
+          "items": [
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.4950 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "cc30df89-9238-5ea2-9709-2ebbe0e719fc"
+            },
+            {
+              "description": "Pista [GND] su F.Cu, lung. 1.2050 mm",
+              "pos": {
+                "x": 31.1,
+                "y": 4.675
+              },
+              "uuid": "fa60df48-8729-4788-951b-e39adcc40ccd"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Elementi che cortocircuitano (coll +1V1_LPDDR4 e GND)",
+          "items": [
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.6000 mm",
+              "pos": {
+                "x": 30.85,
+                "y": 4.475
+              },
+              "uuid": "18a8f39d-15a2-50c8-8ebc-813583383cfc"
+            },
+            {
+              "description": "Pista [GND] su F.Cu, lung. 1.3081 mm",
+              "pos": {
+                "x": 31.725,
+                "y": 4.25
+              },
+              "uuid": "328e3acf-2d34-4ba2-b7bb-2d7340570f3f"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Elementi che cortocircuitano (coll GND e +1V1_LPDDR4)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.0250 mm",
+              "pos": {
+                "x": 30.8,
+                "y": 5.175
+              },
+              "uuid": "81dd5b9e-8894-4a77-84d2-82d95398cca0"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.4950 mm",
+              "pos": {
+                "x": 30.85,
+                "y": 5.075
+              },
+              "uuid": "b0dffa2e-23ff-5ee8-b110-e7793bdc1457"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Elementi che cortocircuitano (coll GND e +1V1_LPDDR4)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.0354 mm",
+              "pos": {
+                "x": 30.775,
+                "y": 5.25
+              },
+              "uuid": "4887d124-ac62-4868-bca2-35e2605819ff"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.4950 mm",
+              "pos": {
+                "x": 30.85,
+                "y": 5.075
+              },
+              "uuid": "b0dffa2e-23ff-5ee8-b110-e7793bdc1457"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Elementi che cortocircuitano (coll GND e +1V1_LPDDR4)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.0354 mm",
+              "pos": {
+                "x": 30.8,
+                "y": 5.2
+              },
+              "uuid": "87bcf3c5-a5d8-4c0d-8a4f-476f993915e3"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.4950 mm",
+              "pos": {
+                "x": 30.85,
+                "y": 5.075
+              },
+              "uuid": "b0dffa2e-23ff-5ee8-b110-e7793bdc1457"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Tracks crossing",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 1.3081 mm",
+              "pos": {
+                "x": 31.725,
+                "y": 4.25
+              },
+              "uuid": "328e3acf-2d34-4ba2-b7bb-2d7340570f3f"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.4950 mm",
+              "pos": {
+                "x": 30.85,
+                "y": 5.075
+              },
+              "uuid": "b0dffa2e-23ff-5ee8-b110-e7793bdc1457"
+            }
+          ],
+          "severity": "error",
+          "type": "tracks_crossing"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0236 mm)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.1000 mm",
+              "pos": {
+                "x": 30.75,
+                "y": 5.275
+              },
+              "uuid": "05483832-959a-40a7-925a-b57620a56206"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.6000 mm",
+              "pos": {
+                "x": 30.85,
+                "y": 4.475
+              },
+              "uuid": "18a8f39d-15a2-50c8-8ebc-813583383cfc"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0828 mm)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.0354 mm",
+              "pos": {
+                "x": 30.75,
+                "y": 5.375
+              },
+              "uuid": "aac2fb46-9d98-40c3-9c2d-52bd4b4fa547"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.4950 mm",
+              "pos": {
+                "x": 30.85,
+                "y": 5.075
+              },
+              "uuid": "b0dffa2e-23ff-5ee8-b110-e7793bdc1457"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1182 mm)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.3750 mm",
+              "pos": {
+                "x": 30.725,
+                "y": 5.4
+              },
+              "uuid": "936cb2ad-90ea-4aec-843c-0a4072789945"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.4950 mm",
+              "pos": {
+                "x": 30.85,
+                "y": 5.075
+              },
+              "uuid": "b0dffa2e-23ff-5ee8-b110-e7793bdc1457"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1500 mm)",
+          "items": [
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.4950 mm",
+              "pos": {
+                "x": 30.85,
+                "y": 5.075
+              },
+              "uuid": "b0dffa2e-23ff-5ee8-b110-e7793bdc1457"
+            },
+            {
+              "description": "Pista [GND] su F.Cu, lung. 1.2050 mm",
+              "pos": {
+                "x": 31.1,
+                "y": 4.675
+              },
+              "uuid": "fa60df48-8729-4788-951b-e39adcc40ccd"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        }
+      ],
+      "previous_pairs": 917,
+      "d8_to_f8": true,
+      "d8_to_l403_2": false,
+      "usb_selector_pairs": 4,
+      "saved_ground_plane_delta": {
+        "In1.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        },
+        "In4.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        }
+      }
+    },
+    "east": {
+      "sha256": "83600d5f660b0b99f050c5861a446bff5b3fa98ac727d240ce49793c89e8c3bd",
+      "open_joins": 288,
+      "retained_drc_signatures": 121,
+      "added_drc": [
+        {
+          "description": "Elementi che cortocircuitano (coll +1V1_LPDDR4 e LPDDR4_DQ13_A)",
+          "items": [
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.5091 mm",
+              "pos": {
+                "x": 31.56,
+                "y": 5.065
+              },
+              "uuid": "5e21e850-93ea-54b8-942b-b43201bece76"
+            },
+            {
+              "description": "Via [LPDDR4_DQ13_A] su F.Cu - B.Cu",
+              "pos": {
+                "x": 31.6,
+                "y": 5.1
+              },
+              "uuid": "f803a150-df94-4fba-b8c3-28a0a6765a90"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Elementi che cortocircuitano (coll +1V1_LPDDR4 e LPDDR4_DQ13_A)",
+          "items": [
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.5800 mm",
+              "pos": {
+                "x": 31.56,
+                "y": 4.485
+              },
+              "uuid": "750e56e9-13a2-51db-9b5e-e1144e52b551"
+            },
+            {
+              "description": "Via [LPDDR4_DQ13_A] su F.Cu - B.Cu",
+              "pos": {
+                "x": 31.6,
+                "y": 5.1
+              },
+              "uuid": "f803a150-df94-4fba-b8c3-28a0a6765a90"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Elementi che cortocircuitano (coll LPDDR4_DQ13_A e +1V1_LPDDR4)",
+          "items": [
+            {
+              "description": "Pista [LPDDR4_DQ13_A] su F.Cu, lung. 0.5154 mm",
+              "pos": {
+                "x": 32.0,
+                "y": 4.775
+              },
+              "uuid": "04f8956b-d389-46c0-befc-40c9f4d1d656"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.5091 mm",
+              "pos": {
+                "x": 31.56,
+                "y": 5.065
+              },
+              "uuid": "5e21e850-93ea-54b8-942b-b43201bece76"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Tracks crossing",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 1.3081 mm",
+              "pos": {
+                "x": 31.725,
+                "y": 4.25
+              },
+              "uuid": "328e3acf-2d34-4ba2-b7bb-2d7340570f3f"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.5091 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "fd9aedd2-0fef-54a9-b59c-b3d6045a3afc"
+            }
+          ],
+          "severity": "error",
+          "type": "tracks_crossing"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0828 mm)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.0250 mm",
+              "pos": {
+                "x": 31.75,
+                "y": 4.25
+              },
+              "uuid": "f3a630bb-ac86-4607-9734-6882881f5c33"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.5091 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "fd9aedd2-0fef-54a9-b59c-b3d6045a3afc"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1005 mm)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.0354 mm",
+              "pos": {
+                "x": 31.775,
+                "y": 4.225
+              },
+              "uuid": "f915ca0a-65ca-485e-9424-4f9978b20dd1"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.5091 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "fd9aedd2-0fef-54a9-b59c-b3d6045a3afc"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1359 mm)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.0250 mm",
+              "pos": {
+                "x": 31.8,
+                "y": 4.225
+              },
+              "uuid": "6bd37e17-8061-421f-9045-e3e4b17ab83b"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.5091 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "fd9aedd2-0fef-54a9-b59c-b3d6045a3afc"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1536 mm)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.0354 mm",
+              "pos": {
+                "x": 31.825,
+                "y": 4.2
+              },
+              "uuid": "fbe76ae9-0546-4c98-9d6e-7112d6976322"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.5091 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "fd9aedd2-0fef-54a9-b59c-b3d6045a3afc"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.1889 mm)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.0250 mm",
+              "pos": {
+                "x": 31.85,
+                "y": 4.2
+              },
+              "uuid": "86944e5f-afeb-4f0f-8bec-e1e863f4beaa"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.5091 mm",
+              "pos": {
+                "x": 31.2,
+                "y": 4.125
+              },
+              "uuid": "fd9aedd2-0fef-54a9-b59c-b3d6045a3afc"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        }
+      ],
+      "previous_pairs": 917,
+      "d8_to_f8": true,
+      "d8_to_l403_2": false,
+      "usb_selector_pairs": 4,
+      "saved_ground_plane_delta": {
+        "In1.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        },
+        "In4.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        }
+      }
+    }
+  }
+}
