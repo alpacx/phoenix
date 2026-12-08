@@ -1,39 +1,39 @@
 # VDD-LOGIC-C1613-L401-FCU
 
-## Riscontro di avvio
+**Sospeso per ingombro di J2.** Tre coupon ristabiliscono il ritorno di C1613.2 e collegano C1613.1 a L401.2. Le aperture scendono da 289 a 288 su 189 reti in tutte le pose. Il DRC meccanico esclude tutte e tre le pose. Una chiusura topologica per coupon, zero chiusure ammissibili e zero adottate.
 
-Il branch della feature e il riferimento locale `origin/hardware` coincidono a `51aae835b4c37d7ee2a033aad62d771d4ad45321`. Il suo padre Git è `3830e3d56b9e90a76cfb52eb885e766551efe269`. I lock del lotto e delle zone `zona-C1613-sede-posteriore` e `zona-L401-uscita-frontale` riportano tutti il titolare `phoenix-server`, lo stesso padre, il worktree della feature e il perimetro del BACKLOG.
+## Prenotazione e base
 
-Il worktree operativo di `hardware` è pulito a `59b0dda`, due commit dietro al riferimento locale `origin/hardware`. Il BACKLOG su disco è privo della riga del lotto, presente come **In lavorazione** nel commit di prenotazione. Il punto 2 del BACKLOG richiede il riscontro nel registro operativo prima dell'avvio CAD. Il supervisore deve riallineare il worktree operativo e verificare la riga su disco. Il precedente C1612 documenta la stessa condizione di avvio sul proprio checkpoint.
+Il precedente riscontro su `7d973c06658ecc9e533fae161172791ab94596bd` aveva sospeso il CAD perché la riga mancava dal registro operativo. Alla ripresa, il worktree operativo `hardware` e il suo riferimento `origin/hardware` coincidevano a `7338b7356d150d3acc2a960811989d834a6e45d5`. Entrambe le copie riportavano **In lavorazione** per `phoenix-server`. I lock del lotto e delle zone `zona-C1613-sede-posteriore` e `zona-L401-uscita-frontale` concordavano su titolare, worktree, perimetro e padre Git `3830e3d56b9e90a76cfb52eb885e766551efe269`. La prenotazione Git preesistente è `51aae835b4c37d7ee2a033aad62d771d4ad45321`.
 
-## Evidenze del padre
+Lo SHA-256 `8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255` coincide con il [manifest LCSC](../../experiments/phy-power-parallel/layout-eth-cfg-ext-lcsc.json) e con il PCB del padre riservato. Il controllo nativo KiCad 10.0.7 sul padre riproduce 121 firme DRC per tipo, severità, UUID e XY e 289 aperture. Le prove usano copie private del checkpoint.
 
-Il [manifest LCSC](../../experiments/phy-power-parallel/layout-eth-cfg-ext-lcsc.json) e il PCB concordano sullo SHA-256 `8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255`. Il DRC archiviato rileva 121 `via_dangling` e 289 aperture. La verifica USB archiviata riporta 917 coppie di layout e quattro del selettore.
+## Delta di prova
 
-- C1613 è un 0805 su B.Cu, centrato a (30,75; 31,50) mm. Il raccordo GND da 0,30 mm `42e93018-f870-488f-a7b6-9c3fdad2048d` corre dal centro di C1613.2 a (29,80; 31,50) mm alla via GND fissa (28,95; 32,00) mm, diametro/foro 0,60/0,30 mm. Occorre ancora escludere derivazioni lungo il raccordo e verificare la conservazione del gruppo di massa prima della rimozione.
-- Sul fronte il nodo VDD_LOGIC a (68,40; 11,70) mm è su piste da 0,80 mm. La via GND prevista a (69,20; 14,15) mm misura 0,60/0,30 mm. Il tratto Mac `a683aaed-8833-4014-b8bb-21ad98c3b15c` è identificato su In3.Cu.
-- Nella posa nominale, i centri dei pad sarebbero (68,45; 12,25) e (68,45; 14,15) mm. I raccordi diretti verso il nodo VDD_LOGIC e la via GND misurerebbero rispettivamente 0,552 e 0,750 mm fra centri. Queste distanze sono geometriche. Posa, ingombri, isolamento, continuità e ritorni richiedono ancora le prove CAD. Restano da verificare entrambe le connessioni di C1613 e la continuità C431.1/C441.1 verso L401.2 dopo refill e reload.
+Il replay sposta il solo C1613 da B.Cu a F.Cu con pad 1 a nord, rimuove il raccordo posteriore `42e93018-f870-488f-a7b6-9c3fdad2048d` e aggiunge due piste frontali. Il nodo positivo è (68,40; 11,70) mm, la via GND esistente è a (69,20; 14,15) mm. Il taglio preliminare del raccordo posteriore isola C1613.2 e conserva gli altri 588 pad del gruppo alla via originaria (28,95; 32,00) mm. Dopo la ricollocazione tutti i gruppi dei pad preesistenti, esclusi i due pad mobili nel confronto, conservano le proprie connessioni. Sono conservate le due vie GND, il tratto Mac `a683aaed-8833-4014-b8bb-21ad98c3b15c` e tutte le altre primitive preesistenti.
 
-Zero chiusure candidate e zero adottate. Il saldo documentato del padre è 289 aperture; il traguardo del lotto è 288. Il delta PCB e l'hash candidato restano da produrre dopo il riscontro operativo.
+| Posa F.Cu | Centro XY (mm) | C1613.1 lunghezza × larghezza (mm) | C1613.2 lunghezza × larghezza (mm) | Nuove segnalazioni |
+|---|---|---|---|---|
+| [Nominale](verification-nominale.json) | 68,450 / 13,200 | 0,552 × 0,50 | 0,750 × 0,60 | 1 courtyard, 3 serigrafia |
+| [Allineata al nodo](verification-centrata.json) | 68,400 / 13,200 | 0,550 × 0,50 | 0,800 × 0,50 | 1 courtyard, 3 serigrafia |
+| [Limite ovest](verification-limite-ovest.json) | 68,325 / 13,200 | 0,555 × 0,50 | 0,875 × 0,50 | 2 courtyard, 3 serigrafia |
+
+J2 occupa da X 68,245 a 89,655 mm per tutta l'altezza della finestra autorizzata. Da X 67,300 a J2 restano 0,945 mm. La minima proiezione orizzontale del courtyard rettangolare di C1613 è 1,950 mm a qualsiasi angolo. Manca quindi almeno 1,005 mm anche al margine ovest. La prova al limite ovest incontra anche il courtyard di L401. Un'inversione o una rotazione nella stessa finestra non recupera lo spazio necessario. Per proseguire serve un nuovo perimetro autorizzato o una soluzione meccanica per J2.
+
+In tutte le pose, dopo refill e ricarica, passano C1613.1–L401.2, C1613.2–via GND e C431.1/C441.1–L401.2. La rimozione in memoria di ciascuna nuova pista conserva la continuità del rispettivo pad in tutte le pose. Il rame preesistente del rail tocca direttamente C1613.1 e l’anello della via GND tocca C1613.2. I due raccordi aggiunti estendono quindi il contatto già ottenuto dalla posa. Il DRC conserva le 121 firme pregresse e rileva zero nuovi corti o violazioni di clearance. Le 917 coppie pregresse e i quattro controlli del selettore passano sulla copia combinata, con 288 aperture. Il confronto USB è rispetto al DRC del coupon corrispondente e le violazioni meccaniche restano bloccanti.
+
+I poligoni di refill In1/In4 sono identici al padre. La proiezione geometrica dei due nuovi tratti ricade interamente sul rame GND di ciascun piano. Il progetto, le regole e lo stack-up sono quelli del padre. Le verifiche coprono il CAD e la geometria del raccordo e del ritorno. Restano aperte la qualifica del disaccoppiamento, la risposta sotto carico e le prove fisiche.
 
 ## Riproduzione
 
-Dalla radice del worktree della feature:
+Dalla radice del worktree, con Python di KiCad 10.0.7, `kicad-cli` nel PATH e le librerie footprint standard di KiCad disponibili tramite `KICAD10_FOOTPRINT_DIR`:
 
 ```sh
-H=hardware/phoenix-g1/migration-rk3562
-G=$(git rev-parse --path-format=absolute --git-common-dir)
-git worktree list
-git rev-parse HEAD HEAD^ origin/hardware hardware
-git log --oneline hardware..origin/hardware
-git show "origin/hardware:$H/BACKLOG.md" | rg '^\| VDD-LOGIC-C1613-L401-FCU \|'
-rg '^\| VDD-LOGIC-C1613-L401-FCU \|' "${G%/.git}/$H/BACKLOG.md"
-for lock in VDD-LOGIC-C1613-L401-FCU zona-C1613-sede-posteriore zona-L401-uscita-frontale; do
-  sed -n '/^owner=/p; /^parent=/p; /^worktree=/p' "$G/phoenix-task-locks/$lock/owner"
+D=hardware/phoenix-g1/migration-rk3562/review/vdd-logic-c1613-l401-fcu
+fixture=$(bash "$D/prepare.sh")
+for pose in nominale centrata limite-ovest; do
+  python3 -B "$fixture/replay.py" "$fixture" "$pose"
 done
-P="$H/experiments/phy-power-parallel/runs/eth-cfg-ext-lcsc"
-sha256sum "$P/phy-joint.kicad_pcb"
-jq '{violations: (.violations | length), apertures: (.unconnected_items | length)}' "$P/drc.json"
-jq '{validated_layout_pairs, validated_selector_pairs, remaining_minimum_joins}' "$P/usb.json"
-rg -n -B 8 -A 6 '42e93018-f870-488f-a7b6-9c3fdad2048d|a683aaed-8833-4014-b8bb-21ad98c3b15c|\(at 28\.95 32\)|\(at 69\.2 14\.15\)|\((start|end) 68\.4 11\.7\)' "$P/phy-joint.kicad_pcb"
 ```
+
+Con il runtime Linux ARM64 isolato, montare il fixture privato su `/tmp` nel runtime e passare `/tmp/replay.py /tmp <posa>` al suo Python. Il generatore conserva gli UUID preesistenti e assegna UUID deterministici ai due tratti. Gli SHA dei tre coupon dopo refill coincidono fra le rigenerazioni. I JSON riportano il delta, gli hash e le firme DRC. Il PCB adottato, il registro operativo e i lock sono rimasti intatti.

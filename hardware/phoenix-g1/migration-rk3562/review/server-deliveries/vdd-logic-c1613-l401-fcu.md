@@ -1,6 +1,6 @@
 SOSPESO  
-C1613.1–L401.2 e C1613.2–GND restano da realizzare. Verificati hash, lock e geometria del padre. Zero chiusure, 289 aperture al checkpoint.
+C1613.1–L401.2 e C1613.2–GND verificati in tre prove CAD. Le aperture scendono da 289 a 288 in ogni prova, ma l’interferenza con J2 lascia zero chiusure ammissibili e zero adottate.
 
-- I tre lock corrispondono al lotto e al padre Git `3830e3d56b9e90a76cfb52eb885e766551efe269`. La prenotazione risulta **In lavorazione** nel riferimento locale `origin/hardware`. Il registro operativo su disco è due commit indietro e la riga del lotto è assente. Il BACKLOG richiede che il supervisore verifichi quella riga prima dell’avvio CAD.
-- Lo SHA-256 del PCB coincide con il manifest LCSC (`8718a38e…`). Le prove archiviate del padre riportano 121 segnalazioni `via_dangling`, 917 coppie di continuità e quattro controlli USB. Il candidato e le verifiche post-refill restano da eseguire.
-- Ho lasciato localmente il [rapporto riproducibile con geometria e punti di ripresa](/home/francesco/.local/state/phoenix-queue/jobs/feature/vdd-logic-c1613-l401-fcu/hardware/phoenix-g1/migration-rk3562/review/vdd-logic-c1613-l401-fcu/README.md). Nessun commit o push.
+- **Blocco geometrico.** A ovest di J2 restano 0,945 mm nella finestra autorizzata. Il courtyard di C1613 richiede almeno 1,950 mm a qualsiasi angolo. La posa al limite ovest interferisce anche con L401.
+- **Verifiche dopo refill e ricarica.** Conservate le connessioni C431.1/C441.1–L401.2, il gruppo di massa originario e i piani In1/In4. Superate 917 coppie pregresse e quattro verifiche USB. Restano le 121 firme DRC pregresse. Le tre pose introducono rispettivamente 4, 4 e 5 segnalazioni di ingombro o serigrafia, con zero nuovi corti o violazioni di clearance.
+- **Evidenze.** Registro operativo, `origin/hardware` e tre lock concordavano sul perimetro e sul padre riservato. Il delta, gli hash e la riproduzione sono nella [consegna locale](/home/francesco/.local/state/phoenix-queue/jobs/feature/vdd-logic-c1613-l401-fcu/hardware/phoenix-g1/migration-rk3562/review/vdd-logic-c1613-l401-fcu/README.md). PCB adottato, registro e lock intatti. Nessun commit o push.

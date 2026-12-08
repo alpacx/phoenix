@@ -1,0 +1,215 @@
+{
+  "parent_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "candidate_sha256": "571c2da8e0ca7f0b6478fa5b3a2fc3e2b638c06cd12627d2a00325ffd7e94198",
+  "removed": "42e93018-f870-488f-a7b6-9c3fdad2048d",
+  "moved": {
+    "ref": "C1613",
+    "uuid": "28940b9f-a327-4f7c-a256-ffbef1f15e2b",
+    "from": {
+      "layer": "B.Cu",
+      "center_mm": [
+        30.75,
+        31.5
+      ]
+    },
+    "to": {
+      "layer": "F.Cu",
+      "center_mm": [
+        68.4,
+        13.2
+      ],
+      "angle_deg": -90
+    }
+  },
+  "individual_track_cuts": {
+    "1": {
+      "target_still_connected": true
+    },
+    "2": {
+      "target_still_connected": true
+    }
+  },
+  "added": {
+    "1": {
+      "uuid": "069b6144-1918-516c-8aef-4508a33d8f8c",
+      "net": "VDD_LOGIC",
+      "start": [
+        68.4,
+        12.25
+      ],
+      "end": [
+        68.4,
+        11.7
+      ],
+      "width_mm": 0.5,
+      "length_mm": 0.55
+    },
+    "2": {
+      "uuid": "5012db60-4927-50c6-9cb7-6ee0721fc223",
+      "net": "GND",
+      "start": [
+        68.4,
+        14.15
+      ],
+      "end": [
+        69.2,
+        14.15
+      ],
+      "width_mm": 0.5,
+      "length_mm": 0.8
+    }
+  },
+  "source_pairs": [
+    [
+      "C1613.1",
+      "L401.2"
+    ],
+    [
+      "C431.1",
+      "L401.2"
+    ],
+    [
+      "C441.1",
+      "L401.2"
+    ]
+  ],
+  "ground_vias_preserved": {
+    "old": "4f256d3b-ef33-4673-a144-aabb6657765c",
+    "new": "76331d16-b526-44a5-89bc-80d91585b999"
+  },
+  "old_ground_pads_preserved": 588,
+  "new_ground_pads": 589,
+  "previous_pad_groups_preserved": true,
+  "open_joins": [
+    289,
+    288
+  ],
+  "open_nets": [
+    189,
+    189
+  ],
+  "drc_preserved_uuid_xy": 121,
+  "new_drc": [
+    [
+      "courtyards_overlap",
+      "error",
+      [
+        [
+          "28940b9f-a327-4f7c-a256-ffbef1f15e2b",
+          68.4,
+          13.2
+        ],
+        [
+          "e2f9d6d8-7146-45a2-9032-f7472ef6798d",
+          76.7,
+          20.0
+        ]
+      ]
+    ],
+    [
+      "silk_over_copper",
+      "warning",
+      [
+        [
+          "58654e50-d23a-43b9-94aa-80f8c13d9707",
+          68.3,
+          11.98
+        ],
+        [
+          "5b41cf83-12ae-49b3-8b62-0990d3cc6b8a",
+          68.4,
+          12.25
+        ]
+      ]
+    ],
+    [
+      "silk_over_copper",
+      "warning",
+      [
+        [
+          "1e6b5c31-403e-4496-848c-ab887541ebbb",
+          68.3,
+          28.02
+        ],
+        [
+          "5b41cf83-12ae-49b3-8b62-0990d3cc6b8a",
+          68.4,
+          12.25
+        ]
+      ]
+    ],
+    [
+      "silk_over_copper",
+      "warning",
+      [
+        [
+          "01b6cd07-b871-4b35-89f7-b87279ca358f",
+          68.4,
+          14.15
+        ],
+        [
+          "1e6b5c31-403e-4496-848c-ab887541ebbb",
+          68.3,
+          28.02
+        ]
+      ]
+    ]
+  ],
+  "planes": {
+    "In1.Cu": {
+      "gain_mm2": 0.0,
+      "loss_mm2": 0.0,
+      "new_tracks_uncovered_mm2": 0.0
+    },
+    "In4.Cu": {
+      "gain_mm2": 0.0,
+      "loss_mm2": 0.0,
+      "new_tracks_uncovered_mm2": 0.0
+    }
+  },
+  "C1613_courtyard_mm": [
+    [
+      69.375,
+      11.505
+    ],
+    [
+      69.375,
+      14.895
+    ],
+    [
+      67.425,
+      14.895
+    ],
+    [
+      67.425,
+      11.505
+    ]
+  ],
+  "J2_courtyard_mm": [
+    [
+      89.655,
+      10.655
+    ],
+    [
+      89.655,
+      29.345
+    ],
+    [
+      68.245,
+      29.345
+    ],
+    [
+      68.245,
+      10.655
+    ]
+  ],
+  "available_width_mm": 0.945,
+  "minimum_courtyard_projection_mm": 1.95,
+  "usb": {
+    "validated_layout_pairs": 917,
+    "validated_selector_pairs": 4,
+    "remaining_minimum_joins": 288,
+    "introduced_drc": []
+  },
+  "eligible_net_closures": 0
+}
