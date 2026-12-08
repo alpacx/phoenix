@@ -1,0 +1,520 @@
+{
+  "parent_t2_to_l403_2": true,
+  "parent_u3_to_l403_2": false,
+  "parent_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "parent_opens": 289,
+  "parent_drc": 121,
+  "trials": {
+    "direct": {
+      "removed_target_marker": [
+        [
+          "39cce7ea-2746-4a93-9dbb-cc9a9cbb52c1",
+          27.2,
+          12.575
+        ],
+        [
+          "4d12404b-b869-4ca7-9d33-9f412397e555",
+          26.4,
+          11.925
+        ]
+      ],
+      "sha256": "c4d2ed870b3ebb00ab20bd1fe1dc0752b0abf82e18dc7aaad7513d03ace6c885",
+      "added_copper": {
+        "fd46d16d-3898-5db3-b7e1-3b8c88a0d596": [
+          "track",
+          "+1V1_LPDDR4",
+          0,
+          [
+            26400000,
+            11925000
+          ],
+          [
+            27200000,
+            12575000
+          ],
+          200000
+        ]
+      },
+      "length_mm": 1.0307764064044151,
+      "open_joins": 288,
+      "retained_drc_signatures": 121,
+      "missing_drc_signatures": [],
+      "added_drc": [
+        {
+          "description": "Elementi che cortocircuitano (coll LPDDR4_DQ3_B e +1V1_LPDDR4)",
+          "items": [
+            {
+              "description": "Via [LPDDR4_DQ3_B] su F.Cu - B.Cu",
+              "pos": {
+                "x": 26.8,
+                "y": 12.25
+              },
+              "uuid": "4df0707f-ab36-4828-9858-390a17d6953c"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 1.0308 mm",
+              "pos": {
+                "x": 26.4,
+                "y": 11.925
+              },
+              "uuid": "fd46d16d-3898-5db3-b7e1-3b8c88a0d596"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Tracks crossing",
+          "items": [
+            {
+              "description": "Pista [LPDDR4_DQ3_B] su F.Cu, lung. 0.5154 mm",
+              "pos": {
+                "x": 26.4,
+                "y": 12.575
+              },
+              "uuid": "68707b68-b4fd-4443-a822-b52d6a19832f"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 1.0308 mm",
+              "pos": {
+                "x": 26.4,
+                "y": 11.925
+              },
+              "uuid": "fd46d16d-3898-5db3-b7e1-3b8c88a0d596"
+            }
+          ],
+          "severity": "error",
+          "type": "tracks_crossing"
+        }
+      ],
+      "previous_pairs": 917,
+      "t2_to_u3": true,
+      "t2_to_l403_2": true,
+      "u3_to_l403_2": true,
+      "usb_selector_pairs": 4,
+      "saved_ground_plane_delta": {
+        "In1.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        },
+        "In4.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        }
+      }
+    },
+    "east": {
+      "removed_target_marker": [
+        [
+          "39cce7ea-2746-4a93-9dbb-cc9a9cbb52c1",
+          27.2,
+          12.575
+        ],
+        [
+          "4d12404b-b869-4ca7-9d33-9f412397e555",
+          26.4,
+          11.925
+        ]
+      ],
+      "sha256": "3d0b40581e1dac6da10f796a5fca80ee9309c05d4a312dd83276a8502faf4721",
+      "added_copper": {
+        "ae34d72c-2ef5-5071-89e7-0d5ec98937f1": [
+          "track",
+          "+1V1_LPDDR4",
+          0,
+          [
+            26950000,
+            11925000
+          ],
+          [
+            27200000,
+            12175000
+          ],
+          200000
+        ],
+        "bf4983b0-3ffa-51ef-a5f2-d1a4615c0d7b": [
+          "track",
+          "+1V1_LPDDR4",
+          0,
+          [
+            26400000,
+            11925000
+          ],
+          [
+            26950000,
+            11925000
+          ],
+          200000
+        ],
+        "e9b851c5-0681-5158-b759-737380d5433f": [
+          "track",
+          "+1V1_LPDDR4",
+          0,
+          [
+            27200000,
+            12175000
+          ],
+          [
+            27200000,
+            12575000
+          ],
+          200000
+        ]
+      },
+      "length_mm": 1.3035533905932737,
+      "open_joins": 288,
+      "retained_drc_signatures": 121,
+      "missing_drc_signatures": [],
+      "added_drc": [
+        {
+          "description": "Elementi che cortocircuitano (coll GND e +1V1_LPDDR4)",
+          "items": [
+            {
+              "description": "Piazzola T3 [GND] di U2 su F.Cu",
+              "pos": {
+                "x": 27.2,
+                "y": 11.925
+              },
+              "uuid": "5bde82e6-c488-415a-a4da-6a1537801d0d"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.3536 mm",
+              "pos": {
+                "x": 26.95,
+                "y": 11.925
+              },
+              "uuid": "ae34d72c-2ef5-5071-89e7-0d5ec98937f1"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Elementi che cortocircuitano (coll GND e +1V1_LPDDR4)",
+          "items": [
+            {
+              "description": "Piazzola T3 [GND] di U2 su F.Cu",
+              "pos": {
+                "x": 27.2,
+                "y": 11.925
+              },
+              "uuid": "5bde82e6-c488-415a-a4da-6a1537801d0d"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.4000 mm",
+              "pos": {
+                "x": 27.2,
+                "y": 12.175
+              },
+              "uuid": "e9b851c5-0681-5158-b759-737380d5433f"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Elementi che cortocircuitano (coll GND e +1V1_LPDDR4)",
+          "items": [
+            {
+              "description": "Piazzola T3 [GND] di U2 su F.Cu",
+              "pos": {
+                "x": 27.2,
+                "y": 11.925
+              },
+              "uuid": "5bde82e6-c488-415a-a4da-6a1537801d0d"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.5500 mm",
+              "pos": {
+                "x": 26.4,
+                "y": 11.925
+              },
+              "uuid": "bf4983b0-3ffa-51ef-a5f2-d1a4615c0d7b"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+          "items": [
+            {
+              "description": "Piazzola T3 [GND] di U2 su F.Cu",
+              "pos": {
+                "x": 27.2,
+                "y": 11.925
+              },
+              "uuid": "5bde82e6-c488-415a-a4da-6a1537801d0d"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.3536 mm",
+              "pos": {
+                "x": 26.95,
+                "y": 11.925
+              },
+              "uuid": "ae34d72c-2ef5-5071-89e7-0d5ec98937f1"
+            }
+          ],
+          "severity": "error",
+          "type": "solder_mask_bridge"
+        },
+        {
+          "description": "Violazione clearance (netclass \"Default\" clearance 0.2000 mm; reale 0.0667 mm)",
+          "items": [
+            {
+              "description": "Pista [GND] su F.Cu, lung. 0.4869 mm",
+              "pos": {
+                "x": 27.2375,
+                "y": 11.8
+              },
+              "uuid": "0cd06ee6-08c8-4552-94a3-27336a21d324"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.3536 mm",
+              "pos": {
+                "x": 26.95,
+                "y": 11.925
+              },
+              "uuid": "ae34d72c-2ef5-5071-89e7-0d5ec98937f1"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        },
+        {
+          "description": "Violazione clearance (regola 'Experimental DDR copper spacing' clearance 0.0762 mm; reale 0.0109 mm)",
+          "items": [
+            {
+              "description": "Via [LPDDR4_DQ3_B] su F.Cu - B.Cu",
+              "pos": {
+                "x": 26.8,
+                "y": 12.25
+              },
+              "uuid": "4df0707f-ab36-4828-9858-390a17d6953c"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.3536 mm",
+              "pos": {
+                "x": 26.95,
+                "y": 11.925
+              },
+              "uuid": "ae34d72c-2ef5-5071-89e7-0d5ec98937f1"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        }
+      ],
+      "previous_pairs": 917,
+      "t2_to_u3": true,
+      "t2_to_l403_2": true,
+      "u3_to_l403_2": true,
+      "usb_selector_pairs": 4,
+      "saved_ground_plane_delta": {
+        "In1.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        },
+        "In4.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        }
+      }
+    },
+    "west": {
+      "removed_target_marker": [
+        [
+          "39cce7ea-2746-4a93-9dbb-cc9a9cbb52c1",
+          27.2,
+          12.575
+        ],
+        [
+          "4d12404b-b869-4ca7-9d33-9f412397e555",
+          26.4,
+          11.925
+        ]
+      ],
+      "sha256": "85c3bcc501c06b0fba23bd9c08132bd733ea29c5e94b63461dec3993004ad5bb",
+      "added_copper": {
+        "0d38021c-eacd-548c-b85b-8a37fbef5b41": [
+          "track",
+          "+1V1_LPDDR4",
+          0,
+          [
+            26750000,
+            12575000
+          ],
+          [
+            27200000,
+            12575000
+          ],
+          200000
+        ],
+        "e1c615c9-bd71-530d-9609-6de79cae6ab3": [
+          "track",
+          "+1V1_LPDDR4",
+          0,
+          [
+            26400000,
+            12225000
+          ],
+          [
+            26750000,
+            12575000
+          ],
+          200000
+        ],
+        "e4c949eb-f822-58d1-86e9-d01ade7e257f": [
+          "track",
+          "+1V1_LPDDR4",
+          0,
+          [
+            26400000,
+            11925000
+          ],
+          [
+            26400000,
+            12225000
+          ],
+          200000
+        ]
+      },
+      "length_mm": 1.2449747468305834,
+      "open_joins": 288,
+      "retained_drc_signatures": 121,
+      "missing_drc_signatures": [],
+      "added_drc": [
+        {
+          "description": "Elementi che cortocircuitano (coll +1V1_LPDDR4 e LPDDR4_DQ2_B)",
+          "items": [
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.4500 mm",
+              "pos": {
+                "x": 26.75,
+                "y": 12.575
+              },
+              "uuid": "0d38021c-eacd-548c-b85b-8a37fbef5b41"
+            },
+            {
+              "description": "Via [LPDDR4_DQ2_B] su F.Cu - B.Cu",
+              "pos": {
+                "x": 26.8,
+                "y": 12.9
+              },
+              "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "Elementi che cortocircuitano (coll LPDDR4_DQ3_B e +1V1_LPDDR4)",
+          "items": [
+            {
+              "description": "Via [LPDDR4_DQ3_B] su F.Cu - B.Cu",
+              "pos": {
+                "x": 26.8,
+                "y": 12.25
+              },
+              "uuid": "4df0707f-ab36-4828-9858-390a17d6953c"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.4950 mm",
+              "pos": {
+                "x": 26.4,
+                "y": 12.225
+              },
+              "uuid": "e1c615c9-bd71-530d-9609-6de79cae6ab3"
+            }
+          ],
+          "severity": "error",
+          "type": "shorting_items"
+        },
+        {
+          "description": "L'apertura maschera di saldatura fronte fa ponte tra elementi con collegamenti diversi",
+          "items": [
+            {
+              "description": "Piazzola U2 [LPDDR4_DQ3_B] di U2 su F.Cu",
+              "pos": {
+                "x": 26.4,
+                "y": 12.575
+              },
+              "uuid": "a4e2bcd2-d5dc-45af-bef3-9d24e0ede93e"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.4950 mm",
+              "pos": {
+                "x": 26.4,
+                "y": 12.225
+              },
+              "uuid": "e1c615c9-bd71-530d-9609-6de79cae6ab3"
+            }
+          ],
+          "severity": "error",
+          "type": "solder_mask_bridge"
+        },
+        {
+          "description": "Tracks crossing",
+          "items": [
+            {
+              "description": "Pista [LPDDR4_DQ3_B] su F.Cu, lung. 0.5154 mm",
+              "pos": {
+                "x": 26.4,
+                "y": 12.575
+              },
+              "uuid": "68707b68-b4fd-4443-a822-b52d6a19832f"
+            },
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.4950 mm",
+              "pos": {
+                "x": 26.4,
+                "y": 12.225
+              },
+              "uuid": "e1c615c9-bd71-530d-9609-6de79cae6ab3"
+            }
+          ],
+          "severity": "error",
+          "type": "tracks_crossing"
+        },
+        {
+          "description": "Violazione clearance (regola 'Experimental DDR copper spacing' clearance 0.0762 mm; reale 0.0038 mm)",
+          "items": [
+            {
+              "description": "Pista [+1V1_LPDDR4] su F.Cu, lung. 0.4950 mm",
+              "pos": {
+                "x": 26.4,
+                "y": 12.225
+              },
+              "uuid": "e1c615c9-bd71-530d-9609-6de79cae6ab3"
+            },
+            {
+              "description": "Via [LPDDR4_DQ2_B] su F.Cu - B.Cu",
+              "pos": {
+                "x": 26.8,
+                "y": 12.9
+              },
+              "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94"
+            }
+          ],
+          "severity": "error",
+          "type": "clearance"
+        }
+      ],
+      "previous_pairs": 917,
+      "t2_to_u3": true,
+      "t2_to_l403_2": true,
+      "u3_to_l403_2": true,
+      "usb_selector_pairs": 4,
+      "saved_ground_plane_delta": {
+        "In1.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        },
+        "In4.Cu": {
+          "lost_mm2": 0.0,
+          "gained_mm2": 0.0
+        }
+      }
+    }
+  }
+}
