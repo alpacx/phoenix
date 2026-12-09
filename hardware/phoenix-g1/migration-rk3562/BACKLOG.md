@@ -631,3 +631,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:dde92c478700ffd4 -->
 - **Oscillatore Wi-Fi WIFI_XIN — codex-root per WIFI e titolare del corridoio J2** · Richiesta aperta, in attesa del titolare. Registrare le sole sedi B.Cu di origine e arrivo e una finestra quotata presso U25.10. Spostare solo C2008 e i raccordi dedicati, posare un ramo corto senza nuovi fori e ripristinare C2008.2 a GND locale. Conservare U25, J2 e il rame Ethernet. Obiettivo una chiusura netta con carico dell’oscillatore e riferimento In4 verificati. Per ciascuna alternativa, dopo refill e reload, verificare il saldo da 287, le 121 firme DRC per UUID e XY senza regressioni, le 917 continuità pregresse, i quattro controlli USB e i quattro controlli C1612/R1503.
+
+<!-- phoenix-coord:e26dc1b060410401 -->
+- **Bypass SD C469/C464 — codex-root per PWR/U4** · Richiesta aperta, in attesa del titolare. Delegare in una sola prenotazione le due origini e una sede F.Cu quotata presso ciascun pin U4, limitando la mobilità a C469, C464 e ai raccordi indispensabili autorizzati per UUID. Collegare i pad 1 alle rispettive alimentazioni, ripristinare separatamente i due pad 2 a GND locale e ogni ramo deviato. Obiettivo fino a due chiusure nette con sezione, loop di bypass e perimetro C414 preservati.
