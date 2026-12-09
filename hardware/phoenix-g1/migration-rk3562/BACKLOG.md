@@ -452,3 +452,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:90b31cebecebe48b -->
 - **I²C0 lato U10–pull-up, codex-root per IO ed ETH con il referente PWR** · Richiesta aperta, in attesa del titolare. Delegare un solo ramo fra U10.B1–R415.1 e U10.A3–R414.1 entro x59–80 y22–35 mm su F.Cu, In2.Cu, In3.Cu e B.Cu, con In1/In4 solo refill. Registrare per UUID gli eventuali raccordi e le vie indispensabili e ripristinare le continuità e i ritorni interessati nello stesso delta. Dopo reload verificare capacità aggiunta entro budget, 917+4 controlli, 121 firme DRC per UUID e XY senza nuove violazioni e saldo atteso 289→288.
+
+<!-- phoenix-coord:4b31382db39fc51c -->
+- **Carichi Y1–C1501/C1502, codex-root per IO con il referente del quarzo** · Richiesta aperta, in attesa del titolare. Registrare le sole sedi F.Cu di C1501 e C1502 presso Y1, i due raccordi di carico e i ripristini GND. Confermare il budget di capacità, con Y1, U1 e fanout fissi. Dopo refill e reload verificare carico, ritorni, 917+4 controlli, DRC per UUID e XY e saldo atteso 289→287.
