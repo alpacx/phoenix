@@ -645,3 +645,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:0219ab958128f0e5 -->
 - **USB2 presso J1 e U9 — codex-root, titolare USB** · Richiesta aperta, in attesa del titolare. Delegare la sola finestra locale, inizialmente su F.Cu, con J1 e U9 fissi e mobilità limitata ai raccordi identificati per UUID. Recuperare U9.2 sul gruppo J1.A7/B7, poi chiudere J1.A6–J1.B6 e J1.A6–U9.1 se compatibili. Conservare il ponte DM, i due CC e le protezioni ESD, ripristinare ogni ramo toccato verso U9.3/8 e verificare il riferimento In1. Obiettivo fino a tre chiusure nette.
+
+<!-- phoenix-coord:cb895b4aa02587e1 -->
+- **eMMC VCCQ locale, U8001.C6 — codex-root per FLASH e phoenix-server per la riserva C2/C4** · Richiesta aperta, in attesa del titolare. Nel lotto FLASH esistente, concordare una sola finestra B.Cu fra C6 e l’innesto VCCQ, con un solo scrittore e assenso del titolare C2/C4. Autorizzare per UUID il solo riassetto del raccordo GND di E7 indispensabile alla nuova geometria. Ripristinare E7 e verificarne il riferimento In4, conservando land, fori, ritorno C4 e continuità VDDI. Obiettivo una chiusura netta.
