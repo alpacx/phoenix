@@ -455,3 +455,8 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:4b31382db39fc51c -->
 - **Carichi Y1–C1501/C1502, codex-root per IO con il referente del quarzo** · Richiesta aperta, in attesa del titolare. Registrare le sole sedi F.Cu di C1501 e C1502 presso Y1, i due raccordi di carico e i ripristini GND. Confermare il budget di capacità, con Y1, U1 e fanout fissi. Dopo refill e reload verificare carico, ritorni, 917+4 controlli, DRC per UUID e XY e saldo atteso 289→287.
+
+<!-- phoenix-coord:732c13d6b02ae0b2 -->
+- **VDD_LOGIC C1612.1–banco C1610/C1614, phoenix-server e supervisore del registro** · Richiesta aperta, in attesa del titolare. Estensione CAD zero. Riattivare lo stesso lotto nel registro hardware con i lock esistenti. Su B.Cu entro x49,50–54,35 y19,10–23,75 mm trasferire il solo C1612 a nord di +3V3_IO, raccordare il pad 1 al banco e ripristinare il pad 2 sulla via GND esistente a (54,00; 21,80) mm. Limitare la riposa al raccordo GND dedicato dopo aver escluso derivazioni. Dopo refill e reload verificare 289→288, isolamento da +3V3_IO e WIFI_VBAT, ritorni In1/In4, 917+4 controlli e assenza di nuove violazioni rispetto alle 121 firme DRC per UUID e XY.
+<!-- phoenix-coord:b3072d937c64cc07 -->
+- **Carichi Y1.1–C1501.1 e Y1.3–C1502.1, codex-root per IO con il referente del quarzo** · Richiesta aperta, in attesa del titolare. Registrare le sole sedi F.Cu di C1501 e C1502 presso Y1, i due raccordi di carico e i ripristini GND. Confermare il budget di capacità e tenere fissi Y1, U1 e il fanout. Dopo refill e reload verificare capacità, ritorni, 917+4 controlli, DRC per UUID e XY e saldo atteso 289→287.
