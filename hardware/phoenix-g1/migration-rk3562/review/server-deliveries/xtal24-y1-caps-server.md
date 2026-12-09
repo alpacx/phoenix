@@ -1,0 +1,6 @@
+SOSPESO  
+Y1.1–C1501.1 e Y1.3–C1502.1 chiusi in due varianti private, con entrambi i ritorni GND ripristinati. Refill, DRC dopo ricarica e controlli USB superati. Saldo CAD 287→285, zero chiusure adottabili o adottate.
+
+- **Replay.** Sul padre ufficiale C1612 + R1503, entrambe le varianti conservano le 121 firme DRC per UUID e posizione, tutte le connessioni pregresse e i piani GND In1/In4. Passano 917 verifiche pregresse, quattro C1612/R1503, quattro locali e quattro USB nel combinato.
+- **Margine elettrico.** Con i condensatori attuali al massimo di tolleranza, il modello del loop completo stima 13,55 pF sullo stack 3313 e 12,90 pF sul 7628, contro il tetto di screening di 12 pF. Restano da verificare il margine di avvio e la tolleranza di montaggio presso Y1.
+- **Consegna locale.** Pose, differenziale DRC, script e riproduzione sono nella [review del lotto](/home/francesco/.local/state/phoenix-queue/jobs/feature/xtal24-y1-caps-server/hardware/phoenix-g1/migration-rk3562/review/xtal24-y1-caps-server/README.md). Nessun commit o push.
