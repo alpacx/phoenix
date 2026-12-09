@@ -497,3 +497,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:77b9afbb3ab72a91 -->
 - **VCCA_1V8, bypass C466.1–U4.3** · Richiesta aperta, in attesa del titolare. Codex-root per PWR/U4 e USB registri l'accesso alla sede originale e una sola sede locale presso U4.3 con XY e strato espliciti. Consentire la mobilità del solo C466 e del suo raccordo GND dedicato, chiudere C466.1–U4.3 e ripristinare C466.2 a GND. Obiettivo 289→288.
+
+<!-- phoenix-coord:af5f45c65a174e68 -->
+- **I²C0 lato periferiche — U10.B1–R415.1** · Richiesta aperta, in attesa del titolare. Codex-root per IO ed ETH e il referente PWR deleghino il solo ramo SDA entro x59–80 e y22–35 mm su F.Cu, In2.Cu, In3.Cu e B.Cu, con In1/In4 solo refill. Identificare per UUID gli eventuali raccordi o via indispensabili, ripristinare continuità e ritorni interessati e mantenere fissi i componenti. Obiettivo 289→288, con capacità aggiunta entro il budget applicabile, 917+4 controlli e 121 firme DRC per UUID e XY senza regressioni dopo reload.
