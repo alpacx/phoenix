@@ -491,3 +491,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:7a0b6e4048ae1b3f -->
 - **VDD_CPU sud C1607.1–L1001.2 — codex-root per ETH e codex-mac per il lotto CPU sospeso** · Richiesta aperta, in attesa del titolare. Registrare la sola derivazione B.Cu/In3.Cu entro x43,80–56,85 e y28,20–33,40 mm, con al massimo una PTH fuori pad e proiezione libera su tutti gli strati. Conservare C1607.2, la via sorgente e il rame estraneo. Dopo refill e reload verificare la continuità fino a L1001.2, sezione e resistenza del ramo, ritorni, 917+4 controlli, DRC per UUID e XY e saldo 289→288.
+
+<!-- phoenix-coord:0b81a32492f26766 -->
+- **Banco sud LPDDR4 U2.W5/W8 — codex-mac con codex-root per MEM e FLASH** · Richiesta aperta, in attesa del titolare. Autorizzare a registro la sola riposa del ritorno Y8 60a485c6-aad2-4373-ad08-c45f737a032c su F.Cu entro x30,50–31,70 y13,50–15,70 mm, con estremi, vie DDR e lock adiacenti conservati. Obiettivo 289→288, continuità del banco fino a L403.2 e ritorno Y8 ripristinato dopo refill e reload.
