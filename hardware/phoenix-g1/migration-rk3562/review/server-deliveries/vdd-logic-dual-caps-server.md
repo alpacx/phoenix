@@ -1,0 +1,8 @@
+SOSPESO  
+C1613.1 e C1615.1 restano aperti verso L401.2. Verificate 921 coppie sul padre, incluse C1612 e R1503. Zero chiusure ammissibili, zero adottate, zero miglioramenti di rame. Restano 287 aperture su 189 reti.
+
+- La prenotazione coincide nel registro operativo e in `origin/hardware`. L’origine di C1613 e il suo raccordo GND ricadono ancora nei lock del lotto sospeso, associati a un altro worktree. Ho verificato lo SHA-256 del PCB C1612+R1503 e mantenuto intatti PCB adottato, registro e lock.
+- Entro 4 mm da L401.2, lo screening fuori dall’ingombro di J2 ha trovato zero sedi individuali e zero coppie su F.Cu e B.Cu. Le due prove hanno richiesto 6,9 s e 50,2 s. L’esito vale per le griglie e gli ingombri provati. Il banco di carico C1610/C1611/C1612/C1614 resta separato dalla sorgente.
+- Il DRC isolato del padre ha riprodotto le 121 firme `via_dangling` per UUID e posizione. Ha inoltre rilevato 199 segnalazioni di libreria footprint e 44 firme di aperture diverse dall’archivio, con saldo invariato. I quattro controlli USB sono quelli archiviati sul padre. Refill, reload, DRC differenziale e USB sul candidato restano pendenti.
+
+Per riprendere servono il coordinamento del lock all’origine di C1613 e una finestra quotata per entrambi i passivi, con accesso al percorso verso il carico. Script e risultati sono salvati localmente, senza commit o push. [Evidenze e riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/vdd-logic-dual-caps-server/hardware/phoenix-g1/migration-rk3562/review/vdd-logic-dual-caps-server/README.md)
