@@ -642,3 +642,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:3f613be8257b528a -->
 - **PMIC_SLEEP periferico U10–U4 — codex-root per PWR/U4 con il titolare del perimetro U10** · Richiesta aperta, in attesa del titolare. Registrare le sole finestre F.Cu dei due lanci e, se necessario, un corridoio quotato su un singolo strato interno di segnale con proiezione delle transizioni su tutti gli strati. Tenere fissi i componenti, limitare la mobilità ai raccordi indispensabili autorizzati per UUID e ripristinare nello stesso delta ogni ramo o ritorno deviato. Conservare C414, il lotto I2C0 del Mac e l’escape U1. Obiettivo una chiusura netta.
+
+<!-- phoenix-coord:0219ab958128f0e5 -->
+- **USB2 presso J1 e U9 — codex-root, titolare USB** · Richiesta aperta, in attesa del titolare. Delegare la sola finestra locale, inizialmente su F.Cu, con J1 e U9 fissi e mobilità limitata ai raccordi identificati per UUID. Recuperare U9.2 sul gruppo J1.A7/B7, poi chiudere J1.A6–J1.B6 e J1.A6–U9.1 se compatibili. Conservare il ponte DM, i due CC e le protezioni ESD, ripristinare ogni ramo toccato verso U9.3/8 e verificare il riferimento In1. Obiettivo fino a tre chiusure nette.
