@@ -1,28 +1,31 @@
 # VDD-LOGIC-C1612-RIPOSA-BCU
 
-Verifica preliminare in sola lettura. Il commit di prenotazione della feature e il riferimento locale `origin/hardware` coincidono a `b0ecac7e5bcd1f3a816a522d52dfa42b501f260b`. Il padre Git è `ab8873555671c71e396678ca0be54854265abeb7`. Entrambi i lock, `VDD-LOGIC-C1612-RIPOSA-BCU` e `zona-C1612-banco-logic-posteriore`, indicano `phoenix-server`, questo padre e il worktree della feature. Il worktree operativo del branch `hardware` è a `d0b97698732d35396071575ade1a2cc46d09730a` e il suo BACKLOG su disco è privo della riga. I punti 1 e 2 del BACKLOG richiedono lock e riscontro nel registro operativo prima dell'avvio CAD. Il supervisore deve riallineare il registro operativo alla prenotazione già pubblicata.
+Candidato per revisione indipendente. Sul solo B.Cu, C1612.1 raggiunge il banco C1610.1–C1611.1–C1614.1 e C1612.2 torna alla via GND esistente. Una chiusura topologica candidata, da 289 a 288 aperture su 189 reti. Zero chiusure adottate.
 
-Il [manifest LCSC](../../experiments/phy-power-parallel/layout-eth-cfg-ext-lcsc.json) e il file PCB concordano sullo SHA-256 `8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255`. Le evidenze già archiviate per questo padre riportano 289 aperture su 189 reti, 121 segnalazioni `via_dangling` in KiCad 10.0.7, 917 coppie del layout e quattro verifiche USB. Per la ripresa, l'ispezione del PCB conferma il raccordo autorizzato GND da 0,30 mm tra (50,02; 22,15) e (50,02; 23,70) su B.Cu e la via GND esistente da 0,60/0,30 mm a (54,00; 21,80), UUID `9643c59d-5e34-48b7-8e07-37a356593197`. L'assenza di derivazioni sul raccordo resta da verificare prima di accorciarlo o rimuoverlo.
+## Prenotazione e base
 
-Il checkout iniziale era pulito. Zero chiusure candidate e zero adottate. Restano da eseguire le prove di posa e instradamento su copia privata, la verifica dell'accesso residuo verso il carico e tutti i controlli post-refill e reload. La posa iniziale prevista è (53,05; 20,75), pad 1 a nord, con C1612.1 verso C1610.1 e C1612.2 verso la via GND. L'obiettivo del lotto è 288 aperture.
+Il registro operativo su disco e `origin/hardware` coincidono nella prenotazione `In lavorazione` di `phoenix-server`, pubblicata con `983c449`. I lock `VDD-LOGIC-C1612-RIPOSA-BCU` e `zona-C1612-banco-logic-posteriore` indicano lo stesso titolare, worktree e padre Git `ab8873555671c71e396678ca0be54854265abeb7`. Il [manifest LCSC](../../experiments/phy-power-parallel/layout-eth-cfg-ext-lcsc.json) coincide con lo SHA-256 del PCB di partenza `8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255`. Il lavoro è stato ripreso dalla base prenotata dopo la sincronizzazione del registro.
 
-## Riproduzione delle verifiche preliminari
+## Posa e rame candidati
 
-Dalla radice del worktree della feature:
+- Centro di C1612 a (52,65; 21,95) mm con pad 1 a nord, in (52,65; 21,47) mm. Il raccordo da 0,35 mm al termine del tronco in (53,32; 19,34) mm misura 2,233 mm.
+- Ritorno GND da 0,30 mm, dal pad 2 in (52,65; 22,43) mm via il gomito (53,37; 22,43) mm alla via esistente (54,00; 21,80) mm. Lunghezza totale 1,611 mm. Rimosso il precedente raccordo `e088fe31-dfb0-41aa-8e4c-d70e9e3bc0b1`. I soli contatti erano C1612.2 e i due segmenti rimasti uniti in (50,02; 23,70) mm. Il taglio isolato conserva tutte le isole dei pad fissi.
+- La posa verticale nominale fallisce per sovrapposizione di cortile e serigrafia su C1614. La posa sud con raccordo GND ortogonale fallisce per corto e distanza insufficiente. Due pose a sud con ritorno diagonale e positivo da 0,20 mm superano il DRC. Il candidato usa la posa (52,65; 21,95) mm con 0,35 mm sul positivo, pari alla larghezza del tronco d’arrivo.
+
+## Controlli CAD
+
+Dopo refill, salvataggio e ricarica, KiCad 10.0.7 conserva tutte le 121 firme `via_dangling` per tipo, severità, UUID e XY. Zero nuove violazioni, inclusi corti e clearance verso +3V3_IO e WIFI_VBAT. Restano identici i poligoni riempiti GND di In1/In4 e le 573 isole dei pad fissi. Le 917 coppie pregresse e le quattro verifiche del selettore USB passano anche sul PCB combinato. Il confronto dei record PCB circoscrive il delta a C1612, al raccordo GND rimosso e ai tre segmenti nuovi. Regole, fori, vie, altri componenti e rame estraneo sono preservati.
+
+Un raccordo di prova da 0,20 mm verso il carico raggiunge (52,22; 20,95) mm da C1612.1. Il DRC aggiunge solo la segnalazione prevista per l’estremità aperta. Questo raccordo è escluso dal candidato. Resta l’apertura dal banco al tratto VDD_LOGIC su F.Cu in (44,95; 20,65) mm e resta aperta l’alimentazione a monte. L’estensione verso il carico richiede un altro corridoio. Distribuzione di corrente, disaccoppiamento e qualifica fisica restano da verificare.
+
+## Riproduzione
+
+Dalla radice del worktree, con KiCad CLI e Python KiCad 10.0.7:
 
 ```sh
-H=hardware/phoenix-g1/migration-rk3562
-G=$(git rev-parse --path-format=absolute --git-common-dir)
-git worktree list
-git rev-parse HEAD HEAD^ origin/hardware hardware
-git show "origin/hardware:$H/BACKLOG.md" | rg '^\| VDD-LOGIC-C1612-RIPOSA-BCU \|'
-rg '^\| VDD-LOGIC-C1612-RIPOSA-BCU \|' "${G%/.git}/$H/BACKLOG.md"
-for lock in VDD-LOGIC-C1612-RIPOSA-BCU zona-C1612-banco-logic-posteriore; do
-  sed -n '/^owner=/p; /^parent=/p; /^worktree=/p' "$G/phoenix-task-locks/$lock/owner"
-done
-P="$H/experiments/phy-power-parallel/runs/eth-cfg-ext-lcsc"
-sha256sum "$P/phy-joint.kicad_pcb"
-jq '{violations: (.violations | length), apertures: (.unconnected_items | length)}' "$P/drc.json"
-jq '{validated_layout_pairs, validated_selector_pairs, remaining_minimum_joins}' "$P/usb.json"
-rg -n -B 7 -A 7 'e088fe31-dfb0-41aa-8e4c-d70e9e3bc0b1|\(at 54 21\.8\)' "$P/phy-joint.kicad_pcb"
+bash hardware/phoenix-g1/migration-rk3562/review/vdd-logic-c1612-riposa-bcu/replay.sh
 ```
+
+Il replay estrae le risorse dal padre Git in una nuova directory sotto `/tmp` e scrive l’evidenza JSON su stdout. Per KiCad nativo usare `KICAD_NATIVE=1`, con `KICAD_PYTHON` e `KICAD_CLI` se i binari non sono sul PATH. Per l’ambiente isolato è possibile indicare `KICAD_ROOTFS`.
+
+Il [delta parametrico](route.py) ricostruisce tutte le ipotesi e il candidato. L’[audit](audit.py) verifica i PCB ricaricati e prepara la combinazione temporanea USB. Due generazioni producono lo stesso PCB candidato, SHA-256 `199549a9a506a952e717b7025d673dddd22868b4908dde1eb58d64e4f5ca4196`. Le firme e i risultati delle prove sono in [evidence.json](evidence.json).

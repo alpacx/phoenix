@@ -1,0 +1,100 @@
+{
+  "access_probe": {
+    "end_mm": [
+      52.22,
+      20.95
+    ],
+    "new_drc": [
+      "track_dangling"
+    ],
+    "width_mm": 0.2
+  },
+  "added": [
+    "339692ae-9905-59b9-8aca-4068611cb559",
+    "4b9684fe-8ca3-588e-aef4-b2733312ffe8",
+    "8a600a92-fc4b-5395-9ce9-1268aad764b4"
+  ],
+  "c1612_uuid": "99d7a85e-8726-4293-9922-dcb2d86f68b6",
+  "candidate_sha256": "199549a9a506a952e717b7025d673dddd22868b4908dde1eb58d64e4f5ca4196",
+  "drc_uuid_xy_preserved": 121,
+  "existing_ground_via": "9643c59d-5e34-48b7-8e07-37a356593197",
+  "fixed_in1_in4_fill_sha256": {
+    "In1.Cu": "c56b8e10b5bf6e47da3522702260d70988494bc4f7b9796b3d64b2a82d7a2552",
+    "In4.Cu": "907db3e700001d378f5f6fdbf580ec7c85752c8bb521c6804a2dd0f8b89551f0"
+  },
+  "fixed_pad_islands": 573,
+  "layout_pairs": 917,
+  "load_residual": [
+    [
+      {
+        "description": "Track [VDD_LOGIC] on B.Cu, length 2.2329 mm",
+        "pos": {
+          "x": 52.65,
+          "y": 21.47
+        },
+        "uuid": "339692ae-9905-59b9-8aca-4068611cb559"
+      },
+      {
+        "description": "Track [VDD_LOGIC] on F.Cu, length 0.6500 mm",
+        "pos": {
+          "x": 44.95,
+          "y": 20.65
+        },
+        "uuid": "4ffbc8fb-a055-4326-a3ac-97dbe7bdd6d8"
+      }
+    ]
+  ],
+  "new_drc": 0,
+  "old_return_contacts": [
+    "69beef06-6c69-4cc8-9fd6-996b836bc428",
+    "ee7da055-d85f-4154-9845-aad04a5baef7",
+    "eff79721-f620-46d1-ad60-51985d045736"
+  ],
+  "open_drc": [
+    289,
+    288
+  ],
+  "open_nets": [
+    189,
+    189
+  ],
+  "parent_git": "ab8873555671c71e396678ca0be54854265abeb7",
+  "parent_pcb_sha256": "8718a38e1e87f4ee904bc4c44f7e61400e3cdc4a355beb5f13829ee874233255",
+  "removed": "e088fe31-dfb0-41aa-8e4c-d70e9e3bc0b1",
+  "repeat_byte_identical": true,
+  "trials": {
+    "candidato": {
+      "open": 288,
+      "sha256": "199549a9a506a952e717b7025d673dddd22868b4908dde1eb58d64e4f5ca4196",
+      "violations": {}
+    },
+    "nominale": {
+      "open": 288,
+      "sha256": "128c101cd752f0c16f266e795488649b888b492c1302ff202db990dea45fefb2",
+      "violations": {
+        "courtyards_overlap": 1,
+        "silk_over_copper": 1
+      }
+    },
+    "sud-diagonale": {
+      "open": 288,
+      "sha256": "9b91f669884a660cbd95e49495538c995abf7509e7b66d79cabbc1143b0fc15a",
+      "violations": {}
+    },
+    "sud-est-diagonale": {
+      "open": 288,
+      "sha256": "4f687a80359661d0c9cea1419bfd94d05e479983863b059e9b28da5eec73f8e1",
+      "violations": {}
+    },
+    "sud-ortogonale": {
+      "open": 288,
+      "sha256": "7af4714242a7e79761c0e5fafffd2f853688889242e934b031d47d6678c424de",
+      "violations": {
+        "clearance": 1,
+        "shorting_items": 2,
+        "solder_mask_bridge": 2
+      }
+    }
+  },
+  "usb_selector_pairs": 4
+}
