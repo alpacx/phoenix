@@ -1,0 +1,200 @@
+{
+  "control": {
+    "result": "path",
+    "net": "I2C0_SDA",
+    "a": "R415.1",
+    "b": "R417.2",
+    "width": 0.2,
+    "clearance": 0.2,
+    "lpddr_clearance": 0.2,
+    "guard": 0.7,
+    "grid": 0.05,
+    "cost": 0.999,
+    "length_mm": 0.999,
+    "vias": [],
+    "segments": [
+      [
+        "F.Cu",
+        [
+          74.64,
+          33.4
+        ],
+        [
+          74.79,
+          33.55
+        ]
+      ],
+      [
+        "F.Cu",
+        [
+          74.79,
+          33.55
+        ],
+        [
+          74.79,
+          33.7
+        ]
+      ],
+      [
+        "F.Cu",
+        [
+          74.79,
+          33.7
+        ],
+        [
+          75.24,
+          34.15
+        ]
+      ]
+    ]
+  },
+  "sda": {
+    "result": "no_path",
+    "src": 4,
+    "dst": 497
+  },
+  "scl": {
+    "result": "no_path",
+    "src": 4,
+    "dst": 503
+  },
+  "usb": {
+    "layout_sha256": "4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2",
+    "selector_sha256": "3b39cf42dd30dd5c18a20fcce554d182d98656b10774aeb05a910601d339f05f",
+    "shared_parent_sha256": "02a1533baeddff4eacdbcbc8b6e6ea209aa1dd280f7ff08d73bccf7d0e228c8d",
+    "changed_footprint_poses": [
+      "C1011",
+      "C1305",
+      "C1602",
+      "C1610",
+      "C1612",
+      "C1614",
+      "C1618",
+      "C1619",
+      "C1622",
+      "C1625",
+      "C1626",
+      "C1629",
+      "C1632",
+      "C1633",
+      "C1645",
+      "C1681",
+      "C1682",
+      "C1683",
+      "C415",
+      "C424",
+      "C433",
+      "C443",
+      "C454",
+      "C512",
+      "C514",
+      "C517",
+      "C8003",
+      "L501",
+      "R1503",
+      "R1507",
+      "R1602",
+      "R2011",
+      "R2103",
+      "R2104",
+      "R424",
+      "R507",
+      "R508",
+      "R509",
+      "R514",
+      "R521",
+      "R524",
+      "R525",
+      "R526",
+      "R527",
+      "R528",
+      "TP11",
+      "U22",
+      "U23",
+      "U26"
+    ],
+    "validated_layout_pairs": 921,
+    "validated_selector_pairs": 4,
+    "remaining_minimum_joins": 287,
+    "introduced_drc": [],
+    "scope": "Reloaded temporary combined PCB; source boards retained."
+  },
+  "launch": [
+    {
+      "pad": "U10.B1",
+      "grid_mm": 0.025,
+      "entry_sites": 10,
+      "through_via": {
+        "sites": 0,
+        "reachable": false,
+        "point_mm": null
+      },
+      "east_edge": {
+        "sites": 80,
+        "reachable": false,
+        "point_mm": null
+      }
+    },
+    {
+      "pad": "U10.A3",
+      "grid_mm": 0.025,
+      "entry_sites": 10,
+      "through_via": {
+        "sites": 0,
+        "reachable": false,
+        "point_mm": null
+      },
+      "east_edge": {
+        "sites": 80,
+        "reachable": false,
+        "point_mm": null
+      }
+    }
+  ],
+  "launch-guard-zero": [
+    {
+      "pad": "U10.B1",
+      "grid_mm": 0.025,
+      "entry_sites": 10,
+      "through_via": {
+        "sites": 0,
+        "reachable": false,
+        "point_mm": null
+      },
+      "east_edge": {
+        "sites": 80,
+        "reachable": false,
+        "point_mm": null
+      }
+    },
+    {
+      "pad": "U10.A3",
+      "grid_mm": 0.025,
+      "entry_sites": 10,
+      "through_via": {
+        "sites": 0,
+        "reachable": false,
+        "point_mm": null
+      },
+      "east_edge": {
+        "sites": 80,
+        "reachable": false,
+        "point_mm": null
+      }
+    }
+  ],
+  "native_parent_drc": {
+    "open_joins": 287,
+    "matching_uuid_xy": 121,
+    "new_signatures": 0,
+    "missing_signatures": 0
+  },
+  "parent_i2c_pairs": {
+    "U10.B1–R415.1": false,
+    "U10.A3–R414.1": false,
+    "R415.1–R417.2": true,
+    "R414.1–R416.2": true,
+    "R415.2–U4.2": true,
+    "R414.2–U4.1": true
+  }
+}
