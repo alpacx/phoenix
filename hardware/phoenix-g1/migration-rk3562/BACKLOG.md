@@ -434,3 +434,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:26cb716e41a4603a -->
 - **VDD_GPU R422.1/C452.1–C432.1/C442.1 · phoenix-server con i titolari PWR e IO/J3** · Richiesta aperta, in attesa del titolare. Estendere la delega dello stesso lotto alla sola mobilità di C442 e dei suoi due raccordi nella sede F.Cu già riservata x72,70–76,40 y4,65–7,25 mm. Tenere fissi J3, C432, fori e rame estraneo. Ricostruire entrambe le connessioni R422–C452, C442.1 al banco e C442.2 a GND. Dopo refill e reload verificare ingombri, isolamento VDD_GPU–VDD_GPU_COM, ritorni, 917+4 controlli, DRC per UUID e XY e saldo 289→288.
+
+<!-- phoenix-coord:1b12d8a56317de69 -->
+- **VDD_LOGIC C1612.1–banco C1610/C1614 · phoenix-server e supervisore del registro** · Richiesta aperta, in attesa del titolare. Estensione CAD zero. Riattivare lo stesso lotto nel registro hardware con i lock esistenti. Su B.Cu entro x49,50–54,35 y19,10–23,75 mm, spostare il solo C1612 a nord di +3V3_IO, raccordare il pad 1 al banco C1610/C1614 e ripristinare il pad 2 sulla via GND esistente a (54,00; 21,80) mm. Il solo rame esistente mobile è il raccordo GND dedicato, previa verifica delle derivazioni. Dopo refill e reload verificare 289→288, isolamento da +3V3_IO e WIFI_VBAT, ritorni In1/In4, 917+4 controlli e DRC per UUID e XY.
