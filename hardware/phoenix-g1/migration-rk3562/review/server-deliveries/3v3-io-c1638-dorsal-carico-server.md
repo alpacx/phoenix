@@ -1,0 +1,6 @@
+SOSPESO  
+C1638.1 resta aperto verso U1.1M4 e verso la dorsale +3V3_IO su In2.Cu. Verificati DRC, ritorno C1638.2 e selettore USB. Zero chiusure su copia, ammissibili o adottate. Il padre resta a 287 aperture su 189 reti.
+
+- Sei pose di C1638, inclusa quella originale, esaminate su tre griglie fino a 12,5 µm in 30,561 s. Nessuna via passante compatibile: lato carico interferiscono il land 1M4 e il ramo GND su B.Cu, lato dorsale i segmenti ETH_TXD3 e VDD_NPU_COM. Gli ostacoli persistono anche escludendo C1638 dal modello.
+- Il DRC fresco del padre e quello della copia USB dopo refill e ricarica conservano le 121 firme di violazione per oggetto e coordinate. Passano 917 continuità pregresse, quattro verifiche C1612/R1503, quattro USB e i controlli locali U1.1M4–U1.1K3 e C1638.2–U4.69.
+- Nessun candidato disponibile e nessuna adozione. Il report identifica gli oggetti fissi e documenta le geometrie da verificare con un’eventuale nuova prenotazione. Le evidenze restano locali. [Report e riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/3v3-io-c1638-dorsal-carico-server/hardware/phoenix-g1/migration-rk3562/review/3v3-io-c1638-dorsal-carico-server/README.md)
