@@ -503,3 +503,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:a78511c004e48c04 -->
 - **Bypass VCCA_1V8, C466.1–U4.3** · Richiesta aperta, in attesa del titolare. Registrare l’accesso alla sede originale e una sola sede presso U4.3 con XY e strato espliciti. Rendere mobili soltanto C466 e il raccordo GND dedicato. Collegare C466.1 a U4.3 e ripristinare C466.2 a GND nello stesso delta, preservando la coesecuzione C414. Obiettivo 289→288, con continuità, geometria del bypass, ritorni, 917+4 controlli e DRC per UUID e XY dopo refill e reload.
+
+<!-- phoenix-coord:b31f42ee160a0392 -->
+- **PWR/USB, bypass VCCA_1V8 C466.1–U4.3** · Richiesta aperta, in attesa del titolare. Registrare l’accesso alla sola sede originale e a una sede presso U4.3, con XY e strato espliciti. Rendere mobili solo C466 e il raccordo GND dedicato. Collegare C466.1 a U4.3 e ripristinare C466.2 a GND nello stesso delta, preservando la coesecuzione C414. Dopo refill e reload verificare continuità, geometria del bypass, ritorni, 917+4 controlli e DRC per UUID e XY. Obiettivo 289→288.
