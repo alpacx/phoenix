@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint C1612 + R1503](experiments/phy-power-parallel/layout-c1612-r1503.json) adotta i due raccordi verificati insieme. Restano **287 collegamenti aperti su 189 reti**. Il replay conserva le 121 firme DRC e supera le 917 verifiche pregresse, quattro verifiche sui raccordi e quattro USB. Il banco VDD_LOGIC verso il carico e DDR_RZQ verso U1 restano aperti.
+
+## Checkpoint precedente LCSC
+
 Il [checkpoint LCSC](experiments/phy-power-parallel/layout-eth-cfg-ext-lcsc.json) corregge i soli codici di acquisto di U22, U23 e U26. Il PCB conserva **289 collegamenti aperti su 189 reti**, 121 firme DRC e 917 verifiche di connettività più quattro del selettore USB.
 
 ## Checkpoint precedente PHY_CFG_EXT
