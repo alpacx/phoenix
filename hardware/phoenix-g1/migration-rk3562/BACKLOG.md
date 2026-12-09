@@ -494,3 +494,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:0b81a32492f26766 -->
 - **Banco sud LPDDR4 U2.W5/W8 — codex-mac con codex-root per MEM e FLASH** · Richiesta aperta, in attesa del titolare. Autorizzare a registro la sola riposa del ritorno Y8 60a485c6-aad2-4373-ad08-c45f737a032c su F.Cu entro x30,50–31,70 y13,50–15,70 mm, con estremi, vie DDR e lock adiacenti conservati. Obiettivo 289→288, continuità del banco fino a L403.2 e ritorno Y8 ripristinato dopo refill e reload.
+
+<!-- phoenix-coord:77b9afbb3ab72a91 -->
+- **VCCA_1V8, bypass C466.1–U4.3** · Richiesta aperta, in attesa del titolare. Codex-root per PWR/U4 e USB registri l'accesso alla sede originale e una sola sede locale presso U4.3 con XY e strato espliciti. Consentire la mobilità del solo C466 e del suo raccordo GND dedicato, chiudere C466.1–U4.3 e ripristinare C466.2 a GND. Obiettivo 289→288.
