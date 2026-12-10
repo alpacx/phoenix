@@ -1,0 +1,820 @@
+{
+  "pcb_sha256": "4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2",
+  "fonte": "DRC archiviato del checkpoint C1612+R1503",
+  "coordinate": "mm",
+  "aperture_globali": 287,
+  "reti_aperte_globali": {
+    "+1V1_LPDDR4": 16,
+    "+1V8_SYS": 6,
+    "+3V3_IO": 3,
+    "+3V3_PMU": 2,
+    "+3V3_SD": 1,
+    "ADDON_USB_DM": 1,
+    "ADDON_USB_DP": 1,
+    "CHASSIS": 2,
+    "DDR_FB": 2,
+    "DDR_RZQ": 1,
+    "DEBUG_TX": 1,
+    "EMMC_CLK": 1,
+    "EMMC_CMD": 2,
+    "EMMC_D0": 1,
+    "EMMC_D1": 1,
+    "EMMC_D2": 1,
+    "EMMC_D3": 1,
+    "EMMC_D4": 1,
+    "EMMC_D5": 1,
+    "EMMC_D6": 1,
+    "EMMC_D7": 1,
+    "EMMC_IO_1V8": 2,
+    "EMMC_STRB": 1,
+    "EMMC_VDDI": 1,
+    "ETH_MDC": 1,
+    "ETH_MDI0_N": 2,
+    "ETH_MDI0_P": 2,
+    "ETH_MDI1_N": 2,
+    "ETH_MDI1_P": 2,
+    "ETH_MDI2_N": 2,
+    "ETH_MDI2_P": 2,
+    "ETH_MDI3_N": 2,
+    "ETH_MDI3_P": 2,
+    "ETH_MDIO": 2,
+    "ETH_RESET_GPIO_N": 1,
+    "ETH_RXCLK": 1,
+    "ETH_RXD0": 1,
+    "ETH_RXD1": 1,
+    "ETH_RXD2": 1,
+    "ETH_RXD3": 1,
+    "ETH_RXDV_CRS": 1,
+    "ETH_TXD1": 1,
+    "ETH_TXD2": 1,
+    "ETH_TXEN": 1,
+    "EXP_GPIO2": 1,
+    "EXP_GPIO3": 1,
+    "EXP_SPI_CS1_N": 1,
+    "EXP_SPI_MISO": 1,
+    "EXP_UART_RX": 1,
+    "EXP_UART_TX": 1,
+    "GND": 10,
+    "I2C0_SCL": 2,
+    "I2C0_SDA": 2,
+    "LPDDR4_A0_A": 1,
+    "LPDDR4_A0_B": 1,
+    "LPDDR4_A1_B": 1,
+    "LPDDR4_A2_A": 1,
+    "LPDDR4_A2_B": 1,
+    "LPDDR4_A3_A": 1,
+    "LPDDR4_A3_B": 1,
+    "LPDDR4_A4_A": 1,
+    "LPDDR4_A4_B": 1,
+    "LPDDR4_A5_A": 1,
+    "LPDDR4_A5_B": 1,
+    "LPDDR4_CKE0_A": 1,
+    "LPDDR4_CKE0_B": 1,
+    "LPDDR4_CLKN_A": 1,
+    "LPDDR4_CLKN_B": 1,
+    "LPDDR4_CLKP_A": 1,
+    "LPDDR4_CLKP_B": 1,
+    "LPDDR4_CS0N_A": 1,
+    "LPDDR4_CS0N_B": 1,
+    "LPDDR4_DM0_A": 1,
+    "LPDDR4_DM0_B": 1,
+    "LPDDR4_DM1_A": 1,
+    "LPDDR4_DM1_B": 1,
+    "LPDDR4_DQ0_A": 1,
+    "LPDDR4_DQ0_B": 1,
+    "LPDDR4_DQ10_A": 1,
+    "LPDDR4_DQ10_B": 1,
+    "LPDDR4_DQ11_A": 1,
+    "LPDDR4_DQ11_B": 1,
+    "LPDDR4_DQ12_A": 1,
+    "LPDDR4_DQ12_B": 1,
+    "LPDDR4_DQ13_A": 1,
+    "LPDDR4_DQ13_B": 1,
+    "LPDDR4_DQ14_A": 1,
+    "LPDDR4_DQ14_B": 1,
+    "LPDDR4_DQ15_A": 1,
+    "LPDDR4_DQ15_B": 1,
+    "LPDDR4_DQ1_A": 1,
+    "LPDDR4_DQ1_B": 1,
+    "LPDDR4_DQ2_A": 1,
+    "LPDDR4_DQ2_B": 1,
+    "LPDDR4_DQ3_A": 1,
+    "LPDDR4_DQ3_B": 1,
+    "LPDDR4_DQ4_A": 1,
+    "LPDDR4_DQ4_B": 1,
+    "LPDDR4_DQ5_A": 1,
+    "LPDDR4_DQ5_B": 1,
+    "LPDDR4_DQ6_A": 1,
+    "LPDDR4_DQ6_B": 1,
+    "LPDDR4_DQ7_A": 1,
+    "LPDDR4_DQ7_B": 1,
+    "LPDDR4_DQ8_A": 1,
+    "LPDDR4_DQ8_B": 1,
+    "LPDDR4_DQ9_A": 1,
+    "LPDDR4_DQ9_B": 1,
+    "LPDDR4_DQS0N_A": 1,
+    "LPDDR4_DQS0N_B": 1,
+    "LPDDR4_DQS0P_A": 1,
+    "LPDDR4_DQS0P_B": 1,
+    "LPDDR4_DQS1N_A": 1,
+    "LPDDR4_DQS1N_B": 1,
+    "LPDDR4_DQS1P_A": 1,
+    "LPDDR4_DQS1P_B": 1,
+    "MUX_TX1_N": 1,
+    "MUX_TX1_P": 1,
+    "MUX_TX2_N": 1,
+    "MUX_TX2_P": 1,
+    "PHY_RSET": 1,
+    "PHY_RXD0": 1,
+    "PHY_RXD3": 1,
+    "PHY_RXDV_CRS": 2,
+    "PHY_TXCLK": 1,
+    "PHY_TXD0": 1,
+    "PHY_TXD1": 1,
+    "PHY_TXD2": 1,
+    "PHY_TXD3": 1,
+    "PHY_TXEN": 1,
+    "PMIC_1V8A": 1,
+    "PMIC_INT_N": 1,
+    "PMIC_SLEEP": 2,
+    "PMIC_SW1": 1,
+    "PMIC_SW2": 1,
+    "PMIC_SW3": 1,
+    "PMIC_SW4": 1,
+    "PMIC_VDC": 1,
+    "PMIC_VREF": 1,
+    "RECOVERY_ADC": 1,
+    "RESET_N": 2,
+    "SOC_EMMC_CLK": 1,
+    "SOC_USB_RX_N": 1,
+    "SOC_USB_RX_P": 1,
+    "SOC_USB_TX_N": 1,
+    "SOC_USB_TX_P": 1,
+    "SOC_VBUS_DET": 1,
+    "THERMAL_SHUTDOWN": 1,
+    "USB_AVDD_0V9": 1,
+    "USB_AVDD_1V8": 1,
+    "USB_DM": 2,
+    "USB_DP": 3,
+    "USB_RX1_N": 2,
+    "USB_RX1_P": 2,
+    "USB_RX2_N": 2,
+    "USB_RX2_P": 2,
+    "USB_TX1_N": 2,
+    "USB_TX1_P": 2,
+    "USB_TX2_N": 2,
+    "USB_TX2_P": 2,
+    "VCCA1V8_IMAGE": 1,
+    "VCCA1V8_PMU": 3,
+    "VCCA_1V8": 6,
+    "VCCIO_SD": 1,
+    "VDDA0V9_IMAGE": 3,
+    "VDDA0V9_PMU": 4,
+    "VDDA_0V9": 6,
+    "VDD_CPU": 5,
+    "VDD_GPU": 4,
+    "VDD_GPU_COM": 1,
+    "VDD_LOGIC": 5,
+    "VDD_LOGIC_COM": 1,
+    "VDD_NPU": 1,
+    "VDD_NPU_COM": 1,
+    "WIFI_ANT": 1,
+    "WIFI_CLK": 1,
+    "WIFI_CMD": 2,
+    "WIFI_D0": 2,
+    "WIFI_D1": 2,
+    "WIFI_D2": 1,
+    "WIFI_D3": 2,
+    "WIFI_REG_ON": 1,
+    "WIFI_RF": 1,
+    "WIFI_XIN": 2,
+    "WIFI_XOUT": 1,
+    "WIFI_XTAL_OUT": 2,
+    "XIN24M": 3,
+    "XOUT24M": 1,
+    "XTAL24_DRIVE": 2
+  },
+  "aperture_sezione_e_interfacce": [
+    {
+      "net": "VDD_CPU",
+      "gruppo": "cpu-bypass-sud",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1 [VDD_CPU] of C1605 on B.Cu",
+          "pos": {
+            "x": 32.95,
+            "y": 35.25
+          },
+          "uuid": "c8f99940-d2bf-4197-80c0-d432f7e204a4"
+        },
+        {
+          "description": "Pad 1 [VDD_CPU] of C1607 on B.Cu",
+          "pos": {
+            "x": 44.2,
+            "y": 32.0
+          },
+          "uuid": "246e4dae-d4e0-417a-944b-35f5eeb7951c"
+        }
+      ]
+    },
+    {
+      "net": "VDD_CPU",
+      "gruppo": "cpu-c1608",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1 [VDD_CPU] of C1608 on B.Cu",
+          "pos": {
+            "x": 40.95,
+            "y": 18.0
+          },
+          "uuid": "7ba736da-bccb-4ffd-bc84-2928729c3065"
+        },
+        {
+          "description": "Track [VDD_CPU] on B.Cu, length 0.1118 mm",
+          "pos": {
+            "x": 36.9,
+            "y": 17.7
+          },
+          "uuid": "7704712b-5365-4764-88af-a93335cf44bb"
+        }
+      ]
+    },
+    {
+      "net": "VDD_CPU",
+      "gruppo": "cpu-bypass-sud",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1 [VDD_CPU] of C1607 on B.Cu",
+          "pos": {
+            "x": 44.2,
+            "y": 32.0
+          },
+          "uuid": "246e4dae-d4e0-417a-944b-35f5eeb7951c"
+        },
+        {
+          "description": "Pad 1 [VDD_CPU] of C1606 on B.Cu",
+          "pos": {
+            "x": 44.05,
+            "y": 24.5
+          },
+          "uuid": "4cd07f93-daef-45be-ac80-69a24a4a9af6"
+        }
+      ]
+    },
+    {
+      "net": "VDD_CPU",
+      "gruppo": "cpu-c1607-sorgente",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Via [VDD_CPU] on F.Cu - B.Cu",
+          "pos": {
+            "x": 56.5,
+            "y": 28.5
+          },
+          "uuid": "decd2621-ad18-4a23-aa33-46a4ade955a5"
+        },
+        {
+          "description": "Pad 1 [VDD_CPU] of C1607 on B.Cu",
+          "pos": {
+            "x": 44.2,
+            "y": 32.0
+          },
+          "uuid": "246e4dae-d4e0-417a-944b-35f5eeb7951c"
+        }
+      ]
+    },
+    {
+      "net": "VDD_CPU",
+      "gruppo": "cpu-c1014",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1 [VDD_CPU] of C1014 on B.Cu",
+          "pos": {
+            "x": 61.05,
+            "y": 36.0
+          },
+          "uuid": "305affbe-41a8-4a8f-96c3-dc24fbe98c8b"
+        },
+        {
+          "description": "Via [VDD_CPU] on F.Cu - B.Cu",
+          "pos": {
+            "x": 56.5,
+            "y": 28.5
+          },
+          "uuid": "decd2621-ad18-4a23-aa33-46a4ade955a5"
+        }
+      ]
+    },
+    {
+      "net": "+3V3_IO",
+      "gruppo": "io-c1638",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1 [+3V3_IO] of C1638 on B.Cu",
+          "pos": {
+            "x": 40.02,
+            "y": 23.0
+          },
+          "uuid": "6fedb423-f0be-4728-8bf7-7cbf82a01937"
+        },
+        {
+          "description": "Pad 1M4 [+3V3_IO] of U1 on F.Cu",
+          "pos": {
+            "x": 40.4,
+            "y": 22.6
+          },
+          "uuid": "9f3b74de-4d00-4086-b4f4-71d43d4ffa64"
+        }
+      ]
+    },
+    {
+      "net": "+3V3_IO",
+      "gruppo": "io-c1638",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1 [+3V3_IO] of C1638 on B.Cu",
+          "pos": {
+            "x": 40.02,
+            "y": 23.0
+          },
+          "uuid": "6fedb423-f0be-4728-8bf7-7cbf82a01937"
+        },
+        {
+          "description": "Track [+3V3_IO] on In2.Cu, length 8.5398 mm",
+          "pos": {
+            "x": 36.025,
+            "y": 25.35
+          },
+          "uuid": "44d2dbac-eba3-49aa-94e0-daf6c0550954"
+        }
+      ]
+    },
+    {
+      "net": "+3V3_IO",
+      "gruppo": "io-u1",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Track [+3V3_IO] on F.Cu, length 0.2250 mm",
+          "pos": {
+            "x": 46.575,
+            "y": 22.025
+          },
+          "uuid": "f84eb62b-bdc5-471f-99b7-778d88049204"
+        },
+        {
+          "description": "Track [+3V3_IO] on B.Cu, length 2.1213 mm",
+          "pos": {
+            "x": 46.52,
+            "y": 22.0
+          },
+          "uuid": "5f77ec54-7fd0-4fa0-8099-9bb278119420"
+        }
+      ]
+    },
+    {
+      "net": "VDD_GPU",
+      "gruppo": "gpu-carico",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1 [VDD_GPU] of C1616 on B.Cu",
+          "pos": {
+            "x": 49.02,
+            "y": 16.0
+          },
+          "uuid": "65854704-0e56-488d-8517-b4b26445c331"
+        },
+        {
+          "description": "Track [VDD_GPU] on F.Cu, length 0.6500 mm",
+          "pos": {
+            "x": 45.6,
+            "y": 18.7
+          },
+          "uuid": "bb0b1994-8ff5-4377-83c9-99bc4f3bc387"
+        }
+      ]
+    },
+    {
+      "net": "VDD_GPU",
+      "gruppo": "gpu-carico",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 2 [VDD_GPU] of L402 on F.Cu",
+          "pos": {
+            "x": 53.7,
+            "y": 14.0
+          },
+          "uuid": "2524ee95-2d2c-415e-9ece-15728a3aa42a"
+        },
+        {
+          "description": "Pad 1 [VDD_GPU] of C1616 on B.Cu",
+          "pos": {
+            "x": 49.02,
+            "y": 16.0
+          },
+          "uuid": "65854704-0e56-488d-8517-b4b26445c331"
+        }
+      ]
+    },
+    {
+      "net": "VDD_GPU",
+      "gruppo": "gpu-banco",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 2 [VDD_GPU] of L402 on F.Cu",
+          "pos": {
+            "x": 53.7,
+            "y": 14.0
+          },
+          "uuid": "2524ee95-2d2c-415e-9ece-15728a3aa42a"
+        },
+        {
+          "description": "Pad 1 [VDD_GPU] of C432 on F.Cu",
+          "pos": {
+            "x": 69.55,
+            "y": 9.0
+          },
+          "uuid": "bcd6a12f-d85c-4027-8c5b-8189036b307b"
+        }
+      ]
+    },
+    {
+      "net": "VDD_GPU",
+      "gruppo": "gpu-compensazione",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1 [VDD_GPU] of R422 on F.Cu",
+          "pos": {
+            "x": 75.49,
+            "y": 30.0
+          },
+          "uuid": "f292e069-b1a0-4a6c-aab9-4bed9312644a"
+        },
+        {
+          "description": "Pad 1 [VDD_GPU] of C432 on F.Cu",
+          "pos": {
+            "x": 69.55,
+            "y": 9.0
+          },
+          "uuid": "bcd6a12f-d85c-4027-8c5b-8189036b307b"
+        }
+      ]
+    },
+    {
+      "net": "VDD_GPU_COM",
+      "gruppo": "gpu-compensazione",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Track [VDD_GPU_COM] on F.Cu, length 0.8000 mm",
+          "pos": {
+            "x": 76.5,
+            "y": 30.0
+          },
+          "uuid": "c9ce211c-7f55-44a7-8675-5b5071ed1df8"
+        },
+        {
+          "description": "Pad 8 [VDD_GPU_COM] of U4 on F.Cu",
+          "pos": {
+            "x": 56.59,
+            "y": 8.65
+          },
+          "uuid": "e491700a-f841-418d-a043-26b6a03ca71c"
+        }
+      ]
+    },
+    {
+      "net": "+3V3_PMU",
+      "gruppo": "pmic-u4",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1 [+3V3_PMU] of C1625 on B.Cu",
+          "pos": {
+            "x": 42.539411,
+            "y": 24.439411
+          },
+          "uuid": "c78be064-f259-4760-8e54-78984b1dafbe"
+        },
+        {
+          "description": "Track [+3V3_PMU] on F.Cu, length 0.6500 mm",
+          "pos": {
+            "x": 44.95,
+            "y": 21.95
+          },
+          "uuid": "1f863351-7136-4a62-98d4-1c1880a0c211"
+        }
+      ]
+    },
+    {
+      "net": "+3V3_PMU",
+      "gruppo": "pmic-u4",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Track [+3V3_PMU] on In3.Cu, length 3.1765 mm",
+          "pos": {
+            "x": 68.3,
+            "y": 18.7
+          },
+          "uuid": "c599e01f-6b78-4d4d-9cc3-f161a181cad6"
+        },
+        {
+          "description": "Pad 31 [+3V3_PMU] of U4 on F.Cu",
+          "pos": {
+            "x": 61.75,
+            "y": 12.41
+          },
+          "uuid": "d48c93d0-e6ee-4d7e-ae86-08e2e1b533c1"
+        }
+      ]
+    },
+    {
+      "net": "VDD_LOGIC",
+      "gruppo": "logic-u1",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1G10 [VDD_LOGIC] of U1 on F.Cu",
+          "pos": {
+            "x": 44.3,
+            "y": 19.35
+          },
+          "uuid": "40e4e75e-9f67-4ab0-9c7a-42aba7484350"
+        },
+        {
+          "description": "Pad 1 [VDD_LOGIC] of C1609 on B.Cu",
+          "pos": {
+            "x": 45.02,
+            "y": 17.5
+          },
+          "uuid": "f16f3cbc-817a-400f-92f9-e611e737977f"
+        }
+      ]
+    },
+    {
+      "net": "VDD_LOGIC",
+      "gruppo": "logic-bypass",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Track [VDD_LOGIC] on F.Cu, length 0.6500 mm",
+          "pos": {
+            "x": 44.3,
+            "y": 20.65
+          },
+          "uuid": "2c9cfac3-6d5a-4470-b9d5-6bce8c0b788e"
+        },
+        {
+          "description": "Pad 1 [VDD_LOGIC] of C1615 on B.Cu",
+          "pos": {
+            "x": 45.95,
+            "y": 28.5
+          },
+          "uuid": "54c0de12-12eb-433b-9d94-6db253e2d451"
+        }
+      ]
+    },
+    {
+      "net": "VDD_LOGIC",
+      "gruppo": "logic-bypass",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1 [VDD_LOGIC] of C1615 on B.Cu",
+          "pos": {
+            "x": 45.95,
+            "y": 28.5
+          },
+          "uuid": "54c0de12-12eb-433b-9d94-6db253e2d451"
+        },
+        {
+          "description": "Pad 1 [VDD_LOGIC] of C1613 on B.Cu",
+          "pos": {
+            "x": 31.7,
+            "y": 31.5
+          },
+          "uuid": "5b41cf83-12ae-49b3-8b62-0990d3cc6b8a"
+        }
+      ]
+    },
+    {
+      "net": "VDD_LOGIC",
+      "gruppo": "logic-u1",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Track [VDD_LOGIC] on B.Cu, length 2.2329 mm",
+          "pos": {
+            "x": 52.65,
+            "y": 21.47
+          },
+          "uuid": "339692ae-9905-59b9-8aca-4068611cb559"
+        },
+        {
+          "description": "Track [VDD_LOGIC] on F.Cu, length 0.6500 mm",
+          "pos": {
+            "x": 44.95,
+            "y": 20.65
+          },
+          "uuid": "4ffbc8fb-a055-4326-a3ac-97dbe7bdd6d8"
+        }
+      ]
+    },
+    {
+      "net": "VDD_LOGIC",
+      "gruppo": "logic-dorsale",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 2 [VDD_LOGIC] of L401 on F.Cu",
+          "pos": {
+            "x": 66.7,
+            "y": 12.5
+          },
+          "uuid": "aeeb415d-e6c6-481b-8bdc-03c573066d2a"
+        },
+        {
+          "description": "Track [VDD_LOGIC] on B.Cu, length 1.0692 mm",
+          "pos": {
+            "x": 53.34,
+            "y": 17.56
+          },
+          "uuid": "2364220f-40f6-4b07-af78-8998a9ea7f99"
+        }
+      ]
+    },
+    {
+      "net": "VDD_LOGIC_COM",
+      "gruppo": "logic-compensazione",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Track [VDD_LOGIC_COM] on B.Cu, length 3.0406 mm",
+          "pos": {
+            "x": 82.43,
+            "y": 18.75
+          },
+          "uuid": "2d7a907c-84cf-4cc5-8eb3-cfe50cbf7c0c"
+        },
+        {
+          "description": "Pad 13 [VDD_LOGIC_COM] of U4 on F.Cu",
+          "pos": {
+            "x": 56.59,
+            "y": 10.4
+          },
+          "uuid": "72112de9-06d5-4b0a-a44d-ee1bf15e51c3"
+        }
+      ]
+    },
+    {
+      "net": "VDDA0V9_PMU",
+      "gruppo": "vdda-u1",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1M11 [VDDA0V9_PMU] of U1 on F.Cu",
+          "pos": {
+            "x": 44.95,
+            "y": 22.6
+          },
+          "uuid": "5fd46a38-1de7-4056-a8ca-205f98a5a991"
+        },
+        {
+          "description": "Track [VDDA0V9_PMU] on B.Cu, length 1.1089 mm",
+          "pos": {
+            "x": 44.84,
+            "y": 21.4
+          },
+          "uuid": "2b810c88-877b-401f-bee0-ffa2c22f07e4"
+        }
+      ]
+    },
+    {
+      "net": "VDDA0V9_PMU",
+      "gruppo": "vdda-u1",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1M13 [VDDA0V9_PMU] of U1 on F.Cu",
+          "pos": {
+            "x": 46.25,
+            "y": 22.6
+          },
+          "uuid": "ca0f7c7e-effd-4bb7-9cdd-fdcb6371dd41"
+        },
+        {
+          "description": "Track [VDDA0V9_PMU] on B.Cu, length 1.1089 mm",
+          "pos": {
+            "x": 44.84,
+            "y": 21.4
+          },
+          "uuid": "2b810c88-877b-401f-bee0-ffa2c22f07e4"
+        }
+      ]
+    },
+    {
+      "net": "VDDA0V9_PMU",
+      "gruppo": "vdda-feed",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1M13 [VDDA0V9_PMU] of U1 on F.Cu",
+          "pos": {
+            "x": 46.25,
+            "y": 22.6
+          },
+          "uuid": "ca0f7c7e-effd-4bb7-9cdd-fdcb6371dd41"
+        },
+        {
+          "description": "Pad 20 [VDDA0V9_PMU] of U4 on F.Cu",
+          "pos": {
+            "x": 57.9,
+            "y": 12.41
+          },
+          "uuid": "26a1ffd0-4486-4bd6-8a92-a93716fd1ef0"
+        }
+      ]
+    },
+    {
+      "net": "VDDA0V9_PMU",
+      "gruppo": "vdda-feed",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1 [VDDA0V9_PMU] of C462 on F.Cu",
+          "pos": {
+            "x": 86.02,
+            "y": 37.5
+          },
+          "uuid": "e5a4e619-6b99-4aad-b32b-500e9cfc8c81"
+        },
+        {
+          "description": "Pad 20 [VDDA0V9_PMU] of U4 on F.Cu",
+          "pos": {
+            "x": 57.9,
+            "y": 12.41
+          },
+          "uuid": "26a1ffd0-4486-4bd6-8a92-a93716fd1ef0"
+        }
+      ]
+    },
+    {
+      "net": "PMIC_SW2",
+      "gruppo": "pmic-u4",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 1 [PMIC_SW2] of L402 on F.Cu",
+          "pos": {
+            "x": 52.3,
+            "y": 14.0
+          },
+          "uuid": "59b554f8-098a-47db-a210-aca654c2d996"
+        },
+        {
+          "description": "Pad 9 [PMIC_SW2] of U4 on F.Cu",
+          "pos": {
+            "x": 56.59,
+            "y": 9.0
+          },
+          "uuid": "ded5f9a8-5df6-4998-8ec6-a8766690bb74"
+        }
+      ]
+    },
+    {
+      "net": "PMIC_SW1",
+      "gruppo": "pmic-u4",
+      "stato": "bloccato",
+      "oggetti": [
+        {
+          "description": "Pad 12 [PMIC_SW1] of U4 on F.Cu",
+          "pos": {
+            "x": 56.59,
+            "y": 10.05
+          },
+          "uuid": "297891b3-523a-460c-a6ee-0807b74857cf"
+        },
+        {
+          "description": "Pad 1 [PMIC_SW1] of L401 on F.Cu",
+          "pos": {
+            "x": 65.3,
+            "y": 12.5
+          },
+          "uuid": "f8966109-e8dd-4340-908c-b2b2c6090c62"
+        }
+      ]
+    }
+  ]
+}
