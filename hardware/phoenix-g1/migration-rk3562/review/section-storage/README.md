@@ -1,5 +1,7 @@
 # SECTION-STORAGE · esito sospeso
 
+La riapertura ha verificato i lanci CMD/CLK sul padre e riprodotto il combinato C8001 + USB. [Esito CMD/CLK](CMD-CLK.md) · [Riscontro separato MEMORY F3](MEMORY-F3-REPLAY.md)
+
 La [ripresa](RESUME.md) documenta altre pose di C8001 e un nuovo combinato privato con USB.
 **Saldo sul candidato verificato: 0 chiusure (287 → 287 su 189 reti). Saldo adottato: 0.**
 La riposa diagnostica di C8001 supera le verifiche di conservazione anche in combinazione con il selettore USB. Restano aperte le 19 unioni della sezione. Ore effettive CAD non rilevate.
