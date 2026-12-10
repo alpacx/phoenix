@@ -1,5 +1,7 @@
 # SECTION-STORAGE · esito sospeso
 
+La [riposa della PTH di D0](d0-pwm/README.md) accorcia di 8,540 mm il ramo A3–R8001.2 sul combinato privato. Il PWM di R1801.1 raggiunge U1.L1. Restano 19 aperture STORAGE, compresa J25.
+
 La [ripresa del reset su In3](reset-in3/README.md) verifica la riposa K5–R8003.2 e documenta separatamente l’accesso M6, con zero chiusure STORAGE.
 
 La prova del trasferimento RESET_N su In2, con taglio, ripristino e combinato USB, è documentata nel [lotto RESET_N–M6](reset-in2/README.md).
