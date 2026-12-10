@@ -1,0 +1,946 @@
+{
+  "ca1-repair": {
+    "added_drc": [
+      {
+        "description": "Items shorting two nets (nets LPDDR4_A1_A and GND)",
+        "items": [
+          {
+            "description": "Track [LPDDR4_A1_A] on F.Cu, length 0.5154 mm",
+            "pos": {
+              "x": 26.4,
+              "y": 7.375
+            },
+            "uuid": "065c91f3-f922-47f9-923b-f03f50f1aa65"
+          },
+          {
+            "description": "Track [GND] on F.Cu, length 0.7690 mm",
+            "pos": {
+              "x": 27.08125,
+              "y": 7.425
+            },
+            "uuid": "c398a43f-48ec-56b2-a7bc-07ec80ee30bf"
+          }
+        ],
+        "type": "shorting_items"
+      },
+      {
+        "description": "Items shorting two nets (nets LPDDR4_A1_A and GND)",
+        "items": [
+          {
+            "description": "Via [LPDDR4_A1_A] on F.Cu - B.Cu",
+            "pos": {
+              "x": 26.8,
+              "y": 7.699999
+            },
+            "uuid": "35abb989-6ccf-4109-bed5-e214926e6b1c"
+          },
+          {
+            "description": "Track [GND] on F.Cu, length 0.7690 mm",
+            "pos": {
+              "x": 27.08125,
+              "y": 7.425
+            },
+            "uuid": "c398a43f-48ec-56b2-a7bc-07ec80ee30bf"
+          }
+        ],
+        "type": "shorting_items"
+      }
+    ],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 2
+    },
+    "nets": 189,
+    "open": 285,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3",
+      "U2.K3"
+    ],
+    "sha256": "9ec859b8a2d8b66e6f8e9e55accdf9a987a1f871b86b3931bcb480c63bd26d92",
+    "signature_sha256": "17f12e12406a5535efc434bfab34512e8c0cf798b03a98b5e1b59c15e46b4373",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "dogleg": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 1
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3"
+    ],
+    "sha256": "56f10449889489bc0167b73118f6f18ff87cb28c8958c70ffc490d4d800fb620",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "fixed": {
+    "added_drc": [
+      {
+        "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2392 mm)",
+        "items": [
+          {
+            "description": "Via [LPDDR4_DQS0N_A] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.6,
+              "y": 5.1
+            },
+            "uuid": "4150760d-d9ef-4212-aab7-4af319719a25"
+          },
+          {
+            "description": "Via [+1V1_LPDDR4] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.531,
+              "y": 5.66
+            },
+            "uuid": "a0f4cebf-f0a7-519c-94ad-1bc7c4b268ec"
+          }
+        ],
+        "type": "hole_clearance"
+      },
+      {
+        "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2392 mm)",
+        "items": [
+          {
+            "description": "Via [LPDDR4_DQS0N_A] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.6,
+              "y": 5.1
+            },
+            "uuid": "4150760d-d9ef-4212-aab7-4af319719a25"
+          },
+          {
+            "description": "Via [+1V1_LPDDR4] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.531,
+              "y": 5.66
+            },
+            "uuid": "a0f4cebf-f0a7-519c-94ad-1bc7c4b268ec"
+          }
+        ],
+        "type": "hole_clearance"
+      },
+      {
+        "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2392 mm)",
+        "items": [
+          {
+            "description": "Via [LPDDR4_DQS0N_A] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.6,
+              "y": 5.1
+            },
+            "uuid": "4150760d-d9ef-4212-aab7-4af319719a25"
+          },
+          {
+            "description": "Via [+1V1_LPDDR4] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.531,
+              "y": 5.66
+            },
+            "uuid": "a0f4cebf-f0a7-519c-94ad-1bc7c4b268ec"
+          }
+        ],
+        "type": "hole_clearance"
+      },
+      {
+        "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2392 mm)",
+        "items": [
+          {
+            "description": "Via [LPDDR4_DQS0N_A] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.6,
+              "y": 5.1
+            },
+            "uuid": "4150760d-d9ef-4212-aab7-4af319719a25"
+          },
+          {
+            "description": "Via [+1V1_LPDDR4] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.531,
+              "y": 5.66
+            },
+            "uuid": "a0f4cebf-f0a7-519c-94ad-1bc7c4b268ec"
+          }
+        ],
+        "type": "hole_clearance"
+      },
+      {
+        "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2392 mm)",
+        "items": [
+          {
+            "description": "Via [LPDDR4_DQS0N_A] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.6,
+              "y": 5.1
+            },
+            "uuid": "4150760d-d9ef-4212-aab7-4af319719a25"
+          },
+          {
+            "description": "Via [+1V1_LPDDR4] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.531,
+              "y": 5.66
+            },
+            "uuid": "a0f4cebf-f0a7-519c-94ad-1bc7c4b268ec"
+          }
+        ],
+        "type": "hole_clearance"
+      },
+      {
+        "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2392 mm)",
+        "items": [
+          {
+            "description": "Via [LPDDR4_DQS0N_A] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.6,
+              "y": 5.1
+            },
+            "uuid": "4150760d-d9ef-4212-aab7-4af319719a25"
+          },
+          {
+            "description": "Via [+1V1_LPDDR4] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.531,
+              "y": 5.66
+            },
+            "uuid": "a0f4cebf-f0a7-519c-94ad-1bc7c4b268ec"
+          }
+        ],
+        "type": "hole_clearance"
+      },
+      {
+        "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2448 mm)",
+        "items": [
+          {
+            "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.4002 mm",
+            "pos": {
+              "x": 27.247999,
+              "y": 5.377
+            },
+            "uuid": "186662b7-f0c8-55f3-95f7-534138291dca"
+          },
+          {
+            "description": "Via [LPDDR4_DQS0N_A] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.6,
+              "y": 5.1
+            },
+            "uuid": "4150760d-d9ef-4212-aab7-4af319719a25"
+          }
+        ],
+        "type": "hole_clearance"
+      }
+    ],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 1
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3"
+    ],
+    "sha256": "1b8cbb46c7c63d1a2aab4aad7d915c2f20296ea5254ca6fc7a18a2aa734f700c",
+    "signature_sha256": "899d9598273d177e062dd9c2f6dad5f63017961c91cf9a762e3bc8684d85f05c",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "k3": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 1
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.K3"
+    ],
+    "sha256": "8cb0be77bfbe4e99693ef03f619c5e77368c24c17f4bd9509850aaec7012868b",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "k3-cam": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 3
+    },
+    "nets": 189,
+    "open": 284,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3",
+      "U2.K3",
+      "U2.U3"
+    ],
+    "sha256": "3e6b3d3209ef6e410905f3dafdaa622a812fc077a8cda2304d2da6d355f8dfaf",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "k3-cam-registered": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 3
+    },
+    "nets": 189,
+    "open": 284,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3",
+      "U2.K3",
+      "U2.U3"
+    ],
+    "sha256": "702a7af646e836559fd4c724b105e260711bf984865c42b873668ae4db93370d",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "k3-cam-shift": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 3
+    },
+    "nets": 189,
+    "open": 284,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3",
+      "U2.K3",
+      "U2.U3"
+    ],
+    "sha256": "8be4cb110d3c9464bfc468f824e64e8044b38ee3f3c1a61f2761f96eb7e5bc50",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "k3-combined": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 2
+    },
+    "nets": 189,
+    "open": 285,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3",
+      "U2.K3"
+    ],
+    "sha256": "8842223dfa63df2a865c7cdad20f60e806d4873456d8b04692dd226a205c6e57",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "k3-combined-registered": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 2
+    },
+    "nets": 189,
+    "open": 285,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3",
+      "U2.K3"
+    ],
+    "sha256": "77440df964f51051c4bc5061878f41d50507e0902c8de61d882710f45fbf96f2",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "k3-combined-shift": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 2
+    },
+    "nets": 189,
+    "open": 285,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3",
+      "U2.K3"
+    ],
+    "sha256": "062ea4d88017305c6d618e72334c232e8bf2fd35e5ed05da3165ca8b1f2f32f6",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "k3-lands": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 1
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.K3"
+    ],
+    "sha256": "d3c8d2848e4d31b3d6cd9e1613b3c76e1c2edff74706cb791114d0d16b6bddbf",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "k3-registered": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 1
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.K3"
+    ],
+    "sha256": "d2282f8049819cf93f9d485ba1f4fd2d726314c5a892a0be32273f4a3e2ac388",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "k3-shift": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 1
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.K3"
+    ],
+    "sha256": "b228de42ab9c6f749ab69087d489b2d93b3dc14bfaf53a02bf21aca4ed339b3e",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "moved": {
+    "added_drc": [
+      {
+        "description": "Via is not connected or connected on only one layer",
+        "items": [
+          {
+            "description": "Via [LPDDR4_DQS0N_A] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.6,
+              "y": 5.085
+            },
+            "uuid": "4150760d-d9ef-4212-aab7-4af319719a25"
+          }
+        ],
+        "type": "via_dangling"
+      }
+    ],
+    "checked_pairs": 921,
+    "drc_kept": 120,
+    "lost_drc": [
+      [
+        "via_dangling",
+        "warning",
+        [
+          [
+            "4150760d-d9ef-4212-aab7-4af319719a25",
+            27.6,
+            5.1
+          ]
+        ]
+      ]
+    ],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 1
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3"
+    ],
+    "sha256": "e7a5f396ffd7de58affee4413e2c5148a9e0ebe690494c4f1137ac63a94dea42",
+    "signature_sha256": "3e73f49318221c614bbd66ddeba4a2400e17617607bf1df4dbc6a90a94dc911b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "return-copper": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 1
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.K3"
+    ],
+    "sha256": "0a6402acbb850116b12146027b34927f558047df35caa85898d551b40f58783b",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "return-copper-rev": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 1
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.K3"
+    ],
+    "sha256": "4fbf9250a069ba9e32879d0980c9dbb9c94d064d57fc45db0aa06d02b3a56b48",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "return-via": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 1
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.K3"
+    ],
+    "sha256": "e3b822e477951aaf80059126350392f27c9ba12c3619c91c683c5d561e4a29fc",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "return-via-rev": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 1
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.K3"
+    ],
+    "sha256": "29ebc866377f33a69dd07f617f1343e7668e496487102149bd88f63a119297c8",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "return-west": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 1
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.K3"
+    ],
+    "sha256": "bfe2e7ddf44e12e546cfc254470b34c7a0d15c36aa990fe997b6e30db231ad1f",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "return-west-both": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {
+      "GND": 1
+    },
+    "net_reduced": {
+      "+1V1_LPDDR4": 2
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [
+      [
+        "U2.G3",
+        "U2.J3"
+      ],
+      [
+        "U2.J3",
+        "U4.69"
+      ]
+    ],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3",
+      "U2.K3"
+    ],
+    "sha256": "b0c7eb1de781520e851a52fdb859241e22c0839c1bb4a9e442226bab5c45203a",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [
+      {
+        "largest_anchor": "C1001.2",
+        "largest_size": 588,
+        "parent_size": 589,
+        "smaller": [
+          [
+            "U2.J3"
+          ]
+        ]
+      }
+    ],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "robust-pads": {
+    "added_drc": [
+      {
+        "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2476 mm)",
+        "items": [
+          {
+            "description": "Track [+1V1_LPDDR4] on In3.Cu, length 0.6619 mm",
+            "pos": {
+              "x": 27.526,
+              "y": 5.657
+            },
+            "uuid": "7575a0b9-9df0-5df7-8140-445fa26ea80a"
+          },
+          {
+            "description": "Via [LPDDR4_DQ3_A] on F.Cu - B.Cu",
+            "pos": {
+              "x": 26.8,
+              "y": 5.75
+            },
+            "uuid": "74317f14-1783-411f-a21e-62a1a2da173a"
+          }
+        ],
+        "type": "hole_clearance"
+      },
+      {
+        "description": "Via is not connected or connected on only one layer",
+        "items": [
+          {
+            "description": "Via [LPDDR4_DQS0N_A] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.6,
+              "y": 5.082
+            },
+            "uuid": "4150760d-d9ef-4212-aab7-4af319719a25"
+          }
+        ],
+        "type": "via_dangling"
+      }
+    ],
+    "checked_pairs": 921,
+    "drc_kept": 120,
+    "lost_drc": [
+      [
+        "via_dangling",
+        "warning",
+        [
+          [
+            "4150760d-d9ef-4212-aab7-4af319719a25",
+            27.6,
+            5.1
+          ]
+        ]
+      ]
+    ],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 1
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3"
+    ],
+    "sha256": "0b86c7440da1f8491f40136474e23680ce1fac428835ea8199a2ec81682e58b0",
+    "signature_sha256": "51692671ea450b4903509da61ae3e3330b39ed8795e51263e9c9e234f0fd9d8c",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "south": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {
+      "GND": 2
+    },
+    "net_reduced": {
+      "+1V1_LPDDR4": 2
+    },
+    "nets": 189,
+    "open": 287,
+    "original_pairs_failed": [
+      [
+        "U2.G3",
+        "U2.J3"
+      ],
+      [
+        "U2.G3",
+        "U4.69"
+      ],
+      [
+        "U2.J3",
+        "U4.69"
+      ]
+    ],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3",
+      "U2.K3"
+    ],
+    "sha256": "299562d61f1d691c0593d939ea025b28401e3a1eaa77c340d9ff48abd3eeec6a",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [
+      {
+        "largest_anchor": "C1001.2",
+        "largest_size": 587,
+        "parent_size": 589,
+        "smaller": [
+          [
+            "U2.G3"
+          ],
+          [
+            "U2.J3"
+          ]
+        ]
+      }
+    ],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "south-rev": {
+    "added_drc": [],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {
+      "GND": 2
+    },
+    "net_reduced": {
+      "+1V1_LPDDR4": 2
+    },
+    "nets": 189,
+    "open": 287,
+    "original_pairs_failed": [
+      [
+        "U2.G3",
+        "U2.J3"
+      ],
+      [
+        "U2.G3",
+        "U4.69"
+      ],
+      [
+        "U2.J3",
+        "U4.69"
+      ]
+    ],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3",
+      "U2.K3"
+    ],
+    "sha256": "0c0ef4711da998f41acb72d1a7aaf6b0a98ff4843808cef38182b7c8f89138a4",
+    "signature_sha256": "f4e47a7448e4ad26f5008cd648f633eaa14dfd53ef9c2ff6b53112070c69926b",
+    "split_parent_groups": [
+      {
+        "largest_anchor": "C1001.2",
+        "largest_size": 587,
+        "parent_size": 589,
+        "smaller": [
+          [
+            "U2.G3"
+          ],
+          [
+            "U2.J3"
+          ]
+        ]
+      }
+    ],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  },
+  "tangent": {
+    "added_drc": [
+      {
+        "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2493 mm)",
+        "items": [
+          {
+            "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.4121 mm",
+            "pos": {
+              "x": 27.244825,
+              "y": 5.380174
+            },
+            "uuid": "186662b7-f0c8-55f3-95f7-534138291dca"
+          },
+          {
+            "description": "Via [LPDDR4_DQS0N_A] on F.Cu - B.Cu",
+            "pos": {
+              "x": 27.6,
+              "y": 5.1
+            },
+            "uuid": "4150760d-d9ef-4212-aab7-4af319719a25"
+          }
+        ],
+        "type": "hole_clearance"
+      }
+    ],
+    "checked_pairs": 921,
+    "drc_kept": 121,
+    "lost_drc": [],
+    "net_increased": {},
+    "net_reduced": {
+      "+1V1_LPDDR4": 1
+    },
+    "nets": 189,
+    "open": 286,
+    "original_pairs_failed": [],
+    "parent_groups": 899,
+    "rail_connected": [
+      "U2.F3"
+    ],
+    "sha256": "63385b4779e2bcf0a59b770704d14ba2f981fcfec6d3da8669b0b649401859bf",
+    "signature_sha256": "bfcb9b2e9ae87128938f27c0c47cc5090f96d443b09a7712b3ca64f92e743d2c",
+    "split_parent_groups": [],
+    "unchanged_mechanics_footprints_design_and_zone_definitions": true,
+    "usb_pairs": 4,
+    "usb_same_drc": true
+  }
+}

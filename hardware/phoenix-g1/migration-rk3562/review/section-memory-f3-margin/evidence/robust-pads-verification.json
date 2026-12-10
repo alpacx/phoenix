@@ -1,0 +1,211 @@
+{
+  "adjacent_pairs": [
+    [
+      "U1.1M4",
+      "U1.1K3"
+    ],
+    [
+      "C1638.2",
+      "U4.69"
+    ],
+    [
+      "U2.T8",
+      "U4.69"
+    ],
+    [
+      "U2.Y8",
+      "U4.69"
+    ],
+    [
+      "U2.B5",
+      "L403.2"
+    ],
+    [
+      "U2.G2",
+      "L403.2"
+    ],
+    [
+      "U2.T2",
+      "L403.2"
+    ],
+    [
+      "U2.R8",
+      "L403.2"
+    ]
+  ],
+  "all_original_pad_and_track_groups_preserved": 899,
+  "board_sha256": "0b86c7440da1f8491f40136474e23680ce1fac428835ea8199a2ec81682e58b0",
+  "changed_parent_tracks": [
+    "4150760d-d9ef-4212-aab7-4af319719a25",
+    "76701c5e-d40c-48c8-b71d-3df0d061169c"
+  ],
+  "drc_added": [
+    [
+      "hole_clearance",
+      "error",
+      [
+        [
+          "74317f14-1783-411f-a21e-62a1a2da173a",
+          26.8,
+          5.75
+        ],
+        [
+          "7575a0b9-9df0-5df7-8140-445fa26ea80a",
+          27.526,
+          5.657
+        ]
+      ]
+    ],
+    [
+      "via_dangling",
+      "warning",
+      [
+        [
+          "4150760d-d9ef-4212-aab7-4af319719a25",
+          27.6,
+          5.082
+        ]
+      ]
+    ]
+  ],
+  "drc_lost": [
+    [
+      "via_dangling",
+      "warning",
+      [
+        [
+          "4150760d-d9ef-4212-aab7-4af319719a25",
+          27.6,
+          5.1
+        ]
+      ]
+    ]
+  ],
+  "f3_drill_to_copper_um": {
+    "DQS0N_A_annulus": 254.743,
+    "U2.F3": 150.125,
+    "U2.F4": 277.731,
+    "U2.G3": 280.095,
+    "U2.G4": 381.982
+  },
+  "groups_parent": {
+    "Byte A0": 11,
+    "Byte A1": 11,
+    "Byte B0": 11,
+    "Byte B1": 11,
+    "Calibrazione ZQ": 1,
+    "Clock A": 2,
+    "Clock B": 2,
+    "Comando A": 7,
+    "Comando B": 8,
+    "Distribuzione 1V1": 16,
+    "Interfaccia 1V8": 6,
+    "Interfaccia feedback PMIC": 2,
+    "Interfaccia ritorni": 7
+  },
+  "groups_reload": {
+    "Byte A0": 11,
+    "Byte A1": 11,
+    "Byte B0": 11,
+    "Byte B1": 11,
+    "Calibrazione ZQ": 1,
+    "Clock A": 2,
+    "Clock B": 2,
+    "Comando A": 7,
+    "Comando B": 8,
+    "Distribuzione 1V1": 15,
+    "Interfaccia 1V8": 6,
+    "Interfaccia feedback PMIC": 2,
+    "Interfaccia ritorni": 7
+  },
+  "joins": 286,
+  "nets": 189,
+  "pad_groups_preserved": 897,
+  "prior_pairs": 921,
+  "rail_pads_closed_to_L403_2": [
+    "U2.F3"
+  ],
+  "retained_drc": 120,
+  "return_losses_by_erosion_nm": {
+    "0": [
+      {
+        "area_mm2": 0.0011227673105,
+        "item": "track",
+        "layer": "In1.Cu",
+        "net": "LPDDR4_DQS0N_A",
+        "uuid": "76701c5e-d40c-48c8-b71d-3df0d061169c"
+      },
+      {
+        "area_mm2": 0.070831906818,
+        "item": "U2.F3",
+        "layer": "In1.Cu",
+        "net": "+1V1_LPDDR4",
+        "uuid": "eee90ac6-8ba8-4a24-b2a2-2dbf57261966"
+      }
+    ],
+    "15000": [
+      {
+        "area_mm2": 0.000786214873,
+        "item": "U2.E3",
+        "layer": "In1.Cu",
+        "net": "LPDDR4_DQS0N_A",
+        "uuid": "2abc0d7b-3d4e-45fb-aafd-2c31f55dd461"
+      },
+      {
+        "area_mm2": 0.001122753386,
+        "item": "track",
+        "layer": "In1.Cu",
+        "net": "LPDDR4_DQS0N_A",
+        "uuid": "76701c5e-d40c-48c8-b71d-3df0d061169c"
+      },
+      {
+        "area_mm2": 0.000786158133,
+        "item": "U2.E4",
+        "layer": "In1.Cu",
+        "net": "LPDDR4_DQ5_A",
+        "uuid": "8e55577b-ebb8-457b-ae91-53cb3b562806"
+      },
+      {
+        "area_mm2": 0.0706522096775,
+        "item": "U2.F3",
+        "layer": "In1.Cu",
+        "net": "+1V1_LPDDR4",
+        "uuid": "eee90ac6-8ba8-4a24-b2a2-2dbf57261966"
+      }
+    ],
+    "25000": [
+      {
+        "area_mm2": 0.001281038093,
+        "item": "U2.E3",
+        "layer": "In1.Cu",
+        "net": "LPDDR4_DQS0N_A",
+        "uuid": "2abc0d7b-3d4e-45fb-aafd-2c31f55dd461"
+      },
+      {
+        "area_mm2": 0.001122760479,
+        "item": "track",
+        "layer": "In1.Cu",
+        "net": "LPDDR4_DQS0N_A",
+        "uuid": "76701c5e-d40c-48c8-b71d-3df0d061169c"
+      },
+      {
+        "area_mm2": 0.001280996354,
+        "item": "U2.E4",
+        "layer": "In1.Cu",
+        "net": "LPDDR4_DQ5_A",
+        "uuid": "8e55577b-ebb8-457b-ae91-53cb3b562806"
+      },
+      {
+        "area_mm2": 0.068602752642,
+        "item": "U2.F3",
+        "layer": "In1.Cu",
+        "net": "+1V1_LPDDR4",
+        "uuid": "eee90ac6-8ba8-4a24-b2a2-2dbf57261966"
+      }
+    ]
+  },
+  "u3_open": true,
+  "usb_pairs": 4,
+  "usb_same_open_by_net": true,
+  "usb_same_signatures": true
+}

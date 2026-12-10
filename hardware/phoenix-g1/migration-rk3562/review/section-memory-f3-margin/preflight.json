@@ -1,0 +1,62 @@
+{
+  "parent": "6b7bf5c6a7ca83f98c8bd3e9731925170b4dae65",
+  "board_sha256": "4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2",
+  "manifest_sha256": "808776e652e81b466809a0ec9071aef042cd54105e73fc8eb568171d21fee277",
+  "branch_head": "eda94c19589648c39ef9d42df59e2fc9bce5ac43",
+  "registry_revision": "4a60fa860fc3545bbb50246d9b88c938e87bffb4",
+  "register_sha256": "d5c2b894094b06271fbdff1ea0927ee1962b14584db11d9ea9abada8e2a46269",
+  "assigned": "Consegna eda94c19589648c39ef9d42df59e2fc9bce5ac43 \u00b7 MEM-F3-MARGIN-ASTRA-A Isolare F3; variare congiuntamente sito via e raccordo locale adiacente previa identificazione UUID e verifica delle riserve. Cercare ed eseguire su copia una geometria diversa dai percorsi che usano il foro precedente, misurando la distanza verso G3 e il ritorno anche a 25 micrometri di scostamento. Ripristinare le reti interessate, preservare U3 e il candidato CAM. Verificare DRC, continuit\u00e0, USB e documentare margini e qualifiche residue.",
+  "sections": {
+    "SECTION-RADIO": {
+      "state": "Sospeso",
+      "owner": "phoenix-server",
+      "branch": "feature/section-radio"
+    },
+    "SECTION-USB": {
+      "state": "Sospeso",
+      "owner": "phoenix-server",
+      "branch": "feature/section-usb"
+    },
+    "SECTION-STORAGE": {
+      "state": "Sospeso",
+      "owner": "phoenix-server",
+      "branch": "feature/section-storage"
+    },
+    "SECTION-MEMORY": {
+      "state": "In lavorazione",
+      "owner": "phoenix-server",
+      "branch": "feature/section-memory"
+    },
+    "SECTION-ETHERNET": {
+      "state": "Sospeso",
+      "owner": "phoenix-server",
+      "branch": "feature/section-ethernet"
+    },
+    "SECTION-PERIPHERALS": {
+      "state": "Sospeso",
+      "owner": "phoenix-server",
+      "branch": "feature/section-peripherals"
+    },
+    "SECTION-POWER": {
+      "state": "Sospeso",
+      "owner": "phoenix-server",
+      "branch": "feature/section-power"
+    }
+  },
+  "locks": {
+    "SECTION-MEMORY": {
+      "owner": "phoenix-server",
+      "parent": "6b7bf5c6a7ca83f98c8bd3e9731925170b4dae65"
+    },
+    "zona-sezione-MEMORY": {
+      "owner": "phoenix-server",
+      "parent": "6b7bf5c6a7ca83f98c8bd3e9731925170b4dae65"
+    }
+  },
+  "protected": {
+    "section-memory/combined.kicad_pcb": "0bd3043f89dd124fe561e7b259caf5ca0e585854c6e2d65ecab9db559b806ca6",
+    "section-memory-f3/f3-only.kicad_pcb": "2376c702da0a756e5c397ba2f0ccbd1a75678740cee61992eadf53dc48379387"
+  },
+  "independent_cam_sha256": "3777b593db17c80ebfedf3919ba0191c4c061709d2bb7138a8dc8b300bfacfcf",
+  "execution": "queue MEMORY only; fresh private scratch per run; no other section active"
+}
