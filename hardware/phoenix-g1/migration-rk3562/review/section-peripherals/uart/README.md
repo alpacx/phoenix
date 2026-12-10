@@ -46,3 +46,62 @@ continuità pregresse e quattro controlli USB.
 Nessun nuovo replay CAD. Coppie di via sul padre corrente non misurate.
 Zero chiusure candidate e zero adottate. Il saldo del checkpoint resta
 287 aperture su 189 reti. La prova I²C resta chiusa con eabbca64.
+
+## Ripresa dopo la sospensione Ethernet
+
+Il registro `8eab5b13` autorizza solo le finestre di lancio U1
+(x47,8–51,0, y22,2–25,2 mm) e J3 (x67,7–70,5, y0,5–5,4 mm).
+F.Cu per il collo, In2/In3/B.Cu come strati di uscita, proiezione PTH
+sui sei strati e In1/In4 solo per refill. Restano fissi i quattro pad
+identificati sopra e tutti gli oggetti di rame esistenti. Il server ha
+consegnato Ethernet in `a1740bc68`; Storage è tornata attiva in
+`4b4879bc`. I suoi lanci U1 censiti in `e948e054` sono a y17–19 mm;
+la delega C2/C4 è a x29–39, y5–15. Le riserve J3 GND e 5 V
+terminano a x66,25. La verifica di disgiunzione vale per queste finestre
+locali. La dorsale richiede un perimetro proprio verificato.
+
+### Esito dei lanci coordinati
+
+Lo [screening riproducibile](screen_local.py) riusa le maschere del router
+KiCad del progetto sul padre corrente. L'ipotesi prova siti a sud dei pad
+U1 e a est dei pad J3, con ingombri di pista e proiezioni PTH interamente
+nelle finestre. Per ogni pad il cammino F.Cu è calcolato come regione
+raggiungibile bidirezionale, poi incrociato con i siti PTH Ø0,45/0,20 mm
+e con gli strati di uscita. Il controllo include anche tutti i siti
+indipendentemente dalla direzione di uscita. Risoluzione 0,025 mm.
+Il confronto fra i due lanci esclude siti con interasse inferiore a
+0,65 mm prima di qualsiasi verifica di interferenza fra le piste.
+
+| Larghezza collo (mm) | Guardia ritorno (mm) | Celle F.Cu U1 TX / RX | Celle F.Cu J3 TX / RX | Coppie PTH U1 / J3 |
+| --- | --- | --- | --- | --- |
+| 0,20 | 0,70 | 234 / 202 | 53 / 2624 | 0 / 0 |
+| 0,10 | 0,70 | 1360 / 356 | 359 / 3357 | 0 / 0 |
+| 0,10 | 0 | 1360 / 356 | 359 / 3357 | 0 / 0 |
+| 0,0762 | 0 | 1543 / 1537 | 437 / 3555 | 0 / 0 |
+
+Il [risultato](screen-local.json) conta zero siti geometrici PTH in
+entrambe le finestre anche senza guardia aggiuntiva. Restringere il
+collo amplia l'accesso superficiale senza liberare un foro. È un esito
+dello screening discreto con rame fisso, delimitato dal perimetro e dalle
+regole del modello. I lanci TX/RX non avevano rame dedicato da riposare.
+Lo screening esclude la deviazione del rail del vecchio TX e non
+richiede di toccare alcun ritorno. Nessun delta di rame da salvare o
+unione separabile. Saldo candidato e adottato: zero. I²C resta chiusa
+come attività di prova in `eabbca64`.
+
+### Verifica e condizione di riapertura
+
+Il [replay](replay-parent.sh) con KiCad 10.0.7 ricarica una copia dopo
+refill. SHA-256 invariato, sette record zona identici, 121 firme DRC
+tipo/severità/UUID/XY, 287 aperture su 189 reti, 921 coppie pregresse
+e quattro USB sul combinato. Il ratsnest ha scelto 40 estremi alternativi
+a parità di PCB e conteggi per rete. [Risultato del replay](parent-replay.json).
+
+Riaprire con una finestra d'uscita allargata quotata e disgiunta che
+mostri almeno un sito PTH raggiungibile per un candidato separabile,
+oppure con una posa interamente F.Cu verso un corridoio autorizzato.
+Se il sito richiede spostare ostacoli, occorrono gli UUID e l'assenso
+dei titolari, con ripristino esplicito di ciascun ritorno. Per la coppia
+servono due siti indipendenti e un corridoio continuo su strati di
+segnale. Le riserve storiche e il PCB adottato restano sotto i rispettivi
+titolari.
