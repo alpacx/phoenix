@@ -715,3 +715,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:f2309bbf569a23ad -->
 - **CHASSIS J2.P10–SHIELD1 — integratore e responsabile isolamento/EMC, con i titolari GND ed ETH** · Richiesta aperta, in attesa del titolare. Far registrare il criterio di isolamento applicabile e delegare esclusivamente una finestra quotata per un raccordo distinto P10–SHIELD1, con strati concordati, J2, MDI, fori, piani e GND fissi. Verificare le distanze in aria, superficiali e interstrato e la separazione CHASSIS–GND dopo reload. Obiettivo una chiusura netta, subordinata ai criteri del titolare.
+
+<!-- phoenix-coord:cb47f400e13a868d -->
+- **Schermo RJ45 J2 — integratore e responsabile isolamento/EMC, con i titolari GND ed ETH** · Richiesta aperta, in attesa del titolare. Estensione CAD zero per la consegna esistente. Far registrare al responsabile i limiti applicabili e, se la geometria li soddisfa, riprodurre separatamente i due raccordi nel lotto già prenotato sul padre C1612+R1503. Tenere fissi J2, MDI, fori e piani e verificare la separazione CHASSIS–GND. Obiettivo fino a due chiusure nette, con decisione riservata all'integratore.
