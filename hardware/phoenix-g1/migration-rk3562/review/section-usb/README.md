@@ -2,6 +2,8 @@
 
 **Saldo sulla copia verificata: 0 chiusure, 287 aperture su 189 reti. Saldo adottato: 0.**
 
+La [giunzione frontale CC2](cc2-giunzione/README.md) ripristina J1.B5–U9.5–U6.1, elimina la PTH a (14,100; 19,200) mm e porta il raccordo a 1,819239 mm. Il combinato conserva le 123 firme DRC e le 573 isole della copia di partenza.
+
 I [ritorni separati di U7](u7-ritorni-separati/README.md) misurano 0,650 mm da U7.8 e 1,091421 mm da U7.3 alle rispettive PTH. La riposa di CC2 ripristina J1.B5–U9.5–U6.1. Le 573 isole della copia di partenza sono conservate.
 
 La [ripresa TX1 sulla protezione U7](u7-uscite-tx1/README.md) verifica 1,200 mm di uscita rettilinea per U7.1 e U7.2, con 0,300 mm tra i bordi. Il ritorno U7.3/U7.8 raggiunge la PTH GND trasferita e i piani In1/In4. Le tre isole di ciascuna polarità restano separate.
