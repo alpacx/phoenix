@@ -1,15 +1,13 @@
 SOSPESO  
-J3.25 raggiunge la nuova corona TX su B.Cu e J3.26 conserva l’accesso RX. Dopo refill e reload passano 921 coppie pregresse e 4 controlli USB. **Nuove chiusure su copia 0, adottate 0.** Restano 287 aperture su 189 reti.
+J3.34–U1.AG17–R2103.1 ripristinati su entrambe le pose. Verificate 921 coppie pregresse e 4 USB. Nuove chiusure su copia **0**, adottate **0**. Restano 287 aperture su 189 reti.
 
-- **Ripristini e DRC.** Il taglio ha interrotto tre gruppi su CS0, clock SPI e SDA. La riposa ha ripristinato tutte e cinque le relazioni tra pad e le 122 firme DRC d’ingresso. Il coupon TX aggiunge la sola `via_dangling` prevista, per un totale di 123 firme. [PCB combinato privato](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-peripherals/hardware/phoenix-g1/migration-rk3562/review/section-peripherals/tx-spi-sda/combinato/phy-joint.kicad_pcb)
-- **Fabbricazione.** I Gerber misurano 235 µm fra TX e CS0, 216,335 µm fra SDA e clock, 200 µm fra le piste SPI e 270 µm dalla corona TX al bordo. I minimi foro–land estraneo sui sei strati sono 328,515 µm per TX e 331,856 µm per SDA. Le piste SPI raggiungono esattamente il minimo nominale. Le tolleranze CAM restano da qualificare. [Misure per strato](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-peripherals/hardware/phoenix-g1/migration-rk3562/review/section-peripherals/tx-spi-sda/evidenze/cam-tx.json)
-- **Ritorni.** L’aggiunta di TX alla posa verificata causa **0 µm²** di perdita di riferimento sotto le 8.199 piste preesistenti. Nel confronto separato fra ingresso e sola riposa, il refill mostra un residuo massimo di **0,048005 µm²** sotto tredici segmenti fissi di +5V_ADDON su In4. [Differenziale della riposa](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-peripherals/hardware/phoenix-g1/migration-rk3562/review/section-peripherals/tx-spi-sda/evidenze/pose-checks.json)
-- **Blocco del corridoio.** Le 41 aperture di sezione e d’interfaccia sono classificate. A U1.Y25 l’area raggiungibile per la PTH è zero persino omettendo tutto il rame instradato. A U1.Y26 resta zero liberando il rame UART, con ostacoli su `WIFI_HOST_WAKE` e `+3V58_WIFI`. L’alternativa con SDA fissa lascia 317,708 µm per le due piste SPI, contro i 400 µm necessari. [Classificazione e prove](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-peripherals/hardware/phoenix-g1/migration-rk3562/review/section-peripherals/tx-spi-sda/README.md)
+| Misura sul Gerber In3 | Posa prescritta | Seconda posa | Requisito |
+|---|---:|---:|---:|
+| Distacco minimo sui 4,500 mm centrali | 528,579 µm | 535,938 µm | ≥530 µm |
+| Lunghezza con distacco ≤205 µm | 0,531225 mm | 0,531225 mm | ≤0,520 mm |
 
-Il replay in directory vuota ha riprodotto byte per byte combinato, rollback, rapporti e 24 file CAM in **80 s**. Tempo trascorso dal primo DRC alla verifica finale **0,1603 h**. La consegna è locale a `feature/section-peripherals`. [Replay](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-peripherals/hardware/phoenix-g1/migration-rk3562/review/section-peripherals/tx-spi-sda/replay.sh)
+La seconda posa supera il requisito centrale. Il punto obbligato a **(67,240; 0,800) mm** e la coda fissa impongono però **11,225 µm** di lunghezza in eccesso su entrambe le copie. Un’altra riposa a monte conserva questo limite. [Misure e dimostrazione geometrica](./hardware/phoenix-g1/migration-rk3562/review/section-peripherals/cs0-clock/README.md)
 
-| PCB | SHA-256 |
-|---|---|
-| Padre adottato | `4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2` |
-| Combinato d’ingresso e rollback | `9df59010c07710e1edaa010703f714514bcfa7fc31534a3d3a535f416608433c` |
-| Combinato privato con TX | `99003bda77961bf65fba89d81cec87483e47ac56b3dac0d581a11792369f2976` |
+Dopo refill e reload, entrambe le copie conservano le 123 firme DRC del combinato, il clock J3.31–U1.AE16 e gli accessi UART TX/RX su B.Cu. In4 copre l’intera larghezza del nuovo CS0 con 109,5 µm di margine. La distanza da Edge.Cuts è 0,360 mm. Excellon identico byte per byte. [DRC e continuità](./hardware/phoenix-g1/migration-rk3562/review/section-peripherals/cs0-clock/evidenze/checks.json) · [Gerber ed Excellon](./hardware/phoenix-g1/migration-rk3562/review/section-peripherals/cs0-clock/evidenze/cam.zip)
+
+Il replay da directory vuota ha riprodotto i due coupon e i due inversi byte per byte in **76 s**. Tempo dal primo DRC alla verifica finale **0,1189 h**. Il rapporto riporta gli SHA-256 e classifica tutte le 41 aperture di sezione e d’interfaccia. Consegna locale su copia privata, senza modifiche al PCB condiviso. [Replay](./hardware/phoenix-g1/migration-rk3562/review/section-peripherals/cs0-clock/replay.sh) · [Posa prescritta](./hardware/phoenix-g1/migration-rk3562/review/section-peripherals/cs0-clock/candidate/phy-joint.kicad_pcb) · [Seconda posa](./hardware/phoenix-g1/migration-rk3562/review/section-peripherals/cs0-clock/shoulders/phy-joint.kicad_pcb)
