@@ -1,0 +1,7 @@
+SOSPESO  
+Pad e isole radio inventariati. Restano 18 aperture su 12 reti. KiCad conferma 121 firme DRC, 921 continuità e 4 verifiche USB. Chiusure su copia privata 0, chiusure adottate 0.
+
+- Registro operativo, `origin/hardware` e lock SECTION-RADIO concordano. Verificati gli SHA-256 del manifest e del PCB del padre `294b5282be5d`.
+- SDIO e abilitazione WLAN richiedono le finestre riservate WIFI e U1. L’oscillatore richiede anche il coordinamento presso J2. Per il ramo antenna sono state riesaminate le pose di R2001 presso U25 e J2001. Restano da concordare la sede e il riferimento a 50 Ω, preservando il percorso del coassiale. Alimentazioni, ritorni locali e supporto BLE verificati per continuità CAD.
+- Dopo refill e reload, il padre e il combinato con il selettore USB conservano 287 aperture complessive e le 121 firme per tipo, severità, UUID e XY. Nel nuovo DRC due archi indicano segmenti diversi delle stesse isole. L’equivalenza è stata verificata con la connettività nativa di KiCad.
+- Inventario XY/UUID, cause per gruppo e istruzioni di replay sono salvati localmente. Il delta radio è vuoto. PCB condiviso, registro e lock sono rimasti intatti. [Evidenze SECTION-RADIO](hardware/phoenix-g1/migration-rk3562/review/section-radio/README.md)
