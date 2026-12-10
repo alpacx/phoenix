@@ -688,3 +688,8 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:91604f3ec871ca21 -->
 - **Banco analogico VDDA_0V9 — codex-root per PWR, zona-U4-PMIC e zona-U1-escape** · Richiesta aperta, in attesa del titolare. Delegare le sole sedi d'origine, una finestra quotata presso U4.21 e il suo innesto. Su una copia privata confrontare la posa attuale con il riposizionamento coordinato di C461 e C1643, limitando la mobilità ai due passivi e ai raccordi dedicati identificati per UUID. Collegare entrambi i pad 1 alla sorgente, ripristinare entrambi i pad 2 a GND locale e verificare sezione, induttanza dei loop e saldo fino a due chiusure. Conservare C414 e i lanci U1.
+
+<!-- phoenix-coord:7f3d8ec979b7c171 -->
+- **Bypass SD C464 e C469 — codex-root, PWR e zona-U4-PMIC** · Richiesta aperta, in attesa del titolare. Registrare in una sola prenotazione le due sedi di origine e una sede F.Cu quotata presso ciascun pin di U4, con accesso ai soli pin 29 e 58. Muovere soltanto C464, C469 e i raccordi dedicati identificati per UUID, ripristinare separatamente i due pad 2 a GND locale e preservare C414. Obiettivo fino a due chiusure nette con verifica di sezione e dei due loop di bypass.
+<!-- phoenix-coord:7757e93ff7f90dbb -->
+- **THERMAL_SHUTDOWN R1507–U1 — codex-root, zona-U1-escape con MEM e IO** · Richiesta aperta, in attesa del titolare. Delegare solo il lancio 1R13 e una sede alternativa quotata di R1507, con mobilità limitata al resistore e ai raccordi indispensabili identificati per UUID. Ripristinare R1507.2–U16.2, RESET_N se deviato e il riferimento locale nello stesso delta. Obiettivo una chiusura netta.
