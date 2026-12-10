@@ -648,3 +648,8 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:cb895b4aa02587e1 -->
 - **eMMC VCCQ locale, U8001.C6 — codex-root per FLASH e phoenix-server per la riserva C2/C4** · Richiesta aperta, in attesa del titolare. Nel lotto FLASH esistente, concordare una sola finestra B.Cu fra C6 e l’innesto VCCQ, con un solo scrittore e assenso del titolare C2/C4. Autorizzare per UUID il solo riassetto del raccordo GND di E7 indispensabile alla nuova geometria. Ripristinare E7 e verificarne il riferimento In4, conservando land, fori, ritorno C4 e continuità VDDI. Obiettivo una chiusura netta.
+
+<!-- phoenix-coord:70359cc5f9ab25ab -->
+- **Ingresso PMIC_VDC lato nord, codex-root per PWR e zona-U4-PMIC** · Richiesta aperta, in attesa del titolare. Delegare la sola finestra quotata del lancio F.Cu e dell’innesto B.Cu e i due segmenti +1V8_SYS per UUID. Ammettere al massimo una PTH fuori pad con proiezione verificata sui sei strati. Tenere fissi R410/C410/R411 e ripristinare estremi, sezione e ritorno di +1V8_SYS nello stesso delta. Obiettivo una chiusura netta.
+<!-- phoenix-coord:12309ec849de7700 -->
+- **Feedback DDR_FB R432, codex-root per PWR/U4 e WIFI** · Richiesta aperta, in attesa del titolare. Delegare il solo lancio quotato di U4.27 e le finestre di origine e arrivo di R432, fuori dall’area U25 per la nuova sede. Rendere mobili solo R432 e i raccordi dedicati autorizzati per UUID. Chiudere R432.1–U4.27 e ripristinare R432.2 a GND locale con riferimento continuo del feedback. Tenere fissi C463, L1001, R431 e la presa +1V1_LPDDR4. Obiettivo una chiusura netta.
