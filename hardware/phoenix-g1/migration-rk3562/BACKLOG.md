@@ -706,3 +706,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:51e179a61395ce8b -->
 - **CHASSIS J2 — integratore e responsabile isolamento/EMC, con i titolari GND ed ETH** · Richiesta aperta, in attesa del titolare. Estensione CAD zero per la consegna esistente. Applicare nel lotto già prenotato i limiti in aria, superficiali e interstrato fissati dal responsabile. Se i limiti sono soddisfatti, riprodurre separatamente i due raccordi sul padre C1612+R1503 con J2, MDI, fori e piani fissi. Obiettivo fino a due chiusure nette, con esito d’integrazione riservato all’integratore.
+
+<!-- phoenix-coord:f41a77818ea52ba0 -->
+- **Pull-up SDIO lato U25, codex-root per WIFI e IO con coordinamento ETH** · Richiesta aperta, in attesa del titolare. Registrare un solo scrittore per le tre sedi di origine e una sede comune quotata su B.Cu presso U25.15/16/18 che eviti PHY_RXD1. Rendere mobili solo R2013, R2014, R2010 e i raccordi dedicati identificati per UUID. Collegare i pad 1 ai tre pin e ripristinare l’alimentazione dei pull-up e il riferimento In4 nello stesso delta. Tenere fissi U1, U25 e il rame ETH. Obiettivo fino a tre chiusure locali con verifica di carico e timing SDIO.
