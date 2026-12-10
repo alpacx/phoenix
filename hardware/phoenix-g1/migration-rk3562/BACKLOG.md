@@ -669,3 +669,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:14d878b8b4c6005e -->
 - **Carico WIFI_XIN lato U25 — codex-root per WIFI e titolare del corridoio J2** · Richiesta aperta, in attesa del titolare. Delegare le sole sedi B.Cu di origine e arrivo e un innesto quotato a U25.10. Spostare C2008 e i suoi raccordi dedicati, chiudere con un ramo corto senza nuovi fori e ripristinare C2008.2 a GND locale. Conservare U25, Y2002, J2 e il rame Ethernet. Obiettivo una chiusura netta con verifica del carico dell’oscillatore e del riferimento In4.
+
+<!-- phoenix-coord:d6b037ec270c474c -->
+- **RECOVERY_ADC U1.D26–R1504.1 — codex-root per IO ed escape U1 con referente PWR** · Richiesta aperta, in attesa del titolare. Delegare il solo lancio D26 e una PTH fuori pad entro x48–56 y11–16 mm, con proiezione sui sei strati e mobilità per UUID dei soli raccordi dedicati. Fissare R1504 e TP10, preservare il pull-up e l'accessibilità del punto di prova, ripristinare il ritorno locale e verificare il margine ADC in avvio normale e recovery. Saldo atteso una chiusura.
