@@ -709,3 +709,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:f41a77818ea52ba0 -->
 - **Pull-up SDIO lato U25, codex-root per WIFI e IO con coordinamento ETH** · Richiesta aperta, in attesa del titolare. Registrare un solo scrittore per le tre sedi di origine e una sede comune quotata su B.Cu presso U25.15/16/18 che eviti PHY_RXD1. Rendere mobili solo R2013, R2014, R2010 e i raccordi dedicati identificati per UUID. Collegare i pad 1 ai tre pin e ripristinare l’alimentazione dei pull-up e il riferimento In4 nello stesso delta. Tenere fissi U1, U25 e il rame ETH. Obiettivo fino a tre chiusure locali con verifica di carico e timing SDIO.
+
+<!-- phoenix-coord:9cfe7b145f44e9bf -->
+- **Oscillatore Wi-Fi Y2002, distinto dai pull-up SDIO — codex-root per WIFI e IO con il titolare del corridoio J2** · Richiesta aperta, in attesa del titolare. Delegare le sole sedi di origine e una finestra di posa quotata F.Cu/B.Cu presso Y2002.3 compatibile con il lock Y1. Muovere solo R2004, C2009 e i raccordi dedicati autorizzati per UUID. Raccordare R2004.2 e C2009.1 a Y2002.3, riportare C2009.2 a GND locale e preservare la funzione di R2004.1 verso U25.11. Fissare Y2002, U25, J2 e C2008. Obiettivo fino a due chiusure nette, con verifica del carico dell'oscillatore e dei ritorni.
