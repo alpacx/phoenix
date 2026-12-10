@@ -1,0 +1,1849 @@
+{
+  "adopted_sha256": "4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2",
+  "adopted_signatures": 121,
+  "artwork": {
+    "cc": {
+      "CC2_clearances": [
+        {
+          "foreign_net": "VBUS_RAW",
+          "gap_um": 484.590301,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              9.0,
+              -18.5
+            ]
+          ]
+        },
+        {
+          "foreign_net": "USB_TX1_N",
+          "gap_um": 766.628035,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              10.66,
+              -17.83
+            ],
+            [
+              10.379999999999999,
+              -17.83
+            ],
+            [
+              10.379999999999999,
+              -18.17
+            ],
+            [
+              10.66,
+              -18.17
+            ]
+          ]
+        },
+        {
+          "foreign_net": "USB_TX2_N",
+          "gap_um": 404.049688,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              12.16,
+              -19.83
+            ],
+            [
+              11.879999999999999,
+              -19.83
+            ],
+            [
+              11.879999999999999,
+              -20.17
+            ],
+            [
+              12.16,
+              -20.17
+            ]
+          ]
+        },
+        {
+          "foreign_net": "USB_TX2_N",
+          "gap_um": 368.111832,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              12.16,
+              -19.83
+            ],
+            [
+              11.879999999999999,
+              -19.83
+            ],
+            [
+              11.879999999999999,
+              -20.17
+            ],
+            [
+              12.16,
+              -20.17
+            ]
+          ]
+        },
+        {
+          "foreign_net": "MUX_TX2_N",
+          "gap_um": 440.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              13.120000000000001,
+              -19.83
+            ],
+            [
+              12.84,
+              -19.83
+            ],
+            [
+              12.84,
+              -20.17
+            ],
+            [
+              13.120000000000001,
+              -20.17
+            ]
+          ]
+        }
+      ],
+      "CC2_increase_mm": 0.331371,
+      "CC2_length_mm": 3.981371,
+      "CC2_to_C604_pad2_um": [
+        1618.843727,
+        1119.154149,
+        404.049688,
+        368.111832,
+        440.0
+      ],
+      "TX1": {
+        "USB_TX1_N": {
+          "gap": {
+            "foreign_net": "GND",
+            "gap_um": 200.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.8,
+                -20.682499999999997
+              ],
+              [
+                11.2,
+                -20.682499999999997
+              ],
+              [
+                11.2,
+                -20.1175
+              ],
+              [
+                10.8,
+                -20.1175
+              ]
+            ]
+          },
+          "length_mm": 1.2,
+          "uncovered_In1_um2": 0.0,
+          "width_mm": 0.2
+        },
+        "USB_TX1_P": {
+          "gap": {
+            "foreign_net": "USB_TX1_N",
+            "gap_um": 300.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.4,
+                -20.682499999999997
+              ],
+              [
+                10.6,
+                -20.682499999999997
+              ],
+              [
+                10.6,
+                -20.1175
+              ],
+              [
+                10.4,
+                -20.1175
+              ]
+            ]
+          },
+          "length_mm": 1.2,
+          "uncovered_In1_um2": 0.0,
+          "width_mm": 0.2
+        }
+      },
+      "TX1_edge_spacing_mm": 0.3,
+      "extra_drills": {
+        "NPTH": [],
+        "PTH": []
+      },
+      "layers": {
+        "B": {
+          "corona": {
+            "foreign_net": "USB_CC2",
+            "gap_um": 275.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                10.55,
+                -19.55
+              ],
+              [
+                11.3,
+                -19.55
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "MUX_TX1_N",
+            "gap_um": 610.881895,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.620000000000001,
+                -17.83
+              ],
+              [
+                11.34,
+                -17.83
+              ],
+              [
+                11.34,
+                -18.17
+              ],
+              [
+                11.620000000000001,
+                -18.17
+              ]
+            ]
+          }
+        },
+        "F": {
+          "corona": {
+            "foreign_net": "USB_CC2",
+            "gap_um": 225.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                10.8,
+                -18.4
+              ],
+              [
+                13.6,
+                -18.4
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "N/C",
+            "gap_um": 443.190804,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -19.8825
+              ],
+              [
+                11.6,
+                -19.8825
+              ],
+              [
+                11.6,
+                -19.317500000000003
+              ],
+              [
+                11.4,
+                -19.317500000000003
+              ]
+            ]
+          }
+        },
+        "In1": {
+          "corona": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1525.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1650.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          }
+        },
+        "In2": {
+          "corona": {
+            "foreign_net": "VBUS_PROTECTED",
+            "gap_um": 525.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                12.5,
+                -11.0
+              ],
+              [
+                12.5,
+                -36.0
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1650.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          }
+        },
+        "In3": {
+          "corona": {
+            "foreign_net": "+3V3_AON",
+            "gap_um": 825.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                9.85,
+                -22.35
+              ],
+              [
+                9.85,
+                -15.15
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1650.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          }
+        },
+        "In4": {
+          "corona": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1525.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1650.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          }
+        }
+      },
+      "reference": {
+        "In1": {
+          "additional_losses_um2": {},
+          "fixed_tracks": 5119,
+          "ground_lands_uncovered_um2": {
+            "3288e1ee-6b7d-4c42-89e5-52288682b18f": 0.0
+          },
+          "new_route_uncovered_um2": {},
+          "physical_new_hole_to_fixed_tracks_um": 350.0
+        },
+        "In4": {
+          "additional_losses_um2": {},
+          "fixed_tracks": 3072,
+          "ground_lands_uncovered_um2": {
+            "3288e1ee-6b7d-4c42-89e5-52288682b18f": 0.0
+          },
+          "new_route_uncovered_um2": {
+            "4014a40b-9259-50ca-b3c1-f249703481b5": 0.0,
+            "4dc19f60-8466-53b4-8a1a-926b9ae29c03": 0.0,
+            "7e42f527-a17b-5808-a819-fd04df0a1836": 0.0,
+            "815ff5e7-e379-52ff-bab4-de951c34a86a": 0.0,
+            "d6b3f9f7-670e-5dbf-a779-3221312f1141": 0.0
+          },
+          "physical_new_hole_to_fixed_tracks_um": 950.0
+        }
+      },
+      "returns": {
+        "U7.3": {
+          "gaps": [
+            {
+              "foreign_net": "USB_TX1_N",
+              "gap_um": 300.0,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.4,
+                  -20.682499999999997
+                ],
+                [
+                  10.6,
+                  -20.682499999999997
+                ],
+                [
+                  10.6,
+                  -20.1175
+                ],
+                [
+                  10.4,
+                  -20.1175
+                ]
+              ]
+            },
+            {
+              "foreign_net": "USB_ORIENTATION",
+              "gap_um": 630.0,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.875,
+                  -22.685
+                ],
+                [
+                  11.145,
+                  -22.685
+                ],
+                [
+                  11.145,
+                  -22.315
+                ],
+                [
+                  10.875,
+                  -22.315
+                ]
+              ]
+            }
+          ],
+          "length_to_centre_mm": 1.091421,
+          "path_mm": [
+            [
+              11,
+              20.4
+            ],
+            [
+              11,
+              21.35
+            ],
+            [
+              11.1,
+              21.45
+            ]
+          ],
+          "via": "3288e1ee-6b7d-4c42-89e5-52288682b18f"
+        },
+        "U7.8": {
+          "gaps": [
+            {
+              "foreign_net": "USB_TX1_N",
+              "gap_um": 300.0,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.4,
+                  -20.682499999999997
+                ],
+                [
+                  10.6,
+                  -20.682499999999997
+                ],
+                [
+                  10.6,
+                  -20.1175
+                ],
+                [
+                  10.4,
+                  -20.1175
+                ]
+              ]
+            },
+            {
+              "foreign_net": "USB_TX1_N",
+              "gap_um": 300.0,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.4,
+                  -20.682499999999997
+                ],
+                [
+                  10.6,
+                  -20.682499999999997
+                ],
+                [
+                  10.6,
+                  -20.1175
+                ],
+                [
+                  10.4,
+                  -20.1175
+                ]
+              ]
+            },
+            {
+              "foreign_net": "USB_ORIENTATION",
+              "gap_um": 630.0,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.875,
+                  -22.685
+                ],
+                [
+                  11.145,
+                  -22.685
+                ],
+                [
+                  11.145,
+                  -22.315
+                ],
+                [
+                  10.875,
+                  -22.315
+                ]
+              ]
+            }
+          ],
+          "length_to_centre_mm": 1.891421,
+          "path_mm": [
+            [
+              11,
+              19.6
+            ],
+            [
+              11,
+              20.4
+            ],
+            [
+              11,
+              21.35
+            ],
+            [
+              11.1,
+              21.45
+            ]
+          ],
+          "via": "3288e1ee-6b7d-4c42-89e5-52288682b18f"
+        }
+      },
+      "shared_return_mm": 1.091421,
+      "virtual_Y_offsets_mm": {}
+    },
+    "final": {
+      "CC2_clearances": [
+        {
+          "foreign_net": "VBUS_RAW",
+          "gap_um": 484.590301,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              9.0,
+              -18.5
+            ]
+          ]
+        },
+        {
+          "foreign_net": "GND",
+          "gap_um": 417.46212,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              11.0,
+              -18.95
+            ]
+          ]
+        },
+        {
+          "foreign_net": "GND",
+          "gap_um": 275.0,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              11.0,
+              -18.95
+            ]
+          ]
+        },
+        {
+          "foreign_net": "GND",
+          "gap_um": 311.396103,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              11.0,
+              -18.95
+            ]
+          ]
+        },
+        {
+          "foreign_net": "GND",
+          "gap_um": 403.010989,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              11.0,
+              -18.95
+            ]
+          ]
+        }
+      ],
+      "CC2_increase_mm": 0.331371,
+      "CC2_length_mm": 3.981371,
+      "CC2_to_C604_pad2_um": [
+        1618.843727,
+        1119.154149,
+        404.049688,
+        368.111832,
+        440.0
+      ],
+      "TX1": {
+        "USB_TX1_N": {
+          "gap": {
+            "foreign_net": "GND",
+            "gap_um": 200.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.8,
+                -20.682499999999997
+              ],
+              [
+                11.2,
+                -20.682499999999997
+              ],
+              [
+                11.2,
+                -20.1175
+              ],
+              [
+                10.8,
+                -20.1175
+              ]
+            ]
+          },
+          "length_mm": 1.2,
+          "uncovered_In1_um2": 0.0,
+          "width_mm": 0.2
+        },
+        "USB_TX1_P": {
+          "gap": {
+            "foreign_net": "USB_TX1_N",
+            "gap_um": 300.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.4,
+                -20.682499999999997
+              ],
+              [
+                10.6,
+                -20.682499999999997
+              ],
+              [
+                10.6,
+                -20.1175
+              ],
+              [
+                10.4,
+                -20.1175
+              ]
+            ]
+          },
+          "length_mm": 1.2,
+          "uncovered_In1_um2": 0.0,
+          "width_mm": 0.2
+        }
+      },
+      "TX1_edge_spacing_mm": 0.3,
+      "extra_drills": {
+        "NPTH": [],
+        "PTH": [
+          "X11.0Y-18.95"
+        ]
+      },
+      "layers": {
+        "B": {
+          "corona": {
+            "foreign_net": "USB_CC2",
+            "gap_um": 275.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                10.55,
+                -19.55
+              ],
+              [
+                11.3,
+                -19.55
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "MUX_TX1_N",
+            "gap_um": 610.881895,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.620000000000001,
+                -17.83
+              ],
+              [
+                11.34,
+                -17.83
+              ],
+              [
+                11.34,
+                -18.17
+              ],
+              [
+                11.620000000000001,
+                -18.17
+              ]
+            ]
+          }
+        },
+        "F": {
+          "corona": {
+            "foreign_net": "USB_CC2",
+            "gap_um": 225.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                10.8,
+                -18.4
+              ],
+              [
+                13.6,
+                -18.4
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "N/C",
+            "gap_um": 443.190804,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -19.8825
+              ],
+              [
+                11.6,
+                -19.8825
+              ],
+              [
+                11.6,
+                -19.317500000000003
+              ],
+              [
+                11.4,
+                -19.317500000000003
+              ]
+            ]
+          }
+        },
+        "In1": {
+          "corona": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1525.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1650.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          }
+        },
+        "In2": {
+          "corona": {
+            "foreign_net": "VBUS_PROTECTED",
+            "gap_um": 525.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                12.5,
+                -11.0
+              ],
+              [
+                12.5,
+                -36.0
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1650.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          }
+        },
+        "In3": {
+          "corona": {
+            "foreign_net": "+3V3_AON",
+            "gap_um": 825.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                9.85,
+                -22.35
+              ],
+              [
+                9.85,
+                -15.15
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1650.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          }
+        },
+        "In4": {
+          "corona": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1525.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1650.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          }
+        }
+      },
+      "reference": {
+        "In1": {
+          "additional_losses_um2": {},
+          "fixed_tracks": 5118,
+          "ground_lands_uncovered_um2": {
+            "3288e1ee-6b7d-4c42-89e5-52288682b18f": 0.0,
+            "a118102f-2191-516f-8484-b0be986b551a": 0.0
+          },
+          "new_route_uncovered_um2": {
+            "a7f02f68-ac55-52fa-99ac-5386db9a8e7a": 0.0
+          },
+          "physical_new_hole_to_fixed_tracks_um": 350.0
+        },
+        "In4": {
+          "additional_losses_um2": {},
+          "fixed_tracks": 3072,
+          "ground_lands_uncovered_um2": {
+            "3288e1ee-6b7d-4c42-89e5-52288682b18f": 0.0,
+            "a118102f-2191-516f-8484-b0be986b551a": 0.0
+          },
+          "new_route_uncovered_um2": {
+            "4014a40b-9259-50ca-b3c1-f249703481b5": 0.0,
+            "4dc19f60-8466-53b4-8a1a-926b9ae29c03": 0.0,
+            "7e42f527-a17b-5808-a819-fd04df0a1836": 0.0,
+            "815ff5e7-e379-52ff-bab4-de951c34a86a": 0.0,
+            "d6b3f9f7-670e-5dbf-a779-3221312f1141": 0.0
+          },
+          "physical_new_hole_to_fixed_tracks_um": 950.0
+        }
+      },
+      "returns": {
+        "U7.3": {
+          "gaps": [
+            {
+              "foreign_net": "USB_TX1_N",
+              "gap_um": 300.0,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.4,
+                  -20.682499999999997
+                ],
+                [
+                  10.6,
+                  -20.682499999999997
+                ],
+                [
+                  10.6,
+                  -20.1175
+                ],
+                [
+                  10.4,
+                  -20.1175
+                ]
+              ]
+            },
+            {
+              "foreign_net": "USB_ORIENTATION",
+              "gap_um": 630.0,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.875,
+                  -22.685
+                ],
+                [
+                  11.145,
+                  -22.685
+                ],
+                [
+                  11.145,
+                  -22.315
+                ],
+                [
+                  10.875,
+                  -22.315
+                ]
+              ]
+            }
+          ],
+          "length_to_centre_mm": 1.091421,
+          "path_mm": [
+            [
+              11,
+              20.4
+            ],
+            [
+              11,
+              21.35
+            ],
+            [
+              11.1,
+              21.45
+            ]
+          ],
+          "via": "3288e1ee-6b7d-4c42-89e5-52288682b18f"
+        },
+        "U7.8": {
+          "gaps": [
+            {
+              "foreign_net": "N/C",
+              "gap_um": 300.0,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  11.4,
+                  -19.8825
+                ],
+                [
+                  11.6,
+                  -19.8825
+                ],
+                [
+                  11.6,
+                  -19.317500000000003
+                ],
+                [
+                  11.4,
+                  -19.317500000000003
+                ]
+              ]
+            }
+          ],
+          "length_to_centre_mm": 0.65,
+          "path_mm": [
+            [
+              11,
+              19.6
+            ],
+            [
+              11,
+              18.95
+            ]
+          ],
+          "via": "a118102f-2191-516f-8484-b0be986b551a"
+        }
+      },
+      "shared_return_mm": 0,
+      "virtual_Y_offsets_mm": {
+        "-0.025": {
+          "back_um": 300.0,
+          "front_um": 200.0,
+          "straight_length_to_pad8_mm": 0.675
+        },
+        "0": {
+          "back_um": 275.0,
+          "front_um": 225.0,
+          "straight_length_to_pad8_mm": 0.65
+        },
+        "0.025": {
+          "back_um": 250.0,
+          "front_um": 250.0,
+          "straight_length_to_pad8_mm": 0.625
+        }
+      }
+    },
+    "input": {
+      "CC2_clearances": [
+        {
+          "foreign_net": "MUX_TX2_N",
+          "gap_um": 440.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              13.120000000000001,
+              -19.83
+            ],
+            [
+              12.84,
+              -19.83
+            ],
+            [
+              12.84,
+              -20.17
+            ],
+            [
+              13.120000000000001,
+              -20.17
+            ]
+          ]
+        }
+      ],
+      "CC2_increase_mm": 0.0,
+      "CC2_length_mm": 3.65,
+      "CC2_to_C604_pad2_um": [
+        440.0
+      ],
+      "TX1": {
+        "USB_TX1_N": {
+          "gap": {
+            "foreign_net": "GND",
+            "gap_um": 200.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.8,
+                -20.682499999999997
+              ],
+              [
+                11.2,
+                -20.682499999999997
+              ],
+              [
+                11.2,
+                -20.1175
+              ],
+              [
+                10.8,
+                -20.1175
+              ]
+            ]
+          },
+          "length_mm": 1.2,
+          "uncovered_In1_um2": 0.0,
+          "width_mm": 0.2
+        },
+        "USB_TX1_P": {
+          "gap": {
+            "foreign_net": "USB_TX1_N",
+            "gap_um": 300.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.4,
+                -20.682499999999997
+              ],
+              [
+                10.6,
+                -20.682499999999997
+              ],
+              [
+                10.6,
+                -20.1175
+              ],
+              [
+                10.4,
+                -20.1175
+              ]
+            ]
+          },
+          "length_mm": 1.2,
+          "uncovered_In1_um2": 0.0,
+          "width_mm": 0.2
+        }
+      },
+      "TX1_edge_spacing_mm": 0.3,
+      "extra_drills": {
+        "NPTH": [],
+        "PTH": []
+      },
+      "layers": {
+        "B": {
+          "corona": {
+            "foreign_net": "USB_CC2",
+            "gap_um": -125.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                9.6,
+                -19.15
+              ],
+              [
+                13.25,
+                -19.15
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "MUX_TX1_N",
+            "gap_um": 610.881895,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.620000000000001,
+                -17.83
+              ],
+              [
+                11.34,
+                -17.83
+              ],
+              [
+                11.34,
+                -18.17
+              ],
+              [
+                11.620000000000001,
+                -18.17
+              ]
+            ]
+          }
+        },
+        "F": {
+          "corona": {
+            "foreign_net": "USB_CC2",
+            "gap_um": 225.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                10.8,
+                -18.4
+              ],
+              [
+                13.6,
+                -18.4
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "N/C",
+            "gap_um": 443.190804,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -19.8825
+              ],
+              [
+                11.6,
+                -19.8825
+              ],
+              [
+                11.6,
+                -19.317500000000003
+              ],
+              [
+                11.4,
+                -19.317500000000003
+              ]
+            ]
+          }
+        },
+        "In1": {
+          "corona": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1525.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1650.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          }
+        },
+        "In2": {
+          "corona": {
+            "foreign_net": "VBUS_PROTECTED",
+            "gap_um": 525.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                12.5,
+                -11.0
+              ],
+              [
+                12.5,
+                -36.0
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1650.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          }
+        },
+        "In3": {
+          "corona": {
+            "foreign_net": "+3V3_AON",
+            "gap_um": 825.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                9.85,
+                -22.35
+              ],
+              [
+                9.85,
+                -15.15
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1650.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          }
+        },
+        "In4": {
+          "corona": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1525.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          },
+          "hole_to_foreign_land": {
+            "foreign_net": "VBUS_RAW",
+            "gap_um": 1650.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.0,
+                -18.5
+              ]
+            ]
+          }
+        }
+      },
+      "reference": {
+        "In1": {
+          "additional_losses_um2": {},
+          "fixed_tracks": 5119,
+          "ground_lands_uncovered_um2": {
+            "3288e1ee-6b7d-4c42-89e5-52288682b18f": 0.0
+          },
+          "new_route_uncovered_um2": {},
+          "physical_new_hole_to_fixed_tracks_um": 350.0
+        },
+        "In4": {
+          "additional_losses_um2": {},
+          "fixed_tracks": 3073,
+          "ground_lands_uncovered_um2": {
+            "3288e1ee-6b7d-4c42-89e5-52288682b18f": 0.0
+          },
+          "new_route_uncovered_um2": {},
+          "physical_new_hole_to_fixed_tracks_um": -0.0
+        }
+      },
+      "returns": {
+        "U7.3": {
+          "gaps": [
+            {
+              "foreign_net": "USB_TX1_N",
+              "gap_um": 300.0,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.4,
+                  -20.682499999999997
+                ],
+                [
+                  10.6,
+                  -20.682499999999997
+                ],
+                [
+                  10.6,
+                  -20.1175
+                ],
+                [
+                  10.4,
+                  -20.1175
+                ]
+              ]
+            },
+            {
+              "foreign_net": "USB_ORIENTATION",
+              "gap_um": 630.0,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.875,
+                  -22.685
+                ],
+                [
+                  11.145,
+                  -22.685
+                ],
+                [
+                  11.145,
+                  -22.315
+                ],
+                [
+                  10.875,
+                  -22.315
+                ]
+              ]
+            }
+          ],
+          "length_to_centre_mm": 1.091421,
+          "path_mm": [
+            [
+              11,
+              20.4
+            ],
+            [
+              11,
+              21.35
+            ],
+            [
+              11.1,
+              21.45
+            ]
+          ],
+          "via": "3288e1ee-6b7d-4c42-89e5-52288682b18f"
+        },
+        "U7.8": {
+          "gaps": [
+            {
+              "foreign_net": "USB_TX1_N",
+              "gap_um": 300.0,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.4,
+                  -20.682499999999997
+                ],
+                [
+                  10.6,
+                  -20.682499999999997
+                ],
+                [
+                  10.6,
+                  -20.1175
+                ],
+                [
+                  10.4,
+                  -20.1175
+                ]
+              ]
+            },
+            {
+              "foreign_net": "USB_TX1_N",
+              "gap_um": 300.0,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.4,
+                  -20.682499999999997
+                ],
+                [
+                  10.6,
+                  -20.682499999999997
+                ],
+                [
+                  10.6,
+                  -20.1175
+                ],
+                [
+                  10.4,
+                  -20.1175
+                ]
+              ]
+            },
+            {
+              "foreign_net": "USB_ORIENTATION",
+              "gap_um": 630.0,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.875,
+                  -22.685
+                ],
+                [
+                  11.145,
+                  -22.685
+                ],
+                [
+                  11.145,
+                  -22.315
+                ],
+                [
+                  10.875,
+                  -22.315
+                ]
+              ]
+            }
+          ],
+          "length_to_centre_mm": 1.891421,
+          "path_mm": [
+            [
+              11,
+              19.6
+            ],
+            [
+              11,
+              20.4
+            ],
+            [
+              11,
+              21.35
+            ],
+            [
+              11.1,
+              21.45
+            ]
+          ],
+          "via": "3288e1ee-6b7d-4c42-89e5-52288682b18f"
+        }
+      },
+      "shared_return_mm": 1.091421,
+      "virtual_Y_offsets_mm": {}
+    }
+  },
+  "artwork_sha256": "80002bfaf25982105603eedc7e8de3146260f932dc70c56aa729ec9d9392b4fa",
+  "control_sha256": "dd062aede1c8ebb538c407ee0c4e347477241e160fd959ca7a63c3bafd467cc6",
+  "evidence_sha256": "8a04acd12d72497c03e777f5bb1a7f5d1622245c4de3d2ee2daa14c313704003",
+  "gates": {
+    "TX1": true,
+    "cc_clearance": true,
+    "fixed_reference": true,
+    "front_back_nominal_gaps": true,
+    "full_width_reference": true,
+    "ground_lands": true,
+    "hole_to_land": true,
+    "independent_returns": true,
+    "return_clearance": true,
+    "six_layer_clearance": true
+  },
+  "manifest_sha256": "808776e652e81b466809a0ec9071aef042cd54105e73fc8eb568171d21fee277",
+  "open_islands_reaching_window": {
+    "adopted": {
+      "USB_RX1_P": 1,
+      "USB_TX1_N": 1,
+      "USB_TX1_P": 1,
+      "USB_TX2_N": 1
+    },
+    "final": {
+      "USB_RX1_P": 1,
+      "USB_TX1_N": 1,
+      "USB_TX1_P": 1,
+      "USB_TX2_N": 1
+    },
+    "input": {
+      "USB_RX1_P": 1,
+      "USB_TX1_N": 1,
+      "USB_TX1_P": 1,
+      "USB_TX2_N": 1
+    }
+  },
+  "stages": {
+    "cc": {
+      "CC2_J1_U9_U6": [
+        true,
+        true
+      ],
+      "GND_U7_8_to_3": true,
+      "added": [],
+      "changed_copper_bounds_mm": {
+        "B.Cu": [
+          10.05,
+          19.05,
+          11.8,
+          19.65
+        ]
+      },
+      "changed_uuids": [
+        "39a1babf-5dd2-4d91-8349-1e7e0d4e2b93",
+        "4014a40b-9259-50ca-b3c1-f249703481b5",
+        "4dc19f60-8466-53b4-8a1a-926b9ae29c03",
+        "7e42f527-a17b-5808-a819-fd04df0a1836",
+        "815ff5e7-e379-52ff-bab4-de951c34a86a",
+        "d6b3f9f7-670e-5dbf-a779-3221312f1141"
+      ],
+      "failed_historical_pairs": [],
+      "islands": 573,
+      "nets": 189,
+      "opens": 287,
+      "passed_historical": 921,
+      "removed": [],
+      "sha256": "fb637397c666e5a7c8ba075a7c1309babbec0a1189f5535a8114c6023c0334ce",
+      "signatures": 123,
+      "split_sizes": [],
+      "usb_passed": 4
+    },
+    "cut-cc": {
+      "CC2_J1_U9_U6": [
+        false,
+        true
+      ],
+      "GND_U7_8_to_3": true,
+      "added": [
+        [
+          "track_dangling",
+          "warning",
+          [
+            [
+              "7e42f527-a17b-5808-a819-fd04df0a1836",
+              9.6,
+              19.15
+            ]
+          ]
+        ],
+        [
+          "track_dangling",
+          "warning",
+          [
+            [
+              "815ff5e7-e379-52ff-bab4-de951c34a86a",
+              11.7,
+              19.15
+            ]
+          ]
+        ]
+      ],
+      "changed_copper_bounds_mm": {
+        "B.Cu": [
+          10.153022,
+          19.05,
+          11.696978,
+          19.25
+        ]
+      },
+      "changed_uuids": [
+        "39a1babf-5dd2-4d91-8349-1e7e0d4e2b93",
+        "7e42f527-a17b-5808-a819-fd04df0a1836",
+        "815ff5e7-e379-52ff-bab4-de951c34a86a"
+      ],
+      "failed_historical_pairs": [],
+      "islands": 574,
+      "nets": 190,
+      "opens": 288,
+      "passed_historical": 921,
+      "removed": [],
+      "sha256": "9c14a7bbc63d60efa483c2bbb34cb26f8e659ce551d91a444ba8103ffafeeab3",
+      "signatures": 125,
+      "split_sizes": [
+        1,
+        2
+      ],
+      "usb_passed": 4
+    },
+    "cut-gnd": {
+      "CC2_J1_U9_U6": [
+        true,
+        true
+      ],
+      "GND_U7_8_to_3": false,
+      "added": [],
+      "changed_copper_bounds_mm": {
+        "F.Cu": [
+          10.9,
+          19.5,
+          11.1,
+          20.5
+        ]
+      },
+      "changed_uuids": [
+        "39a1babf-5dd2-4d91-8349-1e7e0d4e2b93",
+        "4014a40b-9259-50ca-b3c1-f249703481b5",
+        "4dc19f60-8466-53b4-8a1a-926b9ae29c03",
+        "7e42f527-a17b-5808-a819-fd04df0a1836",
+        "815ff5e7-e379-52ff-bab4-de951c34a86a",
+        "a6f31709-5793-5278-bc53-c9b405727aef",
+        "d6b3f9f7-670e-5dbf-a779-3221312f1141"
+      ],
+      "failed_historical_pairs": [],
+      "islands": 574,
+      "nets": 189,
+      "opens": 288,
+      "passed_historical": 921,
+      "removed": [],
+      "sha256": "340aa16beed6a728b61c47c267952baac2843defd594717147296f98941fd597",
+      "signatures": 123,
+      "split_sizes": [
+        1,
+        589
+      ],
+      "usb_passed": 4
+    },
+    "final": {
+      "CC2_J1_U9_U6": [
+        true,
+        true
+      ],
+      "GND_U7_8_to_3": true,
+      "added": [],
+      "changed_copper_bounds_mm": {
+        "B.Cu": [
+          10.775,
+          18.725,
+          11.225,
+          19.175
+        ],
+        "F.Cu": [
+          10.775,
+          18.725,
+          11.225,
+          19.7
+        ],
+        "In1.Cu": [
+          10.775,
+          18.725,
+          11.225,
+          19.175
+        ],
+        "In2.Cu": [
+          10.775,
+          18.725,
+          11.225,
+          19.175
+        ],
+        "In3.Cu": [
+          10.775,
+          18.725,
+          11.225,
+          19.175
+        ],
+        "In4.Cu": [
+          10.775,
+          18.725,
+          11.225,
+          19.175
+        ]
+      },
+      "changed_uuids": [
+        "39a1babf-5dd2-4d91-8349-1e7e0d4e2b93",
+        "4014a40b-9259-50ca-b3c1-f249703481b5",
+        "4dc19f60-8466-53b4-8a1a-926b9ae29c03",
+        "7e42f527-a17b-5808-a819-fd04df0a1836",
+        "815ff5e7-e379-52ff-bab4-de951c34a86a",
+        "a118102f-2191-516f-8484-b0be986b551a",
+        "a6f31709-5793-5278-bc53-c9b405727aef",
+        "a7f02f68-ac55-52fa-99ac-5386db9a8e7a",
+        "d6b3f9f7-670e-5dbf-a779-3221312f1141"
+      ],
+      "failed_historical_pairs": [],
+      "islands": 573,
+      "nets": 189,
+      "opens": 287,
+      "passed_historical": 921,
+      "removed": [],
+      "sha256": "a574571a9f8908a2d7f0d98259575d312715b65df2b39ffc39cdccbfb5351a6d",
+      "signatures": 123,
+      "split_sizes": [],
+      "usb_passed": 4
+    },
+    "input": {
+      "CC2_J1_U9_U6": [
+        true,
+        true
+      ],
+      "GND_U7_8_to_3": true,
+      "added": [],
+      "changed_copper_bounds_mm": {},
+      "changed_uuids": [],
+      "failed_historical_pairs": [],
+      "islands": 573,
+      "nets": 189,
+      "opens": 287,
+      "passed_historical": 921,
+      "removed": [],
+      "sha256": "dd062aede1c8ebb538c407ee0c4e347477241e160fd959ca7a63c3bafd467cc6",
+      "signatures": 123,
+      "split_sizes": [],
+      "usb_passed": 4
+    },
+    "inverse": {
+      "CC2_J1_U9_U6": [
+        true,
+        true
+      ],
+      "GND_U7_8_to_3": true,
+      "added": [],
+      "changed_copper_bounds_mm": {
+        "B.Cu": [
+          10.108578,
+          19.05,
+          11.741421,
+          19.65
+        ]
+      },
+      "changed_uuids": [],
+      "failed_historical_pairs": [],
+      "islands": 573,
+      "nets": 189,
+      "opens": 287,
+      "passed_historical": 921,
+      "removed": [],
+      "sha256": "dd062aede1c8ebb538c407ee0c4e347477241e160fd959ca7a63c3bafd467cc6",
+      "signatures": 123,
+      "split_sizes": [],
+      "usb_passed": 4
+    },
+    "inverse-gnd": {
+      "CC2_J1_U9_U6": [
+        true,
+        true
+      ],
+      "GND_U7_8_to_3": true,
+      "added": [],
+      "changed_copper_bounds_mm": {
+        "B.Cu": [
+          10.775,
+          18.725,
+          11.225,
+          19.175
+        ],
+        "F.Cu": [
+          10.775,
+          18.725,
+          11.225,
+          20.5
+        ],
+        "In1.Cu": [
+          10.775,
+          18.725,
+          11.225,
+          19.175
+        ],
+        "In2.Cu": [
+          10.775,
+          18.725,
+          11.225,
+          19.175
+        ],
+        "In3.Cu": [
+          10.775,
+          18.725,
+          11.225,
+          19.175
+        ],
+        "In4.Cu": [
+          10.775,
+          18.725,
+          11.225,
+          19.175
+        ]
+      },
+      "changed_uuids": [
+        "39a1babf-5dd2-4d91-8349-1e7e0d4e2b93",
+        "4014a40b-9259-50ca-b3c1-f249703481b5",
+        "4dc19f60-8466-53b4-8a1a-926b9ae29c03",
+        "7e42f527-a17b-5808-a819-fd04df0a1836",
+        "815ff5e7-e379-52ff-bab4-de951c34a86a",
+        "d6b3f9f7-670e-5dbf-a779-3221312f1141"
+      ],
+      "failed_historical_pairs": [],
+      "islands": 573,
+      "nets": 189,
+      "opens": 287,
+      "passed_historical": 921,
+      "removed": [],
+      "sha256": "fb637397c666e5a7c8ba075a7c1309babbec0a1189f5535a8114c6023c0334ce",
+      "signatures": 123,
+      "split_sizes": [],
+      "usb_passed": 4
+    }
+  },
+  "window_mm": [
+    10.04,
+    18.72,
+    11.81,
+    20.51
+  ]
+}
