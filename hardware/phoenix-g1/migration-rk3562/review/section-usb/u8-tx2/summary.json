@@ -1,0 +1,7097 @@
+{
+  "adopted_sha256": "4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2",
+  "adopted_to_input_added": [
+    [
+      "via_dangling",
+      "warning",
+      [
+        [
+          "13b2491b-17c3-5c5b-9166-fc15833cd333",
+          18.45,
+          18.1
+        ]
+      ]
+    ],
+    [
+      "via_dangling",
+      "warning",
+      [
+        [
+          "36e6c0d0-e8e2-560d-9883-f1569691d668",
+          19.481,
+          18.625
+        ]
+      ]
+    ]
+  ],
+  "artwork_sha256": "fc531e0b62e1cfcf7e4eb1fd6fc159dd720ca05ad1e73b0899d8824940587183",
+  "control_sha256": "926145936646a8ee19321f922ecf35740e6cbf5568b07b78d2e5fe7fa40c2fd2",
+  "evidence_sha256": "81964115d692d4226b0d83cb4e006464ccce41e32b08c41cb133bf1534dbdc6c",
+  "manifest_sha256": "808776e652e81b466809a0ec9071aef042cd54105e73fc8eb568171d21fee277",
+  "material": {
+    "combined": {
+      "caps": {
+        "n": {
+          "nearest_courtyard_mm": [
+            0.81,
+            "C603"
+          ],
+          "pads": {
+            "1": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    11.27,
+                    -27.14
+                  ],
+                  [
+                    11.27,
+                    -27.14
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 489.451849,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "GND",
+                "gap_um": 364.451849,
+                "kind": "ViaPad",
+                "vertices_gerber_mm": [
+                  [
+                    11.27,
+                    -27.14
+                  ]
+                ]
+              },
+              "net": "MUX_TX2_N",
+              "uuid": "ff54aba0-2f93-4c99-bcb6-b83b95bdadb0",
+              "xy_mm": [
+                11.76,
+                27.95
+              ]
+            },
+            "2": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    11.27,
+                    -27.14
+                  ],
+                  [
+                    11.27,
+                    -27.14
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 480.069441,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "GND",
+                "gap_um": 355.069441,
+                "kind": "ViaPad",
+                "vertices_gerber_mm": [
+                  [
+                    11.27,
+                    -27.14
+                  ]
+                ]
+              },
+              "net": "USB_TX2_N",
+              "uuid": "32212504-dd6e-497e-ae16-e205cebb2fb6",
+              "xy_mm": [
+                10.8,
+                27.95
+              ]
+            }
+          },
+          "unmodelled_B_courtyards": []
+        },
+        "p": {
+          "nearest_courtyard_mm": [
+            0.75,
+            "C1202"
+          ],
+          "pads": {
+            "1": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    8.3,
+                    -28.0
+                  ],
+                  [
+                    8.3,
+                    -28.0
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 400.0,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "GND",
+                "gap_um": 275.0,
+                "kind": "ViaPad",
+                "vertices_gerber_mm": [
+                  [
+                    8.3,
+                    -28.0
+                  ]
+                ]
+              },
+              "net": "MUX_TX2_P",
+              "uuid": "885865ae-5cc0-4813-85d8-678fecf78105",
+              "xy_mm": [
+                9.11,
+                27.91
+              ]
+            },
+            "2": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    8.3,
+                    -28.0
+                  ],
+                  [
+                    8.3,
+                    -28.0
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 872.519663,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "MUX_TX2_P",
+                "gap_um": 400.0,
+                "kind": "SMDPad",
+                "vertices_gerber_mm": [
+                  [
+                    9.28,
+                    -28.05
+                  ],
+                  [
+                    9.28,
+                    -27.77
+                  ],
+                  [
+                    8.94,
+                    -27.77
+                  ],
+                  [
+                    8.94,
+                    -28.05
+                  ]
+                ]
+              },
+              "net": "USB_TX2_P",
+              "uuid": "51d8d8b2-7080-4a21-899d-a837dfe85776",
+              "xy_mm": [
+                9.11,
+                26.95
+              ]
+            }
+          },
+          "unmodelled_B_courtyards": []
+        }
+      },
+      "drill_added": [
+        [
+          "0.200",
+          "X10.59Y-27.15"
+        ],
+        [
+          "0.200",
+          "X11.27Y-27.14"
+        ],
+        [
+          "0.200",
+          "X9.91Y-27.15"
+        ]
+      ],
+      "drill_removed": [
+        [
+          "0.200",
+          "X9.8Y-27.2"
+        ]
+      ],
+      "layers": {
+        "B": {
+          "14ae10e5-fa72-5949-b401-34452112e472": {
+            "foreign_net": "GND",
+            "gap_um": 335.256038,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ]
+            ]
+          },
+          "7af90bbb-14a5-5454-89e0-00472f16374e": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 355.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                10.59,
+                -27.15
+              ]
+            ]
+          },
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          }
+        },
+        "F": {
+          "0195b276-7257-58d0-a30b-dad79e4d4cca": {
+            "foreign_net": "GND",
+            "gap_um": 200.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.8,
+                -26.682499999999997
+              ],
+              [
+                11.2,
+                -26.682499999999997
+              ],
+              [
+                11.2,
+                -26.1175
+              ],
+              [
+                10.8,
+                -26.1175
+              ]
+            ]
+          },
+          "13856e49-f159-5ed4-bd77-2ee14bb83fd3": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 300.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                10.5,
+                -26.4
+              ],
+              [
+                10.5,
+                -26.8
+              ]
+            ]
+          },
+          "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 214.073279,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                10.59,
+                -27.15
+              ]
+            ]
+          },
+          "43577a8e-9530-58bc-a7dc-98a7457199ed": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 300.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                10.5,
+                -26.4
+              ],
+              [
+                10.5,
+                -26.8
+              ]
+            ]
+          },
+          "87b1ca16-c313-5881-bc29-dacbb7f4ae15": {
+            "foreign_net": "USB_RX2_P",
+            "gap_um": 308.725152,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.1175
+              ],
+              [
+                11.4,
+                -26.1175
+              ]
+            ]
+          },
+          "8c302f84-eb35-55cb-ad4f-9210e713394a": {
+            "foreign_net": "GND",
+            "gap_um": 222.189773,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.8,
+                -26.682499999999997
+              ],
+              [
+                11.2,
+                -26.682499999999997
+              ],
+              [
+                11.2,
+                -26.1175
+              ],
+              [
+                10.8,
+                -26.1175
+              ]
+            ]
+          },
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 214.073279,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  11.0,
+                  -26.8
+                ],
+                [
+                  11.27,
+                  -27.07
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 214.073279,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                10.59,
+                -27.15
+              ]
+            ]
+          }
+        },
+        "In1": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "plane_gap_um": 200.5
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "plane_gap_um": 200.5
+          }
+        },
+        "In2": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          }
+        },
+        "In3": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          }
+        },
+        "In4": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "plane_gap_um": 200.499
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "plane_gap_um": 200.5
+          }
+        }
+      },
+      "length_mm": {
+        "n": 1.5884895992619426,
+        "p": 1.5860073451153855
+      },
+      "min_copper_um": 200.0,
+      "min_hole_land_um": 355.0,
+      "passes": true,
+      "planes": {
+        "In1": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 5116,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {
+            "0195b276-7257-58d0-a30b-dad79e4d4cca": 0.0,
+            "13856e49-f159-5ed4-bd77-2ee14bb83fd3": 0.0,
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": 0.0,
+            "43577a8e-9530-58bc-a7dc-98a7457199ed": 0.0,
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15": 0.0,
+            "8c302f84-eb35-55cb-ad4f-9210e713394a": 0.0,
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": 0.0
+          },
+          "template_radius_mm": 0.42917235805792525
+        },
+        "In4": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 3074,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {
+            "14ae10e5-fa72-5949-b401-34452112e472": 0.0,
+            "7af90bbb-14a5-5454-89e0-00472f16374e": 0.0
+          },
+          "template_radius_mm": 0.42917235805792525
+        }
+      },
+      "returns": {
+        "U8.3": {
+          "length_mm": 0.8518376618407375,
+          "segments": [
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0",
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15"
+          ],
+          "via": "5280365d-6213-4488-9480-bce1f95cb2b1",
+          "xy": [
+            11.27,
+            27.14
+          ]
+        },
+        "U8.8": {
+          "length_mm": 0.8828427124746194,
+          "segments": [
+            "1ac81767-cb3b-4f0c-9a17-1b0c5de53144",
+            "137c74c8-cf88-4268-a3d7-c7434295b123"
+          ],
+          "via": "693c6fad-3cf2-49e0-8879-e65612ed276b",
+          "xy": [
+            11.2,
+            24.8
+          ]
+        }
+      },
+      "via_edge_spacing_mm": 0.23
+    },
+    "gnd": {
+      "caps": {},
+      "drill_added": [
+        [
+          "0.200",
+          "X11.27Y-27.14"
+        ]
+      ],
+      "drill_removed": [
+        [
+          "0.200",
+          "X9.8Y-27.2"
+        ]
+      ],
+      "layers": {
+        "B": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.2,
+                  -24.8
+                ],
+                [
+                  11.2,
+                  -24.8
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 2016.046774,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 2006.345777,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.8,
+                  -29.5
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 1394.447586,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  13.8,
+                  -28.85
+                ],
+                [
+                  11.45,
+                  -28.85
+                ]
+              ]
+            }
+          }
+        },
+        "F": {
+          "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": {
+            "foreign_net": "USB_RX2_P",
+            "gap_um": 265.927759,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.1175
+              ],
+              [
+                11.4,
+                -26.1175
+              ]
+            ]
+          },
+          "87b1ca16-c313-5881-bc29-dacbb7f4ae15": {
+            "foreign_net": "USB_RX2_P",
+            "gap_um": 308.725152,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.1175
+              ],
+              [
+                11.4,
+                -26.1175
+              ]
+            ]
+          },
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.2,
+                  -24.8
+                ],
+                [
+                  11.2,
+                  -24.8
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 2016.046774,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_RX2_P",
+              "gap_um": 375.611449,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  11.4,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.1175
+                ],
+                [
+                  11.4,
+                  -26.1175
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "CC_VBUS_SERIES_2",
+              "gap_um": 235.0,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  11.55,
+                  -27.7
+                ],
+                [
+                  10.0,
+                  -27.7
+                ]
+              ]
+            }
+          },
+          "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 300.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.4,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.1175
+              ],
+              [
+                10.4,
+                -26.1175
+              ]
+            ]
+          }
+        },
+        "In1": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.2,
+                  -24.8
+                ],
+                [
+                  11.2,
+                  -24.8
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 2016.046774,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 2006.345777,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.8,
+                  -29.5
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 1881.345777,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.8,
+                  -29.5
+                ]
+              ]
+            }
+          }
+        },
+        "In2": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.2,
+                  -24.8
+                ],
+                [
+                  11.2,
+                  -24.8
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 2016.046774,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 2006.345777,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.8,
+                  -29.5
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "VBUS_PROTECTED",
+              "gap_um": 255.0,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  12.5,
+                  -11.0
+                ],
+                [
+                  12.5,
+                  -36.0
+                ]
+              ]
+            }
+          }
+        },
+        "In3": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.2,
+                  -24.8
+                ],
+                [
+                  11.2,
+                  -24.8
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 2016.046774,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 2006.345777,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.8,
+                  -29.5
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "+3V3_AON",
+              "gap_um": 1215.0,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  8.95,
+                  -25.6
+                ],
+                [
+                  15.25,
+                  -25.6
+                ]
+              ]
+            }
+          }
+        },
+        "In4": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.2,
+                  -24.8
+                ],
+                [
+                  11.2,
+                  -24.8
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 2016.046774,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 2006.345777,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.8,
+                  -29.5
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 1881.345777,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.8,
+                  -29.5
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "length_mm": {},
+      "min_copper_um": 235.0,
+      "min_hole_land_um": 375.611449,
+      "passes": true,
+      "planes": {
+        "In1": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 5116,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": 0.0,
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15": 0.0,
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": 0.0
+          },
+          "template_radius_mm": 0.42917235805792525
+        },
+        "In4": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 3074,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {},
+          "template_radius_mm": 0.42917235805792525
+        }
+      },
+      "returns": {
+        "U8.3": {
+          "length_mm": 0.8518376618407375,
+          "segments": [
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0",
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15"
+          ],
+          "via": "5280365d-6213-4488-9480-bce1f95cb2b1",
+          "xy": [
+            11.27,
+            27.14
+          ]
+        },
+        "U8.8": {
+          "length_mm": 0.8828427124746194,
+          "segments": [
+            "1ac81767-cb3b-4f0c-9a17-1b0c5de53144",
+            "137c74c8-cf88-4268-a3d7-c7434295b123"
+          ],
+          "via": "693c6fad-3cf2-49e0-8879-e65612ed276b",
+          "xy": [
+            11.2,
+            24.8
+          ]
+        }
+      },
+      "via_edge_spacing_mm": null
+    },
+    "n": {
+      "caps": {
+        "n": {
+          "nearest_courtyard_mm": [
+            2.47,
+            "C1202"
+          ],
+          "pads": {
+            "1": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    11.27,
+                    -27.14
+                  ],
+                  [
+                    11.27,
+                    -27.14
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 489.451849,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "GND",
+                "gap_um": 364.451849,
+                "kind": "ViaPad",
+                "vertices_gerber_mm": [
+                  [
+                    11.27,
+                    -27.14
+                  ]
+                ]
+              },
+              "net": "MUX_TX2_N",
+              "uuid": "ff54aba0-2f93-4c99-bcb6-b83b95bdadb0",
+              "xy_mm": [
+                11.76,
+                27.95
+              ]
+            },
+            "2": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    11.27,
+                    -27.14
+                  ],
+                  [
+                    11.27,
+                    -27.14
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 480.069441,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "GND",
+                "gap_um": 355.069441,
+                "kind": "ViaPad",
+                "vertices_gerber_mm": [
+                  [
+                    11.27,
+                    -27.14
+                  ]
+                ]
+              },
+              "net": "USB_TX2_N",
+              "uuid": "32212504-dd6e-497e-ae16-e205cebb2fb6",
+              "xy_mm": [
+                10.8,
+                27.95
+              ]
+            }
+          },
+          "unmodelled_B_courtyards": []
+        }
+      },
+      "drill_added": [
+        [
+          "0.200",
+          "X10.59Y-27.15"
+        ],
+        [
+          "0.200",
+          "X11.27Y-27.14"
+        ]
+      ],
+      "drill_removed": [
+        [
+          "0.200",
+          "X9.8Y-27.2"
+        ]
+      ],
+      "layers": {
+        "B": {
+          "14ae10e5-fa72-5949-b401-34452112e472": {
+            "foreign_net": "GND",
+            "gap_um": 335.256038,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ]
+            ]
+          },
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            }
+          }
+        },
+        "F": {
+          "0195b276-7257-58d0-a30b-dad79e4d4cca": {
+            "foreign_net": "GND",
+            "gap_um": 200.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.8,
+                -26.682499999999997
+              ],
+              [
+                11.2,
+                -26.682499999999997
+              ],
+              [
+                11.2,
+                -26.1175
+              ],
+              [
+                10.8,
+                -26.1175
+              ]
+            ]
+          },
+          "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 214.073279,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                10.59,
+                -27.15
+              ]
+            ]
+          },
+          "87b1ca16-c313-5881-bc29-dacbb7f4ae15": {
+            "foreign_net": "USB_RX2_P",
+            "gap_um": 308.725152,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.1175
+              ],
+              [
+                11.4,
+                -26.1175
+              ]
+            ]
+          },
+          "8c302f84-eb35-55cb-ad4f-9210e713394a": {
+            "foreign_net": "GND",
+            "gap_um": 222.189773,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.8,
+                -26.682499999999997
+              ],
+              [
+                11.2,
+                -26.682499999999997
+              ],
+              [
+                11.2,
+                -26.1175
+              ],
+              [
+                10.8,
+                -26.1175
+              ]
+            ]
+          },
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 214.073279,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  11.0,
+                  -26.8
+                ],
+                [
+                  11.27,
+                  -27.07
+                ]
+              ]
+            }
+          },
+          "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 214.073279,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                10.59,
+                -27.15
+              ]
+            ]
+          }
+        },
+        "In1": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "plane_gap_um": 200.5
+          }
+        },
+        "In2": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            }
+          }
+        },
+        "In3": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            }
+          }
+        },
+        "In4": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.073525,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 355.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 230.073525,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "plane_gap_um": 200.499
+          }
+        }
+      },
+      "length_mm": {
+        "n": 1.5884895992619426
+      },
+      "min_copper_um": 200.0,
+      "min_hole_land_um": 355.073525,
+      "passes": true,
+      "planes": {
+        "In1": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 5116,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {
+            "0195b276-7257-58d0-a30b-dad79e4d4cca": 0.0,
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": 0.0,
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15": 0.0,
+            "8c302f84-eb35-55cb-ad4f-9210e713394a": 0.0,
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": 0.0
+          },
+          "template_radius_mm": 0.42917235805792525
+        },
+        "In4": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 3074,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {
+            "14ae10e5-fa72-5949-b401-34452112e472": 0.0
+          },
+          "template_radius_mm": 0.42917235805792525
+        }
+      },
+      "returns": {
+        "U8.3": {
+          "length_mm": 0.8518376618407375,
+          "segments": [
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0",
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15"
+          ],
+          "via": "5280365d-6213-4488-9480-bce1f95cb2b1",
+          "xy": [
+            11.27,
+            27.14
+          ]
+        },
+        "U8.8": {
+          "length_mm": 0.8828427124746194,
+          "segments": [
+            "1ac81767-cb3b-4f0c-9a17-1b0c5de53144",
+            "137c74c8-cf88-4268-a3d7-c7434295b123"
+          ],
+          "via": "693c6fad-3cf2-49e0-8879-e65612ed276b",
+          "xy": [
+            11.2,
+            24.8
+          ]
+        }
+      },
+      "via_edge_spacing_mm": null
+    },
+    "nominal-p": {
+      "caps": {
+        "p": {
+          "nearest_courtyard_mm": [
+            0.41,
+            "C1202"
+          ],
+          "pads": {
+            "1": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    8.3,
+                    -28.0
+                  ],
+                  [
+                    8.3,
+                    -28.0
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 60.0,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "GND",
+                "gap_um": -65.0,
+                "kind": "ViaPad",
+                "vertices_gerber_mm": [
+                  [
+                    8.3,
+                    -28.0
+                  ]
+                ]
+              },
+              "net": "MUX_TX2_P",
+              "uuid": "885865ae-5cc0-4813-85d8-678fecf78105",
+              "xy_mm": [
+                8.74,
+                27.95
+              ]
+            },
+            "2": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    8.3,
+                    -28.0
+                  ],
+                  [
+                    8.3,
+                    -28.0
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 1020.0,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "MUX_TX2_P",
+                "gap_um": 400.0,
+                "kind": "SMDPad",
+                "vertices_gerber_mm": [
+                  [
+                    8.6,
+                    -28.12
+                  ],
+                  [
+                    8.88,
+                    -28.12
+                  ],
+                  [
+                    8.88,
+                    -27.779999999999998
+                  ],
+                  [
+                    8.6,
+                    -27.779999999999998
+                  ]
+                ]
+              },
+              "net": "USB_TX2_P",
+              "uuid": "51d8d8b2-7080-4a21-899d-a837dfe85776",
+              "xy_mm": [
+                9.7,
+                27.95
+              ]
+            }
+          },
+          "unmodelled_B_courtyards": []
+        }
+      },
+      "drill_added": [
+        [
+          "0.200",
+          "X11.45Y-27.14"
+        ],
+        [
+          "0.200",
+          "X9.91Y-27.15"
+        ]
+      ],
+      "drill_removed": [
+        [
+          "0.200",
+          "X9.8Y-27.2"
+        ]
+      ],
+      "layers": {
+        "B": {
+          "7af90bbb-14a5-5454-89e0-00472f16374e": {
+            "foreign_net": "MUX_TX2_P",
+            "gap_um": 580.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                8.6,
+                -28.12
+              ],
+              [
+                8.88,
+                -28.12
+              ],
+              [
+                8.88,
+                -27.779999999999998
+              ],
+              [
+                8.6,
+                -27.779999999999998
+              ]
+            ]
+          },
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1215.032467,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1215.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1090.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.45,
+                  -27.14
+                ],
+                [
+                  11.45,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1215.032467,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "MUX_TX2_P",
+              "gap_um": 967.393888,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  8.6,
+                  -28.12
+                ],
+                [
+                  8.88,
+                  -28.12
+                ],
+                [
+                  8.88,
+                  -27.779999999999998
+                ],
+                [
+                  8.6,
+                  -27.779999999999998
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "MUX_TX2_P",
+              "gap_um": 842.393888,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  8.6,
+                  -28.12
+                ],
+                [
+                  8.88,
+                  -28.12
+                ],
+                [
+                  8.88,
+                  -27.779999999999998
+                ],
+                [
+                  8.6,
+                  -27.779999999999998
+                ]
+              ]
+            }
+          }
+        },
+        "F": {
+          "13856e49-f159-5ed4-bd77-2ee14bb83fd3": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 300.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.4,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.1175
+              ],
+              [
+                10.4,
+                -26.1175
+              ]
+            ]
+          },
+          "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": {
+            "foreign_net": "USB_RX2_P",
+            "gap_um": 265.927759,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.1175
+              ],
+              [
+                11.4,
+                -26.1175
+              ]
+            ]
+          },
+          "43577a8e-9530-58bc-a7dc-98a7457199ed": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 316.900768,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.4,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.1175
+              ],
+              [
+                10.4,
+                -26.1175
+              ]
+            ]
+          },
+          "87b1ca16-c313-5881-bc29-dacbb7f4ae15": {
+            "foreign_net": "USB_RX2_P",
+            "gap_um": 357.5,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.1175
+              ],
+              [
+                11.4,
+                -26.1175
+              ]
+            ]
+          },
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1215.032467,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_RX2_P",
+              "gap_um": 357.5,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  11.4,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.1175
+                ],
+                [
+                  11.4,
+                  -26.1175
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_RX2_P",
+              "gap_um": 232.5,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  11.4,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.1175
+                ],
+                [
+                  11.4,
+                  -26.1175
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.45,
+                  -27.14
+                ],
+                [
+                  11.45,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1215.032467,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 577.241648,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.4,
+                  -26.682499999999997
+                ],
+                [
+                  10.6,
+                  -26.682499999999997
+                ],
+                [
+                  10.6,
+                  -26.1175
+                ],
+                [
+                  10.4,
+                  -26.1175
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "CC_VBUS_SERIES_2",
+              "gap_um": 232.314992,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  10.0,
+                  -27.7
+                ],
+                [
+                  9.2,
+                  -28.5
+                ]
+              ]
+            }
+          },
+          "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 300.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.4,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.1175
+              ],
+              [
+                10.4,
+                -26.1175
+              ]
+            ]
+          }
+        },
+        "In1": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1215.032467,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1215.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1090.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.45,
+                  -27.14
+                ],
+                [
+                  11.45,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1215.032467,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 1215.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.45,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 1090.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.45,
+                  -27.14
+                ]
+              ]
+            },
+            "plane_gap_um": 200.5
+          }
+        },
+        "In2": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1215.032467,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1215.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "VBUS_PROTECTED",
+              "gap_um": 75.0,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  12.5,
+                  -11.0
+                ],
+                [
+                  12.5,
+                  -36.0
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.45,
+                  -27.14
+                ],
+                [
+                  11.45,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1215.032467,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 1215.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.45,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 1090.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.45,
+                  -27.14
+                ]
+              ]
+            }
+          }
+        },
+        "In3": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1215.032467,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1215.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1090.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.45,
+                  -27.14
+                ],
+                [
+                  11.45,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1215.032467,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 1215.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.45,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 1090.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.45,
+                  -27.14
+                ]
+              ]
+            }
+          }
+        },
+        "In4": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1215.032467,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1215.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1090.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.45,
+                  -27.14
+                ],
+                [
+                  11.45,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1215.032467,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 1215.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.45,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 1090.032467,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.45,
+                  -27.14
+                ]
+              ]
+            },
+            "plane_gap_um": 200.499
+          }
+        }
+      },
+      "length_mm": {
+        "p": 1.5884895992619426
+      },
+      "min_copper_um": -65.0,
+      "min_hole_land_um": 60.0,
+      "passes": false,
+      "planes": {
+        "In1": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 5116,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {
+            "13856e49-f159-5ed4-bd77-2ee14bb83fd3": 0.0,
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": 0.0,
+            "43577a8e-9530-58bc-a7dc-98a7457199ed": 0.0,
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15": 0.0,
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": 0.0
+          },
+          "template_radius_mm": 0.42917235805792525
+        },
+        "In4": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 3074,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {
+            "7af90bbb-14a5-5454-89e0-00472f16374e": 0.0
+          },
+          "template_radius_mm": 0.42917235805792525
+        }
+      },
+      "returns": {
+        "U8.3": {
+          "length_mm": 0.9908326112068537,
+          "segments": [
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0",
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15"
+          ],
+          "via": "5280365d-6213-4488-9480-bce1f95cb2b1",
+          "xy": [
+            11.45,
+            27.14
+          ]
+        },
+        "U8.8": {
+          "length_mm": 0.8828427124746194,
+          "segments": [
+            "1ac81767-cb3b-4f0c-9a17-1b0c5de53144",
+            "137c74c8-cf88-4268-a3d7-c7434295b123"
+          ],
+          "via": "693c6fad-3cf2-49e0-8879-e65612ed276b",
+          "xy": [
+            11.2,
+            24.8
+          ]
+        }
+      },
+      "via_edge_spacing_mm": null
+    },
+    "nominal-pn": {
+      "caps": {
+        "n": {
+          "nearest_courtyard_mm": [
+            0.25,
+            "C603"
+          ],
+          "pads": {
+            "1": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    11.45,
+                    -27.14
+                  ],
+                  [
+                    11.45,
+                    -27.14
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 422.193325,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "GND",
+                "gap_um": 297.193325,
+                "kind": "ViaPad",
+                "vertices_gerber_mm": [
+                  [
+                    11.45,
+                    -27.14
+                  ]
+                ]
+              },
+              "net": "MUX_TX2_N",
+              "uuid": "ff54aba0-2f93-4c99-bcb6-b83b95bdadb0",
+              "xy_mm": [
+                11.76,
+                27.95
+              ]
+            },
+            "2": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    11.45,
+                    -27.14
+                  ],
+                  [
+                    11.45,
+                    -27.14
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 578.352003,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "MUX_TX2_N",
+                "gap_um": 400.0,
+                "kind": "SMDPad",
+                "vertices_gerber_mm": [
+                  [
+                    11.9,
+                    -27.779999999999998
+                  ],
+                  [
+                    11.62,
+                    -27.779999999999998
+                  ],
+                  [
+                    11.62,
+                    -28.12
+                  ],
+                  [
+                    11.9,
+                    -28.12
+                  ]
+                ]
+              },
+              "net": "USB_TX2_N",
+              "uuid": "32212504-dd6e-497e-ae16-e205cebb2fb6",
+              "xy_mm": [
+                10.8,
+                27.95
+              ]
+            }
+          },
+          "unmodelled_B_courtyards": []
+        },
+        "p": {
+          "nearest_courtyard_mm": [
+            0.25,
+            "C604"
+          ],
+          "pads": {
+            "1": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    8.3,
+                    -28.0
+                  ],
+                  [
+                    8.3,
+                    -28.0
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 60.0,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "GND",
+                "gap_um": -65.0,
+                "kind": "ViaPad",
+                "vertices_gerber_mm": [
+                  [
+                    8.3,
+                    -28.0
+                  ]
+                ]
+              },
+              "net": "MUX_TX2_P",
+              "uuid": "885865ae-5cc0-4813-85d8-678fecf78105",
+              "xy_mm": [
+                8.74,
+                27.95
+              ]
+            },
+            "2": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    10.59,
+                    -27.15
+                  ],
+                  [
+                    10.59,
+                    -27.15
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 739.489663,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "MUX_TX2_P",
+                "gap_um": 400.0,
+                "kind": "SMDPad",
+                "vertices_gerber_mm": [
+                  [
+                    8.6,
+                    -28.12
+                  ],
+                  [
+                    8.88,
+                    -28.12
+                  ],
+                  [
+                    8.88,
+                    -27.779999999999998
+                  ],
+                  [
+                    8.6,
+                    -27.779999999999998
+                  ]
+                ]
+              },
+              "net": "USB_TX2_P",
+              "uuid": "51d8d8b2-7080-4a21-899d-a837dfe85776",
+              "xy_mm": [
+                9.7,
+                27.95
+              ]
+            }
+          },
+          "unmodelled_B_courtyards": []
+        }
+      },
+      "drill_added": [
+        [
+          "0.200",
+          "X10.59Y-27.15"
+        ],
+        [
+          "0.200",
+          "X11.45Y-27.14"
+        ],
+        [
+          "0.200",
+          "X9.91Y-27.15"
+        ]
+      ],
+      "drill_removed": [
+        [
+          "0.200",
+          "X9.8Y-27.2"
+        ]
+      ],
+      "layers": {
+        "B": {
+          "14ae10e5-fa72-5949-b401-34452112e472": {
+            "foreign_net": "USB_TX2_P",
+            "gap_um": 355.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                9.91,
+                -27.15
+              ]
+            ]
+          },
+          "7af90bbb-14a5-5454-89e0-00472f16374e": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 355.0,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                10.59,
+                -27.15
+              ]
+            ]
+          },
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 535.058138,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "MUX_TX2_N",
+              "gap_um": 422.193325,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  11.9,
+                  -27.779999999999998
+                ],
+                [
+                  11.62,
+                  -27.779999999999998
+                ],
+                [
+                  11.62,
+                  -28.12
+                ],
+                [
+                  11.9,
+                  -28.12
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "MUX_TX2_N",
+              "gap_um": 297.193325,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  11.9,
+                  -27.779999999999998
+                ],
+                [
+                  11.62,
+                  -27.779999999999998
+                ],
+                [
+                  11.62,
+                  -28.12
+                ],
+                [
+                  11.9,
+                  -28.12
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          }
+        },
+        "F": {
+          "0195b276-7257-58d0-a30b-dad79e4d4cca": {
+            "foreign_net": "GND",
+            "gap_um": 200.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.8,
+                -26.682499999999997
+              ],
+              [
+                11.2,
+                -26.682499999999997
+              ],
+              [
+                11.2,
+                -26.1175
+              ],
+              [
+                10.8,
+                -26.1175
+              ]
+            ]
+          },
+          "13856e49-f159-5ed4-bd77-2ee14bb83fd3": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 300.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                10.5,
+                -26.4
+              ],
+              [
+                10.5,
+                -26.8
+              ]
+            ]
+          },
+          "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 214.073279,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                10.59,
+                -27.15
+              ]
+            ]
+          },
+          "43577a8e-9530-58bc-a7dc-98a7457199ed": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 300.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                10.5,
+                -26.4
+              ],
+              [
+                10.5,
+                -26.8
+              ]
+            ]
+          },
+          "87b1ca16-c313-5881-bc29-dacbb7f4ae15": {
+            "foreign_net": "USB_RX2_P",
+            "gap_um": 357.5,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.1175
+              ],
+              [
+                11.4,
+                -26.1175
+              ]
+            ]
+          },
+          "8c302f84-eb35-55cb-ad4f-9210e713394a": {
+            "foreign_net": "GND",
+            "gap_um": 222.189773,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.8,
+                -26.682499999999997
+              ],
+              [
+                11.2,
+                -26.682499999999997
+              ],
+              [
+                11.2,
+                -26.1175
+              ],
+              [
+                10.8,
+                -26.1175
+              ]
+            ]
+          },
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 535.058138,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_RX2_P",
+              "gap_um": 357.5,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  11.4,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.1175
+                ],
+                [
+                  11.4,
+                  -26.1175
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_RX2_P",
+              "gap_um": 232.5,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  11.4,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.1175
+                ],
+                [
+                  11.4,
+                  -26.1175
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 214.073279,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  11.0,
+                  -26.8
+                ],
+                [
+                  11.34,
+                  -27.14
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 214.073279,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                10.59,
+                -27.15
+              ]
+            ]
+          }
+        },
+        "In1": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 535.058138,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 535.058138,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 410.058138,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "plane_gap_um": 200.5
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "plane_gap_um": 200.5
+          }
+        },
+        "In2": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 535.058138,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 535.058138,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "VBUS_PROTECTED",
+              "gap_um": 75.0,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  12.5,
+                  -11.0
+                ],
+                [
+                  12.5,
+                  -36.0
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          }
+        },
+        "In3": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 535.058138,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 535.058138,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 410.058138,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          }
+        },
+        "In4": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 535.058138,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 535.058138,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 410.058138,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_N": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "plane_gap_um": 200.499
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ],
+                [
+                  10.59,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 355.0,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 355.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 230.0,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.59,
+                  -27.15
+                ]
+              ]
+            },
+            "plane_gap_um": 200.5
+          }
+        }
+      },
+      "length_mm": {
+        "n": 1.5884895992619426,
+        "p": 1.5884895992619426
+      },
+      "min_copper_um": -65.0,
+      "min_hole_land_um": 60.0,
+      "passes": false,
+      "planes": {
+        "In1": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 5116,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {
+            "0195b276-7257-58d0-a30b-dad79e4d4cca": 0.0,
+            "13856e49-f159-5ed4-bd77-2ee14bb83fd3": 0.0,
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": 0.0,
+            "43577a8e-9530-58bc-a7dc-98a7457199ed": 0.0,
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15": 0.0,
+            "8c302f84-eb35-55cb-ad4f-9210e713394a": 0.0,
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": 0.0
+          },
+          "template_radius_mm": 0.42917235805792525
+        },
+        "In4": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 3074,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {
+            "14ae10e5-fa72-5949-b401-34452112e472": 0.0,
+            "7af90bbb-14a5-5454-89e0-00472f16374e": 0.0
+          },
+          "template_radius_mm": 0.42917235805792525
+        }
+      },
+      "returns": {
+        "U8.3": {
+          "length_mm": 0.9908326112068537,
+          "segments": [
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0",
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15"
+          ],
+          "via": "5280365d-6213-4488-9480-bce1f95cb2b1",
+          "xy": [
+            11.45,
+            27.14
+          ]
+        },
+        "U8.8": {
+          "length_mm": 0.8828427124746194,
+          "segments": [
+            "1ac81767-cb3b-4f0c-9a17-1b0c5de53144",
+            "137c74c8-cf88-4268-a3d7-c7434295b123"
+          ],
+          "via": "693c6fad-3cf2-49e0-8879-e65612ed276b",
+          "xy": [
+            11.2,
+            24.8
+          ]
+        }
+      },
+      "via_edge_spacing_mm": 0.23
+    },
+    "p": {
+      "caps": {
+        "p": {
+          "nearest_courtyard_mm": [
+            0.75,
+            "C1202"
+          ],
+          "pads": {
+            "1": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    8.3,
+                    -28.0
+                  ],
+                  [
+                    8.3,
+                    -28.0
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 400.0,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "GND",
+                "gap_um": 275.0,
+                "kind": "ViaPad",
+                "vertices_gerber_mm": [
+                  [
+                    8.3,
+                    -28.0
+                  ]
+                ]
+              },
+              "net": "MUX_TX2_P",
+              "uuid": "885865ae-5cc0-4813-85d8-678fecf78105",
+              "xy_mm": [
+                9.11,
+                27.91
+              ]
+            },
+            "2": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    8.3,
+                    -28.0
+                  ],
+                  [
+                    8.3,
+                    -28.0
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 872.519663,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "MUX_TX2_P",
+                "gap_um": 400.0,
+                "kind": "SMDPad",
+                "vertices_gerber_mm": [
+                  [
+                    9.28,
+                    -28.05
+                  ],
+                  [
+                    9.28,
+                    -27.77
+                  ],
+                  [
+                    8.94,
+                    -27.77
+                  ],
+                  [
+                    8.94,
+                    -28.05
+                  ]
+                ]
+              },
+              "net": "USB_TX2_P",
+              "uuid": "51d8d8b2-7080-4a21-899d-a837dfe85776",
+              "xy_mm": [
+                9.11,
+                26.95
+              ]
+            }
+          },
+          "unmodelled_B_courtyards": []
+        }
+      },
+      "drill_added": [
+        [
+          "0.200",
+          "X11.27Y-27.14"
+        ],
+        [
+          "0.200",
+          "X9.91Y-27.15"
+        ]
+      ],
+      "drill_removed": [
+        [
+          "0.200",
+          "X9.8Y-27.2"
+        ]
+      ],
+      "layers": {
+        "B": {
+          "7af90bbb-14a5-5454-89e0-00472f16374e": {
+            "foreign_net": "MUX_TX2_P",
+            "gap_um": 514.285794,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                9.28,
+                -28.05
+              ],
+              [
+                9.28,
+                -27.77
+              ],
+              [
+                8.94,
+                -27.77
+              ],
+              [
+                8.94,
+                -28.05
+              ]
+            ]
+          },
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "MUX_TX2_P",
+              "gap_um": 643.91176,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  9.28,
+                  -28.05
+                ],
+                [
+                  9.28,
+                  -27.77
+                ],
+                [
+                  8.94,
+                  -27.77
+                ],
+                [
+                  8.94,
+                  -28.05
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "MUX_TX2_P",
+              "gap_um": 518.91176,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  9.28,
+                  -28.05
+                ],
+                [
+                  9.28,
+                  -27.77
+                ],
+                [
+                  8.94,
+                  -27.77
+                ],
+                [
+                  8.94,
+                  -28.05
+                ]
+              ]
+            }
+          }
+        },
+        "F": {
+          "13856e49-f159-5ed4-bd77-2ee14bb83fd3": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 300.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.4,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.1175
+              ],
+              [
+                10.4,
+                -26.1175
+              ]
+            ]
+          },
+          "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": {
+            "foreign_net": "USB_RX2_P",
+            "gap_um": 265.927759,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.1175
+              ],
+              [
+                11.4,
+                -26.1175
+              ]
+            ]
+          },
+          "43577a8e-9530-58bc-a7dc-98a7457199ed": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 316.900768,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.4,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.1175
+              ],
+              [
+                10.4,
+                -26.1175
+              ]
+            ]
+          },
+          "87b1ca16-c313-5881-bc29-dacbb7f4ae15": {
+            "foreign_net": "USB_RX2_P",
+            "gap_um": 308.725152,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.1175
+              ],
+              [
+                11.4,
+                -26.1175
+              ]
+            ]
+          },
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_RX2_P",
+              "gap_um": 375.611449,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  11.4,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.1175
+                ],
+                [
+                  11.4,
+                  -26.1175
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "CC_VBUS_SERIES_2",
+              "gap_um": 235.0,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  11.55,
+                  -27.7
+                ],
+                [
+                  10.0,
+                  -27.7
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 577.241648,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.4,
+                  -26.682499999999997
+                ],
+                [
+                  10.6,
+                  -26.682499999999997
+                ],
+                [
+                  10.6,
+                  -26.1175
+                ],
+                [
+                  10.4,
+                  -26.1175
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "CC_VBUS_SERIES_2",
+              "gap_um": 232.314992,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  10.0,
+                  -27.7
+                ],
+                [
+                  9.2,
+                  -28.5
+                ]
+              ]
+            }
+          },
+          "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 300.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.4,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.1175
+              ],
+              [
+                10.4,
+                -26.1175
+              ]
+            ]
+          }
+        },
+        "In1": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "plane_gap_um": 200.5
+          }
+        },
+        "In2": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "VBUS_PROTECTED",
+              "gap_um": 255.0,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  12.5,
+                  -11.0
+                ],
+                [
+                  12.5,
+                  -36.0
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            }
+          }
+        },
+        "In3": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            }
+          }
+        },
+        "In4": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "plane_gap_um": 200.499
+          }
+        }
+      },
+      "length_mm": {
+        "p": 1.5860073451153855
+      },
+      "min_copper_um": 200.499,
+      "min_hole_land_um": 375.611449,
+      "passes": true,
+      "planes": {
+        "In1": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 5116,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {
+            "13856e49-f159-5ed4-bd77-2ee14bb83fd3": 0.0,
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": 0.0,
+            "43577a8e-9530-58bc-a7dc-98a7457199ed": 0.0,
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15": 0.0,
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": 0.0
+          },
+          "template_radius_mm": 0.42917235805792525
+        },
+        "In4": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 3074,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {
+            "7af90bbb-14a5-5454-89e0-00472f16374e": 0.0
+          },
+          "template_radius_mm": 0.42917235805792525
+        }
+      },
+      "returns": {
+        "U8.3": {
+          "length_mm": 0.8518376618407375,
+          "segments": [
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0",
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15"
+          ],
+          "via": "5280365d-6213-4488-9480-bce1f95cb2b1",
+          "xy": [
+            11.27,
+            27.14
+          ]
+        },
+        "U8.8": {
+          "length_mm": 0.8828427124746194,
+          "segments": [
+            "1ac81767-cb3b-4f0c-9a17-1b0c5de53144",
+            "137c74c8-cf88-4268-a3d7-c7434295b123"
+          ],
+          "via": "693c6fad-3cf2-49e0-8879-e65612ed276b",
+          "xy": [
+            11.2,
+            24.8
+          ]
+        }
+      },
+      "via_edge_spacing_mm": null
+    },
+    "p-original": {
+      "caps": {
+        "p": {
+          "nearest_courtyard_mm": [
+            0.41,
+            "C1202"
+          ],
+          "pads": {
+            "1": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    8.3,
+                    -28.0
+                  ],
+                  [
+                    8.3,
+                    -28.0
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 60.0,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "GND",
+                "gap_um": -65.0,
+                "kind": "ViaPad",
+                "vertices_gerber_mm": [
+                  [
+                    8.3,
+                    -28.0
+                  ]
+                ]
+              },
+              "net": "MUX_TX2_P",
+              "uuid": "885865ae-5cc0-4813-85d8-678fecf78105",
+              "xy_mm": [
+                8.74,
+                27.95
+              ]
+            },
+            "2": {
+              "foreign_drill": {
+                "axis_gerber_mm": [
+                  [
+                    8.3,
+                    -28.0
+                  ],
+                  [
+                    8.3,
+                    -28.0
+                  ]
+                ],
+                "drill_mm": 0.2,
+                "gap_um": 1020.0,
+                "kind": "PTH"
+              },
+              "nearest_foreign": {
+                "foreign_net": "MUX_TX2_P",
+                "gap_um": 400.0,
+                "kind": "SMDPad",
+                "vertices_gerber_mm": [
+                  [
+                    8.6,
+                    -28.12
+                  ],
+                  [
+                    8.88,
+                    -28.12
+                  ],
+                  [
+                    8.88,
+                    -27.779999999999998
+                  ],
+                  [
+                    8.6,
+                    -27.779999999999998
+                  ]
+                ]
+              },
+              "net": "USB_TX2_P",
+              "uuid": "51d8d8b2-7080-4a21-899d-a837dfe85776",
+              "xy_mm": [
+                9.7,
+                27.95
+              ]
+            }
+          },
+          "unmodelled_B_courtyards": []
+        }
+      },
+      "drill_added": [
+        [
+          "0.200",
+          "X11.27Y-27.14"
+        ],
+        [
+          "0.200",
+          "X9.91Y-27.15"
+        ]
+      ],
+      "drill_removed": [
+        [
+          "0.200",
+          "X9.8Y-27.2"
+        ]
+      ],
+      "layers": {
+        "B": {
+          "7af90bbb-14a5-5454-89e0-00472f16374e": {
+            "foreign_net": "MUX_TX2_P",
+            "gap_um": 580.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                8.6,
+                -28.12
+              ],
+              [
+                8.88,
+                -28.12
+              ],
+              [
+                8.88,
+                -27.779999999999998
+              ],
+              [
+                8.6,
+                -27.779999999999998
+              ]
+            ]
+          },
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "MUX_TX2_P",
+              "gap_um": 967.393888,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  8.6,
+                  -28.12
+                ],
+                [
+                  8.88,
+                  -28.12
+                ],
+                [
+                  8.88,
+                  -27.779999999999998
+                ],
+                [
+                  8.6,
+                  -27.779999999999998
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "MUX_TX2_P",
+              "gap_um": 842.393888,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  8.6,
+                  -28.12
+                ],
+                [
+                  8.88,
+                  -28.12
+                ],
+                [
+                  8.88,
+                  -27.779999999999998
+                ],
+                [
+                  8.6,
+                  -27.779999999999998
+                ]
+              ]
+            }
+          }
+        },
+        "F": {
+          "13856e49-f159-5ed4-bd77-2ee14bb83fd3": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 300.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.4,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.1175
+              ],
+              [
+                10.4,
+                -26.1175
+              ]
+            ]
+          },
+          "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": {
+            "foreign_net": "USB_RX2_P",
+            "gap_um": 265.927759,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.1175
+              ],
+              [
+                11.4,
+                -26.1175
+              ]
+            ]
+          },
+          "43577a8e-9530-58bc-a7dc-98a7457199ed": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 316.900768,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.4,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.1175
+              ],
+              [
+                10.4,
+                -26.1175
+              ]
+            ]
+          },
+          "87b1ca16-c313-5881-bc29-dacbb7f4ae15": {
+            "foreign_net": "USB_RX2_P",
+            "gap_um": 308.725152,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.1175
+              ],
+              [
+                11.4,
+                -26.1175
+              ]
+            ]
+          },
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_RX2_P",
+              "gap_um": 375.611449,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  11.4,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.1175
+                ],
+                [
+                  11.4,
+                  -26.1175
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "CC_VBUS_SERIES_2",
+              "gap_um": 235.0,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  11.55,
+                  -27.7
+                ],
+                [
+                  10.0,
+                  -27.7
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_N",
+              "gap_um": 577.241648,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  10.4,
+                  -26.682499999999997
+                ],
+                [
+                  10.6,
+                  -26.682499999999997
+                ],
+                [
+                  10.6,
+                  -26.1175
+                ],
+                [
+                  10.4,
+                  -26.1175
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "CC_VBUS_SERIES_2",
+              "gap_um": 232.314992,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  10.0,
+                  -27.7
+                ],
+                [
+                  9.2,
+                  -28.5
+                ]
+              ]
+            }
+          },
+          "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 300.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.4,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.1175
+              ],
+              [
+                10.4,
+                -26.1175
+              ]
+            ]
+          }
+        },
+        "In1": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "plane_gap_um": 200.5
+          }
+        },
+        "In2": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "VBUS_PROTECTED",
+              "gap_um": 255.0,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  12.5,
+                  -11.0
+                ],
+                [
+                  12.5,
+                  -36.0
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            }
+          }
+        },
+        "In3": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            }
+          }
+        },
+        "In4": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ],
+                [
+                  9.91,
+                  -27.15
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_TX2_P",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  9.91,
+                  -27.15
+                ]
+              ]
+            }
+          },
+          "USB_TX2_P": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ],
+                [
+                  11.27,
+                  -27.14
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 1035.036764,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "GND",
+              "gap_um": 1035.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "GND",
+              "gap_um": 910.036764,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  11.27,
+                  -27.14
+                ]
+              ]
+            },
+            "plane_gap_um": 200.499
+          }
+        }
+      },
+      "length_mm": {
+        "p": 1.5884895992619426
+      },
+      "min_copper_um": -65.0,
+      "min_hole_land_um": 60.0,
+      "passes": false,
+      "planes": {
+        "In1": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 5116,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {
+            "13856e49-f159-5ed4-bd77-2ee14bb83fd3": 0.0,
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": 0.0,
+            "43577a8e-9530-58bc-a7dc-98a7457199ed": 0.0,
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15": 0.0,
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": 0.0
+          },
+          "template_radius_mm": 0.42917235805792525
+        },
+        "In4": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 3074,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {
+            "7af90bbb-14a5-5454-89e0-00472f16374e": 0.0
+          },
+          "template_radius_mm": 0.42917235805792525
+        }
+      },
+      "returns": {
+        "U8.3": {
+          "length_mm": 0.8518376618407375,
+          "segments": [
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0",
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15"
+          ],
+          "via": "5280365d-6213-4488-9480-bce1f95cb2b1",
+          "xy": [
+            11.27,
+            27.14
+          ]
+        },
+        "U8.8": {
+          "length_mm": 0.8828427124746194,
+          "segments": [
+            "1ac81767-cb3b-4f0c-9a17-1b0c5de53144",
+            "137c74c8-cf88-4268-a3d7-c7434295b123"
+          ],
+          "via": "693c6fad-3cf2-49e0-8879-e65612ed276b",
+          "xy": [
+            11.2,
+            24.8
+          ]
+        }
+      },
+      "via_edge_spacing_mm": null
+    },
+    "prescribed": {
+      "caps": {},
+      "drill_added": [
+        [
+          "0.200",
+          "X11.45Y-27.14"
+        ]
+      ],
+      "drill_removed": [
+        [
+          "0.200",
+          "X9.8Y-27.2"
+        ]
+      ],
+      "layers": {
+        "B": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.2,
+                  -24.8
+                ],
+                [
+                  11.2,
+                  -24.8
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 2028.316808,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 2047.876631,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.8,
+                  -29.5
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 1385.0,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  13.8,
+                  -28.85
+                ],
+                [
+                  11.45,
+                  -28.85
+                ]
+              ]
+            }
+          }
+        },
+        "F": {
+          "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": {
+            "foreign_net": "USB_RX2_P",
+            "gap_um": 265.927759,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.1175
+              ],
+              [
+                11.4,
+                -26.1175
+              ]
+            ]
+          },
+          "87b1ca16-c313-5881-bc29-dacbb7f4ae15": {
+            "foreign_net": "USB_RX2_P",
+            "gap_um": 357.5,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                11.4,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.682499999999997
+              ],
+              [
+                11.6,
+                -26.1175
+              ],
+              [
+                11.4,
+                -26.1175
+              ]
+            ]
+          },
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.2,
+                  -24.8
+                ],
+                [
+                  11.2,
+                  -24.8
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 2028.316808,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "USB_RX2_P",
+              "gap_um": 357.5,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  11.4,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.1175
+                ],
+                [
+                  11.4,
+                  -26.1175
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "USB_RX2_P",
+              "gap_um": 232.5,
+              "kind": "SMDPad",
+              "vertices_gerber_mm": [
+                [
+                  11.4,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.682499999999997
+                ],
+                [
+                  11.6,
+                  -26.1175
+                ],
+                [
+                  11.4,
+                  -26.1175
+                ]
+              ]
+            }
+          },
+          "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": {
+            "foreign_net": "USB_TX2_N",
+            "gap_um": 300.0,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                10.4,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.682499999999997
+              ],
+              [
+                10.6,
+                -26.1175
+              ],
+              [
+                10.4,
+                -26.1175
+              ]
+            ]
+          }
+        },
+        "In1": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.2,
+                  -24.8
+                ],
+                [
+                  11.2,
+                  -24.8
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 2028.316808,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 2047.876631,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.8,
+                  -29.5
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 1922.876631,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.8,
+                  -29.5
+                ]
+              ]
+            }
+          }
+        },
+        "In2": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.2,
+                  -24.8
+                ],
+                [
+                  11.2,
+                  -24.8
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 2028.316808,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 2047.876631,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.8,
+                  -29.5
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "VBUS_PROTECTED",
+              "gap_um": 75.0,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  12.5,
+                  -11.0
+                ],
+                [
+                  12.5,
+                  -36.0
+                ]
+              ]
+            }
+          }
+        },
+        "In3": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.2,
+                  -24.8
+                ],
+                [
+                  11.2,
+                  -24.8
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 2028.316808,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 2047.876631,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.8,
+                  -29.5
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "+3V3_AON",
+              "gap_um": 1215.0,
+              "kind": "track",
+              "vertices_gerber_mm": [
+                [
+                  8.95,
+                  -25.6
+                ],
+                [
+                  15.25,
+                  -25.6
+                ]
+              ]
+            }
+          }
+        },
+        "In4": {
+          "GND": {
+            "foreign_hole_to_land": {
+              "axis_gerber_mm": [
+                [
+                  11.2,
+                  -24.8
+                ],
+                [
+                  11.2,
+                  -24.8
+                ]
+              ],
+              "drill_mm": 0.2,
+              "gap_um": 2028.316808,
+              "kind": "PTH"
+            },
+            "hole_to_foreign_land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 2047.876631,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.8,
+                  -29.5
+                ]
+              ]
+            },
+            "land": {
+              "foreign_net": "CC_VBUS_SENSE",
+              "gap_um": 1922.876631,
+              "kind": "ViaPad",
+              "vertices_gerber_mm": [
+                [
+                  10.8,
+                  -29.5
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "length_mm": {},
+      "min_copper_um": 75.0,
+      "min_hole_land_um": 357.5,
+      "passes": false,
+      "planes": {
+        "In1": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 5116,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d": 0.0,
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15": 0.0,
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0": 0.0
+          },
+          "template_radius_mm": 0.42917235805792525
+        },
+        "In4": {
+          "fixed_loss_um2": {},
+          "fixed_tracks": 3074,
+          "ground_lands_uncovered_um2": {
+            "U8.3": 0.0,
+            "U8.8": 0.0
+          },
+          "launch_uncovered_outside_own_um2": {},
+          "template_radius_mm": 0.42917235805792525
+        }
+      },
+      "returns": {
+        "U8.3": {
+          "length_mm": 0.9908326112068537,
+          "segments": [
+            "dd533f73-c56c-5144-a2a8-b2b09f6eccd0",
+            "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+            "87b1ca16-c313-5881-bc29-dacbb7f4ae15"
+          ],
+          "via": "5280365d-6213-4488-9480-bce1f95cb2b1",
+          "xy": [
+            11.45,
+            27.14
+          ]
+        },
+        "U8.8": {
+          "length_mm": 0.8828427124746194,
+          "segments": [
+            "1ac81767-cb3b-4f0c-9a17-1b0c5de53144",
+            "137c74c8-cf88-4268-a3d7-c7434295b123"
+          ],
+          "via": "693c6fad-3cf2-49e0-8879-e65612ed276b",
+          "xy": [
+            11.2,
+            24.8
+          ]
+        }
+      },
+      "via_edge_spacing_mm": null
+    }
+  },
+  "stages": {
+    "combined": {
+      "added": [],
+      "changed_objects": [
+        "0195b276-7257-58d0-a30b-dad79e4d4cca",
+        "0b10f25b-be93-4298-90ca-58e6ee154f42",
+        "12200c21-c905-4040-9331-94b6dadbdfa8",
+        "13856e49-f159-5ed4-bd77-2ee14bb83fd3",
+        "14ae10e5-fa72-5949-b401-34452112e472",
+        "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+        "43577a8e-9530-58bc-a7dc-98a7457199ed",
+        "5280365d-6213-4488-9480-bce1f95cb2b1",
+        "5edbc16d-fbd2-5c27-9a0f-0676feb042ee",
+        "75ddf849-1ba1-4ef4-9884-3875cf5faa04",
+        "7af90bbb-14a5-5454-89e0-00472f16374e",
+        "87b1ca16-c313-5881-bc29-dacbb7f4ae15",
+        "8c302f84-eb35-55cb-ad4f-9210e713394a",
+        "aa364839-d63a-5b3f-955a-fc737a0e8a28",
+        "c443cda7-dbd1-4cab-80d0-9fd8e5afa39f",
+        "c444360c-6149-4ea7-bc9c-cae22bb2a000",
+        "dd533f73-c56c-5144-a2a8-b2b09f6eccd0",
+        "e06c5d7a-7580-4fe9-99ca-7678b3ef046a"
+      ],
+      "islands": 571,
+      "lost_pads": [],
+      "merged_pairs": [
+        [
+          "U8.1",
+          "C603.2"
+        ],
+        [
+          "U8.2",
+          "C604.2"
+        ]
+      ],
+      "nets": 189,
+      "opens": 285,
+      "previous_failed": [],
+      "previous_passed": 921,
+      "sha256": "8bee1b2e50e12986f9678ee65ca28a1f42a1c22054dcae77cd5a4647b3b30424",
+      "signatures": 123,
+      "usb_passed": 4
+    },
+    "cut": {
+      "added": [],
+      "changed_objects": [
+        "12200c21-c905-4040-9331-94b6dadbdfa8",
+        "5280365d-6213-4488-9480-bce1f95cb2b1",
+        "75ddf849-1ba1-4ef4-9884-3875cf5faa04",
+        "c443cda7-dbd1-4cab-80d0-9fd8e5afa39f",
+        "c444360c-6149-4ea7-bc9c-cae22bb2a000"
+      ],
+      "islands": 574,
+      "lost_pads": [
+        "U8.3"
+      ],
+      "merged_pairs": [],
+      "nets": 189,
+      "opens": 288,
+      "previous_failed": [],
+      "previous_passed": 921,
+      "sha256": "d85222b5a56be5a37b5e78b53069df2633f8f0fd186cb270052354a1bfc0f958",
+      "signatures": 123,
+      "usb_passed": 4
+    },
+    "gnd": {
+      "added": [],
+      "changed_objects": [
+        "12200c21-c905-4040-9331-94b6dadbdfa8",
+        "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+        "5280365d-6213-4488-9480-bce1f95cb2b1",
+        "75ddf849-1ba1-4ef4-9884-3875cf5faa04",
+        "87b1ca16-c313-5881-bc29-dacbb7f4ae15",
+        "c443cda7-dbd1-4cab-80d0-9fd8e5afa39f",
+        "c444360c-6149-4ea7-bc9c-cae22bb2a000",
+        "dd533f73-c56c-5144-a2a8-b2b09f6eccd0"
+      ],
+      "islands": 573,
+      "lost_pads": [],
+      "merged_pairs": [],
+      "nets": 189,
+      "opens": 287,
+      "previous_failed": [],
+      "previous_passed": 921,
+      "sha256": "efc18aa5bfc171786de08fcc61579135ca7f80978e09ffda87bb35052058e48c",
+      "signatures": 123,
+      "usb_passed": 4
+    },
+    "input": {
+      "added": [],
+      "changed_objects": [],
+      "islands": 573,
+      "lost_pads": [],
+      "merged_pairs": [],
+      "nets": 189,
+      "opens": 287,
+      "previous_failed": [],
+      "previous_passed": 921,
+      "sha256": "926145936646a8ee19321f922ecf35740e6cbf5568b07b78d2e5fe7fa40c2fd2",
+      "signatures": 123,
+      "usb_passed": 4
+    },
+    "inverse": {
+      "added": [],
+      "changed_objects": [],
+      "islands": 573,
+      "lost_pads": [],
+      "merged_pairs": [],
+      "nets": 189,
+      "opens": 287,
+      "previous_failed": [],
+      "previous_passed": 921,
+      "sha256": "926145936646a8ee19321f922ecf35740e6cbf5568b07b78d2e5fe7fa40c2fd2",
+      "signatures": 123,
+      "usb_passed": 4
+    },
+    "n": {
+      "added": [],
+      "changed_objects": [
+        "0195b276-7257-58d0-a30b-dad79e4d4cca",
+        "12200c21-c905-4040-9331-94b6dadbdfa8",
+        "14ae10e5-fa72-5949-b401-34452112e472",
+        "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+        "5280365d-6213-4488-9480-bce1f95cb2b1",
+        "5edbc16d-fbd2-5c27-9a0f-0676feb042ee",
+        "75ddf849-1ba1-4ef4-9884-3875cf5faa04",
+        "87b1ca16-c313-5881-bc29-dacbb7f4ae15",
+        "8c302f84-eb35-55cb-ad4f-9210e713394a",
+        "c443cda7-dbd1-4cab-80d0-9fd8e5afa39f",
+        "c444360c-6149-4ea7-bc9c-cae22bb2a000",
+        "dd533f73-c56c-5144-a2a8-b2b09f6eccd0",
+        "e06c5d7a-7580-4fe9-99ca-7678b3ef046a"
+      ],
+      "islands": 572,
+      "lost_pads": [],
+      "merged_pairs": [
+        [
+          "U8.2",
+          "C604.2"
+        ]
+      ],
+      "nets": 189,
+      "opens": 286,
+      "previous_failed": [],
+      "previous_passed": 921,
+      "sha256": "0dba14c123d93ac5c7bc985a27938dcec090bcc413e5e5a723833ef0856e44f6",
+      "signatures": 123,
+      "usb_passed": 4
+    },
+    "nominal-p": {
+      "added": [
+        [
+          "clearance",
+          "error",
+          [
+            [
+              "5280365d-6213-4488-9480-bce1f95cb2b1",
+              11.45,
+              27.14
+            ],
+            [
+              "bbe209f3-bc9c-4325-b4c8-50f0de1953d4",
+              12.5,
+              11.0
+            ]
+          ]
+        ],
+        [
+          "hole_clearance",
+          "error",
+          [
+            [
+              "885865ae-5cc0-4813-85d8-678fecf78105",
+              8.74,
+              27.95
+            ],
+            [
+              "d9a619a6-165a-4b7d-b0bf-c1019d8181ff",
+              8.3,
+              28.0
+            ]
+          ]
+        ],
+        [
+          "shorting_items",
+          "error",
+          [
+            [
+              "885865ae-5cc0-4813-85d8-678fecf78105",
+              8.74,
+              27.95
+            ],
+            [
+              "d9a619a6-165a-4b7d-b0bf-c1019d8181ff",
+              8.3,
+              28.0
+            ]
+          ]
+        ],
+        [
+          "solder_mask_bridge",
+          "error",
+          [
+            [
+              "885865ae-5cc0-4813-85d8-678fecf78105",
+              8.74,
+              27.95
+            ],
+            [
+              "d9a619a6-165a-4b7d-b0bf-c1019d8181ff",
+              8.3,
+              28.0
+            ]
+          ]
+        ]
+      ],
+      "changed_objects": [
+        "0b10f25b-be93-4298-90ca-58e6ee154f42",
+        "12200c21-c905-4040-9331-94b6dadbdfa8",
+        "13856e49-f159-5ed4-bd77-2ee14bb83fd3",
+        "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+        "43577a8e-9530-58bc-a7dc-98a7457199ed",
+        "5280365d-6213-4488-9480-bce1f95cb2b1",
+        "75ddf849-1ba1-4ef4-9884-3875cf5faa04",
+        "7af90bbb-14a5-5454-89e0-00472f16374e",
+        "87b1ca16-c313-5881-bc29-dacbb7f4ae15",
+        "aa364839-d63a-5b3f-955a-fc737a0e8a28",
+        "c443cda7-dbd1-4cab-80d0-9fd8e5afa39f",
+        "c444360c-6149-4ea7-bc9c-cae22bb2a000",
+        "dd533f73-c56c-5144-a2a8-b2b09f6eccd0"
+      ],
+      "islands": 572,
+      "lost_pads": [],
+      "merged_pairs": [
+        [
+          "U8.1",
+          "C603.2"
+        ]
+      ],
+      "nets": 189,
+      "opens": 286,
+      "previous_failed": [],
+      "previous_passed": 921,
+      "sha256": "6a7600a95743952cc3dfe06e72cd37e51c267c64baefc19ceb86fa6bc23b95a3",
+      "signatures": 127,
+      "usb_passed": 4
+    },
+    "nominal-pn": {
+      "added": [
+        [
+          "clearance",
+          "error",
+          [
+            [
+              "5280365d-6213-4488-9480-bce1f95cb2b1",
+              11.45,
+              27.14
+            ],
+            [
+              "bbe209f3-bc9c-4325-b4c8-50f0de1953d4",
+              12.5,
+              11.0
+            ]
+          ]
+        ],
+        [
+          "hole_clearance",
+          "error",
+          [
+            [
+              "885865ae-5cc0-4813-85d8-678fecf78105",
+              8.74,
+              27.95
+            ],
+            [
+              "d9a619a6-165a-4b7d-b0bf-c1019d8181ff",
+              8.3,
+              28.0
+            ]
+          ]
+        ],
+        [
+          "shorting_items",
+          "error",
+          [
+            [
+              "885865ae-5cc0-4813-85d8-678fecf78105",
+              8.74,
+              27.95
+            ],
+            [
+              "d9a619a6-165a-4b7d-b0bf-c1019d8181ff",
+              8.3,
+              28.0
+            ]
+          ]
+        ],
+        [
+          "solder_mask_bridge",
+          "error",
+          [
+            [
+              "885865ae-5cc0-4813-85d8-678fecf78105",
+              8.74,
+              27.95
+            ],
+            [
+              "d9a619a6-165a-4b7d-b0bf-c1019d8181ff",
+              8.3,
+              28.0
+            ]
+          ]
+        ]
+      ],
+      "changed_objects": [
+        "0195b276-7257-58d0-a30b-dad79e4d4cca",
+        "0b10f25b-be93-4298-90ca-58e6ee154f42",
+        "12200c21-c905-4040-9331-94b6dadbdfa8",
+        "13856e49-f159-5ed4-bd77-2ee14bb83fd3",
+        "14ae10e5-fa72-5949-b401-34452112e472",
+        "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+        "43577a8e-9530-58bc-a7dc-98a7457199ed",
+        "5280365d-6213-4488-9480-bce1f95cb2b1",
+        "5edbc16d-fbd2-5c27-9a0f-0676feb042ee",
+        "75ddf849-1ba1-4ef4-9884-3875cf5faa04",
+        "7af90bbb-14a5-5454-89e0-00472f16374e",
+        "87b1ca16-c313-5881-bc29-dacbb7f4ae15",
+        "8c302f84-eb35-55cb-ad4f-9210e713394a",
+        "aa364839-d63a-5b3f-955a-fc737a0e8a28",
+        "c443cda7-dbd1-4cab-80d0-9fd8e5afa39f",
+        "c444360c-6149-4ea7-bc9c-cae22bb2a000",
+        "dd533f73-c56c-5144-a2a8-b2b09f6eccd0",
+        "e06c5d7a-7580-4fe9-99ca-7678b3ef046a"
+      ],
+      "islands": 571,
+      "lost_pads": [],
+      "merged_pairs": [
+        [
+          "U8.1",
+          "C603.2"
+        ],
+        [
+          "U8.2",
+          "C604.2"
+        ]
+      ],
+      "nets": 189,
+      "opens": 285,
+      "previous_failed": [],
+      "previous_passed": 921,
+      "sha256": "c391249986431ac9baa4820283bbdb512a3c4476bfb82971bd0d1c0244af04bf",
+      "signatures": 127,
+      "usb_passed": 4
+    },
+    "omit-n": {
+      "added": [],
+      "changed_objects": [
+        "0b10f25b-be93-4298-90ca-58e6ee154f42",
+        "12200c21-c905-4040-9331-94b6dadbdfa8",
+        "13856e49-f159-5ed4-bd77-2ee14bb83fd3",
+        "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+        "43577a8e-9530-58bc-a7dc-98a7457199ed",
+        "5280365d-6213-4488-9480-bce1f95cb2b1",
+        "75ddf849-1ba1-4ef4-9884-3875cf5faa04",
+        "7af90bbb-14a5-5454-89e0-00472f16374e",
+        "87b1ca16-c313-5881-bc29-dacbb7f4ae15",
+        "aa364839-d63a-5b3f-955a-fc737a0e8a28",
+        "c443cda7-dbd1-4cab-80d0-9fd8e5afa39f",
+        "c444360c-6149-4ea7-bc9c-cae22bb2a000",
+        "dd533f73-c56c-5144-a2a8-b2b09f6eccd0"
+      ],
+      "islands": 572,
+      "lost_pads": [],
+      "merged_pairs": [
+        [
+          "U8.1",
+          "C603.2"
+        ]
+      ],
+      "nets": 189,
+      "opens": 286,
+      "previous_failed": [],
+      "previous_passed": 921,
+      "sha256": "67dc9ec9a9416abd564477ff5fc615fdfa16936ce7b53ddd394b7e81b55357a9",
+      "signatures": 123,
+      "usb_passed": 4
+    },
+    "omit-p": {
+      "added": [],
+      "changed_objects": [
+        "0195b276-7257-58d0-a30b-dad79e4d4cca",
+        "12200c21-c905-4040-9331-94b6dadbdfa8",
+        "14ae10e5-fa72-5949-b401-34452112e472",
+        "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+        "5280365d-6213-4488-9480-bce1f95cb2b1",
+        "5edbc16d-fbd2-5c27-9a0f-0676feb042ee",
+        "75ddf849-1ba1-4ef4-9884-3875cf5faa04",
+        "87b1ca16-c313-5881-bc29-dacbb7f4ae15",
+        "8c302f84-eb35-55cb-ad4f-9210e713394a",
+        "c443cda7-dbd1-4cab-80d0-9fd8e5afa39f",
+        "c444360c-6149-4ea7-bc9c-cae22bb2a000",
+        "dd533f73-c56c-5144-a2a8-b2b09f6eccd0",
+        "e06c5d7a-7580-4fe9-99ca-7678b3ef046a"
+      ],
+      "islands": 572,
+      "lost_pads": [],
+      "merged_pairs": [
+        [
+          "U8.2",
+          "C604.2"
+        ]
+      ],
+      "nets": 189,
+      "opens": 286,
+      "previous_failed": [],
+      "previous_passed": 921,
+      "sha256": "0dba14c123d93ac5c7bc985a27938dcec090bcc413e5e5a723833ef0856e44f6",
+      "signatures": 123,
+      "usb_passed": 4
+    },
+    "p": {
+      "added": [],
+      "changed_objects": [
+        "0b10f25b-be93-4298-90ca-58e6ee154f42",
+        "12200c21-c905-4040-9331-94b6dadbdfa8",
+        "13856e49-f159-5ed4-bd77-2ee14bb83fd3",
+        "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+        "43577a8e-9530-58bc-a7dc-98a7457199ed",
+        "5280365d-6213-4488-9480-bce1f95cb2b1",
+        "75ddf849-1ba1-4ef4-9884-3875cf5faa04",
+        "7af90bbb-14a5-5454-89e0-00472f16374e",
+        "87b1ca16-c313-5881-bc29-dacbb7f4ae15",
+        "aa364839-d63a-5b3f-955a-fc737a0e8a28",
+        "c443cda7-dbd1-4cab-80d0-9fd8e5afa39f",
+        "c444360c-6149-4ea7-bc9c-cae22bb2a000",
+        "dd533f73-c56c-5144-a2a8-b2b09f6eccd0"
+      ],
+      "islands": 572,
+      "lost_pads": [],
+      "merged_pairs": [
+        [
+          "U8.1",
+          "C603.2"
+        ]
+      ],
+      "nets": 189,
+      "opens": 286,
+      "previous_failed": [],
+      "previous_passed": 921,
+      "sha256": "67dc9ec9a9416abd564477ff5fc615fdfa16936ce7b53ddd394b7e81b55357a9",
+      "signatures": 123,
+      "usb_passed": 4
+    },
+    "p-original": {
+      "added": [
+        [
+          "hole_clearance",
+          "error",
+          [
+            [
+              "885865ae-5cc0-4813-85d8-678fecf78105",
+              8.74,
+              27.95
+            ],
+            [
+              "d9a619a6-165a-4b7d-b0bf-c1019d8181ff",
+              8.3,
+              28.0
+            ]
+          ]
+        ],
+        [
+          "shorting_items",
+          "error",
+          [
+            [
+              "885865ae-5cc0-4813-85d8-678fecf78105",
+              8.74,
+              27.95
+            ],
+            [
+              "d9a619a6-165a-4b7d-b0bf-c1019d8181ff",
+              8.3,
+              28.0
+            ]
+          ]
+        ],
+        [
+          "solder_mask_bridge",
+          "error",
+          [
+            [
+              "885865ae-5cc0-4813-85d8-678fecf78105",
+              8.74,
+              27.95
+            ],
+            [
+              "d9a619a6-165a-4b7d-b0bf-c1019d8181ff",
+              8.3,
+              28.0
+            ]
+          ]
+        ]
+      ],
+      "changed_objects": [
+        "0b10f25b-be93-4298-90ca-58e6ee154f42",
+        "12200c21-c905-4040-9331-94b6dadbdfa8",
+        "13856e49-f159-5ed4-bd77-2ee14bb83fd3",
+        "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+        "43577a8e-9530-58bc-a7dc-98a7457199ed",
+        "5280365d-6213-4488-9480-bce1f95cb2b1",
+        "75ddf849-1ba1-4ef4-9884-3875cf5faa04",
+        "7af90bbb-14a5-5454-89e0-00472f16374e",
+        "87b1ca16-c313-5881-bc29-dacbb7f4ae15",
+        "aa364839-d63a-5b3f-955a-fc737a0e8a28",
+        "c443cda7-dbd1-4cab-80d0-9fd8e5afa39f",
+        "c444360c-6149-4ea7-bc9c-cae22bb2a000",
+        "dd533f73-c56c-5144-a2a8-b2b09f6eccd0"
+      ],
+      "islands": 572,
+      "lost_pads": [],
+      "merged_pairs": [
+        [
+          "U8.1",
+          "C603.2"
+        ]
+      ],
+      "nets": 189,
+      "opens": 286,
+      "previous_failed": [],
+      "previous_passed": 921,
+      "sha256": "db63f41c49f2a0f979e970ecc350b28d388cc976eae91de15c5e9db82419c868",
+      "signatures": 126,
+      "usb_passed": 4
+    },
+    "prescribed": {
+      "added": [
+        [
+          "clearance",
+          "error",
+          [
+            [
+              "5280365d-6213-4488-9480-bce1f95cb2b1",
+              11.45,
+              27.14
+            ],
+            [
+              "bbe209f3-bc9c-4325-b4c8-50f0de1953d4",
+              12.5,
+              11.0
+            ]
+          ]
+        ]
+      ],
+      "changed_objects": [
+        "12200c21-c905-4040-9331-94b6dadbdfa8",
+        "3dda2efa-3d11-52f3-a1d0-9a3c984f106d",
+        "5280365d-6213-4488-9480-bce1f95cb2b1",
+        "75ddf849-1ba1-4ef4-9884-3875cf5faa04",
+        "87b1ca16-c313-5881-bc29-dacbb7f4ae15",
+        "c443cda7-dbd1-4cab-80d0-9fd8e5afa39f",
+        "c444360c-6149-4ea7-bc9c-cae22bb2a000",
+        "dd533f73-c56c-5144-a2a8-b2b09f6eccd0"
+      ],
+      "islands": 573,
+      "lost_pads": [],
+      "merged_pairs": [],
+      "nets": 189,
+      "opens": 287,
+      "previous_failed": [],
+      "previous_passed": 921,
+      "sha256": "b7a2a213214b2366dcfbe53254a9b3426283096c91fcf3ce973b62703149f1bb",
+      "signatures": 124,
+      "usb_passed": 4
+    }
+  },
+  "window_mm": [
+    8.25,
+    26.29,
+    12.25,
+    28.45
+  ]
+}
