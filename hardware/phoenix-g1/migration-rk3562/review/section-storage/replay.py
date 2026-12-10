@@ -293,4 +293,5 @@ def verify():
 
 
 assert sha(source) == read(layout / 'layout-c1612-r1503.json')['sha256']
-{'prepare': prepare, 'verify': verify, 'combine-south': lambda: prepare_case('south-usb')}[sys.argv[1]]()
+if __name__ == '__main__':
+    {'prepare': prepare, 'verify': verify, 'combine-south': lambda: prepare_case('south-usb')}[sys.argv[1]]()
