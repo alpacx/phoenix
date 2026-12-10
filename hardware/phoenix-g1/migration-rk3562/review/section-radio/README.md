@@ -53,3 +53,68 @@ python3 "$work/audit.py" verify "$work" > "$work/evidence.json"
 ```
 
 Lo staging estrae solo i file necessari dal commit padre e normalizza le librerie nel progetto temporaneo. Il replay combinato riapplica la variante USB esistente sul padre in una cartella separata. Il risultato riproducibile di questo lotto è l'inventario con il replay del riferimento, con delta radio vuoto.
+
+## Verifica della riapertura RADIO-SDIO-GROUP-A
+
+Il registro operativo coincide con il file in `origin/hardware` a
+`342f8b9bd52915992ad6bb024d59fe2c974fb221`. La riga riapre SECTION-RADIO
+per phoenix-server su `feature/section-radio`. I due lock di sezione
+confermano il worktree e il padre `294b5282be5d9ad37dc1f094461fe52a8d2107b6`.
+Manifest e PCB coincidono con gli SHA-256 sopra. Il controllo locale del
+PCB adottato e dei processi KiCad non ha rilevato scrittori. I worktree
+storici WIFI e zona-U1-escape sono assenti, ma i rispettivi lock di
+codex-root sono presenti. Il registro mantiene in attesa la delega WIFI/IO
+delle sedi di origine e della finestra B.Cu presso U25.15/16/18. Il
+subentro IO di SECTION-PERIPHERALS esclude esplicitamente RADIO. La nota di
+riapertura identifica l'obiettivo SDIO, senza svincolare quelle risorse o
+quotare l'intera finestra. SECTION-MEMORY è sospesa nel medesimo registro.
+
+[inventory_sdio.py](inventory_sdio.py) genera [sdio-before.json](sdio-before.json)
+dal PCB padre. Il file riporta XY, UUID e strati dei pad SDIO di U1 e U25,
+i cinque pull-up, le piste di segnale e i contatti geometrici dei raccordi
++3V3_IO ai pad 2. I contatti geometrici servono a individuare i raccordi da
+verificare, senza attribuire loro esclusività. Ripetendo l'inventario sul
+padre staged si ottiene lo stesso JSON.
+
+```sh
+python3 hardware/phoenix-g1/migration-rk3562/review/section-radio/inventory_sdio.py \
+    "$work/phy-joint.kicad_pcb" > "$work/sdio-before.json"
+```
+
+- **Ipotesi prioritaria.** I tre pull-up presso U25.18/15/16 riprendono
+  l'impostazione dei tentativi locali D0/D3 e del coordinamento B.Cu che
+  include CMD. La riposa combinata di due fanout sarebbe una modifica
+  aggiuntiva. Sul padre l'unico rame di segnale SDIO esistente è costituito
+  dai due segmenti B.Cu WIFI_D2
+  `caedaa15-871d-4dcc-baeb-a5281a79f7b4` e
+  `0435d4dd-5e06-4387-87bb-73cabd2e2df7`, larghi 0,20 mm.
+  Entrambi servono lo stesso collegamento già continuo U25.14–R2012.1.
+  La prima pista parte da (64,20 / 25,6875) mm, la seconda da
+  (64,20 / 26,1775) mm. Il loro spostamento richiede il ripristino di D2.
+  Un secondo fanout indipendente, o una deviazione del rame PHY, richiede
+  una finestra autorizzata distinta. I cinque pull-up conservano la
+  connessione di alimentazione da verificare nella futura riposa.
+- **Ostacoli alternativi.** La riposa di R2004/C2009 per l'oscillatore è
+  distinta dai pull-up e richiede la delega WIFI/IO e la finestra presso
+  Y2002/J2 compatibile con Y1. La riposa di R2001 per l'antenna richiede
+  gli innesti autorizzati presso U25.2 e J2001.1, oltre alla verifica dello
+  stack e dell'inviluppo coassiale. Lo studio RF già prenotato consente
+  analisi in sola lettura. Il raccordo WLAN_REG_ON richiede entrambi i
+  confini WIFI e zona-U1-escape. Le alimentazioni e i ritorni locali
+  risultano continui sul padre. Rimane valida la classificazione dei
+  18 archi radio su 12 reti riportata sopra.
+
+Il replay fresco in directory nuova con KiCad 10.0.7 conferma
+**287 aperture su 189 reti, 121 firme DRC UUID/XY, 921 coppie pregresse
+e quattro USB sul combinato**. Il refill del padre conserva oggetti e
+piani GND In1/In4, con SHA PCB identico. Il combinato USB ha SHA-256
+`4491871b58188673531ad40e8d122bef1299cd3f50f7900afd51817ff3e99ee1`
+e conserva le firme DRC dopo reload. Nel report fresco KiCad ha
+selezionato U25.14 al posto del segmento D2 allo stesso XY e un altro
+segmento per WIFI_REG_ON. La connettività nativa conferma le due
+equivalenze sulle rispettive isole.
+
+Ore di riposa CAD: **0**. Il gate delle risorse ha preceduto l'A/B con
+rimozione temporanea. Connessioni perse **0**, ripristinate **0**,
+chiusure su copia **0**, adottate **0**. Margini foro-pad, timing e
+ritorni di una posa nuova restano da misurare su un delta autorizzato.
