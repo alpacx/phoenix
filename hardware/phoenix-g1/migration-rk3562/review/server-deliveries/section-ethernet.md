@@ -1,0 +1,7 @@
+SOSPESO  
+Classificate 40 aperture Ethernet su 30 reti e 2 aperture CHASSIS su J2. Verificate 917 coppie pregresse, 4 del checkpoint, 17 coppie locali e 4 controlli USB. Chiusure su copia privata 0, adottate 0.
+
+- **Pad e blocchi.** U1.AC1–U5.13 e U1.AC2–R514.1–U5.14 restano aperti. Le due ipotesi provate a 25 e 10 µm danno zero siti PTH. Le riserve U1/U5 limitano gli interventi su RGMII, strap, reset e RSET. Le coppie MDI dipendono dalla geometria dello stack e dai ritorni verso J2. Per J2.P10–SHIELD0/1 resta da definire la separazione da GND. [Classificazione e riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-ethernet/hardware/phoenix-g1/migration-rk3562/review/section-ethernet/README.md)
+- **Verifica su copia.** Dopo refill e reload il PCB coincide byte per byte con il padre. Il DRC conserva le 121 firme per UUID e XY e le 287 aperture complessive. Il combinato verificato riguarda il selettore USB. Nessun delta di rame Ethernet è stato prodotto. [Inventario con pad, UUID e XY](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-ethernet/hardware/phoenix-g1/migration-rk3562/review/section-ethernet/inventory-and-verification.json)
+
+Presa in carico confermata nel registro operativo e in `origin/hardware`. Evidenze lasciate in locale. PCB adottato, registro e lock invariati. Nessun commit o push.
