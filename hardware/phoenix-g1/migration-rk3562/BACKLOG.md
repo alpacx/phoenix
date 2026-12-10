@@ -712,3 +712,6 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:9cfe7b145f44e9bf -->
 - **Oscillatore Wi-Fi Y2002, distinto dai pull-up SDIO — codex-root per WIFI e IO con il titolare del corridoio J2** · Richiesta aperta, in attesa del titolare. Delegare le sole sedi di origine e una finestra di posa quotata F.Cu/B.Cu presso Y2002.3 compatibile con il lock Y1. Muovere solo R2004, C2009 e i raccordi dedicati autorizzati per UUID. Raccordare R2004.2 e C2009.1 a Y2002.3, riportare C2009.2 a GND locale e preservare la funzione di R2004.1 verso U25.11. Fissare Y2002, U25, J2 e C2008. Obiettivo fino a due chiusure nette, con verifica del carico dell'oscillatore e dei ritorni.
+
+<!-- phoenix-coord:f2309bbf569a23ad -->
+- **CHASSIS J2.P10–SHIELD1 — integratore e responsabile isolamento/EMC, con i titolari GND ed ETH** · Richiesta aperta, in attesa del titolare. Far registrare il criterio di isolamento applicabile e delegare esclusivamente una finestra quotata per un raccordo distinto P10–SHIELD1, con strati concordati, J2, MDI, fori, piani e GND fissi. Verificare le distanze in aria, superficiali e interstrato e la separazione CHASSIS–GND dopo reload. Obiettivo una chiusura netta, subordinata ai criteri del titolare.
