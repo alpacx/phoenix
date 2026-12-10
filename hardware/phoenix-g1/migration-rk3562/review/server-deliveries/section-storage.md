@@ -1,13 +1,8 @@
 SOSPESO  
-U8001.K5–R8003.2 ripristinata e verificata. U8001.M6–R8004.2 resta aperta. **0 nuove chiusure su copia, 0 adottate.**
+U8001.K5–R8003.2 ripristinata e verificata. U8001.M6 raggiunge In3 sul coupon, ma R8004.2 resta fuori finestra. **Nuove chiusure STORAGE in copia 0, adottate 0.**
 
-Le quattro ripose di RESET_N su In2 sono state respinte. Le due corrette lasciano **240,685 µm** tra il nuovo tronco e la corona prevista per M6, oltre i 225 µm richiesti. Il blocco è il ramo fisso EMMC_3V3, che attraversa la finestra autorizzata. Per aggirarne la via mancano almeno **425 µm**. La PTH di M6 è rimasta virtuale.
+- **Combinato consegnato.** La riposa RESET_N su In3 conserva le 121 firme DRC per UUID e XY, le 921 coppie pregresse, i quattro controlli USB e i piani del controllo C8001 + USB dopo refill e reload. [PCB verificato](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-storage/hardware/phoenix-g1/migration-rk3562/review/section-storage/reset-in3/combined/phy-joint.kicad_pcb)
+- **Coupon M6 separato.** La PTH lascia 293,718 µm verso il nuovo tronco RESET_N, 200,500 µm verso il piano e 330,090 µm fra foro e land M7. L’unica firma DRC aggiunta è l’estremità In3 libera. Sotto reset e clock l’area scoperta aggiuntiva fuori dagli antipad è zero. Il refill modifica però i piani anche fuori finestra, per meno di 0,09 µm² per strato e verso di variazione. Per questo M6 resta una prova di accesso locale. Le tolleranze CAM restano da confermare. [PCB M6](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-storage/hardware/phoenix-g1/migration-rk3562/review/section-storage/reset-in3/m6-usb/phy-joint.kicad_pcb)
+- **Classificazione completa.** Per ciascuna delle 19 aperture STORAGE almeno un gruppo resta fuori dal perimetro autorizzato. Il saldo globale è 287 aperture su 189 reti. Il replay in directory vuota ha riprodotto entrambi i PCB e il rollback ha restituito il padre byte per byte. Tempo CAD trascorso circa 0,20 h. [Rapporto, hash SHA-256 e procedura di riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-storage/hardware/phoenix-g1/migration-rk3562/review/section-storage/reset-in3/README.md)
 
-Il taglio ha interrotto soltanto K5–R8003.2, portando le aperture da 287 a 288. Il ripristino ha ricostruito il padre byte per byte. Dopo refill e reload, il combinato C8001 + USB conserva **287 aperture su 189 reti, 121 firme DRC identiche per UUID e XY, 921 coppie pregresse e 4 verifiche USB**. Entrambi i replay hanno prodotto lo stesso PCB. Le 19 aperture STORAGE sono classificate nel rapporto. Tempo CAD trascorso **0,14 h**.
-
-| PCB | SHA-256 |
-|---|---|
-| Padre e copia ripristinata | `4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2` |
-| Combinato verificato | `7bbade4a5d0a87b1b085b2b1382171df4645a76dc0258a88d828a00fdbc0e9dd` |
-
-Le modifiche sono locali al lotto STORAGE. Il PCB adottato, il registro, i lock e la revisione CAM di MEMORY sono intatti. [Rapporto e riproduzione](hardware/phoenix-g1/migration-rk3562/review/section-storage/reset-in2/README.md) · [PCB combinato](hardware/phoenix-g1/migration-rk3562/review/section-storage/reset-in2/combined.kicad_pcb) · [Evidenze A/B](hardware/phoenix-g1/migration-rk3562/review/section-storage/reset-in2/reset-in2.json)
+Le modifiche sono locali a `review/section-storage` su `feature/section-storage`. PCB adottato, registro e lock sono rimasti intatti.

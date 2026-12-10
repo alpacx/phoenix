@@ -1,6 +1,8 @@
 # SECTION-STORAGE · esito sospeso
 
-La prova successiva del trasferimento RESET_N su In2, con taglio, ripristino e combinato USB, è documentata nel [lotto RESET_N–M6](reset-in2/README.md).
+La [ripresa del reset su In3](reset-in3/README.md) verifica la riposa K5–R8003.2 e documenta separatamente l’accesso M6, con zero chiusure STORAGE.
+
+La prova del trasferimento RESET_N su In2, con taglio, ripristino e combinato USB, è documentata nel [lotto RESET_N–M6](reset-in2/README.md).
 
 La riapertura ha verificato i lanci CMD/CLK sul padre e riprodotto il combinato C8001 + USB. [Esito CMD/CLK](CMD-CLK.md) · [Riscontro separato MEMORY F3](MEMORY-F3-REPLAY.md)
 
