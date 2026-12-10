@@ -1,6 +1,8 @@
-SOSPESO
-Classificate 32 aperture USB-C tra J1, U6–U9, C601–C604 e U1. Refill e reload verificati con 121 firme DRC, 921 coppie pregresse e 4 del selettore. Chiusure su copia 0, adottate 0.
+SOSPESO  
+SECTION-USB: TX1 U6.16/17–C602.1/C601.1 resta aperta. Refill e reload verificati con 121 firme DRC, 921 coppie pregresse e 4 controlli USB sul combinato. Saldo 287→287 aperture su 189 reti, zero chiusure sulla copia e zero adottate.
 
-- Tutte le 138 geometrie provate su 36 coppie di pad incontrano ostacoli sul rame del padre. Il riassetto di J1 e delle protezioni richiede accesso al corridoio riservato da `USB`. I lanci verso U1 ricadono in `zona-U1-escape`.
-- Verificata la continuità CAD di CC1, CC2, VBUS e dei ritorni locali. Il combinato privato con il selettore preesistente conserva le 287 aperture su 189 reti. Il PCB condiviso conserva il checkpoint adottato.
-- Inventario per pad, cause dei blocchi, XY, UUID e delta riproducibili salvati in [rapporto](hardware/phoenix-g1/migration-rk3562/review/section-usb/README.md), [evidenze](hardware/phoenix-g1/migration-rk3562/review/section-usb/evidence.json) e [replay](hardware/phoenix-g1/migration-rk3562/review/section-usb/replay.sh).
+- **TX1.** Inventariati pad, reti, UUID e XY. C601.2 è fuori dalla finestra candidata e il land di C602.2 ne attraversa il bordo. La delega USB/STACK resta in attesa anche nel riferimento `origin/hardware` del registro. La posa congiunta su F.Cu coincide con una famiglia di prove storiche. L’ipotesi appaiata su B.Cu resta da provare quando saranno confermati l’accesso esclusivo all’intera finestra e lo stack. Zero ore di posa CAD e nessuna rimozione A/B. [Nota di ripresa e inventario](hardware/phoenix-g1/migration-rk3562/review/section-usb/TX1-REOPEN.md)
+- **Continuità e gruppi.** Il confronto ripetuto ha verificato 1.681 pad in 572 isole. Il refill conserva tutte le isole del padre. Il combinato conserva la connettività dei pad rimasti sulla stessa rete, inclusa GND, e mostra le sole variazioni del selettore preesistente. Le 32 aperture USB dedicate e le interfacce adiacenti sono classificate per gruppo e causa del blocco. [Confronto delle isole](hardware/phoenix-g1/migration-rk3562/review/section-usb/pad-group-comparison.json) · [Classificazione](hardware/phoenix-g1/migration-rk3562/review/section-usb/README.md#classificazione-delle-aperture)
+- **SECTION-MEMORY.** Entrambi i riferimenti del registro la indicano sospesa. La prova F3 senza via U3 e la misura del margine foro-pad restano pendenti. Combinato Memory e revisione CAM preservati.
+
+Evidenze salvate localmente in `review/section-usb/`. PCB condiviso, registro e lock preservati. Nessun commit o push.
