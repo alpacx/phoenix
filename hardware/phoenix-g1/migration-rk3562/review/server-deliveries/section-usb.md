@@ -1,20 +1,17 @@
-SOSPESO  
-U8.5 raggiunge F.Cu su RX2_N. Ripristinata la dorsale VBUS verso R601.1 e In3, verificate 921 coppie pregresse e quattro controlli USB. **Zero nuove chiusure fra pad.**
+SOSPESO
+Ripristinata la continuità U17.4–R1301.1–TP14.1 e verificati tutti i 15 pad VBUS. Superate 921 verifiche pregresse e quattro controlli USB. Zero nuove chiusure su copia e zero sull’adottato.
 
-Il taglio diagnostico ha diviso i 15 pad VBUS in due gruppi da 6 e 9. La riposa li ha riuniti tutti, riportando la copia da 286 a **285 aperture su 189 reti**. Il PCB adottato resta a **287 aperture**. Le due chiusure TX2 della consegna precedente e i ritorni GND di U8.3 e U8.8 sono conservati.
+La riposa di SYS_3V3_PG da In1 a In3 recupera **1,398408 mm² di riferimento GND** sotto la dorsale VBUS. Restano scoperti 0,019705 mm², tutti nell’antipad della presa R601.1. Il raccordo passa da 10,193860 a 7,814823 mm. Il distacco minimo è 300 µm dal rame estraneo e 450 µm dal foro estraneo. La copertura In4 è completa fuori dai due antipad terminali. Le piste fisse conservano il riferimento e i file di foratura PTH e NPTH coincidono.
 
-| Verifica dopo refill e reload | Esito |
+Dopo refill e ricarica, la copia conserva **570 isole, 285 aperture su 189 reti e le stesse 122 firme DRC** per tipo, severità, UUID e XY. L’adottato resta a 287 aperture e 121 firme. Le due chiusure TX2 della copia risalgono al lotto U8 già in revisione CAM.
+
+Delle 45 reti dedicate, 22 hanno tutti i pad connessi. Le altre 23 contano 30 aperture USB-C e due add-on. Nessuna delle loro isole interseca la finestra autorizzata, anche considerando tutto il rame connesso. Il rapporto identifica i pad e la causa del blocco per ciascun gruppo.
+
+Il replay in directory nuova ha riprodotto byte per byte il PCB, le misure e i due archivi. L’inverso ha restituito lo SHA-256 integrale del padre. Tempo CAD osservato **7 min 41 s**. Restano da qualificare la portata della dorsale e le tolleranze CAM.
+
+| PCB privato | SHA-256 |
 |---|---|
-| DRC differenziale | 121 firme del padre conservate. Unica aggiunta, `via_dangling` sulla nuova PTH RX2_N |
-| Gerber In2 | Rail da 1,500 mm, allungamento di 0,414719 mm. Distacchi RX2_N–VBUS e VBUS–USB_ORIENTATION entrambi di 225 µm |
-| Lancio e foratura | Pista B.Cu da 1,408013 mm. Un solo nuovo colpo Ø0,200 mm. Minimo foro–land estraneo di 477,844 µm |
-| Ritorni | Perdita aggiuntiva di riferimento sotto le piste fisse di 0 µm². Minimo corona–piano di 200,500 µm |
+| Padre RX2 | `568fb0a7b39322d8e5b26848aa5eb3ea0c861fd279352bd9aefe4677fcd39c78` |
+| Combinato PG su In3 | `7940516568b3248d81f84fe97901ffd67e1a0c53a3350094b713c4d834fc7832` |
 
-Tutte le 23 reti sono classificate. Restano 30 aperture USB-C e due add-on. Per RX2_N, J1.A10 e U6.18 rimangono su isole esterne alla finestra autorizzata. Nessuna rete aperta porta nella finestra una seconda isola. Impedenza, portata del rail e tolleranze CAM restano da qualificare. [Inventario e cause per gruppo](hardware/phoenix-g1/migration-rk3562/review/section-usb/rx2-accesso/README.md)
-
-Il replay ha riprodotto il combinato e le evidenze **byte per byte**. L’inverso ha restituito lo SHA-256 del padre privato. Tempo trascorso **0,196 ore CAD**. Consegna locale su `feature/section-usb`. [PCB combinato](hardware/phoenix-g1/migration-rk3562/review/section-usb/rx2-accesso/combined/phy-joint.kicad_pcb) · [Delta e prove](hardware/phoenix-g1/migration-rk3562/review/section-usb/rx2-accesso/evidence.zip) · [Replay](hardware/phoenix-g1/migration-rk3562/review/section-usb/rx2-accesso/replay.sh)
-
-| PCB | SHA-256 |
-|---|---|
-| Padre privato e inverso | `459abe1529c811790326d10a6a9af3f67dd7ab84e4767f658052e3ab4c1fbed1` |
-| Combinato verificato | `568fb0a7b39322d8e5b26848aa5eb3ea0c861fd279352bd9aefe4677fcd39c78` |
+[Rapporto e inventario](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/pg-in3/README.md) · [PCB combinato](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/pg-in3/combined/phy-joint.kicad_pcb) · [Delta e firme DRC](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/pg-in3/evidence.zip) · [Replay](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/pg-in3/replay.sh)
