@@ -680,3 +680,8 @@ Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minim
 
 <!-- phoenix-coord:8e8b94f2bc94325d -->
 - **SDIO Wi-Fi lato modulo U25, con escape U1 escluso** · Richiesta aperta, in attesa del titolare. Codex-root per WIFI e IO registri un solo scrittore e deleghi le sole sedi di origine dei tre resistori, una finestra di posa B.Cu accanto a U25.15/16/18 e i tre lanci. Cercare una posa coordinata fuori dal rame PHY_RXD1, mantenere U25, U1 e il rame ETH fissi e ripristinare l’alimentazione dei pull-up e il riferimento In4 nello stesso delta. Obiettivo fino a tre chiusure locali con verifica del carico e del timing SDIO.
+
+<!-- phoenix-coord:54fcad079484dd20 -->
+- **VDD_NPU e presa di feedback R424 — codex-root per PWR/U4 ed escape U1** · Richiesta aperta, in attesa del titolare. Registrare un solo lotto con accesso all’innesto esistente di C1624, al ramo di C444.1 e al solo lancio U4.64. Quotare un passaggio In2.Cu o In3.Cu e autorizzare per UUID i soli raccordi locali necessari a liberarlo. Tenere fissi U1, U4, L404 e la presa R424.1 presso il carico. Ripristinare i ritorni del banco e della compensazione nello stesso delta. Obiettivo fino a due chiusure con verifica di corrente, caduta e geometria della presa di feedback.
+<!-- phoenix-coord:2b1b9681363dc02e -->
+- **CHASSIS locale J2 — integratore con i titolari GND ed ETH** · Richiesta aperta, in attesa del titolare. Far registrare all’integratore il criterio di isolamento applicabile e l’eventuale finestra concordata con ETH per un accesso a SHIELD1. Conservare fissi J2, MDI, piani e fori. Usare il raccordo SHIELD0 già consegnato come riferimento di replay e prenotare nuovo rame solo per una geometria distinta con una chiusura aggiuntiva verificabile.
