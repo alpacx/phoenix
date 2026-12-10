@@ -1,0 +1,309 @@
+{
+  "added_drc": [],
+  "adjacent_pairs": [
+    [
+      "U1.1M4",
+      "U1.1K3"
+    ],
+    [
+      "C1638.2",
+      "U4.69"
+    ],
+    [
+      "U2.T8",
+      "U4.69"
+    ],
+    [
+      "U2.Y8",
+      "U4.69"
+    ],
+    [
+      "U2.B5",
+      "L403.2"
+    ],
+    [
+      "U2.G2",
+      "L403.2"
+    ],
+    [
+      "U2.T2",
+      "L403.2"
+    ],
+    [
+      "U2.R8",
+      "L403.2"
+    ]
+  ],
+  "candidate_sha256": "2376c702da0a756e5c397ba2f0ccbd1a75678740cee61992eadf53dc48379387",
+  "closed_to_l403": {
+    "U2.F3": true,
+    "U2.U3": false
+  },
+  "excellon": {
+    "diameter_mm": 0.2,
+    "npth_unchanged": true,
+    "only_added_pth_hit": "X27.525Y-5.675"
+  },
+  "existing_tracks_losing_reference": [],
+  "hole_to_foreign_pad": {
+    "flashed_layers": [
+      "F.Cu",
+      "In3.Cu",
+      "B.Cu"
+    ],
+    "nearest_foreign_pad": "U2.G3",
+    "nearest_foreign_pad_gap_mm": 0.265389,
+    "nearest_hole_gap_mm": 0.379871,
+    "nearest_hole_uuid": "4150760d-d9ef-4212-aab7-4af319719a25",
+    "nearest_pad": "U2.F3",
+    "nearest_pad_gap_mm": 0.160031,
+    "nearest_pad_layer": "F.Cu",
+    "uuid": "a0f4cebf-f0a7-519c-94ad-1bc7c4b268ec",
+    "xy_mm": [
+      27.525,
+      5.675
+    ]
+  },
+  "hole_to_foreign_pad_scenarios_um": {
+    "annular_ring_at_25": 100,
+    "nominal_annular_ring": 125,
+    "nominal_gap": 265.389,
+    "nominal_margin": 15.389,
+    "nominal_minimum": 250,
+    "residual_gap_by_radial_budget": {
+      "15": 250.389,
+      "25": 240.389,
+      "50": 215.389
+    }
+  },
+  "local_pad_reference_losses_by_erosion_nm": {
+    "0": [
+      {
+        "loss_mm2": 0.070831906818,
+        "net": "+1V1_LPDDR4",
+        "pad": "U2.F3",
+        "reference_layer": "In1.Cu",
+        "uuid": "eee90ac6-8ba8-4a24-b2a2-2dbf57261966"
+      }
+    ],
+    "15000": [
+      {
+        "loss_mm2": 0.0706522096775,
+        "net": "+1V1_LPDDR4",
+        "pad": "U2.F3",
+        "reference_layer": "In1.Cu",
+        "uuid": "eee90ac6-8ba8-4a24-b2a2-2dbf57261966"
+      },
+      {
+        "loss_mm2": 5.9858852e-05,
+        "net": "GND",
+        "pad": "U2.G3",
+        "reference_layer": "In1.Cu",
+        "uuid": "08529fcc-0f16-494a-83c0-42a341704673"
+      }
+    ],
+    "25000": [
+      {
+        "loss_mm2": 0.068602752642,
+        "net": "+1V1_LPDDR4",
+        "pad": "U2.F3",
+        "reference_layer": "In1.Cu",
+        "uuid": "eee90ac6-8ba8-4a24-b2a2-2dbf57261966"
+      },
+      {
+        "loss_mm2": 0.0007429352175,
+        "net": "GND",
+        "pad": "U2.G3",
+        "reference_layer": "In1.Cu",
+        "uuid": "08529fcc-0f16-494a-83c0-42a341704673"
+      }
+    ]
+  },
+  "lost_drc": [],
+  "net_open_increased": {},
+  "net_open_reduced": {
+    "+1V1_LPDDR4": 1
+  },
+  "new_barrels": [
+    {
+      "diameter_mm": 0.45,
+      "drill_mm": 0.2,
+      "unused_layer_mode": 3,
+      "uuid": "a0f4cebf-f0a7-519c-94ad-1bc7c4b268ec",
+      "xy_mm": [
+        27.525,
+        5.675
+      ]
+    }
+  ],
+  "new_open": 286,
+  "new_tracks": [
+    {
+      "layer": "F.Cu",
+      "length_mm": 0.40658639918226486,
+      "no_reference_mm2": 0.112834537899,
+      "uuid": "186662b7-f0c8-55f3-95f7-534138291dca"
+    },
+    {
+      "layer": "F.Cu",
+      "length_mm": 0.05303300858899107,
+      "no_reference_mm2": 0.042123818202,
+      "uuid": "9d13aaa1-1ab1-551a-9d63-d534fffb7fb9"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.0125,
+      "no_reference_mm2": 0.0,
+      "uuid": "04b4f4ab-9e46-51ad-8e11-c469e0326e08"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.0125,
+      "no_reference_mm2": 0.0,
+      "uuid": "08dbecf1-dcb2-558d-bb27-18265ce32eef"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.01767766952966369,
+      "no_reference_mm2": 0.0,
+      "uuid": "0bd87468-f24f-5365-8ea2-0c09c7ba671d"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.03535533905932738,
+      "no_reference_mm2": 0.0,
+      "uuid": "15c3c3c2-74c2-5c09-a9ac-697582497280"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.025,
+      "no_reference_mm2": 0.0,
+      "uuid": "449d0d8a-aec6-5cf1-a623-db85411078d9"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.0125,
+      "no_reference_mm2": 0.0,
+      "uuid": "571fa397-a9e0-5a9f-bcaf-2b37375e1183"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.01767766952966369,
+      "no_reference_mm2": 0.0,
+      "uuid": "5a82ccb9-40a8-597b-9994-387596afc014"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.0125,
+      "no_reference_mm2": 0.0,
+      "uuid": "6266b384-de1c-54f9-8147-624b453cd7b0"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.01767766952966369,
+      "no_reference_mm2": 0.0,
+      "uuid": "63d13c28-1ff4-5c13-8c89-85700c27d608"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.025,
+      "no_reference_mm2": 0.0,
+      "uuid": "6e420b80-8794-5581-a2b4-63c4dce18b46"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.6363961030678928,
+      "no_reference_mm2": 0.08571908215,
+      "uuid": "7575a0b9-9df0-5df7-8140-445fa26ea80a"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.025,
+      "no_reference_mm2": 0.0,
+      "uuid": "904aa7e8-e612-515e-9d4e-5efcc8e536b1"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.225,
+      "no_reference_mm2": 4.70756375e-05,
+      "uuid": "97d6ac45-2ed9-5111-a7ae-c138721ed941"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.01767766952966369,
+      "no_reference_mm2": 0.0,
+      "uuid": "a3baa596-59b0-544d-bf5f-d83271c7cb82"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.0125,
+      "no_reference_mm2": 0.0,
+      "uuid": "a905e752-bf29-5008-9b11-bded26a55897"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.03535533905932738,
+      "no_reference_mm2": 0.0,
+      "uuid": "aeda09bd-81b7-5d86-8d97-d13e4f652d84"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.0125,
+      "no_reference_mm2": 0.0,
+      "uuid": "b293ba9d-ba60-53ec-8f66-95c0f9901ccb"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.01767766952966369,
+      "no_reference_mm2": 0.0,
+      "uuid": "b82bf85f-ae5a-5699-b69d-a93a4653f609"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.01767766952966369,
+      "no_reference_mm2": 0.0,
+      "uuid": "c0c934a5-1d00-5082-b980-405c8a461214"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.01767766952966369,
+      "no_reference_mm2": 0.0,
+      "uuid": "cfa1276e-3a8e-5dc7-bca1-80cb8598b7e9"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.025,
+      "no_reference_mm2": 0.0,
+      "uuid": "df37de57-8204-540c-82d4-376f2d84758d"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.01767766952966369,
+      "no_reference_mm2": 0.0,
+      "uuid": "f9e9e212-5063-50e0-b8ae-cc20e11bd94c"
+    },
+    {
+      "layer": "In3.Cu",
+      "length_mm": 0.6717514421272203,
+      "no_reference_mm2": 0.0,
+      "uuid": "fcc11461-b28b-5cfa-acb4-941ca05cc4bc"
+    }
+  ],
+  "old_open": 287,
+  "open_nets": 189,
+  "preserved_drc": 121,
+  "preserved_pad_groups": 897,
+  "prior_pairs": 921,
+  "reference_track_losses_by_erosion_nm": {
+    "0": [],
+    "15000": [],
+    "25000": []
+  },
+  "usb": {
+    "drc_signatures": 121,
+    "new_pairs": 1,
+    "open": 286,
+    "prior_pairs": 921,
+    "selector_pairs": 4
+  }
+}

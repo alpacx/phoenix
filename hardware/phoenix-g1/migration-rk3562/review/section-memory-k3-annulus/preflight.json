@@ -1,0 +1,65 @@
+{
+  "parent": "6b7bf5c6a7ca83f98c8bd3e9731925170b4dae65",
+  "board_sha256": "4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2",
+  "manifest_sha256": "808776e652e81b466809a0ec9071aef042cd54105e73fc8eb568171d21fee277",
+  "branch_head": "b09cbdf64347f6bad19cde840a23c7bb7e494b56",
+  "registry_revision": "9c4a9ac79d3c09929be18ecf7d85d9f1d5d59851",
+  "register_sha256": "c324b2fbb38d099a8019944ba9f6983ca1a93d2d86a3efe4e92758bb7f7e79aa",
+  "assigned": "Consegna b09cbdf64347f6bad19cde840a23c7bb7e494b56 \u00b7 ADAPT-37dd52a7a6bf71e7 Evidenza b09cbdf64347:hardware/phoenix-g1/migration-rk3562/review/section-memory-f3-margin/evidence/barrel-budget.json. La revisione indipendente di K3 conferma la chiusura U2.K3\u2013L403.2. Con pad \u00d80,450 mm e foro \u00d80,200 mm, uno scostamento radiale di 25 \u00b5m consuma tutto il margine sopra l\u2019anello minimo di 100 \u00b5m. Il limite \u00e8 l\u2019anello: nello stesso scenario il foro conserva 396,841 \u00b5m verso K4 e 300,500 \u00b5m verso i piani GND. Le varianti storiche hanno cambiato il centro della via e la presenza delle corone interne, mantenendo \u00d80,450 mm. Su copie private separate di k3-only.kicad_pcb, provare \u00d80,470 e \u00d80,500 mm per il solo pad della via 56799394-36fe-58ac-a2b1-992bf9d3c241, su tutti e sei gli strati. Fissare il centro a (27,412; 8,350) mm, il foro a \u00d80,200 mm e le piste alla posa consegnata. Ripristinare gli antipad In1/In4 mediante refill con le regole esistenti. A \u00d80,500 mm la distanza nominale prevista dal bordo del pad alla pista GND di K4 \u00e8 229,579 \u00b5m, ricavata dai 379,579 \u00b5m misurati dal bordo del foro. Verificarla sul rame esportato. Per ogni diametro, misurare su Gerber ed Excellon l\u2019anello minimo e le distanze da rame estraneo e piani sui sei strati. Dopo i 25 \u00b5m di registrazione, i due diametri offrono rispettivamente 10 e 25 \u00b5m di budget radiale complessivo per met\u00e0 del sovradimensionamento del foro pi\u00f9 l\u2019arretramento del bordo rame da incisione. Riportare questo limite come condizione per conservare almeno 100 \u00b5m di anello, lasciando aperta la conferma CAM. Accettare per revisione la copia pi\u00f9 piccola che rispetti le clearance di progetto e, dopo refill e reload, mantenga la perdita di riferimento entro 1 \u00b5m\u00b2 sotto ogni pista preesistente, incluso il ramo K4, nello scenario di erosione di 25 \u00b5m. Verificare G3/J3/K4\u2013U4.69, le 921 coppie pregresse, le otto interfacce e i quattro controlli USB. Il saldo deve restare 286 aperture su 189 reti, con la sola chiusura K3 rispetto al padre e le stesse 121 firme DRC per UUID e XY.",
+  "sections": {
+    "SECTION-RADIO": {
+      "state": "Sospeso",
+      "owner": "phoenix-server",
+      "branch": "feature/section-radio"
+    },
+    "SECTION-USB": {
+      "state": "Sospeso",
+      "owner": "phoenix-server",
+      "branch": "feature/section-usb"
+    },
+    "SECTION-STORAGE": {
+      "state": "Sospeso",
+      "owner": "phoenix-server",
+      "branch": "feature/section-storage"
+    },
+    "SECTION-MEMORY": {
+      "state": "In lavorazione",
+      "owner": "phoenix-server",
+      "branch": "feature/section-memory"
+    },
+    "SECTION-ETHERNET": {
+      "state": "Sospeso",
+      "owner": "phoenix-server",
+      "branch": "feature/section-ethernet"
+    },
+    "SECTION-PERIPHERALS": {
+      "state": "Sospeso",
+      "owner": "phoenix-server",
+      "branch": "feature/section-peripherals"
+    },
+    "SECTION-POWER": {
+      "state": "Sospeso",
+      "owner": "phoenix-server",
+      "branch": "feature/section-power"
+    }
+  },
+  "locks": {
+    "SECTION-MEMORY": {
+      "owner": "phoenix-server",
+      "parent": "6b7bf5c6a7ca83f98c8bd3e9731925170b4dae65"
+    },
+    "zona-sezione-MEMORY": {
+      "owner": "phoenix-server",
+      "parent": "6b7bf5c6a7ca83f98c8bd3e9731925170b4dae65"
+    }
+  },
+  "protected": {
+    "section-memory/combined.kicad_pcb": "0bd3043f89dd124fe561e7b259caf5ca0e585854c6e2d65ecab9db559b806ca6",
+    "section-memory-f3/f3-only.kicad_pcb": "2376c702da0a756e5c397ba2f0ccbd1a75678740cee61992eadf53dc48379387",
+    "section-memory-f3-margin/boards/k3-only.kicad_pcb": "d2282f8049819cf93f9d485ba1f4fd2d726314c5a892a0be32273f4a3e2ac388",
+    "section-memory-f3-margin/boards/cam-plus-k3.kicad_pcb": "702a7af646e836559fd4c724b105e260711bf984865c42b873668ae4db93370d",
+    "section-memory-f3-margin/boards/f3-k3.kicad_pcb": "77440df964f51051c4bc5061878f41d50507e0902c8de61d882710f45fbf96f2"
+  },
+  "independent_cam_sha256": "051f4742a607e01fcebd631be7fae46314c280c0f3ae181922de2d04d200177e",
+  "execution": "queue MEMORY only; fresh private scratch per run; no other section active"
+}

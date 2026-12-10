@@ -1,16 +1,12 @@
 SOSPESO  
-U2.K3–L403.2 è l’unica nuova chiusura verificata. G3 e J3 sono ripristinati. F3 resta sospeso per il margine foro–pad. Zero chiusure adottate.
+U2.K3–L403.2 porta entrambe le copie da 287 a 286 aperture su 189 reti, con tutte le 121 firme DRC pregresse conservate. La chiusura era già presente nel coupon K3 da 0,450 mm. Nuove chiusure adottate: **0**.
 
-| Copia privata | Aperture |
-|---|---:|
-| Padre adottato | 287 |
-| F3 isolato, senza via U3 | 286 |
-| K3 isolato | 286 |
-| F3 nuovo + K3, senza via U3 | 285 |
-| Copia del combinato CAM storico F3/U3 + K3 | 284 |
+| Verifica | Esito |
+|---|---|
+| **K3, corone Ø0,470 e Ø0,500 mm** | Con foro Ø0,200 mm e registrazione radiale di 25 µm, l’anello residuo misura rispettivamente 110 e 125 µm. Entrambe conservano il riferimento sotto le piste superstiti del padre adottato. Sotto quattro piste già presenti nel coupon K3, però, la perdita massima di riferimento raggiunge rispettivamente **2.028,216 e 5.069,102 µm²**, oltre il limite di **1 µm²**. Entrambe le varianti restano bloccate. |
+| **F3 isolato, senza via U3** | La prima prova riproduce byte per byte il PCB storico. Il foro dista **265,389 µm** dal pad U2.G3, con **15,389 µm** di margine nominale. A 25 µm di scostamento restano **240,389 µm**, sotto il minimo di 250 µm. La revisione CAM rimane aperta. |
+| **F8, G8 e alimentazioni H5/H8** | Chiudere F8 interrompe il ritorno G8–U4.69. Invertendo l’ordine si recupera G8 e resta aperto F8. La riposa congiunta recupera G8 e H8, ma lascia aperti H5 e F8. Quattro rollback ricostruiscono il padre per SHA-256 e recuperano tutte le 921 coppie. |
 
-**F3.** Con 25 µm di scostamento sfavorevole, il foro Excellon lascia **249,696 µm** verso U2.G3, con un deficit di **0,304 µm** sul minimo richiesto. La variante che recupera margine su G3 lascia soltanto 229,232 µm tra il foro DQS e U2.E4. [Misure F3](</home/francesco/.local/state/phoenix-queue/jobs/feature/section-memory/hardware/phoenix-g1/migration-rk3562/review/section-memory-f3-margin/evidence/precision.json>)
+Tutti i **13 gruppi** sono classificati con causa per gruppo. Dopo refill e reload, entrambe le copie K3 superano **921/921 coppie**, otto connessioni d’interfaccia e quattro controlli USB. I tre combinati protetti sono stati riverificati. Nessun nuovo sottoinsieme soddisfa i criteri per la revisione indipendente. [Rapporto e inventario dei gruppi](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-memory/hardware/phoenix-g1/migration-rk3562/review/section-memory-k3-annulus/README.md)
 
-**K3.** Nello stesso scenario restano **396,841 µm** verso K4, **300,500 µm** verso i piani GND e **100 µm** di anello. I ritorni G3 e J3 raggiungono U4.69. [Verifica K3](</home/francesco/.local/state/phoenix-queue/jobs/feature/section-memory/hardware/phoenix-g1/migration-rk3562/review/section-memory-f3-margin/evidence/k3-registered-verification.json>)
-
-I due replay hanno riprodotto **24 varianti byte per byte**. Le quattro schede consegnate conservano dopo refill e reload tutte le **121 firme DRC** del padre, le 921 coppie pregresse, le otto connessioni di interfaccia e i quattro controlli USB. Tutti i 13 gruppi sono classificati nel rapporto. Tempo CAD trascorso **0,771 ore**. Il PCB condiviso e il combinato in revisione CAM sono rimasti intatti. La consegna è locale, senza commit o push. [Rapporto e quattro schede](</home/francesco/.local/state/phoenix-queue/jobs/feature/section-memory/hardware/phoenix-g1/migration-rk3562/review/section-memory-f3-margin/README.md>) · [Replay A/B](</home/francesco/.local/state/phoenix-queue/jobs/feature/section-memory/hardware/phoenix-g1/migration-rk3562/review/section-memory-f3-margin/replay-check.json>)
+La sessione CAD è durata **43 min 02 s**. In tre directory private coincidono byte per byte 23 confronti di PCB e 17 file di evidenza. SHA-256 del PCB padre: `4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2`. La consegna è locale su `feature/section-memory`. PCB condiviso, registro, lock e revisioni CAM sono preservati. [Prova di riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-memory/hardware/phoenix-g1/migration-rk3562/review/section-memory-k3-annulus/replay.json) · [Hash di tutte le copie](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-memory/hardware/phoenix-g1/migration-rk3562/review/section-memory-k3-annulus/evidence/board-hashes.json)
