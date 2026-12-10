@@ -1,0 +1,560 @@
+{
+  "artwork_sha256": "ab3e818b92b89ccb0f54edf3bc37edeebee74e4edacc084f0afc7b33d08501b3",
+  "bend_inverse_sha256": "6e40a38080e1a3f8bad3db8d560e3e090bee33e234dac4b3806a35cb947cf71f",
+  "checks_sha256": "246c18d8f12f098a9f1f5c005d58a44d9bfa880407484505e1d9436750f982f9",
+  "input_sha256": "6e40a38080e1a3f8bad3db8d560e3e090bee33e234dac4b3806a35cb947cf71f",
+  "inverse_sha256": "6e40a38080e1a3f8bad3db8d560e3e090bee33e234dac4b3806a35cb947cf71f",
+  "parent_sha256": "4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2",
+  "stages": {
+    "bent-double": {
+      "CC_group": [
+        [
+          "R1104.1",
+          "R604.2",
+          "U6.26"
+        ]
+      ],
+      "added_signatures": [
+        [
+          "via_dangling",
+          "warning",
+          [
+            [
+              "36e6c0d0-e8e2-560d-9883-f1569691d668",
+              19.481,
+              18.625
+            ]
+          ]
+        ]
+      ],
+      "assigned_pads": 1685,
+      "changed_objects": [
+        "20e1cef2-3fa0-4998-9b38-0d081df0b2dd",
+        "36e6c0d0-e8e2-560d-9883-f1569691d668",
+        "3fc8404e-9ae5-49b9-bfe0-265fc531642c",
+        "63919fbf-500d-5bc2-b02b-84592d8b477b",
+        "7410f28e-b5e7-5725-b8ac-db761af76170",
+        "89f63eaf-ce04-4238-9cff-960dc841dac4"
+      ],
+      "combined_passes": true,
+      "drill_added": [
+        [
+          "0.200",
+          "X19.481Y-18.625"
+        ]
+      ],
+      "drill_removed": [],
+      "failed_previous": [],
+      "failed_usb": [],
+      "islands": 573,
+      "length_mm": {
+        "16": 0.7031258777772299,
+        "17": 0.7029657196511321
+      },
+      "margins": {
+        "CC_OUT2_N": {
+          "hole_land_um": 425.0,
+          "land_copper_um": 200.499
+        },
+        "MUX_TX1_N": {
+          "hole_land_um": 376.011,
+          "land_copper_um": 200.5
+        },
+        "MUX_TX1_P": {
+          "hole_land_um": 367.289,
+          "land_copper_um": 200.5
+        }
+      },
+      "missing_signatures": [],
+      "nets": 189,
+      "opens": 287,
+      "pad_partition_changes": {},
+      "passes": true,
+      "pcb_sha256": "f0a7fc5cb7202b672cbcce1faa1ccc0baa8586a5344408af72496fb54183665d",
+      "planes": {
+        "In1": {
+          "cc_lead": null,
+          "changed_tracks": {
+            "63919fbf-500d-5bc2-b02b-84592d8b477b": {
+              "actual_hole_max_radius_mm": 0.42917235805792525,
+              "outside_own_antipad_um2": 0.0,
+              "own_antipad_radius_mm": 0.42917235805792525,
+              "terminal_void_um2": 100293.991561,
+              "total_void_um2": 100293.991561
+            }
+          },
+          "fixed_tracks": 5122,
+          "losses": [],
+          "strip_loss_um2": "0"
+        },
+        "In4": {
+          "cc_lead": null,
+          "changed_tracks": {},
+          "fixed_tracks": 3073,
+          "losses": [],
+          "strip_loss_um2": "0"
+        }
+      },
+      "planes_against_input": {
+        "In1": {
+          "cc_lead": {
+            "outside_own_antipad_um2": 0.0,
+            "terminal_void_um2": 95456.889342,
+            "total_void_um2": 95456.889342
+          },
+          "changed_tracks": {
+            "3fc8404e-9ae5-49b9-bfe0-265fc531642c": {
+              "actual_hole_max_radius_mm": 1.3880810295497883,
+              "outside_own_antipad_um2": 0.0,
+              "own_antipad_radius_mm": 0.45438776055809427,
+              "terminal_void_um2": 95456.889342,
+              "total_void_um2": 95456.889342
+            },
+            "63919fbf-500d-5bc2-b02b-84592d8b477b": {
+              "actual_hole_max_radius_mm": 0.42917235805792525,
+              "outside_own_antipad_um2": 0.0,
+              "own_antipad_radius_mm": 0.42917235805792525,
+              "terminal_void_um2": 100293.991561,
+              "total_void_um2": 100293.991561
+            }
+          },
+          "fixed_tracks": 5121,
+          "losses": [],
+          "strip_loss_um2": "0"
+        },
+        "In4": {
+          "cc_lead": {
+            "outside_own_antipad_um2": 0.0,
+            "terminal_void_um2": 105953.38471,
+            "total_void_um2": 105953.38471
+          },
+          "changed_tracks": {
+            "7410f28e-b5e7-5725-b8ac-db761af76170": {
+              "actual_hole_max_radius_mm": 1.3880810295497883,
+              "outside_own_antipad_um2": 0.0,
+              "own_antipad_radius_mm": 0.45438776055809427,
+              "terminal_void_um2": 105347.557799,
+              "total_void_um2": 105347.557799
+            },
+            "89f63eaf-ce04-4238-9cff-960dc841dac4": {
+              "actual_hole_max_radius_mm": 1.3880810295497883,
+              "outside_own_antipad_um2": 0.0,
+              "own_antipad_radius_mm": 0.45438776055809427,
+              "terminal_void_um2": 18832.5874135,
+              "total_void_um2": 18832.5874135
+            }
+          },
+          "fixed_tracks": 3071,
+          "losses": [],
+          "strip_loss_um2": "0"
+        }
+      },
+      "retained_signatures": 122,
+      "selector_pairs": 4,
+      "verified_pairs": 921
+    },
+    "bent-pose": {
+      "CC_group": [
+        [
+          "R1104.1",
+          "R604.2",
+          "U6.26"
+        ]
+      ],
+      "added_signatures": [],
+      "assigned_pads": 1685,
+      "changed_objects": [
+        "20e1cef2-3fa0-4998-9b38-0d081df0b2dd",
+        "3fc8404e-9ae5-49b9-bfe0-265fc531642c",
+        "7410f28e-b5e7-5725-b8ac-db761af76170",
+        "89f63eaf-ce04-4238-9cff-960dc841dac4"
+      ],
+      "drill_added": [
+        [
+          "0.200",
+          "X14.55Y-18.6"
+        ]
+      ],
+      "drill_removed": [
+        [
+          "0.300",
+          "X14.6Y-18.6"
+        ]
+      ],
+      "failed_previous": [],
+      "failed_usb": [],
+      "islands": 573,
+      "margins": {
+        "CC_OUT2_N": {
+          "hole_land_um": 425.0,
+          "land_copper_um": 200.499
+        },
+        "MUX_TX1_P": {
+          "hole_land_um": 367.289,
+          "land_copper_um": 200.5
+        }
+      },
+      "missing_signatures": [],
+      "nets": 189,
+      "opens": 287,
+      "pad_partition_changes": {},
+      "passes": true,
+      "pcb_sha256": "ad3a7ac63893270c7b8c058ac04a8cf6229065a4f6c310e32403955bffd09cd4",
+      "planes": {
+        "In1": {
+          "cc_lead": {
+            "outside_own_antipad_um2": 0.0,
+            "terminal_void_um2": 95456.889342,
+            "total_void_um2": 95456.889342
+          },
+          "changed_tracks": {
+            "3fc8404e-9ae5-49b9-bfe0-265fc531642c": {
+              "actual_hole_max_radius_mm": 1.3880810295497883,
+              "outside_own_antipad_um2": 0.0,
+              "own_antipad_radius_mm": 0.45438776055809427,
+              "terminal_void_um2": 95456.889342,
+              "total_void_um2": 95456.889342
+            }
+          },
+          "fixed_tracks": 5121,
+          "losses": [],
+          "strip_loss_um2": "0"
+        },
+        "In4": {
+          "cc_lead": {
+            "outside_own_antipad_um2": 0.0,
+            "terminal_void_um2": 105953.38471,
+            "total_void_um2": 105953.38471
+          },
+          "changed_tracks": {
+            "7410f28e-b5e7-5725-b8ac-db761af76170": {
+              "actual_hole_max_radius_mm": 1.3880810295497883,
+              "outside_own_antipad_um2": 0.0,
+              "own_antipad_radius_mm": 0.45438776055809427,
+              "terminal_void_um2": 105347.557799,
+              "total_void_um2": 105347.557799
+            },
+            "89f63eaf-ce04-4238-9cff-960dc841dac4": {
+              "actual_hole_max_radius_mm": 1.3880810295497883,
+              "outside_own_antipad_um2": 0.0,
+              "own_antipad_radius_mm": 0.45438776055809427,
+              "terminal_void_um2": 18832.5874135,
+              "total_void_um2": 18832.5874135
+            }
+          },
+          "fixed_tracks": 3071,
+          "losses": [],
+          "strip_loss_um2": "0"
+        }
+      },
+      "retained_signatures": 122,
+      "selector_pairs": 4,
+      "verified_pairs": 921
+    },
+    "cut": {
+      "CC_group": [
+        [
+          "R1104.1",
+          "R604.2"
+        ],
+        [
+          "U6.26"
+        ]
+      ],
+      "added_signatures": [
+        [
+          "track_dangling",
+          "warning",
+          [
+            [
+              "1e166b23-06fc-4976-aff8-ef50dfcc8453",
+              14.8,
+              19.2
+            ]
+          ]
+        ],
+        [
+          "track_dangling",
+          "warning",
+          [
+            [
+              "a3da3da3-9dca-4cc1-8f9c-a52b7bee0240",
+              14.1,
+              17.25
+            ]
+          ]
+        ]
+      ],
+      "assigned_pads": 1685,
+      "changed_objects": [
+        "20e1cef2-3fa0-4998-9b38-0d081df0b2dd",
+        "3fc8404e-9ae5-49b9-bfe0-265fc531642c",
+        "89f63eaf-ce04-4238-9cff-960dc841dac4"
+      ],
+      "failed_previous": [],
+      "failed_usb": [
+        [
+          "U6.26",
+          "R1104.1"
+        ]
+      ],
+      "islands": 574,
+      "missing_signatures": [],
+      "nets": 190,
+      "opens": 288,
+      "pad_partition_changes": {
+        "CC_OUT2_N": {
+          "after": [
+            [
+              "R1104.1",
+              "R604.2"
+            ],
+            [
+              "U6.26"
+            ]
+          ],
+          "before": [
+            [
+              "R1104.1",
+              "R604.2",
+              "U6.26"
+            ]
+          ]
+        }
+      },
+      "pcb_sha256": "36ca09dd241950c732d494ac4c851ca0d3f3db26c411f951331670b04c9e5e11",
+      "retained_signatures": 122,
+      "selector_pairs": 3,
+      "verified_pairs": 921
+    },
+    "double": {
+      "CC_group": [
+        [
+          "R1104.1",
+          "R604.2",
+          "U6.26"
+        ]
+      ],
+      "added_signatures": [
+        [
+          "via_dangling",
+          "warning",
+          [
+            [
+              "36e6c0d0-e8e2-560d-9883-f1569691d668",
+              19.481,
+              18.625
+            ]
+          ]
+        ]
+      ],
+      "assigned_pads": 1685,
+      "changed_objects": [
+        "20e1cef2-3fa0-4998-9b38-0d081df0b2dd",
+        "36e6c0d0-e8e2-560d-9883-f1569691d668",
+        "3fc8404e-9ae5-49b9-bfe0-265fc531642c",
+        "63919fbf-500d-5bc2-b02b-84592d8b477b",
+        "89f63eaf-ce04-4238-9cff-960dc841dac4"
+      ],
+      "combined_passes": false,
+      "drill_added": [
+        [
+          "0.200",
+          "X19.481Y-18.625"
+        ]
+      ],
+      "drill_removed": [],
+      "failed_previous": [],
+      "failed_usb": [],
+      "islands": 573,
+      "length_mm": {
+        "16": 0.7031258777772299,
+        "17": 0.7029657196511321
+      },
+      "margins": {
+        "CC_OUT2_N": {
+          "hole_land_um": 425.0,
+          "land_copper_um": 200.499
+        },
+        "MUX_TX1_N": {
+          "hole_land_um": 376.011,
+          "land_copper_um": 200.5
+        },
+        "MUX_TX1_P": {
+          "hole_land_um": 367.289,
+          "land_copper_um": 200.5
+        }
+      },
+      "missing_signatures": [],
+      "nets": 189,
+      "opens": 287,
+      "pad_partition_changes": {},
+      "passes": true,
+      "pcb_sha256": "163305c9512fdb7200682f87b8b56a23e152e5a54650c09e36a5de2dfd5a9c39",
+      "planes": {
+        "In1": {
+          "cc_lead": null,
+          "changed_tracks": {
+            "63919fbf-500d-5bc2-b02b-84592d8b477b": {
+              "actual_hole_max_radius_mm": 0.42917235805792525,
+              "outside_own_antipad_um2": 0.0,
+              "own_antipad_radius_mm": 0.42917235805792525,
+              "terminal_void_um2": 100293.991561,
+              "total_void_um2": 100293.991561
+            }
+          },
+          "fixed_tracks": 5122,
+          "losses": [],
+          "strip_loss_um2": "0"
+        },
+        "In4": {
+          "cc_lead": null,
+          "changed_tracks": {},
+          "fixed_tracks": 3072,
+          "losses": [],
+          "strip_loss_um2": "0"
+        }
+      },
+      "planes_against_input": {
+        "In1": {
+          "cc_lead": {
+            "outside_own_antipad_um2": 0.0,
+            "terminal_void_um2": 95456.889342,
+            "total_void_um2": 95456.889342
+          },
+          "changed_tracks": {
+            "3fc8404e-9ae5-49b9-bfe0-265fc531642c": {
+              "actual_hole_max_radius_mm": 1.3880810295497883,
+              "outside_own_antipad_um2": 0.0,
+              "own_antipad_radius_mm": 0.45438776055809427,
+              "terminal_void_um2": 95456.889342,
+              "total_void_um2": 95456.889342
+            },
+            "63919fbf-500d-5bc2-b02b-84592d8b477b": {
+              "actual_hole_max_radius_mm": 0.42917235805792525,
+              "outside_own_antipad_um2": 0.0,
+              "own_antipad_radius_mm": 0.42917235805792525,
+              "terminal_void_um2": 100293.991561,
+              "total_void_um2": 100293.991561
+            }
+          },
+          "fixed_tracks": 5121,
+          "losses": [],
+          "strip_loss_um2": "0"
+        },
+        "In4": {
+          "cc_lead": {
+            "outside_own_antipad_um2": 1020.844048,
+            "terminal_void_um2": 105342.078584,
+            "total_void_um2": 106362.922632
+          },
+          "changed_tracks": {
+            "89f63eaf-ce04-4238-9cff-960dc841dac4": {
+              "actual_hole_max_radius_mm": 1.3880810295497883,
+              "outside_own_antipad_um2": 1020.844048,
+              "own_antipad_radius_mm": 0.45438776055809427,
+              "terminal_void_um2": 105342.078584,
+              "total_void_um2": 106362.922632
+            }
+          },
+          "fixed_tracks": 3071,
+          "losses": [],
+          "strip_loss_um2": "0"
+        }
+      },
+      "retained_signatures": 122,
+      "selector_pairs": 4,
+      "verified_pairs": 921
+    },
+    "pose": {
+      "CC_group": [
+        [
+          "R1104.1",
+          "R604.2",
+          "U6.26"
+        ]
+      ],
+      "added_signatures": [],
+      "assigned_pads": 1685,
+      "changed_objects": [
+        "20e1cef2-3fa0-4998-9b38-0d081df0b2dd",
+        "3fc8404e-9ae5-49b9-bfe0-265fc531642c",
+        "89f63eaf-ce04-4238-9cff-960dc841dac4"
+      ],
+      "drill_added": [
+        [
+          "0.200",
+          "X14.55Y-18.6"
+        ]
+      ],
+      "drill_removed": [
+        [
+          "0.300",
+          "X14.6Y-18.6"
+        ]
+      ],
+      "failed_previous": [],
+      "failed_usb": [],
+      "islands": 573,
+      "margins": {
+        "CC_OUT2_N": {
+          "hole_land_um": 425.0,
+          "land_copper_um": 200.499
+        },
+        "MUX_TX1_P": {
+          "hole_land_um": 367.289,
+          "land_copper_um": 200.5
+        }
+      },
+      "missing_signatures": [],
+      "nets": 189,
+      "opens": 287,
+      "pad_partition_changes": {},
+      "passes": false,
+      "pcb_sha256": "f10d6118f85c635be715c96ea41975cd0e0aa717c65dcd6cd128c18532c77753",
+      "planes": {
+        "In1": {
+          "cc_lead": {
+            "outside_own_antipad_um2": 0.0,
+            "terminal_void_um2": 95456.889342,
+            "total_void_um2": 95456.889342
+          },
+          "changed_tracks": {
+            "3fc8404e-9ae5-49b9-bfe0-265fc531642c": {
+              "actual_hole_max_radius_mm": 1.3880810295497883,
+              "outside_own_antipad_um2": 0.0,
+              "own_antipad_radius_mm": 0.45438776055809427,
+              "terminal_void_um2": 95456.889342,
+              "total_void_um2": 95456.889342
+            }
+          },
+          "fixed_tracks": 5121,
+          "losses": [],
+          "strip_loss_um2": "0"
+        },
+        "In4": {
+          "cc_lead": {
+            "outside_own_antipad_um2": 1020.844048,
+            "terminal_void_um2": 105342.078584,
+            "total_void_um2": 106362.922632
+          },
+          "changed_tracks": {
+            "89f63eaf-ce04-4238-9cff-960dc841dac4": {
+              "actual_hole_max_radius_mm": 1.3880810295497883,
+              "outside_own_antipad_um2": 1020.844048,
+              "own_antipad_radius_mm": 0.45438776055809427,
+              "terminal_void_um2": 105342.078584,
+              "total_void_um2": 106362.922632
+            }
+          },
+          "fixed_tracks": 3071,
+          "losses": [],
+          "strip_loss_um2": "0"
+        }
+      },
+      "retained_signatures": 122,
+      "selector_pairs": 4,
+      "verified_pairs": 921
+    }
+  }
+}

@@ -1,14 +1,11 @@
-SOSPESO  
-U6.16 e U6.17 raggiungono B.Cu in tutte e tre le pose. Passano 921 verifiche pregresse e 4 USB. La perdita di riferimento sotto `CC_OUT1_N` blocca il doppio lancio. **0 nuove chiusure su copia, 0 adottate.**
+SOSPESO
+U6.16 e U6.17 raggiungono B.Cu. Ripristinata CC_OUT2_N fra U6.26, R604.2 e R1104.1. Dopo refill e reload passano 921 coppie pregresse e 4 controlli USB. **Nuove chiusure su copia 0, adottate 0. Restano 287 aperture su 189 reti.**
 
-| Centro N, x × y (mm) | Perdita su ciascuno dei piani In1 e In4 | Foro–land estraneo minimo |
-|---|---:|---:|
-| 19,481 × 18,625 | 8,549434 µm² | 376,011 µm |
-| 19,487 × 18,650 | 8,545730 µm² | 351,519 µm |
-| 19,491 × 18,670 | 8,545730 µm² | 331,950 µm |
+- **Ritorni.** La riposa rettilinea lasciava 1.020,844 µm² scoperti su In4 fuori dall’antipad. La piega del solo raccordo In3.Cu a (14,415; 18,185) mm porta l’area scoperta a zero. L’aggiunta del lancio N conserva il riferimento sotto tutte le 8.195 piste preesistenti, comprese le due testimoni CC_OUT1_N.
+- **DRC e fabbricazione.** Il combinato conserva le 122 firme della copia P e aggiunge solo `via_dangling` sulla nuova corona N. Lo scarto fra i lanci è 0,160 µm. Sui sei strati i minimi misurati sono 200,499 µm corona–rame e 367,289 µm foro–land, contro soglie di 200 e 250 µm. Impedenza e tolleranze CAM restano da qualificare.
+- **Blocco del corridoio.** Tra le 32 aperture USB-C e le due add-on, solo l’isola U6.16 entra nelle finestre autorizzate. C602.1 e C601.1 restano nel corridoio USB/STACK in attesa di delega. La relazione elenca pad e causa del blocco per ciascun gruppo.
+- **Riproduzione.** Due replay in directory private nuove hanno restituito PCB, inversi, riepilogo e archivi identici byte per byte. Tempo CAD trascorso **0,2197 h**. Il lavoro è locale su `feature/section-usb`.
 
-La soglia di perdita è **0 µm²**. Su 8.194 piste preesistenti, i Gerber isolano il difetto su due tratti di `CC_OUT1_N`, uno su F.Cu e uno su In3.Cu. In tutte le pose la distanza minima corona–rame è 200,500 µm e il nuovo lancio N ha copertura completa fuori dal proprio antipad. [Gerber ed Excellon confrontati](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/tx1-centro-n/artwork.zip)
+SHA-256 del combinato consegnato `f0a7fc5cb7202b672cbcce1faa1ccc0baa8586a5344408af72496fb54183665d`. Entrambi gli inversi riproducono la copia P iniziale `6e40a38080e1a3f8bad3db8d560e3e090bee33e234dac4b3806a35cb947cf71f`.
 
-Dopo refill e reload, ogni posa conserva le 122 firme DRC dell’ingresso e aggiunge la sola `via_dangling` su N. Le 573 isole di pad sono conservate, con **0 connessioni pregresse perse**. Restano 287 aperture su 189 reti. Fra le 32 aperture USB-C e le 2 add-on classificate, la finestra autorizzata raggiunge soltanto l’isola di U6.16. [Classificazione per gruppo e causa](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/tx1-centro-n/README.md)
-
-Due replay indipendenti hanno riprodotto byte per byte i tre PCB di prova. Ogni delta inverso ha restituito lo SHA-256 del combinato P con selettore. Tempo CAD trascorso **0,1622 h**. La consegna è locale su `feature/section-usb`. [Hash e prove di riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/tx1-centro-n/summary.json) · [Combinato P verificato](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/c1663/combined-p-only/phy-joint.kicad_pcb)
+[PCB combinato verificato](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/cc-out2-antipad/combined/phy-joint.kicad_pcb) · [Relazione, classificazione e comando di replay](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/cc-out2-antipad/README.md)

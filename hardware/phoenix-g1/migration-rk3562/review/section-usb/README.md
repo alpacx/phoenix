@@ -2,6 +2,10 @@
 
 **Saldo sulla copia verificata: 0 chiusure, 287 aperture su 189 reti. Saldo adottato: 0.**
 
+La [ripresa CC_OUT2_N con doppio accesso TX1](cc-out2-antipad/README.md) verifica U6.16 e U6.17 fino a B.Cu e ripristina U6.26–R604.2–R1104.1. Il combinato privato conserva il riferimento fuori dagli antipad e aggiunge la sola firma N rispetto alla copia P. I terminali C602.1 e C601.1 restano aperti.
+
+## Inventario iniziale sul padre
+
 Il registro operativo e `origin/hardware` coincidono alla prenotazione `4accdef15269ec5ebda8900898a2c4e995307661`. Il suo unico delta rispetto a `f05e79f160033bfa8e4c2653f5d75797ff6f0c64` è la riga SECTION-USB. I lock `SECTION-USB` e `zona-sezione-USB` indicano `phoenix-server`, lo stesso padre e il worktree `feature/section-usb`. Il manifest [C1612 + R1503](../../experiments/phy-power-parallel/layout-c1612-r1503.json) ha SHA-256 `808776e652e81b466809a0ec9071aef042cd54105e73fc8eb568171d21fee277`. Il PCB estratto dal padre ha SHA-256 `4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2`. La prova usa una copia ricostruita da Git in una directory privata.
 
 Il lock concorrente `USB` di codex-root copre il lato connettore, inclusi mux, protezioni e ingresso VBUS per il perimetro del bundle già prenotato. Il registro marca la prenotazione come mantenuta e le richieste per J1–U9 e TX1 lato mux come aperte. `zona-U1-escape` di codex-root copre le uscite SoC condivise. Le interfacce PWR, IO, memoria e storage restano riservate. Cambi ai piani e alle zone sono riservati all’integratore. Il perimetro residuo ha consentito verifiche in sola lettura e il replay del selettore già validato.
