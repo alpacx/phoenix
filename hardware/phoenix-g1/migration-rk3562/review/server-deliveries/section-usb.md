@@ -1,8 +1,14 @@
 SOSPESO  
-U6.17 raggiunge B.Cu e supera 921 verifiche pregresse più 4 USB. U6.16 perde riferimento sotto CC_OUT1_N. **0 nuove chiusure su copia, 0 adottate.**
+U6.16 e U6.17 raggiungono B.Cu in tutte e tre le pose. Passano 921 verifiche pregresse e 4 USB. La perdita di riferimento sotto `CC_OUT1_N` blocca il doppio lancio. **0 nuove chiusure su copia, 0 adottate.**
 
-- **C1663 ripristinato.** Il taglio interrompe solo C1663.2–C435.2. Il nuovo raccordo GND da 0,796 mm recupera la connessione e conserva entrambi i rami del rail da 0,500 mm.
-- **Causa isolata sulla polarità N.** I Gerber confermano una perdita di 8,542 µm² sotto CC_OUT1_N su ciascuno dei piani In1 e In4, contro il requisito di zero. I lanci rispettano lo scarto d’asse di 1,041 µm e la distanza minima corona–rame di 200,500 µm. [Misure e classificazione dei gruppi](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/c1663/README.md)
-- **Combinato P consegnato.** Conserva le 121 firme DRC del padre e aggiunge una sola `via_dangling` sulla PTH P. Restano 287 aperture su 189 reti. Nessuna delle 23 reti USB aperte presenta due isole raggiungibili nella finestra autorizzata. [PCB con selettore](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/c1663/combined-p-only/phy-joint.kicad_pcb)
+| Centro N, x × y (mm) | Perdita su ciascuno dei piani In1 e In4 | Foro–land estraneo minimo |
+|---|---:|---:|
+| 19,481 × 18,625 | 8,549434 µm² | 376,011 µm |
+| 19,487 × 18,650 | 8,545730 µm² | 351,519 µm |
+| 19,491 × 18,670 | 8,545730 µm² | 331,950 µm |
 
-Tre esecuzioni hanno riprodotto gli otto PCB di prova e gli archivi byte per byte. Il delta inverso ha restituito lo SHA-256 del padre. Tempo CAD trascorso **0,2481 h**. Consegna locale su `feature/section-usb`, PCB condiviso invariato. [Hash padre e copie](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/c1663/summary.json)
+La soglia di perdita è **0 µm²**. Su 8.194 piste preesistenti, i Gerber isolano il difetto su due tratti di `CC_OUT1_N`, uno su F.Cu e uno su In3.Cu. In tutte le pose la distanza minima corona–rame è 200,500 µm e il nuovo lancio N ha copertura completa fuori dal proprio antipad. [Gerber ed Excellon confrontati](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/tx1-centro-n/artwork.zip)
+
+Dopo refill e reload, ogni posa conserva le 122 firme DRC dell’ingresso e aggiunge la sola `via_dangling` su N. Le 573 isole di pad sono conservate, con **0 connessioni pregresse perse**. Restano 287 aperture su 189 reti. Fra le 32 aperture USB-C e le 2 add-on classificate, la finestra autorizzata raggiunge soltanto l’isola di U6.16. [Classificazione per gruppo e causa](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/tx1-centro-n/README.md)
+
+Due replay indipendenti hanno riprodotto byte per byte i tre PCB di prova. Ogni delta inverso ha restituito lo SHA-256 del combinato P con selettore. Tempo CAD trascorso **0,1622 h**. La consegna è locale su `feature/section-usb`. [Hash e prove di riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/tx1-centro-n/summary.json) · [Combinato P verificato](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/c1663/combined-p-only/phy-joint.kicad_pcb)
