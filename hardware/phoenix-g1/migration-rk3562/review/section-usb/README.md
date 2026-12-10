@@ -2,6 +2,8 @@
 
 **Saldo sulla copia verificata: 0 chiusure, 287 aperture su 189 reti. Saldo adottato: 0.**
 
+La [prova del ritorno comune TX1](tx1-ritorno-comune/README.md) ripristina C1663.1–U2.AB4 e verifica la nuova via GND di C1663.2 a 0,674 mm da P e 0,801 mm da N. Entrambi i lanci conservano l’accesso a B.Cu.
+
 La [ripresa CC_OUT2_N con doppio accesso TX1](cc-out2-antipad/README.md) verifica U6.16 e U6.17 fino a B.Cu e ripristina U6.26–R604.2–R1104.1. Il combinato privato conserva il riferimento fuori dagli antipad e aggiunge la sola firma N rispetto alla copia P. I terminali C602.1 e C601.1 restano aperti.
 
 ## Inventario iniziale sul padre

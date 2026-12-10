@@ -1,0 +1,320 @@
+{
+  "control_sha256": "f0a7fc5cb7202b672cbcce1faa1ccc0baa8586a5344408af72496fb54183665d",
+  "evidence": {
+    "artwork.zip": "3814920390a1c099e7ed384ac46a95d4deec789ef2f718594c3ef5361b5611a4",
+    "checks.zip": "e2b1f3001a22a361dd42d28a363bdc9cedf5ed7b33596af95f8bfeb1d6271585"
+  },
+  "inverse_sha256": {
+    "short-undo": "f0a7fc5cb7202b672cbcce1faa1ccc0baa8586a5344408af72496fb54183665d",
+    "undo": "f0a7fc5cb7202b672cbcce1faa1ccc0baa8586a5344408af72496fb54183665d"
+  },
+  "manifest_sha256": "808776e652e81b466809a0ec9071aef042cd54105e73fc8eb568171d21fee277",
+  "parent_sha256": "4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2",
+  "prior_ground": {
+    "closest_common_through_via": "b2638ebf-6f1d-4666-9a52-394647e85ee0",
+    "site_mm": [
+      18.2,
+      19.65
+    ],
+    "spacing_P_N_mm": [
+      1.5700318468107555,
+      1.6406053760731139
+    ],
+    "trial_land_to_unmoved_rail": {
+      "foreign_net": "+1V1_LPDDR4",
+      "gap_um": -94.474048,
+      "kind": "track",
+      "vertices_gerber_mm": [
+        [
+          19.48,
+          -17.9
+        ],
+        [
+          19.5,
+          -17.8
+        ]
+      ]
+    }
+  },
+  "selected": "coupon",
+  "selected_sha256": "4dcf98dc595c7efd197610770b929669783e5a54dcda2156ad73fedbedfc697d",
+  "stages": {
+    "coupon": {
+      "C1663_pad1_connected_to_rail": {
+        "0fc4d69c-94d6-4cda-bf52-3231e66ccfe5": true,
+        "59222ffe-be70-431b-b36d-732b5c9b7fcc": true
+      },
+      "C1663_pad2_to_C1107_pad2": true,
+      "TX1_length_mm": {
+        "16": 0.7031258777772299,
+        "17": 0.7029657196511321
+      },
+      "added": [],
+      "assigned_pads": 1685,
+      "changed_pad_nets": [],
+      "failed_pairs": [],
+      "failed_usb": [],
+      "ground_planes": [
+        "In1.Cu",
+        "In4.Cu"
+      ],
+      "islands": 573,
+      "minimum_drill_land_um": 349.462749,
+      "minimum_gap_um": 224.462749,
+      "missing": [],
+      "nets": 189,
+      "opens": 287,
+      "pairs_passed": 921,
+      "passes": true,
+      "rail_length_mm": 0.8215432893255075,
+      "reference": {
+        "In1": {
+          "fixed_tracks": 5123,
+          "losses": [],
+          "new_uncovered_um2": {},
+          "plane_loss_mm2": 0.0
+        },
+        "In4": {
+          "fixed_tracks": 3068,
+          "losses": [],
+          "new_uncovered_um2": {
+            "3b3410b8-4980-5067-8556-06d972b587fe": 0.0,
+            "3f6a93c9-3204-5a0d-95b7-4e59ead61ce0": 0.0,
+            "baa8ad98-7da6-5f6e-9db9-de71386f00c4": 0.0,
+            "c4e3ea17-d60c-5d90-a7bf-aa40c747dcbd": 0.0,
+            "ebb45825-d8ec-5c46-9a22-8519da2d258a": 0.0
+          },
+          "plane_loss_mm2": 0.0
+        }
+      },
+      "retained": 123,
+      "sha256": "4dcf98dc595c7efd197610770b929669783e5a54dcda2156ad73fedbedfc697d",
+      "usb_passed": 4,
+      "via_spacing_mm": {
+        "16": 0.8013650853387598,
+        "17": 0.6744627491566919
+      }
+    },
+    "cut": {
+      "C1663_pad1_connected_to_rail": {
+        "0fc4d69c-94d6-4cda-bf52-3231e66ccfe5": false,
+        "59222ffe-be70-431b-b36d-732b5c9b7fcc": true
+      },
+      "C1663_pad2_to_C1107_pad2": true,
+      "TX1_length_mm": {
+        "16": 0.7031258777772299,
+        "17": 0.7029657196511321
+      },
+      "added": [
+        [
+          "track_dangling",
+          "warning",
+          [
+            [
+              "0fc4d69c-94d6-4cda-bf52-3231e66ccfe5",
+              20.2,
+              17.85
+            ]
+          ]
+        ]
+      ],
+      "assigned_pads": 1685,
+      "changed_pad_nets": [
+        "+1V1_LPDDR4"
+      ],
+      "failed_pairs": [
+        [
+          "C1663.1",
+          "U2.AB4"
+        ]
+      ],
+      "failed_usb": [],
+      "ground_planes": [],
+      "islands": 574,
+      "missing": [],
+      "nets": 189,
+      "opens": 288,
+      "pairs_passed": 920,
+      "retained": 123,
+      "sha256": "e947fde069c359f8434c1e97fc4c35d45fb7805cdde6f7ddf395cfffef7c2944",
+      "usb_passed": 4,
+      "via_spacing_mm": {}
+    },
+    "input": {
+      "C1663_pad1_connected_to_rail": {
+        "0fc4d69c-94d6-4cda-bf52-3231e66ccfe5": true,
+        "59222ffe-be70-431b-b36d-732b5c9b7fcc": true
+      },
+      "C1663_pad2_to_C1107_pad2": true,
+      "TX1_length_mm": {
+        "16": 0.7031258777772299,
+        "17": 0.7029657196511321
+      },
+      "added": [],
+      "assigned_pads": 1685,
+      "changed_pad_nets": [],
+      "failed_pairs": [],
+      "failed_usb": [],
+      "ground_planes": [],
+      "islands": 573,
+      "missing": [],
+      "nets": 189,
+      "opens": 287,
+      "pairs_passed": 921,
+      "retained": 123,
+      "sha256": "f0a7fc5cb7202b672cbcce1faa1ccc0baa8586a5344408af72496fb54183665d",
+      "usb_passed": 4,
+      "via_spacing_mm": {}
+    },
+    "rail": {
+      "C1663_pad1_connected_to_rail": {
+        "0fc4d69c-94d6-4cda-bf52-3231e66ccfe5": true,
+        "59222ffe-be70-431b-b36d-732b5c9b7fcc": true
+      },
+      "C1663_pad2_to_C1107_pad2": true,
+      "TX1_length_mm": {
+        "16": 0.7031258777772299,
+        "17": 0.7029657196511321
+      },
+      "added": [],
+      "assigned_pads": 1685,
+      "changed_pad_nets": [],
+      "failed_pairs": [],
+      "failed_usb": [],
+      "ground_planes": [],
+      "islands": 573,
+      "minimum_drill_land_um": null,
+      "minimum_gap_um": 431.005481,
+      "missing": [],
+      "nets": 189,
+      "opens": 287,
+      "pairs_passed": 921,
+      "passes": true,
+      "rail_length_mm": 0.8215432893255075,
+      "reference": {
+        "In1": {
+          "fixed_tracks": 5123,
+          "losses": [],
+          "new_uncovered_um2": {},
+          "plane_loss_mm2": 0.0
+        },
+        "In4": {
+          "fixed_tracks": 3068,
+          "losses": [],
+          "new_uncovered_um2": {
+            "3b3410b8-4980-5067-8556-06d972b587fe": 0.0,
+            "3f6a93c9-3204-5a0d-95b7-4e59ead61ce0": 0.0,
+            "c4e3ea17-d60c-5d90-a7bf-aa40c747dcbd": 0.0,
+            "ebb45825-d8ec-5c46-9a22-8519da2d258a": 0.0
+          },
+          "plane_loss_mm2": 0.0
+        }
+      },
+      "retained": 123,
+      "sha256": "85b84dd8fdd44a7e45fb9e39df4590fb7c01da9684922d0dc89be86d4d64f3de",
+      "usb_passed": 4,
+      "via_spacing_mm": {}
+    },
+    "short-coupon": {
+      "C1663_pad1_connected_to_rail": {
+        "0fc4d69c-94d6-4cda-bf52-3231e66ccfe5": true,
+        "59222ffe-be70-431b-b36d-732b5c9b7fcc": true
+      },
+      "C1663_pad2_to_C1107_pad2": true,
+      "TX1_length_mm": {
+        "16": 0.7031258777772299,
+        "17": 0.7029657196511321
+      },
+      "added": [],
+      "assigned_pads": 1685,
+      "changed_pad_nets": [],
+      "failed_pairs": [],
+      "failed_usb": [],
+      "ground_planes": [
+        "In1.Cu",
+        "In4.Cu"
+      ],
+      "islands": 573,
+      "minimum_drill_land_um": 349.462749,
+      "minimum_gap_um": 224.462749,
+      "missing": [],
+      "nets": 189,
+      "opens": 287,
+      "pairs_passed": 921,
+      "passes": true,
+      "rail_length_mm": 0.7571067811865483,
+      "reference": {
+        "In1": {
+          "fixed_tracks": 5123,
+          "losses": [],
+          "new_uncovered_um2": {},
+          "plane_loss_mm2": 0.0
+        },
+        "In4": {
+          "fixed_tracks": 3068,
+          "losses": [],
+          "new_uncovered_um2": {
+            "11897d1b-f1ed-5b80-88c5-7302971f6941": 0.0,
+            "afe6adb2-5b3d-5236-82c6-13b7d8f67690": 0.0,
+            "baa8ad98-7da6-5f6e-9db9-de71386f00c4": 0.0
+          },
+          "plane_loss_mm2": 0.0
+        }
+      },
+      "retained": 123,
+      "sha256": "faaea588ad6def5f82df0620e160cb7e217237e637d9e36902ca618e1985e4d6",
+      "usb_passed": 4,
+      "via_spacing_mm": {
+        "16": 0.8013650853387598,
+        "17": 0.6744627491566919
+      }
+    },
+    "short-rail": {
+      "C1663_pad1_connected_to_rail": {
+        "0fc4d69c-94d6-4cda-bf52-3231e66ccfe5": true,
+        "59222ffe-be70-431b-b36d-732b5c9b7fcc": true
+      },
+      "C1663_pad2_to_C1107_pad2": true,
+      "TX1_length_mm": {
+        "16": 0.7031258777772299,
+        "17": 0.7029657196511321
+      },
+      "added": [],
+      "assigned_pads": 1685,
+      "changed_pad_nets": [],
+      "failed_pairs": [],
+      "failed_usb": [],
+      "ground_planes": [],
+      "islands": 573,
+      "minimum_drill_land_um": null,
+      "minimum_gap_um": 431.005481,
+      "missing": [],
+      "nets": 189,
+      "opens": 287,
+      "pairs_passed": 921,
+      "passes": true,
+      "rail_length_mm": 0.7571067811865483,
+      "reference": {
+        "In1": {
+          "fixed_tracks": 5123,
+          "losses": [],
+          "new_uncovered_um2": {},
+          "plane_loss_mm2": 0.0
+        },
+        "In4": {
+          "fixed_tracks": 3068,
+          "losses": [],
+          "new_uncovered_um2": {
+            "11897d1b-f1ed-5b80-88c5-7302971f6941": 0.0,
+            "afe6adb2-5b3d-5236-82c6-13b7d8f67690": 0.0
+          },
+          "plane_loss_mm2": 0.0
+        }
+      },
+      "retained": 123,
+      "sha256": "1f3dd78f742f9e7fa583ebf8f65a009a70df914e739f18fd16c026f30c8dc65f",
+      "usb_passed": 4,
+      "via_spacing_mm": {}
+    }
+  }
+}
