@@ -1,0 +1,468 @@
+{
+  "parent": {
+    "markers_uuid_xy": 121,
+    "open_joins": 287,
+    "open_nets": 189,
+    "usb": {
+      "layout_sha256": "4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2",
+      "selector_sha256": "3b39cf42dd30dd5c18a20fcce554d182d98656b10774aeb05a910601d339f05f",
+      "shared_parent_sha256": "02a1533baeddff4eacdbcbc8b6e6ea209aa1dd280f7ff08d73bccf7d0e228c8d",
+      "changed_footprint_poses": [
+        "C1011",
+        "C1305",
+        "C1602",
+        "C1610",
+        "C1612",
+        "C1614",
+        "C1618",
+        "C1619",
+        "C1622",
+        "C1625",
+        "C1626",
+        "C1629",
+        "C1632",
+        "C1633",
+        "C1645",
+        "C1681",
+        "C1682",
+        "C1683",
+        "C415",
+        "C424",
+        "C433",
+        "C443",
+        "C454",
+        "C512",
+        "C514",
+        "C517",
+        "C8003",
+        "L501",
+        "R1503",
+        "R1507",
+        "R1602",
+        "R2011",
+        "R2103",
+        "R2104",
+        "R424",
+        "R507",
+        "R508",
+        "R509",
+        "R514",
+        "R521",
+        "R524",
+        "R525",
+        "R526",
+        "R527",
+        "R528",
+        "TP11",
+        "U22",
+        "U23",
+        "U26"
+      ],
+      "validated_layout_pairs": 921,
+      "validated_selector_pairs": 4,
+      "remaining_minimum_joins": 287,
+      "introduced_drc": [],
+      "scope": "Reloaded temporary combined PCB; source boards retained."
+    }
+  },
+  "full_span_dry": {
+    "scl-B": {
+      "result": "no_path",
+      "src": 10,
+      "dst": 2002
+    },
+    "scl-In2": {
+      "result": "no_path",
+      "src": 10,
+      "dst": 2002
+    },
+    "scl-In3": {
+      "result": "no_path",
+      "src": 10,
+      "dst": 2002
+    },
+    "sda-B": {
+      "result": "no_path",
+      "src": 10,
+      "dst": 1990
+    },
+    "sda-In2": {
+      "result": "no_path",
+      "src": 10,
+      "dst": 1990
+    },
+    "sda-In3": {
+      "result": "no_path",
+      "src": 10,
+      "dst": 1990
+    }
+  },
+  "intermediate_dry": {
+    "R417.2": {
+      "prima-PTH": {
+        "sites": 0,
+        "reachable": false,
+        "endpoint_xy": null,
+        "via_xy": [],
+        "cost": null
+      },
+      "In2": {
+        "sites": 141,
+        "reachable": true,
+        "endpoint_xy": [
+          70.0,
+          27.725
+        ],
+        "via_xy": [
+          [
+            74.9,
+            32.3
+          ]
+        ],
+        "cost": 8.693
+      },
+      "In3": {
+        "sites": 159,
+        "reachable": false,
+        "endpoint_xy": null,
+        "via_xy": [],
+        "cost": null
+      },
+      "B": {
+        "sites": 122,
+        "reachable": false,
+        "endpoint_xy": null,
+        "via_xy": [],
+        "cost": null
+      }
+    },
+    "R416.2": {
+      "prima-PTH": {
+        "sites": 0,
+        "reachable": false,
+        "endpoint_xy": null,
+        "via_xy": [],
+        "cost": null
+      },
+      "In2": {
+        "sites": 141,
+        "reachable": true,
+        "endpoint_xy": [
+          70.0,
+          27.725
+        ],
+        "via_xy": [
+          [
+            77.375,
+            30.05
+          ]
+        ],
+        "cost": 10.113
+      },
+      "In3": {
+        "sites": 159,
+        "reachable": false,
+        "endpoint_xy": null,
+        "via_xy": [],
+        "cost": null
+      },
+      "B": {
+        "sites": 122,
+        "reachable": false,
+        "endpoint_xy": null,
+        "via_xy": [],
+        "cost": null
+      }
+    }
+  },
+  "passive_back_dry": {
+    "sda": {
+      "result": "no_path",
+      "src": 873,
+      "dst": 660
+    },
+    "scl": {
+      "result": "no_path",
+      "src": 771,
+      "dst": 729
+    }
+  },
+  "passive_front_delta": {
+    "sda": {
+      "removed": "4933eb36-47e5-4a66-bb57-733f014054f3",
+      "added": [
+        "04f6ead1-b78a-42c0-a557-972edec179fd",
+        "1cc4c82c-87d0-46d5-9130-fc5dd323170d",
+        "2dde4769-347b-4e5e-8be2-477c0d2c35e8",
+        "34af39da-f1e7-4f32-95b6-4bc60f4bb963",
+        "37c52bb5-65e9-436c-83dc-5955f321abe9",
+        "66c3207e-ad8f-40e2-a092-d62628e5b74c",
+        "6a497f7f-0552-428e-bfed-2ffa5e8fafce",
+        "77128a21-4b4b-4138-8737-bb4092cbbaaf",
+        "9fe08dc3-b083-48f6-a5a3-fda6e1e4b8f2",
+        "b3175bd9-d5ac-4eca-96a1-1ddd5daed7e4",
+        "cfd449e1-e7df-4fb2-878d-7079b88be713",
+        "d6a7c8de-56f2-4c4a-afa8-1375d65ac32d",
+        "e66caa93-ba05-49c6-bd8a-2f8ab9f8e0bb",
+        "e697b559-b472-43b6-84de-85ba4937eccd",
+        "f4e4a179-edab-4294-a3cd-240812a66fbe"
+      ],
+      "route": {
+        "result": "path",
+        "net": "I2C0_SDA",
+        "a": "R415.1",
+        "b": "R417.2",
+        "width": 0.2,
+        "clearance": 0.2,
+        "lpddr_clearance": 0.2,
+        "guard": 0.7,
+        "grid": 0.025,
+        "cost": 3.244,
+        "length_mm": 3.244,
+        "vias": [],
+        "segments": [
+          [
+            "F.Cu",
+            [
+              74.815,
+              32.725
+            ],
+            [
+              75.165,
+              32.375
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              75.165,
+              32.375
+            ],
+            [
+              75.865,
+              32.375
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              75.865,
+              32.375
+            ],
+            [
+              76.015,
+              32.525
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              76.015,
+              32.525
+            ],
+            [
+              76.015,
+              32.55
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              76.015,
+              32.55
+            ],
+            [
+              76.04,
+              32.575
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              76.04,
+              32.575
+            ],
+            [
+              76.04,
+              32.6
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              76.04,
+              32.6
+            ],
+            [
+              76.065,
+              32.625
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              76.065,
+              32.625
+            ],
+            [
+              76.065,
+              32.675
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              76.065,
+              32.675
+            ],
+            [
+              76.09,
+              32.7
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              76.09,
+              32.7
+            ],
+            [
+              76.09,
+              33.375
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              76.09,
+              33.375
+            ],
+            [
+              76.115,
+              33.4
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              76.115,
+              33.4
+            ],
+            [
+              76.115,
+              33.45
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              76.115,
+              33.45
+            ],
+            [
+              76.14,
+              33.475
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              76.14,
+              33.475
+            ],
+            [
+              76.14,
+              33.85
+            ]
+          ],
+          [
+            "F.Cu",
+            [
+              76.14,
+              33.85
+            ],
+            [
+              75.815,
+              34.175
+            ]
+          ]
+        ]
+      },
+      "sha256": "9dcaa89a0fc02219bd3781999c5f0207c5d80f998849dfccbfdc3d2a9cc0d8b8",
+      "zone_records_identical": 7,
+      "drc_signatures": 121,
+      "open_joins": 287,
+      "open_nets": 189,
+      "layout_pairs": 921,
+      "usb": {
+        "layout_sha256": "9dcaa89a0fc02219bd3781999c5f0207c5d80f998849dfccbfdc3d2a9cc0d8b8",
+        "selector_sha256": "3b39cf42dd30dd5c18a20fcce554d182d98656b10774aeb05a910601d339f05f",
+        "shared_parent_sha256": "02a1533baeddff4eacdbcbc8b6e6ea209aa1dd280f7ff08d73bccf7d0e228c8d",
+        "changed_footprint_poses": [
+          "C1011",
+          "C1305",
+          "C1602",
+          "C1610",
+          "C1612",
+          "C1614",
+          "C1618",
+          "C1619",
+          "C1622",
+          "C1625",
+          "C1626",
+          "C1629",
+          "C1632",
+          "C1633",
+          "C1645",
+          "C1681",
+          "C1682",
+          "C1683",
+          "C415",
+          "C424",
+          "C433",
+          "C443",
+          "C454",
+          "C512",
+          "C514",
+          "C517",
+          "C8003",
+          "L501",
+          "R1503",
+          "R1507",
+          "R1602",
+          "R2011",
+          "R2103",
+          "R2104",
+          "R424",
+          "R507",
+          "R508",
+          "R509",
+          "R514",
+          "R521",
+          "R524",
+          "R525",
+          "R526",
+          "R527",
+          "R528",
+          "TP11",
+          "U22",
+          "U23",
+          "U26"
+        ],
+        "validated_layout_pairs": 921,
+        "validated_selector_pairs": 4,
+        "remaining_minimum_joins": 287,
+        "introduced_drc": [],
+        "scope": "Reloaded temporary combined PCB; source boards retained."
+      }
+    },
+    "scl": {
+      "route": {
+        "result": "no_path",
+        "src": 771,
+        "dst": 729
+      },
+      "pcb_delta": null
+    }
+  }
+}
