@@ -1,0 +1,8 @@
+SOSPESO  
+UART U1.Y26/Y25 ↔ J3.25/26 e I²C U10.B1/A3 senza accessi PTH a 0,20 mm. Refill, reload, DRC e USB verificati. Zero chiusure in copia e zero adottate.
+
+- **UART.** Sul padre CMD/CLK ha zero piste e vie dedicate da rimuovere. Le alternative individuate coinvolgono GND, SPI e +5V_ADDON e richiedono finestre di ripristino oltre il perimetro disponibile. La prova A/B di rimozione si è fermata a quel controllo. Zero oggetti rimossi, connessioni interrotte o ripristinate e ore di posa CAD. [Rapporto con classificazione dei gruppi, UUID, XY e margini](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-peripherals/hardware/phoenix-g1/migration-rk3562/review/section-peripherals/uart/server-solo-a.md)
+- **Replay.** Il padre ricaricato è identico byte per byte, con sette zone e 899 gruppi fisici conservati. Il combinato di controllo USB conserva 121 firme DRC e verifica 921 coppie pregresse più quattro USB. Il saldo è **287 aperture su 189 reti** sia in copia sia sul PCB adottato. [Script di riproduzione](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-peripherals/hardware/phoenix-g1/migration-rk3562/review/section-peripherals/uart/replay-server.sh)
+- **MEMORY.** La sezione risulta sospesa. La consegna separata già registrata riporta 286 aperture per F3 senza via U3 e 285 per il combinato F3+U3. Il margine foro–G3 di F3 è 15,389 µm sopra il minimo CAD. In questa sessione ho verificato la distinzione nella consegna.
+
+Le evidenze restano locali in `review/`. PCB condiviso, registro e lock sono rimasti intatti. Nessun commit o push.
