@@ -1,6 +1,8 @@
 # SECTION-PERIPHERALS — Sospeso
 
-Nel lotto server J3.26, la dorsale +5V_ADDON ripristina i dieci pad. Il lancio RX perde riferimento sotto GPIO0 su In2. [Prova, combinato con USB e classificazione aggiornata](j3-rx/README.md)
+La prova a centro fisso sulla PTH EXP_GPIO0 recupera 20.933,406 µm² di riferimento In1 sul coupon RX. J3.26 raggiunge la corona su B.Cu e U1.Y25 resta aperto. Saldo su copia e adottato 0. [Combinato, CAM e replay](gpio0-pth/README.md)
+
+Nel precedente lotto J3.26 la riposa della dorsale +5V_ADDON aveva ripristinato i dieci pad. Il lancio RX aveva ridotto il riferimento sotto GPIO0 su In2. [Prova, combinato con USB e classificazione aggiornata](j3-rx/README.md)
 
 La sezione resta senza chiusure ammissibili. Il saldo del checkpoint C1612/R1503 è di 287 aperture su 189 reti. Il subentro sequenziale delegato da codex-root è registrato su hardware in `a835f79a`. Il worktree storico era assente e il branch IO era a `13232d7f`. I lock e la storia di IO sono conservati. Il PCB e le regole del progetto sono intatti.
 
