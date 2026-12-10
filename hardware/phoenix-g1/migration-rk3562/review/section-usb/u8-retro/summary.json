@@ -1,0 +1,2723 @@
+{
+  "c1612-r1503": {
+    "drc": 121,
+    "islands": 572,
+    "nets": 189,
+    "open": 287,
+    "previous": 921,
+    "selector": {
+      "pairs": [
+        [
+          "U14.2",
+          "R1104.2"
+        ],
+        [
+          "U14.2",
+          "R1105.2"
+        ],
+        [
+          "U6.26",
+          "R1104.1"
+        ],
+        [
+          "U14.3",
+          "R1105.1"
+        ]
+      ],
+      "previous": 921,
+      "sha256": "929369b6c5b24b1407d3b64fd0a10f39ab2e842b921ded2d177351e6e7a82cb9"
+    },
+    "sha256": "4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2"
+  },
+  "combined": {
+    "cam": {
+      "clearance_um": 200.0,
+      "courtyards": {
+        "C603": {
+          "bounds_mm": [
+            [
+              9.565,
+              22.207893
+            ],
+            [
+              10.535,
+              24.077893
+            ]
+          ],
+          "inside": true,
+          "missing_back_courtyards": [],
+          "nearest_mm": [
+            0.09,
+            "C604"
+          ],
+          "polygon_bbox_mm": [
+            [
+              9.545,
+              22.187893
+            ],
+            [
+              10.555,
+              24.097893
+            ]
+          ]
+        },
+        "C604": {
+          "bounds_mm": [
+            [
+              10.565,
+              22.415
+            ],
+            [
+              11.535,
+              24.285
+            ]
+          ],
+          "inside": true,
+          "missing_back_courtyards": [],
+          "nearest_mm": [
+            0.09,
+            "C603"
+          ],
+          "polygon_bbox_mm": [
+            [
+              10.545,
+              22.395
+            ],
+            [
+              11.555,
+              24.305
+            ]
+          ]
+        },
+        "U8": {
+          "bounds_mm": [
+            [
+              9.645,
+              24.78
+            ],
+            [
+              12.455,
+              26.995
+            ]
+          ],
+          "inside": true,
+          "missing_back_courtyards": [],
+          "nearest_mm": [
+            0.78,
+            "C604"
+          ],
+          "polygon_bbox_mm": [
+            [
+              9.625,
+              24.985
+            ],
+            [
+              12.475,
+              27.015
+            ]
+          ]
+        }
+      },
+      "hole_land_um": 391.636298,
+      "land_checks": {
+        "C603.1": {
+          "gap_um": 302.073156,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.2,
+                -23.1
+              ],
+              [
+                9.2,
+                -23.1
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 452.073156,
+            "kind": "PTH"
+          },
+          "net": "MUX_TX2_P",
+          "uuid": "885865ae-5cc0-4813-85d8-678fecf78105",
+          "xy_mm": [
+            10.05,
+            22.662893
+          ]
+        },
+        "C603.2": {
+          "gap_um": 340.389037,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.2,
+                -23.1
+              ],
+              [
+                9.2,
+                -23.1
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 490.389037,
+            "kind": "PTH"
+          },
+          "net": "USB_TX2_P",
+          "uuid": "51d8d8b2-7080-4a21-899d-a837dfe85776",
+          "xy_mm": [
+            10.05,
+            23.622893
+          ]
+        },
+        "C604.1": {
+          "gap_um": 380.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.2,
+                -23.1
+              ],
+              [
+                9.2,
+                -23.1
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 1392.408987,
+            "kind": "PTH"
+          },
+          "net": "MUX_TX2_N",
+          "uuid": "ff54aba0-2f93-4c99-bcb6-b83b95bdadb0",
+          "xy_mm": [
+            11.05,
+            22.87
+          ]
+        },
+        "C604.2": {
+          "gap_um": 380.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 590.0,
+            "kind": "PTH"
+          },
+          "net": "USB_TX2_N",
+          "uuid": "32212504-dd6e-497e-ae16-e205cebb2fb6",
+          "xy_mm": [
+            11.05,
+            23.83
+          ]
+        },
+        "U8.1": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.25,
+                -25.0
+              ],
+              [
+                9.25,
+                -25.0
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 618.63922,
+            "kind": "PTH"
+          },
+          "net": "USB_TX2_P",
+          "uuid": "316c6c48-6094-458c-ac00-2f05c0c05f15",
+          "xy_mm": [
+            10.05,
+            25.6
+          ]
+        },
+        "U8.10": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 1109.837282,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "999e0b33-8ea3-44e2-b86d-1016619d84ea",
+          "xy_mm": [
+            10.05,
+            26.4
+          ]
+        },
+        "U8.2": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 655.186235,
+            "kind": "PTH"
+          },
+          "net": "USB_TX2_N",
+          "uuid": "b3fce925-b12b-4351-942c-032358437964",
+          "xy_mm": [
+            10.55,
+            25.6
+          ]
+        },
+        "U8.3": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.25,
+                -25.0
+              ],
+              [
+                9.25,
+                -25.0
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 1481.197796,
+            "kind": "PTH"
+          },
+          "net": "GND",
+          "uuid": "4886a824-0a31-4cc1-ba87-be0e1a153e37",
+          "xy_mm": [
+            11.05,
+            25.6
+          ]
+        },
+        "U8.4": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 474.722759,
+            "kind": "PTH"
+          },
+          "net": "USB_RX2_P",
+          "uuid": "146d7e1c-269a-42f3-b3f7-5b5ddd4e44a7",
+          "xy_mm": [
+            11.55,
+            25.6
+          ]
+        },
+        "U8.5": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 811.211419,
+            "kind": "PTH"
+          },
+          "net": "USB_RX2_N",
+          "uuid": "75a08457-89f4-4cdd-a8c4-22182f6abb37",
+          "xy_mm": [
+            12.05,
+            25.6
+          ]
+        },
+        "U8.6": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 719.576873,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "cf334504-e32a-4c75-8fe3-a48e22afb3f7",
+          "xy_mm": [
+            12.05,
+            26.4
+          ]
+        },
+        "U8.7": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 391.636298,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "f325f2bc-59a0-47ec-997c-84a5596a052a",
+          "xy_mm": [
+            11.55,
+            26.4
+          ]
+        },
+        "U8.8": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.25,
+                -25.0
+              ],
+              [
+                9.25,
+                -25.0
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 1801.616317,
+            "kind": "PTH"
+          },
+          "net": "GND",
+          "uuid": "5ca94d6f-3aa4-4d7d-863b-60478da122cf",
+          "xy_mm": [
+            11.05,
+            26.4
+          ]
+        },
+        "U8.9": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 670.523361,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "8307679f-7472-491c-b18c-9d9f78889be0",
+          "xy_mm": [
+            10.55,
+            26.4
+          ]
+        }
+      },
+      "length_mm": {
+        "g3": 0.8139410298049853,
+        "g8": 0.7720103626247513,
+        "n": 1.9771067811865475,
+        "p": 1.977107
+      },
+      "passes": true,
+      "planes": {
+        "c1612-r1503": {
+          "In1": {
+            "fixed_tracks": 5113,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {}
+          },
+          "In4": {
+            "fixed_tracks": 3065,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {
+              "2dadf180-f1e2-51b0-94e0-ca550e6bedf4": 0.0,
+              "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c": 0.0,
+              "4fae7e37-00d3-54f4-9dec-1b48f24b3add": 0.0,
+              "591e3915-dbe3-5e05-aacb-72723dfbdc37": 0.0,
+              "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc": 0.0
+            }
+          }
+        },
+        "control": {
+          "In1": {
+            "fixed_tracks": 5113,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {}
+          },
+          "In4": {
+            "fixed_tracks": 3065,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {
+              "2dadf180-f1e2-51b0-94e0-ca550e6bedf4": 0.0,
+              "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c": 0.0,
+              "4fae7e37-00d3-54f4-9dec-1b48f24b3add": 0.0,
+              "591e3915-dbe3-5e05-aacb-72723dfbdc37": 0.0,
+              "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc": 0.0
+            }
+          }
+        }
+      },
+      "removed_PTH": [
+        [
+          "0.200",
+          "X10.59Y-27.15"
+        ],
+        [
+          "0.200",
+          "X9.91Y-27.15"
+        ]
+      ],
+      "skew_mm": 2.1881345246832495e-07,
+      "trace_holes": {
+        "2dadf180-f1e2-51b0-94e0-ca550e6bedf4": {
+          "axis_gerber_mm": [
+            [
+              11.2,
+              -24.8
+            ],
+            [
+              11.2,
+              -24.8
+            ]
+          ],
+          "gap_um": 591.959595
+        },
+        "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c": {
+          "axis_gerber_mm": [
+            [
+              11.2,
+              -24.8
+            ],
+            [
+              11.2,
+              -24.8
+            ]
+          ],
+          "gap_um": 450.0
+        },
+        "4fae7e37-00d3-54f4-9dec-1b48f24b3add": {
+          "axis_gerber_mm": [
+            [
+              11.27,
+              -27.14
+            ],
+            [
+              11.27,
+              -27.14
+            ]
+          ],
+          "gap_um": 1355.634919
+        },
+        "591e3915-dbe3-5e05-aacb-72723dfbdc37": {
+          "axis_gerber_mm": [
+            [
+              11.2,
+              -24.8
+            ],
+            [
+              11.2,
+              -24.8
+            ]
+          ],
+          "gap_um": 1407.015868
+        },
+        "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc": {
+          "axis_gerber_mm": [
+            [
+              9.25,
+              -25.0
+            ],
+            [
+              9.25,
+              -25.0
+            ]
+          ],
+          "gap_um": 550.0
+        }
+      },
+      "track_clearances": {
+        "2dadf180-f1e2-51b0-94e0-ca550e6bedf4": {
+          "foreign_net": "USB_TX2_P",
+          "gap_um": 300.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              10.05,
+              -25.6
+            ],
+            [
+              10.05,
+              -23.622893
+            ]
+          ]
+        },
+        "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c": {
+          "foreign_net": "GND",
+          "gap_um": 200.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              10.850000000000001,
+              -25.8825
+            ],
+            [
+              11.25,
+              -25.8825
+            ],
+            [
+              11.25,
+              -25.317500000000003
+            ],
+            [
+              10.850000000000001,
+              -25.317500000000003
+            ]
+          ]
+        },
+        "4fae7e37-00d3-54f4-9dec-1b48f24b3add": {
+          "foreign_net": "USB_RX2_P",
+          "gap_um": 241.087364,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              11.450000000000001,
+              -25.8825
+            ],
+            [
+              11.65,
+              -25.8825
+            ],
+            [
+              11.65,
+              -25.317500000000003
+            ],
+            [
+              11.450000000000001,
+              -25.317500000000003
+            ]
+          ]
+        },
+        "591e3915-dbe3-5e05-aacb-72723dfbdc37": {
+          "foreign_net": "N/C",
+          "gap_um": 202.910442,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              11.450000000000001,
+              -26.682499999999997
+            ],
+            [
+              11.65,
+              -26.682499999999997
+            ],
+            [
+              11.65,
+              -26.1175
+            ],
+            [
+              11.450000000000001,
+              -26.1175
+            ]
+          ]
+        },
+        "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc": {
+          "foreign_net": "USB_TX2_N",
+          "gap_um": 300.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              10.55,
+              -24.33
+            ],
+            [
+              11.05,
+              -23.83
+            ]
+          ]
+        }
+      },
+      "tracks": {
+        "g3": [
+          "4fae7e37-00d3-54f4-9dec-1b48f24b3add"
+        ],
+        "g8": [
+          "591e3915-dbe3-5e05-aacb-72723dfbdc37"
+        ],
+        "n": [
+          "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c",
+          "2dadf180-f1e2-51b0-94e0-ca550e6bedf4"
+        ],
+        "p": [
+          "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc"
+        ]
+      },
+      "unchanged_NPTH": true
+    },
+    "drc": 121,
+    "islands": 570,
+    "nets": 189,
+    "open": 285,
+    "previous": 921,
+    "selector": {
+      "pairs": [
+        [
+          "U14.2",
+          "R1104.2"
+        ],
+        [
+          "U14.2",
+          "R1105.2"
+        ],
+        [
+          "U6.26",
+          "R1104.1"
+        ],
+        [
+          "U14.3",
+          "R1105.1"
+        ]
+      ],
+      "previous": 921,
+      "sha256": "b4a927ca173923ca887740c8974702ce2c065e4c0aeed4b63ad29a746dfb8f7c"
+    },
+    "sha256": "459abe1529c811790326d10a6a9af3f67dd7ab84e4767f658052e3ab4c1fbed1"
+  },
+  "control": {
+    "drc": 121,
+    "islands": 570,
+    "nets": 189,
+    "open": 285,
+    "previous": 921,
+    "selector": {
+      "pairs": [
+        [
+          "U14.2",
+          "R1104.2"
+        ],
+        [
+          "U14.2",
+          "R1105.2"
+        ],
+        [
+          "U6.26",
+          "R1104.1"
+        ],
+        [
+          "U14.3",
+          "R1105.1"
+        ]
+      ],
+      "previous": 921,
+      "sha256": "9e9a5d68ecd76892235eb4770e2089c9ea9fc8949035fd7fba32f13a492430ff"
+    },
+    "sha256": "18c89cc409c6cf5d02a89073aeed2dcec816f11092366afbb20e9b23c38d3e27"
+  },
+  "cut": {
+    "drc": 121,
+    "islands": 574,
+    "nets": 189,
+    "open": 289,
+    "previous": 921,
+    "selector": {
+      "pairs": [
+        [
+          "U14.2",
+          "R1104.2"
+        ],
+        [
+          "U14.2",
+          "R1105.2"
+        ],
+        [
+          "U6.26",
+          "R1104.1"
+        ],
+        [
+          "U14.3",
+          "R1105.1"
+        ]
+      ],
+      "previous": 921,
+      "sha256": "9654406c797e479c8a641a2e1904112191efc325613f19555ec7ad050354c8f4"
+    },
+    "sha256": "2be156c411b81c78c8d5ed97b2fc75e64d0bf9a71bc62bd0ebb221d5a293bfff"
+  },
+  "inverse": {
+    "drc": 121,
+    "islands": 570,
+    "nets": 189,
+    "open": 285,
+    "previous": 921,
+    "selector": {
+      "pairs": [
+        [
+          "U14.2",
+          "R1104.2"
+        ],
+        [
+          "U14.2",
+          "R1105.2"
+        ],
+        [
+          "U6.26",
+          "R1104.1"
+        ],
+        [
+          "U14.3",
+          "R1105.1"
+        ]
+      ],
+      "previous": 921,
+      "sha256": "9e9a5d68ecd76892235eb4770e2089c9ea9fc8949035fd7fba32f13a492430ff"
+    },
+    "sha256": "18c89cc409c6cf5d02a89073aeed2dcec816f11092366afbb20e9b23c38d3e27"
+  },
+  "n": {
+    "cam": {
+      "clearance_um": 200.0,
+      "courtyards": {
+        "C604": {
+          "bounds_mm": [
+            [
+              10.565,
+              22.415
+            ],
+            [
+              11.535,
+              24.285
+            ]
+          ],
+          "inside": true,
+          "missing_back_courtyards": [],
+          "nearest_mm": [
+            0.78,
+            "U8"
+          ],
+          "polygon_bbox_mm": [
+            [
+              10.545,
+              22.395
+            ],
+            [
+              11.555,
+              24.305
+            ]
+          ]
+        },
+        "U8": {
+          "bounds_mm": [
+            [
+              9.645,
+              24.78
+            ],
+            [
+              12.455,
+              26.995
+            ]
+          ],
+          "inside": true,
+          "missing_back_courtyards": [],
+          "nearest_mm": [
+            0.78,
+            "C604"
+          ],
+          "polygon_bbox_mm": [
+            [
+              9.625,
+              24.985
+            ],
+            [
+              12.475,
+              27.015
+            ]
+          ]
+        }
+      },
+      "hole_land_um": 391.636298,
+      "land_checks": {
+        "C604.1": {
+          "gap_um": 400.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.2,
+                -23.1
+              ],
+              [
+                9.2,
+                -23.1
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 1392.408987,
+            "kind": "PTH"
+          },
+          "net": "MUX_TX2_N",
+          "uuid": "ff54aba0-2f93-4c99-bcb6-b83b95bdadb0",
+          "xy_mm": [
+            11.05,
+            22.87
+          ]
+        },
+        "C604.2": {
+          "gap_um": 400.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 590.0,
+            "kind": "PTH"
+          },
+          "net": "USB_TX2_N",
+          "uuid": "32212504-dd6e-497e-ae16-e205cebb2fb6",
+          "xy_mm": [
+            11.05,
+            23.83
+          ]
+        },
+        "U8.1": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.25,
+                -25.0
+              ],
+              [
+                9.25,
+                -25.0
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 618.63922,
+            "kind": "PTH"
+          },
+          "net": "USB_TX2_P",
+          "uuid": "316c6c48-6094-458c-ac00-2f05c0c05f15",
+          "xy_mm": [
+            10.05,
+            25.6
+          ]
+        },
+        "U8.10": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 1109.837282,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "999e0b33-8ea3-44e2-b86d-1016619d84ea",
+          "xy_mm": [
+            10.05,
+            26.4
+          ]
+        },
+        "U8.2": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 655.186235,
+            "kind": "PTH"
+          },
+          "net": "USB_TX2_N",
+          "uuid": "b3fce925-b12b-4351-942c-032358437964",
+          "xy_mm": [
+            10.55,
+            25.6
+          ]
+        },
+        "U8.3": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.25,
+                -25.0
+              ],
+              [
+                9.25,
+                -25.0
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 1481.197796,
+            "kind": "PTH"
+          },
+          "net": "GND",
+          "uuid": "4886a824-0a31-4cc1-ba87-be0e1a153e37",
+          "xy_mm": [
+            11.05,
+            25.6
+          ]
+        },
+        "U8.4": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 474.722759,
+            "kind": "PTH"
+          },
+          "net": "USB_RX2_P",
+          "uuid": "146d7e1c-269a-42f3-b3f7-5b5ddd4e44a7",
+          "xy_mm": [
+            11.55,
+            25.6
+          ]
+        },
+        "U8.5": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 811.211419,
+            "kind": "PTH"
+          },
+          "net": "USB_RX2_N",
+          "uuid": "75a08457-89f4-4cdd-a8c4-22182f6abb37",
+          "xy_mm": [
+            12.05,
+            25.6
+          ]
+        },
+        "U8.6": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 719.576873,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "cf334504-e32a-4c75-8fe3-a48e22afb3f7",
+          "xy_mm": [
+            12.05,
+            26.4
+          ]
+        },
+        "U8.7": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 391.636298,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "f325f2bc-59a0-47ec-997c-84a5596a052a",
+          "xy_mm": [
+            11.55,
+            26.4
+          ]
+        },
+        "U8.8": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.25,
+                -25.0
+              ],
+              [
+                9.25,
+                -25.0
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 1801.616317,
+            "kind": "PTH"
+          },
+          "net": "GND",
+          "uuid": "5ca94d6f-3aa4-4d7d-863b-60478da122cf",
+          "xy_mm": [
+            11.05,
+            26.4
+          ]
+        },
+        "U8.9": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 670.523361,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "8307679f-7472-491c-b18c-9d9f78889be0",
+          "xy_mm": [
+            10.55,
+            26.4
+          ]
+        }
+      },
+      "length_mm": {
+        "g3": 0.8139410298049853,
+        "g8": 0.7720103626247513,
+        "n": 1.9771067811865475
+      },
+      "passes": true,
+      "planes": {
+        "c1612-r1503": {
+          "In1": {
+            "fixed_tracks": 5113,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {}
+          },
+          "In4": {
+            "fixed_tracks": 3065,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {
+              "2dadf180-f1e2-51b0-94e0-ca550e6bedf4": 0.0,
+              "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c": 0.0,
+              "4fae7e37-00d3-54f4-9dec-1b48f24b3add": 0.0,
+              "591e3915-dbe3-5e05-aacb-72723dfbdc37": 0.0
+            }
+          }
+        },
+        "control": {
+          "In1": {
+            "fixed_tracks": 5113,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {}
+          },
+          "In4": {
+            "fixed_tracks": 3065,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {
+              "2dadf180-f1e2-51b0-94e0-ca550e6bedf4": 0.0,
+              "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c": 0.0,
+              "4fae7e37-00d3-54f4-9dec-1b48f24b3add": 0.0,
+              "591e3915-dbe3-5e05-aacb-72723dfbdc37": 0.0
+            }
+          }
+        }
+      },
+      "removed_PTH": [
+        [
+          "0.200",
+          "X10.59Y-27.15"
+        ],
+        [
+          "0.200",
+          "X9.91Y-27.15"
+        ]
+      ],
+      "skew_mm": 0.0,
+      "trace_holes": {
+        "2dadf180-f1e2-51b0-94e0-ca550e6bedf4": {
+          "axis_gerber_mm": [
+            [
+              11.2,
+              -24.8
+            ],
+            [
+              11.2,
+              -24.8
+            ]
+          ],
+          "gap_um": 591.959595
+        },
+        "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c": {
+          "axis_gerber_mm": [
+            [
+              11.2,
+              -24.8
+            ],
+            [
+              11.2,
+              -24.8
+            ]
+          ],
+          "gap_um": 450.0
+        },
+        "4fae7e37-00d3-54f4-9dec-1b48f24b3add": {
+          "axis_gerber_mm": [
+            [
+              11.27,
+              -27.14
+            ],
+            [
+              11.27,
+              -27.14
+            ]
+          ],
+          "gap_um": 1355.634919
+        },
+        "591e3915-dbe3-5e05-aacb-72723dfbdc37": {
+          "axis_gerber_mm": [
+            [
+              11.2,
+              -24.8
+            ],
+            [
+              11.2,
+              -24.8
+            ]
+          ],
+          "gap_um": 1407.015868
+        }
+      },
+      "track_clearances": {
+        "2dadf180-f1e2-51b0-94e0-ca550e6bedf4": {
+          "foreign_net": "GND",
+          "gap_um": 466.959595,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              11.2,
+              -24.8
+            ]
+          ]
+        },
+        "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c": {
+          "foreign_net": "GND",
+          "gap_um": 200.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              10.850000000000001,
+              -25.8825
+            ],
+            [
+              11.25,
+              -25.8825
+            ],
+            [
+              11.25,
+              -25.317500000000003
+            ],
+            [
+              10.850000000000001,
+              -25.317500000000003
+            ]
+          ]
+        },
+        "4fae7e37-00d3-54f4-9dec-1b48f24b3add": {
+          "foreign_net": "USB_RX2_P",
+          "gap_um": 241.087364,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              11.450000000000001,
+              -25.8825
+            ],
+            [
+              11.65,
+              -25.8825
+            ],
+            [
+              11.65,
+              -25.317500000000003
+            ],
+            [
+              11.450000000000001,
+              -25.317500000000003
+            ]
+          ]
+        },
+        "591e3915-dbe3-5e05-aacb-72723dfbdc37": {
+          "foreign_net": "N/C",
+          "gap_um": 202.910442,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              11.450000000000001,
+              -26.682499999999997
+            ],
+            [
+              11.65,
+              -26.682499999999997
+            ],
+            [
+              11.65,
+              -26.1175
+            ],
+            [
+              11.450000000000001,
+              -26.1175
+            ]
+          ]
+        }
+      },
+      "tracks": {
+        "g3": [
+          "4fae7e37-00d3-54f4-9dec-1b48f24b3add"
+        ],
+        "g8": [
+          "591e3915-dbe3-5e05-aacb-72723dfbdc37"
+        ],
+        "n": [
+          "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c",
+          "2dadf180-f1e2-51b0-94e0-ca550e6bedf4"
+        ]
+      },
+      "unchanged_NPTH": true
+    },
+    "drc": 121,
+    "islands": 571,
+    "nets": 189,
+    "open": 286,
+    "previous": 921,
+    "selector": {
+      "pairs": [
+        [
+          "U14.2",
+          "R1104.2"
+        ],
+        [
+          "U14.2",
+          "R1105.2"
+        ],
+        [
+          "U6.26",
+          "R1104.1"
+        ],
+        [
+          "U14.3",
+          "R1105.1"
+        ]
+      ],
+      "previous": 921,
+      "sha256": "484d0e50af5d037ffe62dec42040e45b826cf2955a5819906bb7308130245c09"
+    },
+    "sha256": "183fb6f5d84db2ae68901d0bdc9dcc307b8bd18cc5e32c291193d2b598f184f6"
+  },
+  "nominal": {
+    "cam": {
+      "clearance_um": 200.0,
+      "courtyards": {
+        "C603": {
+          "bounds_mm": [
+            [
+              9.565,
+              22.177893
+            ],
+            [
+              10.535,
+              24.047893
+            ]
+          ],
+          "inside": false,
+          "missing_back_courtyards": [],
+          "nearest_mm": [
+            0.09,
+            "C604"
+          ],
+          "polygon_bbox_mm": [
+            [
+              9.545,
+              22.157893
+            ],
+            [
+              10.555,
+              24.067893
+            ]
+          ]
+        },
+        "C604": {
+          "bounds_mm": [
+            [
+              10.565,
+              22.385
+            ],
+            [
+              11.535,
+              24.255
+            ]
+          ],
+          "inside": true,
+          "missing_back_courtyards": [],
+          "nearest_mm": [
+            0.09,
+            "C603"
+          ],
+          "polygon_bbox_mm": [
+            [
+              10.545,
+              22.365
+            ],
+            [
+              11.555,
+              24.275
+            ]
+          ]
+        },
+        "U8": {
+          "bounds_mm": [
+            [
+              9.645,
+              24.78
+            ],
+            [
+              12.455,
+              26.995
+            ]
+          ],
+          "inside": true,
+          "missing_back_courtyards": [],
+          "nearest_mm": [
+            0.81,
+            "C604"
+          ],
+          "polygon_bbox_mm": [
+            [
+              9.625,
+              24.985
+            ],
+            [
+              12.475,
+              27.015
+            ]
+          ]
+        }
+      },
+      "hole_land_um": 391.636298,
+      "land_checks": {
+        "C603.1": {
+          "gap_um": 314.58531,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.2,
+                -23.1
+              ],
+              [
+                9.2,
+                -23.1
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 464.58531,
+            "kind": "PTH"
+          },
+          "net": "MUX_TX2_P",
+          "uuid": "885865ae-5cc0-4813-85d8-678fecf78105",
+          "xy_mm": [
+            10.05,
+            22.632893
+          ]
+        },
+        "C603.2": {
+          "gap_um": 326.115833,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.2,
+                -23.1
+              ],
+              [
+                9.2,
+                -23.1
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 476.115833,
+            "kind": "PTH"
+          },
+          "net": "USB_TX2_P",
+          "uuid": "51d8d8b2-7080-4a21-899d-a837dfe85776",
+          "xy_mm": [
+            10.05,
+            23.592893
+          ]
+        },
+        "C604.1": {
+          "gap_um": 380.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.2,
+                -23.1
+              ],
+              [
+                9.2,
+                -23.1
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 1394.280262,
+            "kind": "PTH"
+          },
+          "net": "MUX_TX2_N",
+          "uuid": "ff54aba0-2f93-4c99-bcb6-b83b95bdadb0",
+          "xy_mm": [
+            11.05,
+            22.84
+          ]
+        },
+        "C604.2": {
+          "gap_um": 380.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 620.0,
+            "kind": "PTH"
+          },
+          "net": "USB_TX2_N",
+          "uuid": "32212504-dd6e-497e-ae16-e205cebb2fb6",
+          "xy_mm": [
+            11.05,
+            23.8
+          ]
+        },
+        "U8.1": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.25,
+                -25.0
+              ],
+              [
+                9.25,
+                -25.0
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 618.63922,
+            "kind": "PTH"
+          },
+          "net": "USB_TX2_P",
+          "uuid": "316c6c48-6094-458c-ac00-2f05c0c05f15",
+          "xy_mm": [
+            10.05,
+            25.6
+          ]
+        },
+        "U8.10": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 1109.837282,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "999e0b33-8ea3-44e2-b86d-1016619d84ea",
+          "xy_mm": [
+            10.05,
+            26.4
+          ]
+        },
+        "U8.2": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 655.186235,
+            "kind": "PTH"
+          },
+          "net": "USB_TX2_N",
+          "uuid": "b3fce925-b12b-4351-942c-032358437964",
+          "xy_mm": [
+            10.55,
+            25.6
+          ]
+        },
+        "U8.3": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.25,
+                -25.0
+              ],
+              [
+                9.25,
+                -25.0
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 1481.197796,
+            "kind": "PTH"
+          },
+          "net": "GND",
+          "uuid": "4886a824-0a31-4cc1-ba87-be0e1a153e37",
+          "xy_mm": [
+            11.05,
+            25.6
+          ]
+        },
+        "U8.4": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 474.722759,
+            "kind": "PTH"
+          },
+          "net": "USB_RX2_P",
+          "uuid": "146d7e1c-269a-42f3-b3f7-5b5ddd4e44a7",
+          "xy_mm": [
+            11.55,
+            25.6
+          ]
+        },
+        "U8.5": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 811.211419,
+            "kind": "PTH"
+          },
+          "net": "USB_RX2_N",
+          "uuid": "75a08457-89f4-4cdd-a8c4-22182f6abb37",
+          "xy_mm": [
+            12.05,
+            25.6
+          ]
+        },
+        "U8.6": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 719.576873,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "cf334504-e32a-4c75-8fe3-a48e22afb3f7",
+          "xy_mm": [
+            12.05,
+            26.4
+          ]
+        },
+        "U8.7": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 391.636298,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "f325f2bc-59a0-47ec-997c-84a5596a052a",
+          "xy_mm": [
+            11.55,
+            26.4
+          ]
+        },
+        "U8.8": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.25,
+                -25.0
+              ],
+              [
+                9.25,
+                -25.0
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 1801.616317,
+            "kind": "PTH"
+          },
+          "net": "GND",
+          "uuid": "5ca94d6f-3aa4-4d7d-863b-60478da122cf",
+          "xy_mm": [
+            11.05,
+            26.4
+          ]
+        },
+        "U8.9": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 670.523361,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "8307679f-7472-491c-b18c-9d9f78889be0",
+          "xy_mm": [
+            10.55,
+            26.4
+          ]
+        }
+      },
+      "length_mm": {
+        "g3": 0.8139410298049853,
+        "g8": 0.7720103626247513,
+        "n": 2.0071067811865477,
+        "p": 2.007107
+      },
+      "passes": false,
+      "planes": {
+        "c1612-r1503": {
+          "In1": {
+            "fixed_tracks": 5113,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {}
+          },
+          "In4": {
+            "fixed_tracks": 3065,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {
+              "2dadf180-f1e2-51b0-94e0-ca550e6bedf4": 0.0,
+              "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c": 0.0,
+              "4fae7e37-00d3-54f4-9dec-1b48f24b3add": 0.0,
+              "591e3915-dbe3-5e05-aacb-72723dfbdc37": 0.0,
+              "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc": 0.0
+            }
+          }
+        },
+        "control": {
+          "In1": {
+            "fixed_tracks": 5113,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {}
+          },
+          "In4": {
+            "fixed_tracks": 3065,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {
+              "2dadf180-f1e2-51b0-94e0-ca550e6bedf4": 0.0,
+              "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c": 0.0,
+              "4fae7e37-00d3-54f4-9dec-1b48f24b3add": 0.0,
+              "591e3915-dbe3-5e05-aacb-72723dfbdc37": 0.0,
+              "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc": 0.0
+            }
+          }
+        }
+      },
+      "removed_PTH": [
+        [
+          "0.200",
+          "X10.59Y-27.15"
+        ],
+        [
+          "0.200",
+          "X9.91Y-27.15"
+        ]
+      ],
+      "skew_mm": 2.1881345224628035e-07,
+      "trace_holes": {
+        "2dadf180-f1e2-51b0-94e0-ca550e6bedf4": {
+          "axis_gerber_mm": [
+            [
+              11.2,
+              -24.8
+            ],
+            [
+              11.2,
+              -24.8
+            ]
+          ],
+          "gap_um": 613.172798
+        },
+        "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c": {
+          "axis_gerber_mm": [
+            [
+              11.2,
+              -24.8
+            ],
+            [
+              11.2,
+              -24.8
+            ]
+          ],
+          "gap_um": 450.0
+        },
+        "4fae7e37-00d3-54f4-9dec-1b48f24b3add": {
+          "axis_gerber_mm": [
+            [
+              11.27,
+              -27.14
+            ],
+            [
+              11.27,
+              -27.14
+            ]
+          ],
+          "gap_um": 1355.634919
+        },
+        "591e3915-dbe3-5e05-aacb-72723dfbdc37": {
+          "axis_gerber_mm": [
+            [
+              11.2,
+              -24.8
+            ],
+            [
+              11.2,
+              -24.8
+            ]
+          ],
+          "gap_um": 1407.015868
+        },
+        "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc": {
+          "axis_gerber_mm": [
+            [
+              9.25,
+              -25.0
+            ],
+            [
+              9.25,
+              -25.0
+            ]
+          ],
+          "gap_um": 550.0
+        }
+      },
+      "track_clearances": {
+        "2dadf180-f1e2-51b0-94e0-ca550e6bedf4": {
+          "foreign_net": "USB_TX2_P",
+          "gap_um": 300.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              10.05,
+              -25.6
+            ],
+            [
+              10.05,
+              -23.592893
+            ]
+          ]
+        },
+        "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c": {
+          "foreign_net": "GND",
+          "gap_um": 200.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              10.850000000000001,
+              -25.8825
+            ],
+            [
+              11.25,
+              -25.8825
+            ],
+            [
+              11.25,
+              -25.317500000000003
+            ],
+            [
+              10.850000000000001,
+              -25.317500000000003
+            ]
+          ]
+        },
+        "4fae7e37-00d3-54f4-9dec-1b48f24b3add": {
+          "foreign_net": "USB_RX2_P",
+          "gap_um": 241.087364,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              11.450000000000001,
+              -25.8825
+            ],
+            [
+              11.65,
+              -25.8825
+            ],
+            [
+              11.65,
+              -25.317500000000003
+            ],
+            [
+              11.450000000000001,
+              -25.317500000000003
+            ]
+          ]
+        },
+        "591e3915-dbe3-5e05-aacb-72723dfbdc37": {
+          "foreign_net": "N/C",
+          "gap_um": 202.910442,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              11.450000000000001,
+              -26.682499999999997
+            ],
+            [
+              11.65,
+              -26.682499999999997
+            ],
+            [
+              11.65,
+              -26.1175
+            ],
+            [
+              11.450000000000001,
+              -26.1175
+            ]
+          ]
+        },
+        "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc": {
+          "foreign_net": "USB_TX2_N",
+          "gap_um": 300.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              10.55,
+              -24.3
+            ],
+            [
+              11.05,
+              -23.8
+            ]
+          ]
+        }
+      },
+      "tracks": {
+        "g3": [
+          "4fae7e37-00d3-54f4-9dec-1b48f24b3add"
+        ],
+        "g8": [
+          "591e3915-dbe3-5e05-aacb-72723dfbdc37"
+        ],
+        "n": [
+          "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c",
+          "2dadf180-f1e2-51b0-94e0-ca550e6bedf4"
+        ],
+        "p": [
+          "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc"
+        ]
+      },
+      "unchanged_NPTH": true
+    },
+    "drc": 121,
+    "islands": 570,
+    "nets": 189,
+    "open": 285,
+    "previous": 921,
+    "selector": {
+      "pairs": [
+        [
+          "U14.2",
+          "R1104.2"
+        ],
+        [
+          "U14.2",
+          "R1105.2"
+        ],
+        [
+          "U6.26",
+          "R1104.1"
+        ],
+        [
+          "U14.3",
+          "R1105.1"
+        ]
+      ],
+      "previous": 921,
+      "sha256": "3cbcace5888e08ee840cb1ce9ac0cbb83cb813dab688c08835bb081f2a534dba"
+    },
+    "sha256": "697781b292b82e708d4adeceb6052647dd5b9cb79518641aa6b3e44dd905c9ae"
+  },
+  "p": {
+    "cam": {
+      "clearance_um": 200.0,
+      "courtyards": {
+        "C603": {
+          "bounds_mm": [
+            [
+              9.565,
+              22.207893
+            ],
+            [
+              10.535,
+              24.077893
+            ]
+          ],
+          "inside": true,
+          "missing_back_courtyards": [],
+          "nearest_mm": [
+            0.987107,
+            "U8"
+          ],
+          "polygon_bbox_mm": [
+            [
+              9.545,
+              22.187893
+            ],
+            [
+              10.555,
+              24.097893
+            ]
+          ]
+        },
+        "U8": {
+          "bounds_mm": [
+            [
+              9.645,
+              24.78
+            ],
+            [
+              12.455,
+              26.995
+            ]
+          ],
+          "inside": true,
+          "missing_back_courtyards": [],
+          "nearest_mm": [
+            0.987107,
+            "C603"
+          ],
+          "polygon_bbox_mm": [
+            [
+              9.625,
+              24.985
+            ],
+            [
+              12.475,
+              27.015
+            ]
+          ]
+        }
+      },
+      "hole_land_um": 391.636298,
+      "land_checks": {
+        "C603.1": {
+          "gap_um": 302.073156,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.2,
+                -23.1
+              ],
+              [
+                9.2,
+                -23.1
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 452.073156,
+            "kind": "PTH"
+          },
+          "net": "MUX_TX2_P",
+          "uuid": "885865ae-5cc0-4813-85d8-678fecf78105",
+          "xy_mm": [
+            10.05,
+            22.662893
+          ]
+        },
+        "C603.2": {
+          "gap_um": 340.389037,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.2,
+                -23.1
+              ],
+              [
+                9.2,
+                -23.1
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 490.389037,
+            "kind": "PTH"
+          },
+          "net": "USB_TX2_P",
+          "uuid": "51d8d8b2-7080-4a21-899d-a837dfe85776",
+          "xy_mm": [
+            10.05,
+            23.622893
+          ]
+        },
+        "U8.1": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.25,
+                -25.0
+              ],
+              [
+                9.25,
+                -25.0
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 618.63922,
+            "kind": "PTH"
+          },
+          "net": "USB_TX2_P",
+          "uuid": "316c6c48-6094-458c-ac00-2f05c0c05f15",
+          "xy_mm": [
+            10.05,
+            25.6
+          ]
+        },
+        "U8.10": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 1109.837282,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "999e0b33-8ea3-44e2-b86d-1016619d84ea",
+          "xy_mm": [
+            10.05,
+            26.4
+          ]
+        },
+        "U8.2": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 655.186235,
+            "kind": "PTH"
+          },
+          "net": "USB_TX2_N",
+          "uuid": "b3fce925-b12b-4351-942c-032358437964",
+          "xy_mm": [
+            10.55,
+            25.6
+          ]
+        },
+        "U8.3": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.25,
+                -25.0
+              ],
+              [
+                9.25,
+                -25.0
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 1481.197796,
+            "kind": "PTH"
+          },
+          "net": "GND",
+          "uuid": "4886a824-0a31-4cc1-ba87-be0e1a153e37",
+          "xy_mm": [
+            11.05,
+            25.6
+          ]
+        },
+        "U8.4": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 474.722759,
+            "kind": "PTH"
+          },
+          "net": "USB_RX2_P",
+          "uuid": "146d7e1c-269a-42f3-b3f7-5b5ddd4e44a7",
+          "xy_mm": [
+            11.55,
+            25.6
+          ]
+        },
+        "U8.5": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.2,
+                -24.8
+              ],
+              [
+                11.2,
+                -24.8
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 811.211419,
+            "kind": "PTH"
+          },
+          "net": "USB_RX2_N",
+          "uuid": "75a08457-89f4-4cdd-a8c4-22182f6abb37",
+          "xy_mm": [
+            12.05,
+            25.6
+          ]
+        },
+        "U8.6": {
+          "gap_um": 235.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 719.576873,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "cf334504-e32a-4c75-8fe3-a48e22afb3f7",
+          "xy_mm": [
+            12.05,
+            26.4
+          ]
+        },
+        "U8.7": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 391.636298,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "f325f2bc-59a0-47ec-997c-84a5596a052a",
+          "xy_mm": [
+            11.55,
+            26.4
+          ]
+        },
+        "U8.8": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                9.25,
+                -25.0
+              ],
+              [
+                9.25,
+                -25.0
+              ]
+            ],
+            "drill_mm": 0.3,
+            "gap_um": 1801.616317,
+            "kind": "PTH"
+          },
+          "net": "GND",
+          "uuid": "5ca94d6f-3aa4-4d7d-863b-60478da122cf",
+          "xy_mm": [
+            11.05,
+            26.4
+          ]
+        },
+        "U8.9": {
+          "gap_um": 200.0,
+          "hole": {
+            "axis_gerber_mm": [
+              [
+                11.27,
+                -27.14
+              ],
+              [
+                11.27,
+                -27.14
+              ]
+            ],
+            "drill_mm": 0.2,
+            "gap_um": 670.523361,
+            "kind": "PTH"
+          },
+          "net": "N/C",
+          "uuid": "8307679f-7472-491c-b18c-9d9f78889be0",
+          "xy_mm": [
+            10.55,
+            26.4
+          ]
+        }
+      },
+      "length_mm": {
+        "g3": 0.8139410298049853,
+        "g8": 0.7720103626247513,
+        "p": 1.977107
+      },
+      "passes": true,
+      "planes": {
+        "c1612-r1503": {
+          "In1": {
+            "fixed_tracks": 5113,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {}
+          },
+          "In4": {
+            "fixed_tracks": 3065,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {
+              "4fae7e37-00d3-54f4-9dec-1b48f24b3add": 0.0,
+              "591e3915-dbe3-5e05-aacb-72723dfbdc37": 0.0,
+              "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc": 0.0
+            }
+          }
+        },
+        "control": {
+          "In1": {
+            "fixed_tracks": 5113,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {}
+          },
+          "In4": {
+            "fixed_tracks": 3065,
+            "ground_land_uncovered_um2": {
+              "5280365d-6213-4488-9480-bce1f95cb2b1": 0.0,
+              "693c6fad-3cf2-49e0-8879-e65612ed276b": 0.0
+            },
+            "loss_under_fixed_um2": {},
+            "new_uncovered_um2": {
+              "4fae7e37-00d3-54f4-9dec-1b48f24b3add": 0.0,
+              "591e3915-dbe3-5e05-aacb-72723dfbdc37": 0.0,
+              "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc": 0.0
+            }
+          }
+        }
+      },
+      "removed_PTH": [
+        [
+          "0.200",
+          "X10.59Y-27.15"
+        ],
+        [
+          "0.200",
+          "X9.91Y-27.15"
+        ]
+      ],
+      "skew_mm": 0.0,
+      "trace_holes": {
+        "4fae7e37-00d3-54f4-9dec-1b48f24b3add": {
+          "axis_gerber_mm": [
+            [
+              11.27,
+              -27.14
+            ],
+            [
+              11.27,
+              -27.14
+            ]
+          ],
+          "gap_um": 1355.634919
+        },
+        "591e3915-dbe3-5e05-aacb-72723dfbdc37": {
+          "axis_gerber_mm": [
+            [
+              11.2,
+              -24.8
+            ],
+            [
+              11.2,
+              -24.8
+            ]
+          ],
+          "gap_um": 1407.015868
+        },
+        "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc": {
+          "axis_gerber_mm": [
+            [
+              9.25,
+              -25.0
+            ],
+            [
+              9.25,
+              -25.0
+            ]
+          ],
+          "gap_um": 550.0
+        }
+      },
+      "track_clearances": {
+        "4fae7e37-00d3-54f4-9dec-1b48f24b3add": {
+          "foreign_net": "USB_RX2_P",
+          "gap_um": 241.087364,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              11.450000000000001,
+              -25.8825
+            ],
+            [
+              11.65,
+              -25.8825
+            ],
+            [
+              11.65,
+              -25.317500000000003
+            ],
+            [
+              11.450000000000001,
+              -25.317500000000003
+            ]
+          ]
+        },
+        "591e3915-dbe3-5e05-aacb-72723dfbdc37": {
+          "foreign_net": "N/C",
+          "gap_um": 202.910442,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              11.450000000000001,
+              -26.682499999999997
+            ],
+            [
+              11.65,
+              -26.682499999999997
+            ],
+            [
+              11.65,
+              -26.1175
+            ],
+            [
+              11.450000000000001,
+              -26.1175
+            ]
+          ]
+        },
+        "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc": {
+          "foreign_net": "USB_TX2_N",
+          "gap_um": 300.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              10.450000000000001,
+              -25.8825
+            ],
+            [
+              10.65,
+              -25.8825
+            ],
+            [
+              10.65,
+              -25.317500000000003
+            ],
+            [
+              10.450000000000001,
+              -25.317500000000003
+            ]
+          ]
+        }
+      },
+      "tracks": {
+        "g3": [
+          "4fae7e37-00d3-54f4-9dec-1b48f24b3add"
+        ],
+        "g8": [
+          "591e3915-dbe3-5e05-aacb-72723dfbdc37"
+        ],
+        "p": [
+          "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc"
+        ]
+      },
+      "unchanged_NPTH": true
+    },
+    "drc": 121,
+    "islands": 571,
+    "nets": 189,
+    "open": 286,
+    "previous": 921,
+    "selector": {
+      "pairs": [
+        [
+          "U14.2",
+          "R1104.2"
+        ],
+        [
+          "U14.2",
+          "R1105.2"
+        ],
+        [
+          "U6.26",
+          "R1104.1"
+        ],
+        [
+          "U14.3",
+          "R1105.1"
+        ]
+      ],
+      "previous": 921,
+      "sha256": "3fe1f5d6a526e3a3b09876262401865148e9b671c1298d75c24fe83e8a57ee03"
+    },
+    "sha256": "d18b373d672677762da315d1881ed03db7e21e84d9e307e45aa3e4e57439bb5f"
+  }
+}
