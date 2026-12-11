@@ -1,0 +1,104 @@
+{
+  "lands": {
+    "R511": {
+      "courtyard_mm": 0.0799999999999983,
+      "neighbour": "L2001",
+      "pads": {
+        "1": {
+          "clearance_um": 1418.3753354879834,
+          "drill_uuid": "34266047-808b-4900-8d93-9403ba1ac1a9",
+          "limit_um": 250,
+          "residual_um": 1168.3753354879834
+        },
+        "2": {
+          "clearance_um": 442.5322870535383,
+          "drill_uuid": "34266047-808b-4900-8d93-9403ba1ac1a9",
+          "limit_um": 250,
+          "residual_um": 192.5322870535383
+        }
+      }
+    },
+    "R523": {
+      "courtyard_mm": 0.010000000000005116,
+      "neighbour": "R512",
+      "pads": {
+        "1": {
+          "clearance_um": 1081.6054838105385,
+          "drill_uuid": "34266047-808b-4900-8d93-9403ba1ac1a9",
+          "limit_um": 250,
+          "residual_um": 831.6054838105385
+        },
+        "2": {
+          "clearance_um": 1607.8578349943327,
+          "drill_uuid": "58a85777-d4f8-476a-855d-c2c69b217f47",
+          "limit_um": 250,
+          "residual_um": 1357.8578349943327
+        }
+      }
+    }
+  },
+  "tracks": [
+    {
+      "clearance_margin_um": 105.68142499999999,
+      "gap": {
+        "foreign_net": "ETH_RXCLK",
+        "gap_um": 305.681425,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            62.355000000000004,
+            -28.435
+          ],
+          [
+            62.625,
+            -28.435
+          ],
+          [
+            62.625,
+            -28.065
+          ],
+          [
+            62.355000000000004,
+            -28.065
+          ]
+        ]
+      },
+      "length_mm": 1.2182774724995944,
+      "net": "PHY_RXDV_CRS",
+      "uncovered_mm2": 0.0,
+      "uuid": "d987e97f-0a93-5134-850e-ae9bafc2dda2",
+      "width_mm": 0.2
+    },
+    {
+      "clearance_margin_um": 400.0,
+      "gap": {
+        "foreign_net": "PHY_RXCLK",
+        "gap_um": 600.0,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            63.894999999999996,
+            -29.315
+          ],
+          [
+            63.625,
+            -29.315
+          ],
+          [
+            63.625,
+            -29.685
+          ],
+          [
+            63.894999999999996,
+            -29.685
+          ]
+        ]
+      },
+      "length_mm": 1.1763077828527704,
+      "net": "GND",
+      "uncovered_mm2": 0.0,
+      "uuid": "01cfb74e-bf83-5e20-8f43-73eb355f0b56",
+      "width_mm": 0.3
+    }
+  ]
+}
