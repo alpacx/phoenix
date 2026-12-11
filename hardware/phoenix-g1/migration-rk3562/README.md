@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint gnd-ag15](experiments/phy-power-parallel/layout-auto-251-7dcd3e91.json) adotta 1 chiusure nette. Restano **251 collegamenti aperti su 179 reti**. Replay su copia isolata dal commit c379f5e7811f, 959 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/gnd-ag15/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint emmc-clock-m25](experiments/phy-power-parallel/layout-auto-252-1a0ede8c.json) adotta 1 chiusure nette. Restano **252 collegamenti aperti su 179 reti**. Replay su copia isolata dal commit c1910373e010, 958 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/emmc-clock-m25/verifica.json).
 
 ## Checkpoint precedente
