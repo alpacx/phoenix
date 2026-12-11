@@ -1,0 +1,714 @@
+{
+  "closed_nets": [
+    "CC_OUT1_N",
+    "CC_OUT2_N",
+    "CC_VBUS_SENSE",
+    "CC_VBUS_SERIES_1",
+    "CC_VBUS_SERIES_2",
+    "USB_CC1",
+    "USB_CC2",
+    "USB_CC_ENABLE_N",
+    "USB_CURRENT_OK",
+    "USB_DVDT",
+    "USB_ILIM",
+    "USB_MAIN_ENABLE",
+    "USB_MUX_ENABLE_N",
+    "USB_ORIENTATION",
+    "USB_POWER_FAULT_N",
+    "USB_SHIELD",
+    "VBUS_GUARD_DVDT",
+    "VBUS_GUARD_ILIM",
+    "VBUS_OVP",
+    "VBUS_PROTECTED",
+    "VBUS_RAW",
+    "VBUS_UVLO"
+  ],
+  "closest_foreign_copper": {
+    "foreign_net": "USB_CC1",
+    "gap_um": 333.849732,
+    "kind": "ViaPad",
+    "vertices_gerber_mm": [
+      [
+        9.3,
+        -17.0
+      ]
+    ]
+  },
+  "closest_other_drill": {
+    "axis_gerber_mm": [
+      [
+        9.3,
+        -17.0
+      ],
+      [
+        9.3,
+        -17.0
+      ]
+    ],
+    "drill_mm": 0.2,
+    "gap_um": 458.849732,
+    "kind": "PTH"
+  },
+  "front_projections": {
+    "J1.A11\u2013U8.4": {
+      "both_centres_inside": false,
+      "centres_mm": [
+        [
+          7.94,
+          22.5
+        ],
+        [
+          11.5,
+          26.4
+        ]
+      ],
+      "front_projection": {
+        "foreign_net": "+3V3_AON",
+        "gap_um": -200.0,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            8.65,
+            -24.7
+          ],
+          [
+            9.35,
+            -24.0
+          ]
+        ]
+      },
+      "net": "USB_RX2_P",
+      "pads": [
+        "7df3ca10-c6a9-449f-9bd2-de07bb748a20",
+        "146d7e1c-269a-42f3-b3f7-5b5ddd4e44a7"
+      ]
+    },
+    "J1.B11\u2013U7.4": {
+      "both_centres_inside": false,
+      "centres_mm": [
+        [
+          6.24,
+          17.75
+        ],
+        [
+          11.5,
+          20.4
+        ]
+      ],
+      "front_projection": {
+        "foreign_net": "VBUS_RAW",
+        "gap_um": -250.0,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            7.2,
+            -18.5
+          ],
+          [
+            9.0,
+            -18.5
+          ]
+        ]
+      },
+      "net": "USB_RX1_P",
+      "pads": [
+        "4662d711-905c-42c5-96aa-165398733c89",
+        "c2046021-4df0-42f0-8bc3-5dc5d6eec30a"
+      ]
+    },
+    "J1.B6\u2013J1.A6": {
+      "both_centres_inside": false,
+      "centres_mm": [
+        [
+          6.24,
+          20.25
+        ],
+        [
+          7.94,
+          19.5
+        ]
+      ],
+      "front_projection": {
+        "foreign_net": "USB_DM",
+        "gap_um": -200.0,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            7.14,
+            -19.8
+          ],
+          [
+            7.49,
+            -20.15
+          ]
+        ]
+      },
+      "net": "USB_DP",
+      "pads": [
+        "224cb220-39e9-4f03-9176-889c2a6eaed5",
+        "e005e388-05d5-4f12-af42-9fa1f04fbf49"
+      ]
+    },
+    "J1.B7\u2013U9.2": {
+      "both_centres_inside": false,
+      "centres_mm": [
+        [
+          6.24,
+          19.75
+        ],
+        [
+          10.6,
+          16.6
+        ]
+      ],
+      "front_projection": {
+        "foreign_net": "VBUS_RAW",
+        "gap_um": -250.0,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            7.2,
+            -18.5
+          ],
+          [
+            9.0,
+            -18.5
+          ]
+        ]
+      },
+      "net": "USB_DM",
+      "pads": [
+        "91edcce5-9029-478a-af1b-3fb165abfa5d",
+        "6489e664-cf20-4c77-b990-98105c275a99"
+      ]
+    },
+    "U7.1\u2013C601.2": {
+      "both_centres_inside": false,
+      "centres_mm": [
+        [
+          10.0,
+          20.4
+        ],
+        [
+          10.02,
+          15.5
+        ]
+      ],
+      "front_projection": {
+        "foreign_net": "USB_CC1",
+        "gap_um": -200.0,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            10.0,
+            -17.6
+          ],
+          [
+            10.6,
+            -17.6
+          ]
+        ]
+      },
+      "net": "USB_TX1_P",
+      "pads": [
+        "4c5b3ceb-945c-4e52-b9d5-2fb166acae9d",
+        "8e57fc03-e1fd-474a-937d-8a25ba4f818b"
+      ]
+    },
+    "U7.2\u2013C602.2": {
+      "both_centres_inside": false,
+      "centres_mm": [
+        [
+          10.5,
+          20.4
+        ],
+        [
+          10.52,
+          18.0
+        ]
+      ],
+      "front_projection": {
+        "foreign_net": "USB_CC2",
+        "gap_um": -119.169473,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            10.6,
+            -18.1
+          ],
+          [
+            10.6,
+            -18.3
+          ]
+        ]
+      },
+      "net": "USB_TX1_N",
+      "pads": [
+        "34a8b465-0654-4902-a0ae-6623248908da",
+        "1ebcbd22-0ba2-43d7-85fe-c1c2419afe31"
+      ]
+    },
+    "U8.1\u2013C603.2": {
+      "both_centres_inside": false,
+      "centres_mm": [
+        [
+          10.0,
+          26.4
+        ],
+        [
+          7.02,
+          22.0
+        ]
+      ],
+      "front_projection": {
+        "foreign_net": "CC_OUT1_N",
+        "gap_um": -235.910397,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            9.25,
+            -25.0
+          ]
+        ]
+      },
+      "net": "USB_TX2_P",
+      "pads": [
+        "316c6c48-6094-458c-ac00-2f05c0c05f15",
+        "51d8d8b2-7080-4a21-899d-a837dfe85776"
+      ]
+    },
+    "U8.2\u2013C604.2": {
+      "both_centres_inside": false,
+      "centres_mm": [
+        [
+          10.5,
+          26.4
+        ],
+        [
+          12.02,
+          20.0
+        ]
+      ],
+      "front_projection": {
+        "foreign_net": "CC_OUT1_N",
+        "gap_um": -235.0,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            10.875,
+            -24.185
+          ],
+          [
+            11.145,
+            -24.185
+          ],
+          [
+            11.145,
+            -23.815
+          ],
+          [
+            10.875,
+            -23.815
+          ]
+        ]
+      },
+      "net": "USB_TX2_N",
+      "pads": [
+        "b3fce925-b12b-4351-942c-032358437964",
+        "32212504-dd6e-497e-ae16-e205cebb2fb6"
+      ]
+    }
+  },
+  "inside_window_by_island": {
+    "ADDON_USB_DM": [
+      {
+        "pads": [
+          "U1.AE26"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "J3.21"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "ADDON_USB_DP": [
+      {
+        "pads": [
+          "J3.19"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U1.AE27"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "MUX_TX1_N": [
+      {
+        "pads": [
+          "C602.1"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U6.16"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "MUX_TX1_P": [
+      {
+        "pads": [
+          "U6.17"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "C601.1"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "MUX_TX2_N": [
+      {
+        "pads": [
+          "U6.20"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "C604.1"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "MUX_TX2_P": [
+      {
+        "pads": [
+          "C603.1"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U6.21"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "SOC_USB_RX_N": [
+      {
+        "pads": [
+          "U6.10"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U1.AB27"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "SOC_USB_RX_P": [
+      {
+        "pads": [
+          "U1.AB26"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U6.9"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "SOC_USB_TX_N": [
+      {
+        "pads": [
+          "U6.7"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U1.AD27"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "SOC_USB_TX_P": [
+      {
+        "pads": [
+          "U6.6"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U1.AD26"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "SOC_VBUS_DET": [
+      {
+        "pads": [
+          "U1.1P14"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "C1503.1",
+          "R1505.2",
+          "R1506.1"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "USB_AVDD_0V9": [
+      {
+        "pads": [
+          "U1.1L14"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "R1601.2",
+          "C1680.1",
+          "C1679.1"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "USB_AVDD_1V8": [
+      {
+        "pads": [
+          "C1682.1",
+          "R1602.2",
+          "C1681.1"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U1.1M15"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "USB_DM": [
+      {
+        "pads": [
+          "U9.2"
+        ],
+        "window_object_count": 1
+      },
+      {
+        "pads": [
+          "J1.B7",
+          "J1.A7"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U1.AF26"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "USB_DP": [
+      {
+        "pads": [
+          "J1.B6"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U9.1",
+          "J1.A6"
+        ],
+        "window_object_count": 14
+      },
+      {
+        "pads": [
+          "U1.AF27"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "USB_RX1_N": [
+      {
+        "pads": [
+          "U7.5"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U6.14"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "J1.B10"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "USB_RX1_P": [
+      {
+        "pads": [
+          "J1.B11"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U6.15"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U7.4"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "USB_RX2_N": [
+      {
+        "pads": [
+          "J1.A10"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U8.5"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U6.18"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "USB_RX2_P": [
+      {
+        "pads": [
+          "U8.4"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "J1.A11"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U6.19"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "USB_TX1_N": [
+      {
+        "pads": [
+          "C602.2"
+        ],
+        "window_object_count": 1
+      },
+      {
+        "pads": [
+          "U7.2"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "J1.A3"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "USB_TX1_P": [
+      {
+        "pads": [
+          "U7.1"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "J1.A2"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "C601.2"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "USB_TX2_N": [
+      {
+        "pads": [
+          "C604.2"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "J1.B3"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "U8.2"
+        ],
+        "window_object_count": 0
+      }
+    ],
+    "USB_TX2_P": [
+      {
+        "pads": [
+          "U8.1"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "C603.2"
+        ],
+        "window_object_count": 0
+      },
+      {
+        "pads": [
+          "J1.B2"
+        ],
+        "window_object_count": 0
+      }
+    ]
+  }
+}

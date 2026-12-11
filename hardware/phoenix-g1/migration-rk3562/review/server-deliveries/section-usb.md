@@ -1,26 +1,24 @@
 SOSPESO  
-J1.A6–U9.1 chiuso su copia privata. Ripristinati CC1, CC2 e i ritorni U9.3/8. Dopo refill e ricarica sono confermate le 121 firme DRC, le 921 coppie pregresse e i quattro controlli USB. **Una chiusura rispetto al padre, zero adottate.**
+J1.A6–U9.1 ripristinato su In2. Il combinato conserva 121 firme DRC e supera 921 verifiche pregresse e 4 USB. Saldo cumulativo sulla copia **+1 chiusura** rispetto al padre adottato, **0 nuove** rispetto al combinato U9, **0 adottate**.
 
-CANDIDATO_PARZIALE hardware/phoenix-g1/migration-rk3562/review/section-usb/u9-margine/isolated/phy-joint.kicad_pcb
+| Misura sul Gerber | Combinato U9 | Candidato | Limite |
+|---|---:|---:|---:|
+| Lunghezza D+ su In2 | 5,538427 mm | **5,308803 mm** | ≤ 5,310 mm |
+| Lunghezza J1.A6–U9.1, esclusi i barilotti | 8,534998 mm | **8,305374 mm** | ≤ 8,310 mm |
+| Distacco dalla corona CC1 | 276,041 µm | **333,850 µm** | ≥ 330 µm |
+| Distacco dalla corona GND | 295,000 µm | **367,539 µm** | ≥ 360 µm |
+| Distacco dalla dorsale VBUS_RAW | 400,000 µm | **437,766 µm** | ≥ 430 µm |
 
-CANDIDATO_PARZIALE hardware/phoenix-g1/migration-rk3562/review/section-usb/u9-margine/combined/phy-joint.kicad_pcb
+Il taglio dei cinque segmenti ha separato soltanto J1.A6 da U9.1. La riposa ha ripristinato tutte le **571 isole** del combinato U9. Dopo refill e reload restano **286 aperture su 189 reti**. Il ponte J1.A7–B7, le catene CC1/CC2 e i ritorni U9.3/8 sono rimasti continui. In1 copre tutta la nuova pista fuori dai due antipad terminali. La perdita aggiuntiva di riferimento sotto le piste fisse è **0 µm²**. Le forature PTH/NPTH coincidono e i due distacchi frontali da +3V3_AON misurano entrambi 300 µm. [Misure e verifiche](hardware/phoenix-g1/migration-rk3562/review/section-usb/dp-in2/summary.json)
 
-| Verifica | Controllo D+/CC2 isolato | Combinato con U9 traslato |
-|---|---:|---:|
-| +3V3_AON → pista D+ lato U9, calotte incluse | 0,200 mm | **0,300 mm** |
-| +3V3_AON → land U9.1 | 0,200 mm | **0,300 mm** |
-| CC2 → land U9.6 | 0,200 mm | **0,250 mm** |
-| Lunghezza J1.A6–U9.1, esclusi i barilotti | 8,534678 mm | **8,534998 mm** |
-| Aperture sull’intera scheda | 286 su 189 reti | 286 su 189 reti |
+La sezione resta sospesa con **31 aperture USB-C e 2 add-on**. Nessuna delle 23 reti aperte presenta due isole distinte nella finestra autorizzata. Il rapporto identifica i pad e l’ostacolo per ciascun gruppo. Restano da qualificare impedenza, simmetria con D− e tolleranze CAM combinate. [Classificazione dei gruppi e prove di riproduzione](hardware/phoenix-g1/migration-rk3562/review/section-usb/dp-in2/README.md)
 
-Le due copie consegnano la stessa chiusura. La traslazione di U9 di 0,100 mm supera entrambe le soglie di 0,290 mm verso il rail. Il taglio diagnostico frontale aveva prodotto sei aperture temporanee. Il combinato ripristina tutte le partizioni del controllo, conserva il ponte J1.A7–B7 e collega entrambe le masse U9 alla PTH GND e ai piani. Forature identiche al controllo e **0 µm² di riferimento aggiuntivo perso** sotto le piste fisse.
-
-Sono state classificate tutte le 45 reti dedicate. **22 sono continue**. Le altre 23 contano 31 aperture USB-C e due add-on. Per ciascuna arriva nella finestra autorizzata al massimo un’isola di rame. Restano da qualificare tolleranze CAM, impedenza della coppia completa e risposta ESD. [Inventario per rete e ostacoli](hardware/phoenix-g1/migration-rk3562/review/section-usb/u9-margine/remaining.json)
+Dopo un primo avvio interrotto durante il confezionamento, due esecuzioni complete hanno riprodotto byte per byte PCB ed evidenze. Il rollback ha restituito lo SHA del combinato U9. Tempo CAD osservato **0,089 h**. La consegna è locale e il PCB condiviso conserva lo SHA del padre.
 
 | PCB | SHA-256 |
 |---|---|
-| Padre adottato C1612+R1503 · 287 aperture | `4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2` |
-| Controllo isolato | `6a8ba0e7563f63756c8c97bcc65e98087e9e7e5a9a52f43b2f5ff31d716828d7` |
-| Combinato | `b99245862512c2e25f7e32904253a050ab024dd3ceb3d263148818bb1a0b21d2` |
+| Padre adottato | `4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2` |
+| Combinato U9 di partenza e rollback | `b99245862512c2e25f7e32904253a050ab024dd3ceb3d263148818bb1a0b21d2` |
+| Candidato | `47de204f5e6ca6e6c11c8bb92ddea3fd2e7c18edb9c5cf764a73bf07e5844bcb` |
 
-Il replay in directory nuova ha riprodotto byte per byte entrambi i PCB, gli archivi e le misure. L’inverso della traslazione ha restituito lo SHA del controllo isolato. Tempo CAD osservato **10 min 49 s (0,180 ore)**. Consegna locale su `feature/section-usb`. [Rapporto completo](hardware/phoenix-g1/migration-rk3562/review/section-usb/u9-margine/README.md) · [Delta e firme DRC](hardware/phoenix-g1/migration-rk3562/review/section-usb/u9-margine/evidence.zip) · [Replay](hardware/phoenix-g1/migration-rk3562/review/section-usb/u9-margine/replay.sh)
+CANDIDATO_PARZIALE hardware/phoenix-g1/migration-rk3562/review/section-usb/dp-in2/combined/phy-joint.kicad_pcb
