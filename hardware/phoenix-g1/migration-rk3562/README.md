@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint image-l6](experiments/phy-power-parallel/layout-auto-266-1cb95c38.json) adotta 1 chiusure nette. Restano **266 collegamenti aperti su 180 reti**. Replay su copia isolata dal commit 8198c4186e82, 944 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/image-l6/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint vbuck3-in2](experiments/phy-power-parallel/layout-auto-267-e6bdc7da.json) adotta 10 chiusure nette. Restano **267 collegamenti aperti su 180 reti**. Replay su copia isolata dal commit 9a044d76fda0, 943 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/vbuck3-in2/verifica.json).
 
 ## Checkpoint precedente
