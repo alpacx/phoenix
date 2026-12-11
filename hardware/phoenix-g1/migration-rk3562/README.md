@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint pmu-rear](experiments/phy-power-parallel/layout-auto-264-e3cbe011.json) adotta 1 chiusure nette. Restano **264 collegamenti aperti su 180 reti**. Replay su copia isolata dal commit e20ad3907262, 946 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/pmu-rear/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint pmu-m11](experiments/phy-power-parallel/layout-auto-265-8a43b4ce.json) adotta 1 chiusure nette. Restano **265 collegamenti aperti su 180 reti**. Replay su copia isolata dal commit 83112960a79e, 945 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/pmu-m11/verifica.json).
 
 ## Checkpoint precedente

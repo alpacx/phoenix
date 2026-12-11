@@ -1,0 +1,1046 @@
+{
+  "B_courtyard_gap_mm": {
+    "C1629": [
+      0.1880000000000024,
+      "R2011"
+    ],
+    "C1630": [
+      0.129999999999999,
+      "C1606"
+    ]
+  },
+  "altered_BGA_contacts_uniform_erosion_um": {
+    "1H12/28ddf73a-e902-428b-b90c-090d3cff7125": {
+      "first_failure_um": 103,
+      "land_center_mm": [
+        45.6,
+        20.0
+      ],
+      "survives_um": 102,
+      "witness_mm": [
+        46.15,
+        20.0
+      ]
+    },
+    "1J11/4ffbc8fb-a055-4326-a3ac-97dbe7bdd6d8": {
+      "first_failure_um": 116,
+      "land_center_mm": [
+        44.95,
+        20.65
+      ],
+      "survives_um": 115,
+      "witness_mm": [
+        45.414,
+        20.422
+      ]
+    },
+    "1J11/d4a2fb65-d51f-48d8-ac8d-484db3645c98": {
+      "first_failure_um": 122,
+      "land_center_mm": [
+        44.95,
+        20.65
+      ],
+      "survives_um": 121,
+      "witness_mm": [
+        44.3,
+        20.65
+      ]
+    },
+    "1J12/4ffbc8fb-a055-4326-a3ac-97dbe7bdd6d8": {
+      "first_failure_um": 106,
+      "land_center_mm": [
+        45.6,
+        20.65
+      ],
+      "survives_um": 105,
+      "witness_mm": [
+        44.932,
+        20.349
+      ]
+    },
+    "1L11/1f863351-7136-4a62-98d4-1c1880a0c211": {
+      "first_failure_um": 125,
+      "land_center_mm": [
+        44.95,
+        21.95
+      ],
+      "survives_um": 124,
+      "witness_mm": [
+        45.389,
+        21.751
+      ]
+    },
+    "1L12/1f863351-7136-4a62-98d4-1c1880a0c211": {
+      "first_failure_um": 108,
+      "land_center_mm": [
+        45.6,
+        21.95
+      ],
+      "survives_um": 107,
+      "witness_mm": [
+        45.047,
+        21.768
+      ]
+    }
+  },
+  "gerber_tracks": {
+    "1e3068d1-37ed-5e92-9027-bb7ef410f387": {
+      "end": [
+        45.198,
+        21.5
+      ],
+      "layer": "B.Cu",
+      "length_mm": 0.3415025622158639,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "WIFI_D1",
+          "gap_um": 259.710408,
+          "kind": "SMDPad",
+          "required_um": 200.0,
+          "residual_um": 59.710408,
+          "vertices_gerber_mm": [
+            [
+              45.755,
+              -21.605
+            ],
+            [
+              46.025,
+              -21.605
+            ],
+            [
+              46.025,
+              -21.235000000000003
+            ],
+            [
+              45.755,
+              -21.235000000000003
+            ]
+          ]
+        }
+      },
+      "net": "GND",
+      "start": [
+        45.23,
+        21.84
+      ],
+      "width_mm": 0.3
+    },
+    "1f863351-7136-4a62-98d4-1c1880a0c211": {
+      "end": [
+        45.389,
+        21.751
+      ],
+      "layer": "F.Cu",
+      "length_mm": 0.3424222539497105,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "GND",
+          "gap_um": 207.651309,
+          "kind": "ViaPad",
+          "required_um": 200.0,
+          "residual_um": 7.651309,
+          "vertices_gerber_mm": [
+            [
+              45.198,
+              -21.077
+            ]
+          ]
+        },
+        "rk3562_land": {
+          "foreign_net": "GND",
+          "gap_um": 102.94665,
+          "kind": "SMDPad",
+          "required_um": 76.2,
+          "residual_um": 26.74665,
+          "vertices_gerber_mm": [
+            [
+              44.95,
+              -21.3
+            ]
+          ]
+        }
+      },
+      "net": "+3V3_PMU",
+      "start": [
+        45.047,
+        21.768
+      ],
+      "width_mm": 0.5
+    },
+    "2028bc9a-412b-514c-b3ae-1865d1da925c": {
+      "end": [
+        44.39,
+        22.23
+      ],
+      "layer": "B.Cu",
+      "length_mm": 0.3744329045369811,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "GND",
+          "gap_um": 252.295338,
+          "kind": "SMDPad",
+          "required_um": 200.0,
+          "residual_um": 52.295338,
+          "vertices_gerber_mm": [
+            [
+              44.722,
+              -21.770000000000003
+            ],
+            [
+              45.002,
+              -21.770000000000003
+            ],
+            [
+              45.002,
+              -21.43
+            ],
+            [
+              44.722,
+              -21.43
+            ]
+          ]
+        }
+      },
+      "net": "VDDA0V9_PMU",
+      "start": [
+        44.08,
+        22.02
+      ],
+      "width_mm": 0.35
+    },
+    "28ddf73a-e902-428b-b90c-090d3cff7125": {
+      "end": [
+        46.15,
+        20.0
+      ],
+      "layer": "F.Cu",
+      "length_mm": 0.33984113935778876,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "VDD_GPU",
+          "gap_um": 209.906054,
+          "kind": "track",
+          "required_um": 200.0,
+          "residual_um": 9.906054,
+          "vertices_gerber_mm": [
+            [
+              45.6,
+              -18.7
+            ],
+            [
+              45.598,
+              -19.284
+            ]
+          ]
+        },
+        "rk3562_land": {
+          "foreign_net": "VDD_GPU",
+          "gap_um": 272.571753,
+          "kind": "SMDPad",
+          "required_um": 76.2,
+          "residual_um": 196.371753,
+          "vertices_gerber_mm": [
+            [
+              45.6,
+              -19.35
+            ]
+          ]
+        }
+      },
+      "net": "GND",
+      "start": [
+        45.824,
+        19.904
+      ],
+      "width_mm": 0.4
+    },
+    "2b810c88-877b-401f-bee0-ffa2c22f07e4": {
+      "end": [
+        44.08,
+        22.02
+      ],
+      "layer": "B.Cu",
+      "length_mm": 0.45616225183590103,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "VDD_CPU",
+          "gap_um": 327.0,
+          "kind": "track",
+          "required_um": 200.0,
+          "residual_um": 127.0,
+          "vertices_gerber_mm": [
+            [
+              43.0,
+              -22.1
+            ],
+            [
+              43.0,
+              -20.4
+            ]
+          ]
+        }
+      },
+      "net": "VDDA0V9_PMU",
+      "start": [
+        43.902,
+        21.6
+      ],
+      "width_mm": 0.35
+    },
+    "2d487f4c-12ae-491f-8b31-ed78c617e0b2": {
+      "end": [
+        45.198,
+        21.077
+      ],
+      "layer": "B.Cu",
+      "length_mm": 0.6216309194369276,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "WIFI_D1",
+          "gap_um": 293.97582,
+          "kind": "SMDPad",
+          "required_um": 200.0,
+          "residual_um": 93.97582,
+          "vertices_gerber_mm": [
+            [
+              45.755,
+              -21.605
+            ],
+            [
+              46.025,
+              -21.605
+            ],
+            [
+              46.025,
+              -21.235000000000003
+            ],
+            [
+              45.755,
+              -21.235000000000003
+            ]
+          ]
+        }
+      },
+      "net": "GND",
+      "start": [
+        44.862,
+        21.6
+      ],
+      "width_mm": 0.3
+    },
+    "3b894244-6876-5a2c-9cde-8172c47a7de4": {
+      "end": [
+        45.796,
+        24.5
+      ],
+      "layer": "B.Cu",
+      "length_mm": 1.6225030046197142,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "VDDA0V9_PMU",
+          "gap_um": 380.237979,
+          "kind": "ViaPad",
+          "required_um": 200.0,
+          "residual_um": 180.237979,
+          "vertices_gerber_mm": [
+            [
+              44.716,
+              -22.366
+            ]
+          ]
+        }
+      },
+      "net": "GND",
+      "start": [
+        45.35,
+        22.94
+      ],
+      "width_mm": 0.5
+    },
+    "3e9ebc0f-74c7-5140-b014-778578b6d726": {
+      "end": [
+        45.32,
+        22.12
+      ],
+      "layer": "B.Cu",
+      "length_mm": 0.29614185789921693,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "VDDA0V9_PMU",
+          "gap_um": 266.314272,
+          "kind": "ViaPad",
+          "required_um": 200.0,
+          "residual_um": 66.314272,
+          "vertices_gerber_mm": [
+            [
+              44.716,
+              -22.366
+            ]
+          ]
+        }
+      },
+      "net": "GND",
+      "start": [
+        45.38,
+        22.41
+      ],
+      "width_mm": 0.3
+    },
+    "3fc78eb2-7d59-5e72-ad23-d6a401a13ded": {
+      "end": [
+        44.716,
+        22.366
+      ],
+      "layer": "F.Cu",
+      "length_mm": 0.33092597359530423,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "GND",
+          "gap_um": 300.0,
+          "kind": "track",
+          "required_um": 200.0,
+          "residual_um": 100.0,
+          "vertices_gerber_mm": [
+            [
+              44.3,
+              -23.25
+            ],
+            [
+              44.95,
+              -23.25
+            ]
+          ]
+        },
+        "rk3562_land": {
+          "foreign_net": "+3V3_PMU",
+          "gap_um": 252.296554,
+          "kind": "SMDPad",
+          "required_um": 76.2,
+          "residual_um": 176.096554,
+          "vertices_gerber_mm": [
+            [
+              44.95,
+              -21.95
+            ]
+          ]
+        }
+      },
+      "net": "VDDA0V9_PMU",
+      "start": [
+        44.95,
+        22.6
+      ],
+      "width_mm": 0.2
+    },
+    "47aed37b-f632-57cd-bf47-75c8fc9e55e4": {
+      "end": [
+        44.39,
+        22.94
+      ],
+      "layer": "B.Cu",
+      "length_mm": 0.6601151414715466,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "GND",
+          "gap_um": 281.030201,
+          "kind": "SMDPad",
+          "required_um": 200.0,
+          "residual_um": 81.030201,
+          "vertices_gerber_mm": [
+            [
+              44.722,
+              -21.770000000000003
+            ],
+            [
+              45.002,
+              -21.770000000000003
+            ],
+            [
+              45.002,
+              -21.43
+            ],
+            [
+              44.722,
+              -21.43
+            ]
+          ]
+        }
+      },
+      "net": "VDDA0V9_PMU",
+      "start": [
+        44.716,
+        22.366
+      ],
+      "width_mm": 0.35
+    },
+    "4ffbc8fb-a055-4326-a3ac-97dbe7bdd6d8": {
+      "end": [
+        45.414,
+        20.422
+      ],
+      "layer": "F.Cu",
+      "length_mm": 0.4874966666552706,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "GND",
+          "gap_um": 204.959521,
+          "kind": "ViaPad",
+          "required_um": 200.0,
+          "residual_um": 4.959521,
+          "vertices_gerber_mm": [
+            [
+              45.198,
+              -21.077
+            ]
+          ]
+        },
+        "rk3562_land": {
+          "foreign_net": "GND",
+          "gap_um": 86.172419,
+          "kind": "SMDPad",
+          "required_um": 76.2,
+          "residual_um": 9.972419,
+          "vertices_gerber_mm": [
+            [
+              45.6,
+              -20.0
+            ]
+          ]
+        }
+      },
+      "net": "VDD_LOGIC",
+      "start": [
+        44.932,
+        20.349
+      ],
+      "width_mm": 0.5
+    },
+    "6796212f-4494-544f-956f-21f7eb9947f3": {
+      "end": [
+        44.99,
+        20.51
+      ],
+      "layer": "In3.Cu",
+      "length_mm": 4.3419120212183016,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "VCCA_1V8",
+          "gap_um": 345.211645,
+          "kind": "ViaPad",
+          "required_um": 200.0,
+          "residual_um": 145.211645,
+          "vertices_gerber_mm": [
+            [
+              48.0,
+              -18.0
+            ]
+          ]
+        }
+      },
+      "net": "PMIC_SDA",
+      "start": [
+        47.8,
+        17.2
+      ],
+      "width_mm": 0.2
+    },
+    "80bdae98-9528-56c6-aaaa-ed98bd4e22fd": {
+      "end": [
+        44.19,
+        21.77
+      ],
+      "layer": "In3.Cu",
+      "length_mm": 1.492514656544451,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "VDD_GPU",
+          "gap_um": 1169.138548,
+          "kind": "ViaPad",
+          "required_um": 200.0,
+          "residual_um": 969.138548,
+          "vertices_gerber_mm": [
+            [
+              44.825,
+              -19.025
+            ]
+          ]
+        }
+      },
+      "net": "PMIC_SDA",
+      "start": [
+        44.99,
+        20.51
+      ],
+      "width_mm": 0.2
+    },
+    "98c86045-a8b6-5b32-b2ab-99f576264036": {
+      "end": [
+        45.198,
+        21.077
+      ],
+      "layer": "B.Cu",
+      "length_mm": 0.423,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "WIFI_D1",
+          "gap_um": 272.0,
+          "kind": "SMDPad",
+          "required_um": 200.0,
+          "residual_um": 72.0,
+          "vertices_gerber_mm": [
+            [
+              45.755,
+              -21.605
+            ],
+            [
+              46.025,
+              -21.605
+            ],
+            [
+              46.025,
+              -21.235000000000003
+            ],
+            [
+              45.755,
+              -21.235000000000003
+            ]
+          ]
+        }
+      },
+      "net": "GND",
+      "start": [
+        45.198,
+        21.5
+      ],
+      "width_mm": 0.3
+    },
+    "a8f34bc6-d788-5fd1-9e1b-4e77e91061b7": {
+      "end": [
+        45.38,
+        22.41
+      ],
+      "layer": "B.Cu",
+      "length_mm": 0.5308483775994799,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "VDDA0V9_PMU",
+          "gap_um": 290.456234,
+          "kind": "ViaPad",
+          "required_um": 200.0,
+          "residual_um": 90.456234,
+          "vertices_gerber_mm": [
+            [
+              44.716,
+              -22.366
+            ]
+          ]
+        }
+      },
+      "net": "GND",
+      "start": [
+        45.35,
+        22.94
+      ],
+      "width_mm": 0.3
+    },
+    "bce4560f-7075-572e-968e-d24063b05b9a": {
+      "end": [
+        44.716,
+        22.366
+      ],
+      "layer": "B.Cu",
+      "length_mm": 0.35323080273384994,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "GND",
+          "gap_um": 237.364059,
+          "kind": "SMDPad",
+          "required_um": 200.0,
+          "residual_um": 37.364059,
+          "vertices_gerber_mm": [
+            [
+              44.722,
+              -21.770000000000003
+            ],
+            [
+              45.002,
+              -21.770000000000003
+            ],
+            [
+              45.002,
+              -21.43
+            ],
+            [
+              44.722,
+              -21.43
+            ]
+          ]
+        }
+      },
+      "net": "VDDA0V9_PMU",
+      "start": [
+        44.39,
+        22.23
+      ],
+      "width_mm": 0.35
+    },
+    "bf4ed712-7dee-53d7-8df1-1341114e297d": {
+      "end": [
+        43.5,
+        23.38
+      ],
+      "layer": "In3.Cu",
+      "length_mm": 1.7516278143486987,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "EXP_SPI_CS0_N",
+          "gap_um": 1652.619767,
+          "kind": "track",
+          "required_um": 200.0,
+          "residual_um": 1452.619767,
+          "vertices_gerber_mm": [
+            [
+              42.65,
+              -26.85
+            ],
+            [
+              48.1,
+              -21.4
+            ]
+          ]
+        }
+      },
+      "net": "PMIC_SDA",
+      "start": [
+        44.19,
+        21.77
+      ],
+      "width_mm": 0.2
+    },
+    "d33f2774-5378-5955-94dd-774fd1cb80ea": {
+      "end": [
+        45.23,
+        21.84
+      ],
+      "layer": "B.Cu",
+      "length_mm": 0.29410882339705485,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "VDDA0V9_PMU",
+          "gap_um": 277.174823,
+          "kind": "ViaPad",
+          "required_um": 200.0,
+          "residual_um": 77.174823,
+          "vertices_gerber_mm": [
+            [
+              44.716,
+              -22.366
+            ]
+          ]
+        }
+      },
+      "net": "GND",
+      "start": [
+        45.32,
+        22.12
+      ],
+      "width_mm": 0.3
+    },
+    "d4a2fb65-d51f-48d8-ac8d-484db3645c98": {
+      "end": [
+        44.932,
+        20.349
+      ],
+      "layer": "F.Cu",
+      "length_mm": 0.7000178569150932,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "GND",
+          "gap_um": 250.0,
+          "kind": "track",
+          "required_um": 200.0,
+          "residual_um": 50.0,
+          "vertices_gerber_mm": [
+            [
+              43.0,
+              -21.3
+            ],
+            [
+              43.65,
+              -20.65
+            ]
+          ]
+        },
+        "rk3562_land": {
+          "foreign_net": "GND",
+          "gap_um": 275.0,
+          "kind": "SMDPad",
+          "required_um": 76.2,
+          "residual_um": 198.8,
+          "vertices_gerber_mm": [
+            [
+              43.65,
+              -20.65
+            ]
+          ]
+        }
+      },
+      "net": "VDD_LOGIC",
+      "start": [
+        44.3,
+        20.65
+      ],
+      "width_mm": 0.5
+    },
+    "f5a7f83a-d063-5e89-a7a6-6a1a65dfbb8b": {
+      "end": [
+        41.4,
+        27.2
+      ],
+      "layer": "In3.Cu",
+      "length_mm": 4.359174233728218,
+      "margins": {
+        "ordinary": {
+          "foreign_net": "GND",
+          "gap_um": 222.136179,
+          "kind": "ViaPad",
+          "required_um": 200.0,
+          "residual_um": 22.136179,
+          "vertices_gerber_mm": [
+            [
+              42.0,
+              -27.4
+            ]
+          ]
+        }
+      },
+      "net": "PMIC_SDA",
+      "start": [
+        43.5,
+        23.38
+      ],
+      "width_mm": 0.2
+    }
+  },
+  "nearest_ground_transition_mm": [
+    3.479168291416786,
+    1.3761704109593382
+  ],
+  "remaining": "U4.20 and its source capacitor still require connection. Dimensions are nominal. Drill registration, mask, AC impedance and load response require CAM and electrical qualification.",
+  "route_length_mm": {
+    "pmu-positive-tap": 0.7276637072708336,
+    "pmu-via-ball": 0.33092597359530673,
+    "pmu-via-gnd": 1.6225030046197124,
+    "pmu-via-lower": 0.6601151414715483,
+    "pmu-via-ret": 1.8856016211116162,
+    "pmu-via-sda": 11.94522872583967
+  },
+  "vias": {
+    "pmu-via-stitch": {
+      "annular_ring_um": 125,
+      "layers": {
+        "B.Cu": {
+          "annulus_margins": {
+            "ordinary": {
+              "foreign_net": "WIFI_D1",
+              "gap_um": 218.97582,
+              "kind": "SMDPad",
+              "required_um": 200.0,
+              "residual_um": 18.97582,
+              "vertices_gerber_mm": [
+                [
+                  45.755,
+                  -21.605
+                ],
+                [
+                  46.025,
+                  -21.605
+                ],
+                [
+                  46.025,
+                  -21.235000000000003
+                ],
+                [
+                  45.755,
+                  -21.235000000000003
+                ]
+              ]
+            }
+          },
+          "flashed": true,
+          "hole_clearance_residual_um": 93.97582,
+          "hole_to_foreign_copper_um": 343.97582,
+          "nearest_smd_land_to_drill_um": 163.76354466444562
+        },
+        "F.Cu": {
+          "annulus_margins": {
+            "ordinary": {
+              "foreign_net": "VDD_LOGIC",
+              "gap_um": 204.959521,
+              "kind": "track",
+              "required_um": 200.0,
+              "residual_um": 4.959521,
+              "vertices_gerber_mm": [
+                [
+                  44.932,
+                  -20.349
+                ],
+                [
+                  45.414,
+                  -20.422
+                ]
+              ]
+            },
+            "rk3562_land": {
+              "foreign_net": "VDD_LOGIC",
+              "gap_um": 143.794492,
+              "kind": "SMDPad",
+              "required_um": 76.2,
+              "residual_um": 67.594492,
+              "vertices_gerber_mm": [
+                [
+                  44.95,
+                  -20.65
+                ]
+              ]
+            }
+          },
+          "flashed": true,
+          "hole_clearance_residual_um": 18.794492,
+          "hole_to_foreign_copper_um": 268.794492,
+          "nearest_smd_land_to_drill_um": 108.51611655210655
+        },
+        "In1.Cu": {
+          "flashed": true,
+          "hole_clearance_residual_um": 1510.625326,
+          "hole_to_foreign_copper_um": 1760.625326
+        },
+        "In2.Cu": {
+          "flashed": false,
+          "hole_clearance_residual_um": 855.071816,
+          "hole_to_foreign_copper_um": 1105.071816
+        },
+        "In3.Cu": {
+          "flashed": false,
+          "hole_clearance_residual_um": 29.512879,
+          "hole_to_foreign_copper_um": 279.512879
+        },
+        "In4.Cu": {
+          "flashed": true,
+          "hole_clearance_residual_um": 1510.625326,
+          "hole_to_foreign_copper_um": 1760.625326
+        }
+      },
+      "net": "GND",
+      "other_drill_edge_mm": 1.176170410959338,
+      "site_mm": [
+        45.198,
+        21.077
+      ]
+    },
+    "pmu-via-transition": {
+      "annular_ring_um": 125,
+      "layers": {
+        "B.Cu": {
+          "annulus_margins": {
+            "ordinary": {
+              "foreign_net": "GND",
+              "gap_um": 231.030201,
+              "kind": "SMDPad",
+              "required_um": 200.0,
+              "residual_um": 31.030201,
+              "vertices_gerber_mm": [
+                [
+                  44.722,
+                  -21.770000000000003
+                ],
+                [
+                  45.002,
+                  -21.770000000000003
+                ],
+                [
+                  45.002,
+                  -21.43
+                ],
+                [
+                  44.722,
+                  -21.43
+                ]
+              ]
+            }
+          },
+          "flashed": true,
+          "hole_clearance_residual_um": 106.030201,
+          "hole_to_foreign_copper_um": 356.030201,
+          "nearest_smd_land_to_drill_um": 204.76060976664726
+        },
+        "F.Cu": {
+          "annulus_margins": {
+            "ordinary": {
+              "foreign_net": "+3V3_PMU",
+              "gap_um": 208.494696,
+              "kind": "track",
+              "required_um": 200.0,
+              "residual_um": 8.494696,
+              "vertices_gerber_mm": [
+                [
+                  45.047,
+                  -21.768
+                ],
+                [
+                  45.389,
+                  -21.751
+                ]
+              ]
+            },
+            "rk3562_land": {
+              "foreign_net": "+3V3_PMU",
+              "gap_um": 127.296554,
+              "kind": "SMDPad",
+              "required_um": 76.2,
+              "residual_um": 51.096554,
+              "vertices_gerber_mm": [
+                [
+                  44.95,
+                  -21.95
+                ]
+              ]
+            }
+          },
+          "flashed": true,
+          "hole_clearance_residual_um": 2.296554,
+          "hole_to_foreign_copper_um": 252.296554,
+          "nearest_smd_land_to_drill_um": 105.92597359530673
+        },
+        "In1.Cu": {
+          "drill_to_ground_plane_um": 250.49904285519688,
+          "flashed": false,
+          "hole_clearance_residual_um": 801.170411,
+          "hole_to_foreign_copper_um": 1051.170411
+        },
+        "In2.Cu": {
+          "flashed": false,
+          "hole_clearance_residual_um": 388.272484,
+          "hole_to_foreign_copper_um": 638.272484
+        },
+        "In3.Cu": {
+          "flashed": false,
+          "hole_clearance_residual_um": 268.246188,
+          "hole_to_foreign_copper_um": 518.246188
+        },
+        "In4.Cu": {
+          "drill_to_ground_plane_um": 250.49904285519688,
+          "flashed": false,
+          "hole_clearance_residual_um": 801.170411,
+          "hole_to_foreign_copper_um": 1051.170411
+        }
+      },
+      "net": "VDDA0V9_PMU",
+      "other_drill_edge_mm": 1.176170410959338,
+      "site_mm": [
+        44.716,
+        22.366
+      ]
+    }
+  }
+}
