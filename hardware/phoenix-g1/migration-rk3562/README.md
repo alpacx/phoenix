@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint vcca-banco-riferito](experiments/phy-power-parallel/layout-auto-253-d805d9ce.json) adotta 1 chiusure nette. Restano **253 collegamenti aperti su 180 reti**. Replay su copia isolata dal commit b48de656f9b2, 957 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/vcca-banco-riferito/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint vcca-k15](experiments/phy-power-parallel/layout-auto-254-cf559c84.json) adotta 1 chiusure nette. Restano **254 collegamenti aperti su 180 reti**. Replay su copia isolata dal commit 5db913e71203, 956 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/vcca-k15/verifica.json).
 
 ## Checkpoint precedente
