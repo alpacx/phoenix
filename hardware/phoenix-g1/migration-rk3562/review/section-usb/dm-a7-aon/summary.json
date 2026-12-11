@@ -1,0 +1,845 @@
+{
+  "c1612-r1503": {
+    "added": [],
+    "dedicated_openings": {
+      "ADDON_USB_DM": 1,
+      "ADDON_USB_DP": 1,
+      "CC_OUT1_N": 0,
+      "CC_OUT2_N": 0,
+      "CC_VBUS_SENSE": 0,
+      "CC_VBUS_SERIES_1": 0,
+      "CC_VBUS_SERIES_2": 0,
+      "MUX_TX1_N": 1,
+      "MUX_TX1_P": 1,
+      "MUX_TX2_N": 1,
+      "MUX_TX2_P": 1,
+      "SOC_USB_RX_N": 1,
+      "SOC_USB_RX_P": 1,
+      "SOC_USB_TX_N": 1,
+      "SOC_USB_TX_P": 1,
+      "SOC_VBUS_DET": 1,
+      "USB_AVDD_0V9": 1,
+      "USB_AVDD_1V8": 1,
+      "USB_CC1": 0,
+      "USB_CC2": 0,
+      "USB_CC_ENABLE_N": 0,
+      "USB_CURRENT_OK": 0,
+      "USB_DM": 2,
+      "USB_DP": 3,
+      "USB_DVDT": 0,
+      "USB_ILIM": 0,
+      "USB_MAIN_ENABLE": 0,
+      "USB_MUX_ENABLE_N": 0,
+      "USB_ORIENTATION": 0,
+      "USB_POWER_FAULT_N": 0,
+      "USB_RX1_N": 2,
+      "USB_RX1_P": 2,
+      "USB_RX2_N": 2,
+      "USB_RX2_P": 2,
+      "USB_SHIELD": 0,
+      "USB_TX1_N": 2,
+      "USB_TX1_P": 2,
+      "USB_TX2_N": 2,
+      "USB_TX2_P": 2,
+      "VBUS_GUARD_DVDT": 0,
+      "VBUS_GUARD_ILIM": 0,
+      "VBUS_OVP": 0,
+      "VBUS_PROTECTED": 0,
+      "VBUS_RAW": 0,
+      "VBUS_UVLO": 0
+    },
+    "failed_previous": [],
+    "islands": 572,
+    "nets": 189,
+    "open_islands_in_window": {
+      "ADDON_USB_DM": [],
+      "ADDON_USB_DP": [],
+      "MUX_TX1_N": [],
+      "MUX_TX1_P": [],
+      "MUX_TX2_N": [],
+      "MUX_TX2_P": [],
+      "SOC_USB_RX_N": [],
+      "SOC_USB_RX_P": [],
+      "SOC_USB_TX_N": [],
+      "SOC_USB_TX_P": [],
+      "SOC_VBUS_DET": [],
+      "USB_AVDD_0V9": [],
+      "USB_AVDD_1V8": [],
+      "USB_DM": [
+        1
+      ],
+      "USB_DP": [
+        3
+      ],
+      "USB_RX1_N": [],
+      "USB_RX1_P": [],
+      "USB_RX2_N": [],
+      "USB_RX2_P": [],
+      "USB_TX1_N": [],
+      "USB_TX1_P": [],
+      "USB_TX2_N": [],
+      "USB_TX2_P": []
+    },
+    "opens": 287,
+    "partition_changes": [],
+    "rail_pad_groups": [
+      [
+        "C1103.1",
+        "R603.1",
+        "C606.1",
+        "C1104.1",
+        "C1106.1",
+        "U11.5",
+        "R604.1",
+        "R1202.2",
+        "U12.5",
+        "U12.6",
+        "U6.8",
+        "C1102.1",
+        "U14.5",
+        "U16.5",
+        "R1101.1",
+        "U12.3",
+        "C1105.1",
+        "U19.5",
+        "C1107.1",
+        "R602.1",
+        "U13.5"
+      ]
+    ],
+    "removed": [],
+    "selector": {
+      "pairs": [
+        [
+          "U14.2",
+          "R1104.2"
+        ],
+        [
+          "U14.2",
+          "R1105.2"
+        ],
+        [
+          "U6.26",
+          "R1104.1"
+        ],
+        [
+          "U14.3",
+          "R1105.1"
+        ]
+      ],
+      "previous": 921,
+      "sha256": "929369b6c5b24b1407d3b64fd0a10f39ab2e842b921ded2d177351e6e7a82cb9"
+    },
+    "sha256": "4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2",
+    "signatures": 121
+  },
+  "combined": {
+    "added": [
+      [
+        "via_dangling",
+        "warning",
+        [
+          [
+            "5714d848-bd47-5f6e-8e60-edb1e958cd12",
+            8.635,
+            20.26
+          ]
+        ]
+      ]
+    ],
+    "dedicated_openings": {
+      "ADDON_USB_DM": 1,
+      "ADDON_USB_DP": 1,
+      "CC_OUT1_N": 0,
+      "CC_OUT2_N": 0,
+      "CC_VBUS_SENSE": 0,
+      "CC_VBUS_SERIES_1": 0,
+      "CC_VBUS_SERIES_2": 0,
+      "MUX_TX1_N": 1,
+      "MUX_TX1_P": 1,
+      "MUX_TX2_N": 1,
+      "MUX_TX2_P": 1,
+      "SOC_USB_RX_N": 1,
+      "SOC_USB_RX_P": 1,
+      "SOC_USB_TX_N": 1,
+      "SOC_USB_TX_P": 1,
+      "SOC_VBUS_DET": 1,
+      "USB_AVDD_0V9": 1,
+      "USB_AVDD_1V8": 1,
+      "USB_CC1": 0,
+      "USB_CC2": 0,
+      "USB_CC_ENABLE_N": 0,
+      "USB_CURRENT_OK": 0,
+      "USB_DM": 2,
+      "USB_DP": 2,
+      "USB_DVDT": 0,
+      "USB_ILIM": 0,
+      "USB_MAIN_ENABLE": 0,
+      "USB_MUX_ENABLE_N": 0,
+      "USB_ORIENTATION": 0,
+      "USB_POWER_FAULT_N": 0,
+      "USB_RX1_N": 2,
+      "USB_RX1_P": 2,
+      "USB_RX2_N": 2,
+      "USB_RX2_P": 2,
+      "USB_SHIELD": 0,
+      "USB_TX1_N": 2,
+      "USB_TX1_P": 2,
+      "USB_TX2_N": 2,
+      "USB_TX2_P": 2,
+      "VBUS_GUARD_DVDT": 0,
+      "VBUS_GUARD_ILIM": 0,
+      "VBUS_OVP": 0,
+      "VBUS_PROTECTED": 0,
+      "VBUS_RAW": 0,
+      "VBUS_UVLO": 0
+    },
+    "failed_previous": [],
+    "islands": 571,
+    "nets": 189,
+    "open_islands_in_window": {
+      "ADDON_USB_DM": [],
+      "ADDON_USB_DP": [],
+      "MUX_TX1_N": [],
+      "MUX_TX1_P": [],
+      "MUX_TX2_N": [],
+      "MUX_TX2_P": [],
+      "SOC_USB_RX_N": [],
+      "SOC_USB_RX_P": [],
+      "SOC_USB_TX_N": [],
+      "SOC_USB_TX_P": [],
+      "SOC_VBUS_DET": [],
+      "USB_AVDD_0V9": [],
+      "USB_AVDD_1V8": [],
+      "USB_DM": [
+        1
+      ],
+      "USB_DP": [
+        1
+      ],
+      "USB_RX1_N": [],
+      "USB_RX1_P": [],
+      "USB_RX2_N": [],
+      "USB_RX2_P": [],
+      "USB_TX1_N": [],
+      "USB_TX1_P": [],
+      "USB_TX2_N": [],
+      "USB_TX2_P": []
+    },
+    "opens": 286,
+    "partition_changes": [],
+    "rail_pad_groups": [
+      [
+        "C1103.1",
+        "R603.1",
+        "C606.1",
+        "C1104.1",
+        "C1106.1",
+        "U11.5",
+        "R604.1",
+        "R1202.2",
+        "U12.5",
+        "U12.6",
+        "U6.8",
+        "C1102.1",
+        "U14.5",
+        "U16.5",
+        "R1101.1",
+        "U12.3",
+        "C1105.1",
+        "U19.5",
+        "C1107.1",
+        "R602.1",
+        "U13.5"
+      ]
+    ],
+    "removed": [],
+    "selector": {
+      "pairs": [
+        [
+          "U14.2",
+          "R1104.2"
+        ],
+        [
+          "U14.2",
+          "R1105.2"
+        ],
+        [
+          "U6.26",
+          "R1104.1"
+        ],
+        [
+          "U14.3",
+          "R1105.1"
+        ]
+      ],
+      "previous": 921,
+      "sha256": "1d38538a52476b0d7c4bc15bd4e97f62332716d6d5cc49cadcc8f46f38bf00c6"
+    },
+    "sha256": "d1d99a33d85e3613f8d60efdbf9d019db29858bbd971cb67974e065782a970db",
+    "signatures": 122
+  },
+  "control": {
+    "added": [],
+    "dedicated_openings": {
+      "ADDON_USB_DM": 1,
+      "ADDON_USB_DP": 1,
+      "CC_OUT1_N": 0,
+      "CC_OUT2_N": 0,
+      "CC_VBUS_SENSE": 0,
+      "CC_VBUS_SERIES_1": 0,
+      "CC_VBUS_SERIES_2": 0,
+      "MUX_TX1_N": 1,
+      "MUX_TX1_P": 1,
+      "MUX_TX2_N": 1,
+      "MUX_TX2_P": 1,
+      "SOC_USB_RX_N": 1,
+      "SOC_USB_RX_P": 1,
+      "SOC_USB_TX_N": 1,
+      "SOC_USB_TX_P": 1,
+      "SOC_VBUS_DET": 1,
+      "USB_AVDD_0V9": 1,
+      "USB_AVDD_1V8": 1,
+      "USB_CC1": 0,
+      "USB_CC2": 0,
+      "USB_CC_ENABLE_N": 0,
+      "USB_CURRENT_OK": 0,
+      "USB_DM": 2,
+      "USB_DP": 2,
+      "USB_DVDT": 0,
+      "USB_ILIM": 0,
+      "USB_MAIN_ENABLE": 0,
+      "USB_MUX_ENABLE_N": 0,
+      "USB_ORIENTATION": 0,
+      "USB_POWER_FAULT_N": 0,
+      "USB_RX1_N": 2,
+      "USB_RX1_P": 2,
+      "USB_RX2_N": 2,
+      "USB_RX2_P": 2,
+      "USB_SHIELD": 0,
+      "USB_TX1_N": 2,
+      "USB_TX1_P": 2,
+      "USB_TX2_N": 2,
+      "USB_TX2_P": 2,
+      "VBUS_GUARD_DVDT": 0,
+      "VBUS_GUARD_ILIM": 0,
+      "VBUS_OVP": 0,
+      "VBUS_PROTECTED": 0,
+      "VBUS_RAW": 0,
+      "VBUS_UVLO": 0
+    },
+    "failed_previous": [],
+    "islands": 571,
+    "nets": 189,
+    "open_islands_in_window": {
+      "ADDON_USB_DM": [],
+      "ADDON_USB_DP": [],
+      "MUX_TX1_N": [],
+      "MUX_TX1_P": [],
+      "MUX_TX2_N": [],
+      "MUX_TX2_P": [],
+      "SOC_USB_RX_N": [],
+      "SOC_USB_RX_P": [],
+      "SOC_USB_TX_N": [],
+      "SOC_USB_TX_P": [],
+      "SOC_VBUS_DET": [],
+      "USB_AVDD_0V9": [],
+      "USB_AVDD_1V8": [],
+      "USB_DM": [
+        1
+      ],
+      "USB_DP": [
+        1
+      ],
+      "USB_RX1_N": [],
+      "USB_RX1_P": [],
+      "USB_RX2_N": [],
+      "USB_RX2_P": [],
+      "USB_TX1_N": [],
+      "USB_TX1_P": [],
+      "USB_TX2_N": [],
+      "USB_TX2_P": []
+    },
+    "opens": 286,
+    "partition_changes": [],
+    "rail_pad_groups": [
+      [
+        "C1103.1",
+        "R603.1",
+        "C606.1",
+        "C1104.1",
+        "C1106.1",
+        "U11.5",
+        "R604.1",
+        "R1202.2",
+        "U12.5",
+        "U12.6",
+        "U6.8",
+        "C1102.1",
+        "U14.5",
+        "U16.5",
+        "R1101.1",
+        "U12.3",
+        "C1105.1",
+        "U19.5",
+        "C1107.1",
+        "R602.1",
+        "U13.5"
+      ]
+    ],
+    "removed": [],
+    "selector": {
+      "pairs": [
+        [
+          "U14.2",
+          "R1104.2"
+        ],
+        [
+          "U14.2",
+          "R1105.2"
+        ],
+        [
+          "U6.26",
+          "R1104.1"
+        ],
+        [
+          "U14.3",
+          "R1105.1"
+        ]
+      ],
+      "previous": 921,
+      "sha256": "0e95b439d84c827e580c9c889603e853796328876a95d540ee8327b31f72b94d"
+    },
+    "sha256": "47de204f5e6ca6e6c11c8bb92ddea3fd2e7c18edb9c5cf764a73bf07e5844bcb",
+    "signatures": 121
+  },
+  "cut": {
+    "added": [
+      [
+        "track_dangling",
+        "warning",
+        [
+          [
+            "82f4df08-ec24-5ccb-a8e3-9148f16ff3c4",
+            8.4,
+            21.05
+          ]
+        ]
+      ],
+      [
+        "track_dangling",
+        "warning",
+        [
+          [
+            "f34f8bff-804b-514c-91a3-70e37455031b",
+            8.4,
+            17.1
+          ]
+        ]
+      ]
+    ],
+    "dedicated_openings": {
+      "ADDON_USB_DM": 1,
+      "ADDON_USB_DP": 1,
+      "CC_OUT1_N": 0,
+      "CC_OUT2_N": 0,
+      "CC_VBUS_SENSE": 0,
+      "CC_VBUS_SERIES_1": 0,
+      "CC_VBUS_SERIES_2": 0,
+      "MUX_TX1_N": 1,
+      "MUX_TX1_P": 1,
+      "MUX_TX2_N": 1,
+      "MUX_TX2_P": 1,
+      "SOC_USB_RX_N": 1,
+      "SOC_USB_RX_P": 1,
+      "SOC_USB_TX_N": 1,
+      "SOC_USB_TX_P": 1,
+      "SOC_VBUS_DET": 1,
+      "USB_AVDD_0V9": 1,
+      "USB_AVDD_1V8": 1,
+      "USB_CC1": 0,
+      "USB_CC2": 0,
+      "USB_CC_ENABLE_N": 0,
+      "USB_CURRENT_OK": 0,
+      "USB_DM": 2,
+      "USB_DP": 2,
+      "USB_DVDT": 0,
+      "USB_ILIM": 0,
+      "USB_MAIN_ENABLE": 0,
+      "USB_MUX_ENABLE_N": 0,
+      "USB_ORIENTATION": 0,
+      "USB_POWER_FAULT_N": 0,
+      "USB_RX1_N": 2,
+      "USB_RX1_P": 2,
+      "USB_RX2_N": 2,
+      "USB_RX2_P": 2,
+      "USB_SHIELD": 0,
+      "USB_TX1_N": 2,
+      "USB_TX1_P": 2,
+      "USB_TX2_N": 2,
+      "USB_TX2_P": 2,
+      "VBUS_GUARD_DVDT": 0,
+      "VBUS_GUARD_ILIM": 0,
+      "VBUS_OVP": 0,
+      "VBUS_PROTECTED": 0,
+      "VBUS_RAW": 0,
+      "VBUS_UVLO": 0
+    },
+    "failed_previous": [],
+    "islands": 572,
+    "nets": 190,
+    "open_islands_in_window": {
+      "ADDON_USB_DM": [],
+      "ADDON_USB_DP": [],
+      "MUX_TX1_N": [],
+      "MUX_TX1_P": [],
+      "MUX_TX2_N": [],
+      "MUX_TX2_P": [],
+      "SOC_USB_RX_N": [],
+      "SOC_USB_RX_P": [],
+      "SOC_USB_TX_N": [],
+      "SOC_USB_TX_P": [],
+      "SOC_VBUS_DET": [],
+      "USB_AVDD_0V9": [],
+      "USB_AVDD_1V8": [],
+      "USB_DM": [
+        1
+      ],
+      "USB_DP": [
+        1
+      ],
+      "USB_RX1_N": [],
+      "USB_RX1_P": [],
+      "USB_RX2_N": [],
+      "USB_RX2_P": [],
+      "USB_TX1_N": [],
+      "USB_TX1_P": [],
+      "USB_TX2_N": [],
+      "USB_TX2_P": []
+    },
+    "opens": 287,
+    "partition_changes": [
+      "+3V3_AON"
+    ],
+    "rail_pad_groups": [
+      [
+        "C1103.1",
+        "R603.1",
+        "U11.5",
+        "R604.1",
+        "R1202.2",
+        "U12.5",
+        "U12.6",
+        "C1102.1",
+        "U14.5",
+        "R1101.1",
+        "U12.3",
+        "C1105.1",
+        "U19.5",
+        "C1107.1",
+        "R602.1"
+      ],
+      [
+        "C606.1",
+        "C1104.1",
+        "C1106.1",
+        "U6.8",
+        "U16.5",
+        "U13.5"
+      ]
+    ],
+    "removed": [],
+    "selector": {
+      "pairs": [
+        [
+          "U14.2",
+          "R1104.2"
+        ],
+        [
+          "U14.2",
+          "R1105.2"
+        ],
+        [
+          "U6.26",
+          "R1104.1"
+        ],
+        [
+          "U14.3",
+          "R1105.1"
+        ]
+      ],
+      "previous": 921,
+      "sha256": "5aa439005c593d0f818cc7cb79f71d78cecc2e0860eb871e96e0c2eefcecdfaa"
+    },
+    "sha256": "473ef5c59fea8ec3693024df437f0956285aae6e5898decdd394a98692996bc1",
+    "signatures": 123
+  },
+  "inverse": {
+    "added": [],
+    "dedicated_openings": {
+      "ADDON_USB_DM": 1,
+      "ADDON_USB_DP": 1,
+      "CC_OUT1_N": 0,
+      "CC_OUT2_N": 0,
+      "CC_VBUS_SENSE": 0,
+      "CC_VBUS_SERIES_1": 0,
+      "CC_VBUS_SERIES_2": 0,
+      "MUX_TX1_N": 1,
+      "MUX_TX1_P": 1,
+      "MUX_TX2_N": 1,
+      "MUX_TX2_P": 1,
+      "SOC_USB_RX_N": 1,
+      "SOC_USB_RX_P": 1,
+      "SOC_USB_TX_N": 1,
+      "SOC_USB_TX_P": 1,
+      "SOC_VBUS_DET": 1,
+      "USB_AVDD_0V9": 1,
+      "USB_AVDD_1V8": 1,
+      "USB_CC1": 0,
+      "USB_CC2": 0,
+      "USB_CC_ENABLE_N": 0,
+      "USB_CURRENT_OK": 0,
+      "USB_DM": 2,
+      "USB_DP": 2,
+      "USB_DVDT": 0,
+      "USB_ILIM": 0,
+      "USB_MAIN_ENABLE": 0,
+      "USB_MUX_ENABLE_N": 0,
+      "USB_ORIENTATION": 0,
+      "USB_POWER_FAULT_N": 0,
+      "USB_RX1_N": 2,
+      "USB_RX1_P": 2,
+      "USB_RX2_N": 2,
+      "USB_RX2_P": 2,
+      "USB_SHIELD": 0,
+      "USB_TX1_N": 2,
+      "USB_TX1_P": 2,
+      "USB_TX2_N": 2,
+      "USB_TX2_P": 2,
+      "VBUS_GUARD_DVDT": 0,
+      "VBUS_GUARD_ILIM": 0,
+      "VBUS_OVP": 0,
+      "VBUS_PROTECTED": 0,
+      "VBUS_RAW": 0,
+      "VBUS_UVLO": 0
+    },
+    "failed_previous": [],
+    "islands": 571,
+    "nets": 189,
+    "open_islands_in_window": {
+      "ADDON_USB_DM": [],
+      "ADDON_USB_DP": [],
+      "MUX_TX1_N": [],
+      "MUX_TX1_P": [],
+      "MUX_TX2_N": [],
+      "MUX_TX2_P": [],
+      "SOC_USB_RX_N": [],
+      "SOC_USB_RX_P": [],
+      "SOC_USB_TX_N": [],
+      "SOC_USB_TX_P": [],
+      "SOC_VBUS_DET": [],
+      "USB_AVDD_0V9": [],
+      "USB_AVDD_1V8": [],
+      "USB_DM": [
+        1
+      ],
+      "USB_DP": [
+        1
+      ],
+      "USB_RX1_N": [],
+      "USB_RX1_P": [],
+      "USB_RX2_N": [],
+      "USB_RX2_P": [],
+      "USB_TX1_N": [],
+      "USB_TX1_P": [],
+      "USB_TX2_N": [],
+      "USB_TX2_P": []
+    },
+    "opens": 286,
+    "partition_changes": [],
+    "rail_pad_groups": [
+      [
+        "C1103.1",
+        "R603.1",
+        "C606.1",
+        "C1104.1",
+        "C1106.1",
+        "U11.5",
+        "R604.1",
+        "R1202.2",
+        "U12.5",
+        "U12.6",
+        "U6.8",
+        "C1102.1",
+        "U14.5",
+        "U16.5",
+        "R1101.1",
+        "U12.3",
+        "C1105.1",
+        "U19.5",
+        "C1107.1",
+        "R602.1",
+        "U13.5"
+      ]
+    ],
+    "removed": [],
+    "selector": {
+      "pairs": [
+        [
+          "U14.2",
+          "R1104.2"
+        ],
+        [
+          "U14.2",
+          "R1105.2"
+        ],
+        [
+          "U6.26",
+          "R1104.1"
+        ],
+        [
+          "U14.3",
+          "R1105.1"
+        ]
+      ],
+      "previous": 921,
+      "sha256": "0e95b439d84c827e580c9c889603e853796328876a95d540ee8327b31f72b94d"
+    },
+    "sha256": "47de204f5e6ca6e6c11c8bb92ddea3fd2e7c18edb9c5cf764a73bf07e5844bcb",
+    "signatures": 121
+  },
+  "rail": {
+    "added": [],
+    "dedicated_openings": {
+      "ADDON_USB_DM": 1,
+      "ADDON_USB_DP": 1,
+      "CC_OUT1_N": 0,
+      "CC_OUT2_N": 0,
+      "CC_VBUS_SENSE": 0,
+      "CC_VBUS_SERIES_1": 0,
+      "CC_VBUS_SERIES_2": 0,
+      "MUX_TX1_N": 1,
+      "MUX_TX1_P": 1,
+      "MUX_TX2_N": 1,
+      "MUX_TX2_P": 1,
+      "SOC_USB_RX_N": 1,
+      "SOC_USB_RX_P": 1,
+      "SOC_USB_TX_N": 1,
+      "SOC_USB_TX_P": 1,
+      "SOC_VBUS_DET": 1,
+      "USB_AVDD_0V9": 1,
+      "USB_AVDD_1V8": 1,
+      "USB_CC1": 0,
+      "USB_CC2": 0,
+      "USB_CC_ENABLE_N": 0,
+      "USB_CURRENT_OK": 0,
+      "USB_DM": 2,
+      "USB_DP": 2,
+      "USB_DVDT": 0,
+      "USB_ILIM": 0,
+      "USB_MAIN_ENABLE": 0,
+      "USB_MUX_ENABLE_N": 0,
+      "USB_ORIENTATION": 0,
+      "USB_POWER_FAULT_N": 0,
+      "USB_RX1_N": 2,
+      "USB_RX1_P": 2,
+      "USB_RX2_N": 2,
+      "USB_RX2_P": 2,
+      "USB_SHIELD": 0,
+      "USB_TX1_N": 2,
+      "USB_TX1_P": 2,
+      "USB_TX2_N": 2,
+      "USB_TX2_P": 2,
+      "VBUS_GUARD_DVDT": 0,
+      "VBUS_GUARD_ILIM": 0,
+      "VBUS_OVP": 0,
+      "VBUS_PROTECTED": 0,
+      "VBUS_RAW": 0,
+      "VBUS_UVLO": 0
+    },
+    "failed_previous": [],
+    "islands": 571,
+    "nets": 189,
+    "open_islands_in_window": {
+      "ADDON_USB_DM": [],
+      "ADDON_USB_DP": [],
+      "MUX_TX1_N": [],
+      "MUX_TX1_P": [],
+      "MUX_TX2_N": [],
+      "MUX_TX2_P": [],
+      "SOC_USB_RX_N": [],
+      "SOC_USB_RX_P": [],
+      "SOC_USB_TX_N": [],
+      "SOC_USB_TX_P": [],
+      "SOC_VBUS_DET": [],
+      "USB_AVDD_0V9": [],
+      "USB_AVDD_1V8": [],
+      "USB_DM": [
+        1
+      ],
+      "USB_DP": [
+        1
+      ],
+      "USB_RX1_N": [],
+      "USB_RX1_P": [],
+      "USB_RX2_N": [],
+      "USB_RX2_P": [],
+      "USB_TX1_N": [],
+      "USB_TX1_P": [],
+      "USB_TX2_N": [],
+      "USB_TX2_P": []
+    },
+    "opens": 286,
+    "partition_changes": [],
+    "rail_pad_groups": [
+      [
+        "C1103.1",
+        "R603.1",
+        "C606.1",
+        "C1104.1",
+        "C1106.1",
+        "U11.5",
+        "R604.1",
+        "R1202.2",
+        "U12.5",
+        "U12.6",
+        "U6.8",
+        "C1102.1",
+        "U14.5",
+        "U16.5",
+        "R1101.1",
+        "U12.3",
+        "C1105.1",
+        "U19.5",
+        "C1107.1",
+        "R602.1",
+        "U13.5"
+      ]
+    ],
+    "removed": [],
+    "selector": {
+      "pairs": [
+        [
+          "U14.2",
+          "R1104.2"
+        ],
+        [
+          "U14.2",
+          "R1105.2"
+        ],
+        [
+          "U6.26",
+          "R1104.1"
+        ],
+        [
+          "U14.3",
+          "R1105.1"
+        ]
+      ],
+      "previous": 921,
+      "sha256": "ef6ebf4b658c749b36fa347417dfa26e856e7c02a3cac4db869fbb4618b48439"
+    },
+    "sha256": "e2800fdcfbd0534012ff6bcbaa527b5bd7a8efcb6c4ac86345df4958f93c776e",
+    "signatures": 121
+  }
+}
