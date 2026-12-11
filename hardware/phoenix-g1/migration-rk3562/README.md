@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint ldo3-nord](experiments/phy-power-parallel/layout-auto-255-15dd3722.json) adotta 1 chiusure nette. Restano **255 collegamenti aperti su 180 reti**. Replay su copia isolata dal commit a04ab1bb0fb0, 955 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/ldo3-nord/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint vcca-g1-bank](experiments/phy-power-parallel/layout-auto-256-f4dc275c.json) adotta 1 chiusure nette. Restano **256 collegamenti aperti su 180 reti**. Replay su copia isolata dal commit 984ca1c3b5e4, 954 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/vcca-g1-bank/verifica.json).
 
 ## Checkpoint precedente
