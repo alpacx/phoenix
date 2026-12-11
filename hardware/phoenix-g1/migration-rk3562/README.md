@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint memoria e USB](experiments/phy-power-parallel/layout-memory-usb-277.json) adotta dieci chiusure nette. Restano **277 collegamenti aperti su 187 reti**. Il replay KiCad confronta il PCB ricaricato, le 921 coppie pregresse, dieci nuovi collegamenti, due ritorni U8, quattro controlli USB e 121 firme DRC. Il margine foro–pad nominale su U2.U3 supera il minimo di 3,892 µm. Restano aperte la qualifica CAM, l’impedenza e lo skew delle coppie complete, il montaggio posteriore e la risposta ESD. [Prove e limiti](review/board-continuity/RIPRESA.md).
+
+## Checkpoint precedente C1612 + R1503
+
 Il [checkpoint C1612 + R1503](experiments/phy-power-parallel/layout-c1612-r1503.json) adotta i due raccordi verificati insieme. Restano **287 collegamenti aperti su 189 reti**. Il replay conserva le 121 firme DRC e supera le 917 verifiche pregresse, quattro verifiche sui raccordi e quattro USB. Il banco VDD_LOGIC verso il carico e DDR_RZQ verso U1 restano aperti.
 
 ## Checkpoint precedente LCSC

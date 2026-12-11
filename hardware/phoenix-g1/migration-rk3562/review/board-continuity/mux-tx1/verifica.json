@@ -1,0 +1,619 @@
+{
+  "added": [],
+  "added_tracks_outside_In1_um2": 0,
+  "capacitors": {
+    "C601": {
+      "nearest_courtyard_mm_ref": [
+        0.09800000000000253,
+        "C602"
+      ],
+      "pads": {
+        "1": {
+          "minimum_copper_mm_net_kind": [
+            0.3999999999999997,
+            "USB_TX1_P",
+            "SMDPad"
+          ],
+          "nearest_hole_gap_mm": 1.339976265644517,
+          "net": "MUX_TX1_P",
+          "reference_outside_um2": 0,
+          "xy_mm": [
+            19.4,
+            17.585
+          ]
+        },
+        "2": {
+          "minimum_copper_mm_net_kind": [
+            0.26606323715519786,
+            "AON_READY",
+            "track"
+          ],
+          "nearest_hole_gap_mm": 0.9857840726392525,
+          "net": "USB_TX1_P",
+          "reference_outside_um2": 0,
+          "xy_mm": [
+            20.36,
+            17.585
+          ]
+        }
+      },
+      "position_mm": [
+        19.88,
+        17.585
+      ]
+    },
+    "C602": {
+      "nearest_courtyard_mm_ref": [
+        0.09800000000000253,
+        "C601"
+      ],
+      "pads": {
+        "1": {
+          "minimum_copper_mm_net_kind": [
+            0.21759154447422585,
+            "GND",
+            "ViaPad"
+          ],
+          "nearest_hole_gap_mm": 0.3675915444742258,
+          "net": "MUX_TX1_N",
+          "reference_outside_um2": 0,
+          "xy_mm": [
+            20.463558,
+            18.593
+          ]
+        },
+        "2": {
+          "minimum_copper_mm_net_kind": [
+            0.21609871160062238,
+            "GND",
+            "ViaPad"
+          ],
+          "nearest_hole_gap_mm": 0.36609871160062235,
+          "net": "USB_TX1_N",
+          "reference_outside_um2": 0,
+          "xy_mm": [
+            21.423558,
+            18.593
+          ]
+        }
+      },
+      "position_mm": [
+        20.943558,
+        18.593
+      ]
+    }
+  },
+  "closed_by_net": {
+    "MUX_TX1_N": 1,
+    "MUX_TX1_P": 1
+  },
+  "copper_delta": {
+    "32cb5c61-f2ce-50f2-93c9-ddab278ae20c": {
+      "after": "\t(segment\n\t\t(start 18.4 18.8)\n\t\t(end 18.4 18.38)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"MUX_TX1_P\")\n\t\t(uuid \"32cb5c61-f2ce-50f2-93c9-ddab278ae20c\")\n\t)\n",
+      "before": null
+    },
+    "35ec6755-0302-5f39-8af8-3b11b452e2bd": {
+      "after": "\t(segment\n\t\t(start 20.175 16.38)\n\t\t(end 20.81 17.015)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"AON_READY\")\n\t\t(uuid \"35ec6755-0302-5f39-8af8-3b11b452e2bd\")\n\t)\n",
+      "before": null
+    },
+    "3f20bfd0-3b88-5b86-bf8b-557b420e96ad": {
+      "after": "\t(segment\n\t\t(start 22.1 17.395)\n\t\t(end 22.1 19.125)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"AON_READY\")\n\t\t(uuid \"3f20bfd0-3b88-5b86-bf8b-557b420e96ad\")\n\t)\n",
+      "before": null
+    },
+    "5059d4e3-bc40-5421-94f4-d9627bb46509": {
+      "after": "\t(segment\n\t\t(start 21.72 17.015)\n\t\t(end 22.1 17.395)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"AON_READY\")\n\t\t(uuid \"5059d4e3-bc40-5421-94f4-d9627bb46509\")\n\t)\n",
+      "before": null
+    },
+    "582d9c18-0bc2-5a7e-b4a7-6003e65dd9c9": {
+      "after": "\t(segment\n\t\t(start 21 20.225)\n\t\t(end 20.275 20.225)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"AON_READY\")\n\t\t(uuid \"582d9c18-0bc2-5a7e-b4a7-6003e65dd9c9\")\n\t)\n",
+      "before": null
+    },
+    "71ba2fef-12f2-542c-82ef-375bc4515516": {
+      "after": "\t(segment\n\t\t(start 19.195 17.585)\n\t\t(end 19.4 17.585)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"MUX_TX1_P\")\n\t\t(uuid \"71ba2fef-12f2-542c-82ef-375bc4515516\")\n\t)\n",
+      "before": null
+    },
+    "7ae2c2c7-7796-5a3d-b7ef-6028842f3e06": {
+      "after": "\t(segment\n\t\t(start 22.1 19.125)\n\t\t(end 21 20.225)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"AON_READY\")\n\t\t(uuid \"7ae2c2c7-7796-5a3d-b7ef-6028842f3e06\")\n\t)\n",
+      "before": null
+    },
+    "7b3e2b6a-9886-5951-b6f7-8d48c4895bb9": {
+      "after": "\t(segment\n\t\t(start 18.4 18.38)\n\t\t(end 19.195 17.585)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"MUX_TX1_P\")\n\t\t(uuid \"7b3e2b6a-9886-5951-b6f7-8d48c4895bb9\")\n\t)\n",
+      "before": null
+    },
+    "7df0a791-056f-4fb6-b22d-e89f6aa37a48": {
+      "after": null,
+      "before": "\t(segment\n\t\t(start 20.175 19.875)\n\t\t(end 20.275 19.975)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"AON_READY\")\n\t\t(uuid \"7df0a791-056f-4fb6-b22d-e89f6aa37a48\")\n\t)\n"
+    },
+    "846ce3d1-d3bc-40eb-a60d-56b5180becea": {
+      "after": null,
+      "before": "\t(segment\n\t\t(start 20.275 19.975)\n\t\t(end 20.275 20.225)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"AON_READY\")\n\t\t(uuid \"846ce3d1-d3bc-40eb-a60d-56b5180becea\")\n\t)\n"
+    },
+    "9b6c6af0-1ecd-5a9a-bfad-b530edee73bd": {
+      "after": "\t(segment\n\t\t(start 20.175 16.125)\n\t\t(end 20.175 16.38)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"AON_READY\")\n\t\t(uuid \"9b6c6af0-1ecd-5a9a-bfad-b530edee73bd\")\n\t)\n",
+      "before": null
+    },
+    "b82dca55-802c-4055-8f85-09de1f0f71cf": {
+      "after": null,
+      "before": "\t(segment\n\t\t(start 20.175 16.125)\n\t\t(end 20.175 19.875)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"AON_READY\")\n\t\t(uuid \"b82dca55-802c-4055-8f85-09de1f0f71cf\")\n\t)\n"
+    },
+    "c4dd3514-036c-5955-8c67-999749062996": {
+      "after": "\t(segment\n\t\t(start 20.81 17.015)\n\t\t(end 21.72 17.015)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"AON_READY\")\n\t\t(uuid \"c4dd3514-036c-5955-8c67-999749062996\")\n\t)\n",
+      "before": null
+    },
+    "d71760be-940d-5373-9f0f-c96b28792c2f": {
+      "after": "\t(segment\n\t\t(start 19.007 18.593)\n\t\t(end 20.463558 18.593)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"MUX_TX1_N\")\n\t\t(uuid \"d71760be-940d-5373-9f0f-c96b28792c2f\")\n\t)\n",
+      "before": null
+    },
+    "f149ffd6-2854-5654-9b35-ad672f513af1": {
+      "after": "\t(segment\n\t\t(start 18.8 18.8)\n\t\t(end 19.007 18.593)\n\t\t(width 0.2)\n\t\t(layer \"F.Cu\")\n\t\t(net \"MUX_TX1_N\")\n\t\t(uuid \"f149ffd6-2854-5654-9b35-ad672f513af1\")\n\t)\n",
+      "before": null
+    }
+  },
+  "cut_recovers_parent_partitions": true,
+  "drc_objects": {
+    "added": [],
+    "removed": []
+  },
+  "footprint_ids": {
+    "C601": "4c962614-88c0-490a-9ec9-bbab4b37827c",
+    "C602": "911ddb1f-0fd7-439e-bbad-174700e232ce"
+  },
+  "geometry": {
+    "barrels": {},
+    "dp_length_mm": 0,
+    "tracks": [
+      {
+        "end": [
+          20.175,
+          16.38
+        ],
+        "foreign_copper": {
+          "foreign_net": "USB_CURRENT_OK",
+          "gap_um": 225.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              18.75,
+              -16.75
+            ],
+            [
+              19.85,
+              -16.75
+            ],
+            [
+              19.85,
+              -16.15
+            ],
+            [
+              18.75,
+              -16.15
+            ]
+          ]
+        },
+        "layer": "F.Cu",
+        "length_mm": 0.254999999999999,
+        "net": "AON_READY",
+        "start": [
+          20.175,
+          16.125
+        ],
+        "uuid": "9b6c6af0-1ecd-5a9a-bfad-b530edee73bd",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          20.81,
+          17.015
+        ],
+        "foreign_copper": {
+          "foreign_net": "USB_CURRENT_OK",
+          "gap_um": 225.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              18.75,
+              -16.75
+            ],
+            [
+              19.85,
+              -16.75
+            ],
+            [
+              19.85,
+              -16.15
+            ],
+            [
+              18.75,
+              -16.15
+            ]
+          ]
+        },
+        "layer": "F.Cu",
+        "length_mm": 0.898025612106915,
+        "net": "AON_READY",
+        "start": [
+          20.175,
+          16.38
+        ],
+        "uuid": "35ec6755-0302-5f39-8af8-3b11b452e2bd",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          21.72,
+          17.015
+        ],
+        "foreign_copper": {
+          "foreign_net": "USB_TX1_P",
+          "gap_um": 266.063237,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              20.22,
+              -17.755000000000003
+            ],
+            [
+              20.5,
+              -17.755000000000003
+            ],
+            [
+              20.5,
+              -17.415
+            ],
+            [
+              20.22,
+              -17.415
+            ]
+          ]
+        },
+        "layer": "F.Cu",
+        "length_mm": 0.9100000000000001,
+        "net": "AON_READY",
+        "start": [
+          20.81,
+          17.015
+        ],
+        "uuid": "c4dd3514-036c-5955-8c67-999749062996",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          22.1,
+          17.395
+        ],
+        "foreign_copper": {
+          "foreign_net": "GND",
+          "gap_um": 636.930567,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              21.02,
+              -16.25
+            ]
+          ]
+        },
+        "layer": "F.Cu",
+        "length_mm": 0.5374011537017772,
+        "net": "AON_READY",
+        "start": [
+          21.72,
+          17.015
+        ],
+        "uuid": "5059d4e3-bc40-5421-94f4-d9627bb46509",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          22.1,
+          19.125
+        ],
+        "foreign_copper": {
+          "foreign_net": "USB_TX1_N",
+          "gap_um": 296.442,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              21.283558,
+              -18.763
+            ],
+            [
+              21.563558,
+              -18.763
+            ],
+            [
+              21.563558,
+              -18.423
+            ],
+            [
+              21.283558,
+              -18.423
+            ]
+          ]
+        },
+        "layer": "F.Cu",
+        "length_mm": 1.7300000000000004,
+        "net": "AON_READY",
+        "start": [
+          22.1,
+          17.395
+        ],
+        "uuid": "3f20bfd0-3b88-5b86-bf8b-557b420e96ad",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          21.0,
+          20.225
+        ],
+        "foreign_copper": {
+          "foreign_net": "GND",
+          "gap_um": 275.286976,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              20.945,
+              -19.325
+            ]
+          ]
+        },
+        "layer": "F.Cu",
+        "length_mm": 1.5556349186104066,
+        "net": "AON_READY",
+        "start": [
+          22.1,
+          19.125
+        ],
+        "uuid": "7ae2c2c7-7796-5a3d-b7ef-6028842f3e06",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          20.275,
+          20.225
+        ],
+        "foreign_copper": {
+          "foreign_net": "USB_MUX_ENABLE_N",
+          "gap_um": 204.740503,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              19.775,
+              -20.4
+            ]
+          ]
+        },
+        "layer": "F.Cu",
+        "length_mm": 0.7250000000000014,
+        "net": "AON_READY",
+        "start": [
+          21.0,
+          20.225
+        ],
+        "uuid": "582d9c18-0bc2-5a7e-b4a7-6003e65dd9c9",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          18.4,
+          18.38
+        ],
+        "foreign_copper": {
+          "foreign_net": "USB_RX2_N",
+          "gap_um": 200.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              18.0,
+              -18.9525
+            ],
+            [
+              18.0,
+              -18.6475
+            ]
+          ]
+        },
+        "layer": "F.Cu",
+        "length_mm": 0.4200000000000017,
+        "net": "MUX_TX1_P",
+        "start": [
+          18.4,
+          18.8
+        ],
+        "uuid": "32cb5c61-f2ce-50f2-93c9-ddab278ae20c",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          19.195,
+          17.585
+        ],
+        "foreign_copper": {
+          "foreign_net": "MUX_TX1_N",
+          "gap_um": 232.340187,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              18.900000000000002,
+              -18.95
+            ],
+            [
+              18.8,
+              -19.05
+            ],
+            [
+              18.7,
+              -19.05
+            ],
+            [
+              18.7,
+              -18.55
+            ],
+            [
+              18.900000000000002,
+              -18.55
+            ],
+            [
+              18.900000000000002,
+              -18.95
+            ],
+            [
+              18.900000000000002,
+              -18.95
+            ]
+          ]
+        },
+        "layer": "F.Cu",
+        "length_mm": 1.1242997820866105,
+        "net": "MUX_TX1_P",
+        "start": [
+          18.4,
+          18.38
+        ],
+        "uuid": "7b3e2b6a-9886-5951-b6f7-8d48c4895bb9",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          19.4,
+          17.585
+        ],
+        "foreign_copper": {
+          "foreign_net": "USB_TX1_P",
+          "gap_um": 580.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              20.22,
+              -17.755000000000003
+            ],
+            [
+              20.5,
+              -17.755000000000003
+            ],
+            [
+              20.5,
+              -17.415
+            ],
+            [
+              20.22,
+              -17.415
+            ]
+          ]
+        },
+        "layer": "F.Cu",
+        "length_mm": 0.2049999999999983,
+        "net": "MUX_TX1_P",
+        "start": [
+          19.195,
+          17.585
+        ],
+        "uuid": "71ba2fef-12f2-542c-82ef-375bc4515516",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          19.007,
+          18.593
+        ],
+        "foreign_copper": {
+          "foreign_net": "MUX_TX1_P",
+          "gap_um": 200.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              18.4,
+              -18.9525
+            ],
+            [
+              18.4,
+              -18.6475
+            ]
+          ]
+        },
+        "layer": "F.Cu",
+        "length_mm": 0.29274220741123175,
+        "net": "MUX_TX1_N",
+        "start": [
+          18.8,
+          18.8
+        ],
+        "uuid": "f149ffd6-2854-5654-9b35-ad672f513af1",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          20.463558,
+          18.593
+        ],
+        "foreign_copper": {
+          "foreign_net": "MUX_TX1_P",
+          "gap_um": 379.827561,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              18.4,
+              -18.38
+            ],
+            [
+              19.195,
+              -17.585
+            ]
+          ]
+        },
+        "layer": "F.Cu",
+        "length_mm": 1.4565579999999976,
+        "net": "MUX_TX1_N",
+        "start": [
+          19.007,
+          18.593
+        ],
+        "uuid": "d71760be-940d-5373-9f0f-c96b28792c2f",
+        "width_mm": 0.2
+      }
+    ]
+  },
+  "groups_after": 562,
+  "groups_before": 564,
+  "joins": [
+    [
+      "U6.17",
+      "C601.1"
+    ],
+    [
+      "U6.16",
+      "C602.1"
+    ]
+  ],
+  "length_difference_mm": 4.2532461885791406e-07,
+  "lengths_mm": {
+    "AON_READY": 6.6110616844190995,
+    "MUX_TX1_N": 1.7493002074112294,
+    "MUX_TX1_P": 1.7492997820866105
+  },
+  "native_layout_pairs": 921,
+  "native_private_pairs": 10,
+  "open": 277,
+  "open_nets": 187,
+  "parent_sha256": "3b4fc78cbb59acf1bf6795742dc8a6feb6a5b5636b50e3c00b05978ac42818da",
+  "pcb_sha256": "edc0da717c9d5770853a6d48c06a2b5a45e0127861edf16855f24ccd0a58a834",
+  "planes": {
+    "In1.Cu": {
+      "changed_edges": 0
+    },
+    "In4.Cu": {
+      "changed_edges": 0
+    }
+  },
+  "project_sha256": "f6ad15a3ffbb7ae009f7c117a4440368acbe1d75942b96ad3e1708bc51ede4bc",
+  "removed": [],
+  "rules_sha256": "035c7c3516340ec49e3dc6d5763792287975c563258b1d0aee3e9d08cc8ed17a",
+  "selector": {
+    "added": [],
+    "open": 277,
+    "removed": [],
+    "selector_pairs": 4,
+    "sha256": "4603674715b000fcbb1da412a2e7e768b424b509f11e3b946567905a9b44f70f",
+    "signatures": 121
+  },
+  "signatures": 121
+}

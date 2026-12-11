@@ -1,0 +1,251 @@
+{
+  "added": [],
+  "changed_objects": {
+    "4fae7e37-00d3-54f4-9dec-1b48f24b3add": {
+      "after": "\t(segment\n\t\t(start 11.05 25.6)\n\t\t(end 11.2 24.85)\n\t\t(width 0.2)\n\t\t(layer \"B.Cu\")\n\t\t(net \"GND\")\n\t\t(uuid \"4fae7e37-00d3-54f4-9dec-1b48f24b3add\")\n\t)\n",
+      "before": "\t(segment\n\t\t(start 11.05 25.6)\n\t\t(end 11.2 24.8)\n\t\t(width 0.2)\n\t\t(layer \"B.Cu\")\n\t\t(net \"GND\")\n\t\t(uuid \"4fae7e37-00d3-54f4-9dec-1b48f24b3add\")\n\t)\n"
+    },
+    "5280365d-6213-4488-9480-bce1f95cb2b1": {
+      "after": "\t(via\n\t\t(at 11.05 27.06)\n\t\t(size 0.55)\n\t\t(drill 0.2)\n\t\t(layers \"F.Cu\" \"B.Cu\")\n\t\t(net \"GND\")\n\t\t(uuid \"5280365d-6213-4488-9480-bce1f95cb2b1\")\n\t)\n",
+      "before": "\t(via\n\t\t(at 11.27 27.14)\n\t\t(size 0.45)\n\t\t(drill 0.2)\n\t\t(layers \"F.Cu\" \"B.Cu\")\n\t\t(net \"GND\")\n\t\t(uuid \"5280365d-6213-4488-9480-bce1f95cb2b1\")\n\t)\n"
+    },
+    "591e3915-dbe3-5e05-aacb-72723dfbdc37": {
+      "after": "\t(segment\n\t\t(start 11.05 26.4)\n\t\t(end 11.05 27.06)\n\t\t(width 0.2)\n\t\t(layer \"B.Cu\")\n\t\t(net \"GND\")\n\t\t(uuid \"591e3915-dbe3-5e05-aacb-72723dfbdc37\")\n\t)\n",
+      "before": "\t(segment\n\t\t(start 11.05 26.4)\n\t\t(end 11.27 27.14)\n\t\t(width 0.2)\n\t\t(layer \"B.Cu\")\n\t\t(net \"GND\")\n\t\t(uuid \"591e3915-dbe3-5e05-aacb-72723dfbdc37\")\n\t)\n"
+    },
+    "693c6fad-3cf2-49e0-8879-e65612ed276b": {
+      "after": "\t(via\n\t\t(at 11.2 24.85)\n\t\t(size 0.55)\n\t\t(drill 0.2)\n\t\t(layers \"F.Cu\" \"B.Cu\")\n\t\t(net \"GND\")\n\t\t(uuid \"693c6fad-3cf2-49e0-8879-e65612ed276b\")\n\t)\n",
+      "before": "\t(via\n\t\t(at 11.2 24.8)\n\t\t(size 0.45)\n\t\t(drill 0.2)\n\t\t(layers \"F.Cu\" \"B.Cu\")\n\t\t(net \"GND\")\n\t\t(uuid \"693c6fad-3cf2-49e0-8879-e65612ed276b\")\n\t)\n"
+    }
+  },
+  "closed_by_net": {},
+  "drc_objects": {
+    "added": [],
+    "removed": []
+  },
+  "geometry": {
+    "barrels": {
+      "5280365d-6213-4488-9480-bce1f95cb2b1": {
+        "diameter_mm": 0.55,
+        "drill_mm": 0.2,
+        "layers": {
+          "B": {
+            "drill_to_foreign_land_um": 450.00568178883503,
+            "foreign_copper_um": 275.005681788835,
+            "other_drill_to_land_um": 1840.0846484953997
+          },
+          "F": {
+            "drill_to_foreign_land_um": 865.2682094693937,
+            "foreign_copper_um": 265.00000000000057,
+            "other_drill_to_land_um": 1840.0846484953997
+          },
+          "In1": {
+            "drill_to_foreign_land_um": 2052.773939848515,
+            "foreign_copper_um": 1877.7739398485153,
+            "other_drill_to_land_um": 1840.0846484953997
+          },
+          "In2": {
+            "drill_to_foreign_land_um": 2052.773939848515,
+            "foreign_copper_um": 424.99999999999926,
+            "other_drill_to_land_um": 1840.0846484953997
+          },
+          "In3": {
+            "drill_to_foreign_land_um": 2052.773939848515,
+            "foreign_copper_um": 1084.9999999999973,
+            "other_drill_to_land_um": 1840.0846484953997
+          },
+          "In4": {
+            "drill_to_foreign_land_um": 2052.773939848515,
+            "foreign_copper_um": 1877.7739398485153,
+            "other_drill_to_land_um": 1840.0846484953997
+          }
+        },
+        "new_xy": [
+          11.05,
+          27.06
+        ],
+        "old_xy": [
+          11.27,
+          27.14
+        ],
+        "uuid": "5280365d-6213-4488-9480-bce1f95cb2b1"
+      },
+      "693c6fad-3cf2-49e0-8879-e65612ed276b": {
+        "diameter_mm": 0.55,
+        "drill_mm": 0.2,
+        "layers": {
+          "B": {
+            "drill_to_foreign_land_um": 430.1473851675607,
+            "foreign_copper_um": 255.14738516756063,
+            "other_drill_to_land_um": 1530.7607215607936
+          },
+          "F": {
+            "drill_to_foreign_land_um": 432.27055981813226,
+            "foreign_copper_um": 257.2705598181322,
+            "other_drill_to_land_um": 1530.7607215607936
+          },
+          "In1": {
+            "drill_to_foreign_land_um": 1555.7607215607936,
+            "foreign_copper_um": 1380.7607215607939,
+            "other_drill_to_land_um": 1530.7607215607936
+          },
+          "In2": {
+            "drill_to_foreign_land_um": 1555.7607215607936,
+            "foreign_copper_um": 275.0000000000007,
+            "other_drill_to_land_um": 1530.7607215607936
+          },
+          "In3": {
+            "drill_to_foreign_land_um": 1555.7607215607936,
+            "foreign_copper_um": 375.0,
+            "other_drill_to_land_um": 1530.7607215607936
+          },
+          "In4": {
+            "drill_to_foreign_land_um": 1555.7607215607936,
+            "foreign_copper_um": 1380.7607215607939,
+            "other_drill_to_land_um": 1530.7607215607936
+          }
+        },
+        "new_xy": [
+          11.2,
+          24.85
+        ],
+        "old_xy": [
+          11.2,
+          24.8
+        ],
+        "uuid": "693c6fad-3cf2-49e0-8879-e65612ed276b"
+      }
+    },
+    "dp_length_mm": 0,
+    "tracks": [
+      {
+        "end": [
+          11.2,
+          24.85
+        ],
+        "foreign_copper": {
+          "foreign_net": "USB_RX2_P",
+          "gap_um": 236.829462,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              11.450000000000001,
+              -25.8825
+            ],
+            [
+              11.65,
+              -25.8825
+            ],
+            [
+              11.65,
+              -25.317500000000003
+            ],
+            [
+              11.450000000000001,
+              -25.317500000000003
+            ]
+          ]
+        },
+        "layer": "B.Cu",
+        "length_mm": 0.7648529270389175,
+        "net": "GND",
+        "start": [
+          11.05,
+          25.6
+        ],
+        "uuid": "4fae7e37-00d3-54f4-9dec-1b48f24b3add",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          11.05,
+          27.06
+        ],
+        "foreign_copper": {
+          "foreign_net": "N/C",
+          "gap_um": 300.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              11.450000000000001,
+              -26.682499999999997
+            ],
+            [
+              11.65,
+              -26.682499999999997
+            ],
+            [
+              11.65,
+              -26.1175
+            ],
+            [
+              11.450000000000001,
+              -26.1175
+            ]
+          ]
+        },
+        "layer": "B.Cu",
+        "length_mm": 0.6600000000000001,
+        "net": "GND",
+        "start": [
+          11.05,
+          26.4
+        ],
+        "uuid": "591e3915-dbe3-5e05-aacb-72723dfbdc37",
+        "width_mm": 0.2
+      }
+    ]
+  },
+  "groups_after": 562,
+  "groups_before": 562,
+  "joins": [],
+  "native_layout_pairs": 921,
+  "native_private_pairs": 10,
+  "native_u8_ground_pairs": 2,
+  "open": 277,
+  "open_nets": 187,
+  "parent_sha256": "edc0da717c9d5770853a6d48c06a2b5a45e0127861edf16855f24ccd0a58a834",
+  "pcb_sha256": "a2eb6b8d17051fbd34d130605d8285bcf37f7c3cdab3ccd8ccf8a98f9dc1966a",
+  "planes": {
+    "In1.Cu": {
+      "changed_edges": 0,
+      "uncovered_land_um2": 0
+    },
+    "In4.Cu": {
+      "changed_edges": 0,
+      "uncovered_land_um2": 0
+    }
+  },
+  "project_sha256": "f6ad15a3ffbb7ae009f7c117a4440368acbe1d75942b96ad3e1708bc51ede4bc",
+  "removed": [],
+  "returns": {
+    "3": {
+      "length_after_mm": 0.7648529270389175,
+      "length_before_mm": 0.8139410298049857,
+      "minimum_copper_after_um": 255.14738516756063,
+      "minimum_copper_before_um": 257.454452,
+      "nominal_ring_after_um": 175,
+      "nominal_ring_before_um": 125,
+      "ring_at_25um_offset_um": 150
+    },
+    "8": {
+      "length_after_mm": 0.6600000000000001,
+      "length_before_mm": 0.7720103626247529,
+      "minimum_copper_after_um": 265.00000000000057,
+      "minimum_copper_before_um": 235.0,
+      "nominal_ring_after_um": 175,
+      "nominal_ring_before_um": 125,
+      "ring_at_25um_offset_um": 150
+    }
+  },
+  "rules_sha256": "035c7c3516340ec49e3dc6d5763792287975c563258b1d0aee3e9d08cc8ed17a",
+  "selector": {
+    "added": [],
+    "open": 277,
+    "removed": [],
+    "selector_pairs": 4,
+    "sha256": "ff8e40b3702350b0cd5320df33dda4aac2181ebac0c85f91ee16aa592ff707fc",
+    "signatures": 121
+  },
+  "signatures": 121
+}

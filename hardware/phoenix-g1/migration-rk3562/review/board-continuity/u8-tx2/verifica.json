@@ -1,0 +1,311 @@
+{
+  "added": [],
+  "adopted_sha256": "4e8eba02401be437e80eefbef3ddaaa52706314a8b79b5234975de19c225c8e2",
+  "closed_by_net": {
+    "USB_TX2_N": 1,
+    "USB_TX2_P": 1
+  },
+  "delta_ids": [
+    "0b10f25b-be93-4298-90ca-58e6ee154f42",
+    "12200c21-c905-4040-9331-94b6dadbdfa8",
+    "137c74c8-cf88-4268-a3d7-c7434295b123",
+    "1ac81767-cb3b-4f0c-9a17-1b0c5de53144",
+    "2dadf180-f1e2-51b0-94e0-ca550e6bedf4",
+    "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c",
+    "4fae7e37-00d3-54f4-9dec-1b48f24b3add",
+    "5280365d-6213-4488-9480-bce1f95cb2b1",
+    "591e3915-dbe3-5e05-aacb-72723dfbdc37",
+    "75ddf849-1ba1-4ef4-9884-3875cf5faa04",
+    "a1a4153e-5504-41c0-a34a-31cc697e71f5",
+    "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc",
+    "c443cda7-dbd1-4cab-80d0-9fd8e5afa39f",
+    "c444360c-6149-4ea7-bc9c-cae22bb2a000",
+    "e06c5d7a-7580-4fe9-99ca-7678b3ef046a"
+  ],
+  "donor_sha256": "459abe1529c811790326d10a6a9af3f67dd7ab84e4767f658052e3ab4c1fbed1",
+  "drc_objects": {
+    "added": [],
+    "removed": []
+  },
+  "geometry": {
+    "barrels": {
+      "5280365d-6213-4488-9480-bce1f95cb2b1": {
+        "diameter_mm": 0.45,
+        "drill_mm": 0.2,
+        "layers": {
+          "B": {
+            "drill_to_foreign_land_um": 391.63629849717506,
+            "foreign_copper_um": 266.63629849717506,
+            "other_drill_to_land_um": 2016.0467744152397
+          },
+          "F": {
+            "drill_to_foreign_land_um": 812.3174007449504,
+            "foreign_copper_um": 234.99999999999875,
+            "other_drill_to_land_um": 2016.0467744152397
+          },
+          "In1": {
+            "drill_to_foreign_land_um": 2006.3457773146395,
+            "foreign_copper_um": 1881.3457773146395,
+            "other_drill_to_land_um": 2016.0467744152397
+          },
+          "In2": {
+            "drill_to_foreign_land_um": 2006.3457773146395,
+            "foreign_copper_um": 255.00000000000045,
+            "other_drill_to_land_um": 2016.0467744152397
+          },
+          "In3": {
+            "drill_to_foreign_land_um": 2006.3457773146395,
+            "foreign_copper_um": 1214.9999999999989,
+            "other_drill_to_land_um": 2016.0467744152397
+          },
+          "In4": {
+            "drill_to_foreign_land_um": 2006.3457773146395,
+            "foreign_copper_um": 1881.3457773146395,
+            "other_drill_to_land_um": 2016.0467744152397
+          }
+        },
+        "new_xy": [
+          11.27,
+          27.14
+        ],
+        "old_xy": [
+          9.8,
+          27.2
+        ],
+        "uuid": "5280365d-6213-4488-9480-bce1f95cb2b1"
+      }
+    },
+    "dp_length_mm": 0,
+    "tracks": [
+      {
+        "end": [
+          11.05,
+          23.83
+        ],
+        "foreign_copper": {
+          "foreign_net": "USB_TX2_P",
+          "gap_um": 300.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              10.05,
+              -25.6
+            ],
+            [
+              10.05,
+              -23.622893
+            ]
+          ]
+        },
+        "layer": "B.Cu",
+        "length_mm": 0.7071067811865476,
+        "net": "USB_TX2_N",
+        "start": [
+          10.55,
+          24.33
+        ],
+        "uuid": "2dadf180-f1e2-51b0-94e0-ca550e6bedf4",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          10.55,
+          24.33
+        ],
+        "foreign_copper": {
+          "foreign_net": "GND",
+          "gap_um": 200.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              10.850000000000001,
+              -25.8825
+            ],
+            [
+              11.25,
+              -25.8825
+            ],
+            [
+              11.25,
+              -25.317500000000003
+            ],
+            [
+              10.850000000000001,
+              -25.317500000000003
+            ]
+          ]
+        },
+        "layer": "B.Cu",
+        "length_mm": 1.2700000000000031,
+        "net": "USB_TX2_N",
+        "start": [
+          10.55,
+          25.6
+        ],
+        "uuid": "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          11.2,
+          24.8
+        ],
+        "foreign_copper": {
+          "foreign_net": "USB_RX2_P",
+          "gap_um": 241.087364,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              11.450000000000001,
+              -25.8825
+            ],
+            [
+              11.65,
+              -25.8825
+            ],
+            [
+              11.65,
+              -25.317500000000003
+            ],
+            [
+              11.450000000000001,
+              -25.317500000000003
+            ]
+          ]
+        },
+        "layer": "B.Cu",
+        "length_mm": 0.8139410298049857,
+        "net": "GND",
+        "start": [
+          11.05,
+          25.6
+        ],
+        "uuid": "4fae7e37-00d3-54f4-9dec-1b48f24b3add",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          11.27,
+          27.14
+        ],
+        "foreign_copper": {
+          "foreign_net": "N/C",
+          "gap_um": 202.910442,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              11.450000000000001,
+              -26.682499999999997
+            ],
+            [
+              11.65,
+              -26.682499999999997
+            ],
+            [
+              11.65,
+              -26.1175
+            ],
+            [
+              11.450000000000001,
+              -26.1175
+            ]
+          ]
+        },
+        "layer": "B.Cu",
+        "length_mm": 0.7720103626247529,
+        "net": "GND",
+        "start": [
+          11.05,
+          26.4
+        ],
+        "uuid": "591e3915-dbe3-5e05-aacb-72723dfbdc37",
+        "width_mm": 0.2
+      },
+      {
+        "end": [
+          10.05,
+          23.622893
+        ],
+        "foreign_copper": {
+          "foreign_net": "USB_TX2_N",
+          "gap_um": 300.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              10.55,
+              -24.33
+            ],
+            [
+              11.05,
+              -23.83
+            ]
+          ]
+        },
+        "layer": "B.Cu",
+        "length_mm": 1.9771070000000002,
+        "net": "USB_TX2_P",
+        "start": [
+          10.05,
+          25.6
+        ],
+        "uuid": "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc",
+        "width_mm": 0.2
+      }
+    ]
+  },
+  "ground_pairs": 2,
+  "groups_after": 564,
+  "groups_before": 566,
+  "joins": [
+    [
+      "U8.1",
+      "C603.2"
+    ],
+    [
+      "U8.2",
+      "C604.2"
+    ]
+  ],
+  "moved": [
+    "C603",
+    "C604",
+    "U8"
+  ],
+  "native_layout_pairs": 921,
+  "native_private_pairs": 8,
+  "open": 279,
+  "open_nets": 189,
+  "parent_sha256": "80f282e78e51881560f03f9274536011d29f126a381c428b8a7ee454a2656b03",
+  "pcb_sha256": "3b4fc78cbb59acf1bf6795742dc8a6feb6a5b5636b50e3c00b05978ac42818da",
+  "planes": {
+    "In1.Cu": {
+      "changed_edges": 0,
+      "fully_covered": [
+        "5280365d-6213-4488-9480-bce1f95cb2b1"
+      ]
+    },
+    "In4.Cu": {
+      "changed_edges": 0,
+      "fully_covered": [
+        "5280365d-6213-4488-9480-bce1f95cb2b1",
+        "4fae7e37-00d3-54f4-9dec-1b48f24b3add",
+        "591e3915-dbe3-5e05-aacb-72723dfbdc37",
+        "bae9ce80-d8df-5c60-acbf-12f7dc4d0ecc",
+        "2dadf180-f1e2-51b0-94e0-ca550e6bedf4",
+        "3aa0dd1e-73c3-54c5-b2cd-d2bb3c6b596c"
+      ]
+    }
+  },
+  "project_sha256": "f6ad15a3ffbb7ae009f7c117a4440368acbe1d75942b96ad3e1708bc51ede4bc",
+  "removed": [],
+  "rules_sha256": "035c7c3516340ec49e3dc6d5763792287975c563258b1d0aee3e9d08cc8ed17a",
+  "selector": {
+    "added": [],
+    "open": 279,
+    "removed": [],
+    "selector_pairs": 4,
+    "sha256": "8af0cea2483c1a94a1e3cdb1ab4d337d60bd722673c216b6c2969db970ddb051",
+    "signatures": 121
+  },
+  "signatures": 121
+}

@@ -1,0 +1,167 @@
+{
+  "east_alternative_mm": {
+    "cc2_site": [
+      7.164,
+      20.75
+    ],
+    "clearance_each": 0.2,
+    "land_diameter": 0.45,
+    "land_to_land": 0.4422981564477207,
+    "n_site": [
+      7.1,
+      21.64
+    ],
+    "shortfall": 0.25770184355227926,
+    "vbus_width": 0.3
+  },
+  "fixed_losses": {
+    "d02d84db-92a4-4448-aca2-b6afa48fc055": {
+      "layer": "In3.Cu",
+      "lost_reference_um2": 356661.0535785,
+      "net": "USB_SHIELD"
+    }
+  },
+  "front_keepout": {
+    "bounds_mm": [
+      0,
+      16.3,
+      5.63,
+      23.7
+    ],
+    "component": "J1",
+    "uuid": "8d7af7aa-0eed-440e-8f83-52f34269749a"
+  },
+  "joins": [
+    [
+      "J1.B2",
+      "U8.1"
+    ],
+    [
+      "J1.B3",
+      "U8.2"
+    ]
+  ],
+  "opens": 275,
+  "parent_sha256": "edc0da717c9d5770853a6d48c06a2b5a45e0127861edf16855f24ccd0a58a834",
+  "status": "respinto",
+  "trial_sha256": "e3a98ee22502a91315cdd0d5698fb3ea1e51893e0e2ac72168847a824183de0f",
+  "violations_added": [
+    {
+      "items": [
+        {
+          "uuid": "3c182bd7-e02d-4464-bae6-cf569b6f7a92",
+          "x": 6.24,
+          "y": 23.05
+        },
+        {
+          "uuid": "f32a1d1c-b542-540c-af24-b14cc3cd6435",
+          "x": 5.9,
+          "y": 22.25
+        }
+      ],
+      "nets": [
+        "GND",
+        "USB_TX2_P"
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "items": [
+        {
+          "uuid": "6989cf31-ed5c-5eac-ac65-66ebd34d0ad3",
+          "x": 5.0,
+          "y": 24.9
+        },
+        {
+          "uuid": "d02d84db-92a4-4448-aca2-b6afa48fc055",
+          "x": 7.13,
+          "y": 24.32
+        }
+      ],
+      "nets": [
+        "USB_SHIELD",
+        "USB_TX2_N"
+      ],
+      "severity": "error",
+      "type": "shorting_items"
+    },
+    {
+      "items": [
+        {
+          "uuid": "c82e0fe3-a7e9-5cc4-9c40-dcc93e80ccc5",
+          "x": 5.78,
+          "y": 21.75
+        }
+      ],
+      "nets": [
+        "USB_TX2_N"
+      ],
+      "severity": "error",
+      "type": "items_not_allowed"
+    },
+    {
+      "items": [
+        {
+          "uuid": "fc4d0950-bbf0-5f23-b095-f4cf5991495c",
+          "x": 5.0,
+          "y": 22.53
+        }
+      ],
+      "nets": [
+        "USB_TX2_N"
+      ],
+      "severity": "error",
+      "type": "items_not_allowed"
+    },
+    {
+      "items": [
+        {
+          "uuid": "6989cf31-ed5c-5eac-ac65-66ebd34d0ad3",
+          "x": 5.0,
+          "y": 24.9
+        },
+        {
+          "uuid": "a3b33317-59a3-5f07-af7b-2d3f86993681",
+          "x": 5.54,
+          "y": 22.61
+        }
+      ],
+      "nets": [
+        "USB_TX2_N",
+        "USB_TX2_P"
+      ],
+      "severity": "error",
+      "type": "clearance"
+    },
+    {
+      "items": [
+        {
+          "uuid": "a3b33317-59a3-5f07-af7b-2d3f86993681",
+          "x": 5.54,
+          "y": 22.61
+        }
+      ],
+      "nets": [
+        "USB_TX2_P"
+      ],
+      "severity": "error",
+      "type": "items_not_allowed"
+    },
+    {
+      "items": [
+        {
+          "uuid": "f32a1d1c-b542-540c-af24-b14cc3cd6435",
+          "x": 5.9,
+          "y": 22.25
+        }
+      ],
+      "nets": [
+        "USB_TX2_P"
+      ],
+      "severity": "error",
+      "type": "items_not_allowed"
+    }
+  ],
+  "violations_removed": []
+}
