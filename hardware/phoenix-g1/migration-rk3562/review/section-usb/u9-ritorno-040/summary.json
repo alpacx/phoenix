@@ -1,0 +1,541 @@
+{
+  "geometry": {
+    "combined": {
+      "PTH_diameter_mm": 0.45,
+      "axis_mm": 2.573610371238277,
+      "drill_mm": 0.2,
+      "foreign": {
+        "32392946-78bd-5c9f-bfca-800a4d20e27d": {
+          "foreign_net": "N/C",
+          "gap_um": 200.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              11.1175,
+              -17.700000000000003
+            ],
+            [
+              11.682500000000001,
+              -17.700000000000003
+            ],
+            [
+              11.682500000000001,
+              -17.5
+            ],
+            [
+              11.1175,
+              -17.5
+            ]
+          ]
+        },
+        "9b5b3644-ad73-5936-b1e9-2208bcd7e2c1": {
+          "foreign_net": "N/C",
+          "gap_um": 230.247421,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              11.1175,
+              -17.700000000000003
+            ],
+            [
+              11.682500000000001,
+              -17.700000000000003
+            ],
+            [
+              11.682500000000001,
+              -17.5
+            ],
+            [
+              11.1175,
+              -17.5
+            ]
+          ]
+        },
+        "c64fd915-fb9c-5b51-a1b0-a4820e7f8875": {
+          "foreign_net": "USB_CC2",
+          "gap_um": 350.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              13.8,
+              -18.6
+            ],
+            [
+              13.6,
+              -18.4
+            ]
+          ]
+        }
+      },
+      "lands": {
+        "C1105.1": {
+          "gap_um": 313.339386,
+          "net": "+3V3_AON",
+          "uuid": "9d74d0b3-edd0-450b-9edf-ec04b6a78c00",
+          "xy_mm": [
+            13.0,
+            16.77
+          ]
+        },
+        "U9.7": {
+          "gap_um": 200.0,
+          "net": "N/C",
+          "uuid": "2d19e0f5-ae28-4994-a1f3-8af4920e3aee",
+          "xy_mm": [
+            11.4,
+            17.6
+          ]
+        },
+        "U9.9": {
+          "gap_um": 200.0,
+          "net": "N/C",
+          "uuid": "7776a4dd-d3e9-4a15-8799-b62579ba18e4",
+          "xy_mm": [
+            11.4,
+            16.6
+          ]
+        }
+      },
+      "neck": {
+        "coincident": 1,
+        "interval_x_mm": [
+          13.35,
+          13.55
+        ],
+        "minimum_union_mm": 0.4,
+        "witness_x_mm": 13.45
+      },
+      "other_holes_to_strokes": {
+        "32392946-78bd-5c9f-bfca-800a4d20e27d": {
+          "axis_gerber_mm": [
+            [
+              9.3,
+              -17.0
+            ],
+            [
+              9.3,
+              -17.0
+            ]
+          ],
+          "drill_mm": 0.2,
+          "gap_um": 1802.379604,
+          "kind": "PTH"
+        },
+        "9b5b3644-ad73-5936-b1e9-2208bcd7e2c1": {
+          "axis_gerber_mm": [
+            [
+              13.8,
+              -18.6
+            ],
+            [
+              13.8,
+              -18.6
+            ]
+          ],
+          "drill_mm": 0.2,
+          "gap_um": 881.058847,
+          "kind": "PTH"
+        },
+        "c64fd915-fb9c-5b51-a1b0-a4820e7f8875": {
+          "axis_gerber_mm": [
+            [
+              13.8,
+              -18.6
+            ],
+            [
+              13.8,
+              -18.6
+            ]
+          ],
+          "drill_mm": 0.2,
+          "gap_um": 550.0,
+          "kind": "PTH"
+        }
+      },
+      "planes": {
+        "In1": {
+          "fixed_tracks": 5127,
+          "ground_land_uncovered_um2": {
+            "d62fbb5c-90e0-4f82-9c16-943a0a3b7cd7": 0.0
+          },
+          "loss_under_fixed_um2": {},
+          "new_uncovered_um2": {
+            "32392946-78bd-5c9f-bfca-800a4d20e27d": 0.0,
+            "9b5b3644-ad73-5936-b1e9-2208bcd7e2c1": 0.0,
+            "c64fd915-fb9c-5b51-a1b0-a4820e7f8875": 0.0
+          }
+        },
+        "In4": {
+          "fixed_tracks": 3071,
+          "ground_land_uncovered_um2": {
+            "d62fbb5c-90e0-4f82-9c16-943a0a3b7cd7": 0.0
+          },
+          "loss_under_fixed_um2": {},
+          "new_uncovered_um2": {}
+        }
+      },
+      "straight_launches": {
+        "USB_DM": {
+          "end": [
+            10.6,
+            16.6
+          ],
+          "foreign_net": "USB_DP",
+          "gap_um": -304.201439,
+          "kind": "ViaPad",
+          "start": [
+            8.635,
+            20.26
+          ],
+          "vertices_gerber_mm": [
+            [
+              8.97,
+              -19.68
+            ]
+          ]
+        },
+        "USB_DP": {
+          "end": [
+            7.94,
+            19.5
+          ],
+          "foreign_net": "USB_DM",
+          "gap_um": -200.0,
+          "kind": "track",
+          "start": [
+            6.24,
+            20.25
+          ],
+          "vertices_gerber_mm": [
+            [
+              7.14,
+              -19.8
+            ],
+            [
+              7.49,
+              -20.15
+            ]
+          ]
+        }
+      }
+    },
+    "control": {
+      "axis_mm": 2.7189364248096437,
+      "neck": {
+        "coincident": 2,
+        "interval_x_mm": [
+          13.35,
+          13.55
+        ],
+        "minimum_union_mm": 0.2,
+        "witness_x_mm": 13.45
+      }
+    }
+  },
+  "stages": {
+    "combined": {
+      "added": [],
+      "failed_pairs": [],
+      "islands": 571,
+      "local_open_islands": {
+        "ADDON_USB_DM": [],
+        "ADDON_USB_DP": [],
+        "MUX_TX1_N": [
+          0
+        ],
+        "MUX_TX1_P": [],
+        "MUX_TX2_N": [],
+        "MUX_TX2_P": [],
+        "SOC_USB_RX_N": [],
+        "SOC_USB_RX_P": [],
+        "SOC_USB_TX_N": [],
+        "SOC_USB_TX_P": [],
+        "SOC_VBUS_DET": [],
+        "USB_AVDD_0V9": [],
+        "USB_AVDD_1V8": [],
+        "USB_DM": [],
+        "USB_DP": [],
+        "USB_RX1_N": [],
+        "USB_RX1_P": [],
+        "USB_RX2_N": [],
+        "USB_RX2_P": [],
+        "USB_TX1_N": [],
+        "USB_TX1_P": [],
+        "USB_TX2_N": [],
+        "USB_TX2_P": []
+      },
+      "nets": 189,
+      "opens": 286,
+      "removed": [],
+      "return_contacts": {
+        "C1105.2": {
+          "In1.Cu": true,
+          "In4.Cu": true,
+          "PTH": true
+        },
+        "U9.3": {
+          "In1.Cu": true,
+          "In4.Cu": true,
+          "PTH": true
+        },
+        "U9.8": {
+          "In1.Cu": true,
+          "In4.Cu": true,
+          "PTH": true
+        }
+      },
+      "selector": {
+        "pairs": [
+          [
+            "U14.2",
+            "R1104.2"
+          ],
+          [
+            "U14.2",
+            "R1105.2"
+          ],
+          [
+            "U6.26",
+            "R1104.1"
+          ],
+          [
+            "U14.3",
+            "R1105.1"
+          ]
+        ],
+        "previous": 921,
+        "sha256": "f086202fe67851895d779aa267666b8d50dec14a99a62e179847947b0d84eb77"
+      },
+      "sha256": "b1eb3fdfd22d4072c1141d955f05809c525d3182e1b3ca16efc3cc540fc37ddc",
+      "signatures": 122
+    },
+    "control": {
+      "added": [],
+      "failed_pairs": [],
+      "islands": 571,
+      "local_open_islands": {
+        "ADDON_USB_DM": [],
+        "ADDON_USB_DP": [],
+        "MUX_TX1_N": [
+          0
+        ],
+        "MUX_TX1_P": [],
+        "MUX_TX2_N": [],
+        "MUX_TX2_P": [],
+        "SOC_USB_RX_N": [],
+        "SOC_USB_RX_P": [],
+        "SOC_USB_TX_N": [],
+        "SOC_USB_TX_P": [],
+        "SOC_VBUS_DET": [],
+        "USB_AVDD_0V9": [],
+        "USB_AVDD_1V8": [],
+        "USB_DM": [],
+        "USB_DP": [],
+        "USB_RX1_N": [],
+        "USB_RX1_P": [],
+        "USB_RX2_N": [],
+        "USB_RX2_P": [],
+        "USB_TX1_N": [],
+        "USB_TX1_P": [],
+        "USB_TX2_N": [],
+        "USB_TX2_P": []
+      },
+      "nets": 189,
+      "opens": 286,
+      "removed": [],
+      "return_contacts": {
+        "C1105.2": {
+          "In1.Cu": true,
+          "In4.Cu": true,
+          "PTH": true
+        },
+        "U9.3": {
+          "In1.Cu": true,
+          "In4.Cu": true,
+          "PTH": true
+        },
+        "U9.8": {
+          "In1.Cu": true,
+          "In4.Cu": true,
+          "PTH": true
+        }
+      },
+      "selector": {
+        "pairs": [
+          [
+            "U14.2",
+            "R1104.2"
+          ],
+          [
+            "U14.2",
+            "R1105.2"
+          ],
+          [
+            "U6.26",
+            "R1104.1"
+          ],
+          [
+            "U14.3",
+            "R1105.1"
+          ]
+        ],
+        "previous": 921,
+        "sha256": "70c789f639ebfe10d70be4d23651d96bb3fa4735f22d15fd1bd083968ccc340d"
+      },
+      "sha256": "926e61c7243b7e23cc838d88699718fdcc832981a949cd307c3354a69af0ce04",
+      "signatures": 122
+    },
+    "cut": {
+      "added": [],
+      "failed_pairs": [],
+      "islands": 573,
+      "local_open_islands": {
+        "ADDON_USB_DM": [],
+        "ADDON_USB_DP": [],
+        "MUX_TX1_N": [
+          0
+        ],
+        "MUX_TX1_P": [],
+        "MUX_TX2_N": [],
+        "MUX_TX2_P": [],
+        "SOC_USB_RX_N": [],
+        "SOC_USB_RX_P": [],
+        "SOC_USB_TX_N": [],
+        "SOC_USB_TX_P": [],
+        "SOC_VBUS_DET": [],
+        "USB_AVDD_0V9": [],
+        "USB_AVDD_1V8": [],
+        "USB_DM": [],
+        "USB_DP": [],
+        "USB_RX1_N": [],
+        "USB_RX1_P": [],
+        "USB_RX2_N": [],
+        "USB_RX2_P": [],
+        "USB_TX1_N": [],
+        "USB_TX1_P": [],
+        "USB_TX2_N": [],
+        "USB_TX2_P": []
+      },
+      "nets": 189,
+      "opens": 288,
+      "removed": [],
+      "return_contacts": {
+        "C1105.2": {
+          "In1.Cu": false,
+          "In4.Cu": false,
+          "PTH": false
+        },
+        "U9.3": {
+          "In1.Cu": false,
+          "In4.Cu": false,
+          "PTH": false
+        },
+        "U9.8": {
+          "In1.Cu": false,
+          "In4.Cu": false,
+          "PTH": false
+        }
+      },
+      "selector": {
+        "pairs": [
+          [
+            "U14.2",
+            "R1104.2"
+          ],
+          [
+            "U14.2",
+            "R1105.2"
+          ],
+          [
+            "U6.26",
+            "R1104.1"
+          ],
+          [
+            "U14.3",
+            "R1105.1"
+          ]
+        ],
+        "previous": 921,
+        "sha256": "a9451d1cf0b438b98b3c8bcc90d8ed6ce6cdeaa05d34b42e4f183d9a53e42e74"
+      },
+      "sha256": "222e54fd77533cd467d900c3e6e5d78c94e0df02d49e673a122d5fbe4df5658b",
+      "signatures": 122
+    },
+    "inverse": {
+      "added": [],
+      "failed_pairs": [],
+      "islands": 571,
+      "local_open_islands": {
+        "ADDON_USB_DM": [],
+        "ADDON_USB_DP": [],
+        "MUX_TX1_N": [
+          0
+        ],
+        "MUX_TX1_P": [],
+        "MUX_TX2_N": [],
+        "MUX_TX2_P": [],
+        "SOC_USB_RX_N": [],
+        "SOC_USB_RX_P": [],
+        "SOC_USB_TX_N": [],
+        "SOC_USB_TX_P": [],
+        "SOC_VBUS_DET": [],
+        "USB_AVDD_0V9": [],
+        "USB_AVDD_1V8": [],
+        "USB_DM": [],
+        "USB_DP": [],
+        "USB_RX1_N": [],
+        "USB_RX1_P": [],
+        "USB_RX2_N": [],
+        "USB_RX2_P": [],
+        "USB_TX1_N": [],
+        "USB_TX1_P": [],
+        "USB_TX2_N": [],
+        "USB_TX2_P": []
+      },
+      "nets": 189,
+      "opens": 286,
+      "removed": [],
+      "return_contacts": {
+        "C1105.2": {
+          "In1.Cu": true,
+          "In4.Cu": true,
+          "PTH": true
+        },
+        "U9.3": {
+          "In1.Cu": true,
+          "In4.Cu": true,
+          "PTH": true
+        },
+        "U9.8": {
+          "In1.Cu": true,
+          "In4.Cu": true,
+          "PTH": true
+        }
+      },
+      "selector": {
+        "pairs": [
+          [
+            "U14.2",
+            "R1104.2"
+          ],
+          [
+            "U14.2",
+            "R1105.2"
+          ],
+          [
+            "U6.26",
+            "R1104.1"
+          ],
+          [
+            "U14.3",
+            "R1105.1"
+          ]
+        ],
+        "previous": 921,
+        "sha256": "70c789f639ebfe10d70be4d23651d96bb3fa4735f22d15fd1bd083968ccc340d"
+      },
+      "sha256": "926e61c7243b7e23cc838d88699718fdcc832981a949cd307c3354a69af0ce04",
+      "signatures": 122
+    }
+  }
+}
