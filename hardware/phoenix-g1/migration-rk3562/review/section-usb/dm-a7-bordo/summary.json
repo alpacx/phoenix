@@ -1,0 +1,833 @@
+{
+  "geometry": {
+    "changed_plot": [
+      "F.Cu"
+    ],
+    "checks": {
+      "clearance": true,
+      "drill_land": true,
+      "fixed_reference": true,
+      "length": true,
+      "outside_antipad": true,
+      "overlap": true,
+      "via_clearance": true
+    },
+    "fixed": {
+      "In1": {
+        "fixed_tracks": 5131,
+        "ground_land_uncovered_um2": {},
+        "loss_under_fixed_um2": {},
+        "new_uncovered_um2": {
+          "8d673f05-eca8-5c1f-bbd8-8d6f0bb10a4e": 100243.4541235
+        }
+      },
+      "In4": {
+        "fixed_tracks": 3071,
+        "ground_land_uncovered_um2": {},
+        "loss_under_fixed_um2": {},
+        "new_uncovered_um2": {}
+      }
+    },
+    "foreign": {
+      "foreign_net": "GND",
+      "gap_um": 341.201921,
+      "kind": "ViaPad",
+      "vertices_gerber_mm": [
+        [
+          9.3,
+          -20.3
+        ]
+      ]
+    },
+    "launch_mm": 0.7036511919978528,
+    "other_drill_to_land": {
+      "axis_gerber_mm": [
+        [
+          9.3,
+          -20.3
+        ],
+        [
+          9.3,
+          -20.3
+        ]
+      ],
+      "drill_mm": 0.2,
+      "gap_um": 341.201921,
+      "kind": "PTH"
+    },
+    "overlap_mm2": [
+      0.0425742580965,
+      0.042576139829
+    ],
+    "reference": {
+      "combined": {
+        "exact_lower_um2": "0",
+        "exact_upper_um2": "0",
+        "inner_y_bounds_mm": [],
+        "lower_um2": 0.0,
+        "outer_y_bounds_mm": [],
+        "upper_um2": 0.0
+      },
+      "control": {
+        "exact_lower_um2": "435430090397396331484/28419470662841319703125",
+        "exact_upper_um2": "7312660876796123989514694031/477279666873136039479895000000",
+        "inner_y_bounds_mm": [
+          20.424238672026057,
+          20.489670922104473
+        ],
+        "lower_um2": 0.015321541191360914,
+        "outer_y_bounds_mm": [
+          20.424238672026057,
+          20.48967093266478
+        ],
+        "upper_um2": 0.01532154286962297
+      }
+    },
+    "straight_B6_A6": {
+      "foreign_net": "USB_DM",
+      "gap_um": -200.0,
+      "kind": "track",
+      "vertices_gerber_mm": [
+        [
+          7.14,
+          -19.8
+        ],
+        [
+          7.49,
+          -20.15
+        ]
+      ]
+    },
+    "straight_to_U92": {
+      "B": {
+        "foreign_net": "USB_DP",
+        "gap_um": -304.201439,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            8.97,
+            -19.68
+          ]
+        ]
+      },
+      "F": {
+        "foreign_net": "USB_DP",
+        "gap_um": -304.201439,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            8.97,
+            -19.68
+          ]
+        ]
+      },
+      "In2": {
+        "foreign_net": "USB_DP",
+        "gap_um": -304.201439,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            8.97,
+            -19.68
+          ]
+        ]
+      },
+      "In3": {
+        "foreign_net": "USB_DP",
+        "gap_um": -304.201439,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            8.97,
+            -19.68
+          ]
+        ]
+      }
+    },
+    "via": {
+      "hole_land_um": 341.202,
+      "land_copper_um": 200.5,
+      "layers": {
+        "B": {
+          "aperture_diameter_mm": 0.45,
+          "by_feature": {
+            "component_pad": {
+              "feature": [
+                7.98,
+                -22.0,
+                "C603,1"
+              ],
+              "hole_to_copper_after_25um": 1387.309,
+              "hole_to_copper_um": 1412.309,
+              "land_to_copper_um": 1287.309,
+              "net": "MUX_TX2_P"
+            },
+            "track": {
+              "feature": [
+                [
+                  8.5,
+                  -21.1
+                ],
+                [
+                  8.75,
+                  -20.85
+                ]
+              ],
+              "hole_to_copper_after_25um": 376.103,
+              "hole_to_copper_um": 401.103,
+              "land_to_copper_um": 276.103,
+              "net": "USB_CC1"
+            },
+            "via_land": {
+              "feature": [
+                9.3,
+                -20.3,
+                null
+              ],
+              "hole_to_copper_after_25um": 316.202,
+              "hole_to_copper_um": 341.202,
+              "land_to_copper_um": 216.202,
+              "net": "GND"
+            }
+          },
+          "foreign_min": {
+            "feature": [
+              9.3,
+              -20.3,
+              null
+            ],
+            "hole_to_copper_after_25um": 316.202,
+            "hole_to_copper_um": 341.202,
+            "land_to_copper_um": 216.202,
+            "net": "GND"
+          },
+          "ring_after_25um": 100.0,
+          "ring_nominal_um": 125.0
+        },
+        "F": {
+          "aperture_diameter_mm": 0.45,
+          "by_feature": {
+            "component_pad": {
+              "feature": [
+                7.94,
+                -21.0,
+                "J1,A8"
+              ],
+              "hole_to_copper_after_25um": 558.465,
+              "hole_to_copper_um": 583.465,
+              "land_to_copper_um": 458.465,
+              "net": "N/C"
+            },
+            "track": {
+              "feature": [
+                [
+                  7.94,
+                  -19.5
+                ],
+                [
+                  8.97,
+                  -19.68
+                ]
+              ],
+              "hole_to_copper_after_25um": 404.011,
+              "hole_to_copper_um": 429.011,
+              "land_to_copper_um": 304.011,
+              "net": "USB_DP"
+            },
+            "via_land": {
+              "feature": [
+                9.3,
+                -20.3,
+                null
+              ],
+              "hole_to_copper_after_25um": 316.202,
+              "hole_to_copper_um": 341.202,
+              "land_to_copper_um": 216.202,
+              "net": "GND"
+            }
+          },
+          "foreign_min": {
+            "feature": [
+              9.3,
+              -20.3,
+              null
+            ],
+            "hole_to_copper_after_25um": 316.202,
+            "hole_to_copper_um": 341.202,
+            "land_to_copper_um": 216.202,
+            "net": "GND"
+          },
+          "ring_after_25um": 100.0,
+          "ring_nominal_um": 125.0
+        },
+        "In1": {
+          "aperture_diameter_mm": 0.45,
+          "by_feature": {
+            "component_pad": {
+              "feature": [
+                7.13,
+                -24.32,
+                null
+              ],
+              "hole_to_copper_after_25um": 3507.538,
+              "hole_to_copper_um": 3532.538,
+              "land_to_copper_um": 3407.538,
+              "net": "USB_SHIELD"
+            },
+            "plane": {
+              "feature": "GND region",
+              "hole_to_copper_after_25um": 300.5,
+              "hole_to_copper_um": 325.5,
+              "land_to_copper_um": 200.5,
+              "net": "GND"
+            },
+            "track": {
+              "feature": [
+                [
+                  13.85,
+                  -28.05
+                ],
+                [
+                  14.0,
+                  -28.05
+                ]
+              ],
+              "hole_to_copper_after_25um": 9149.451,
+              "hole_to_copper_um": 9174.451,
+              "land_to_copper_um": 9049.451,
+              "net": "+3V3_SYS"
+            },
+            "via_land": {
+              "feature": [
+                9.3,
+                -20.3,
+                null
+              ],
+              "hole_to_copper_after_25um": 316.202,
+              "hole_to_copper_um": 341.202,
+              "land_to_copper_um": 216.202,
+              "net": "GND"
+            }
+          },
+          "foreign_min": {
+            "feature": "GND region",
+            "hole_to_copper_after_25um": 300.5,
+            "hole_to_copper_um": 325.5,
+            "land_to_copper_um": 200.5,
+            "net": "GND"
+          },
+          "ring_after_25um": 100.0,
+          "ring_nominal_um": 125.0
+        },
+        "In2": {
+          "aperture_diameter_mm": 0.45,
+          "by_feature": {
+            "component_pad": {
+              "feature": [
+                7.13,
+                -24.32,
+                null
+              ],
+              "hole_to_copper_after_25um": 3507.538,
+              "hole_to_copper_um": 3532.538,
+              "land_to_copper_um": 3407.538,
+              "net": "USB_SHIELD"
+            },
+            "track": {
+              "feature": [
+                [
+                  8.97,
+                  -19.68
+                ],
+                [
+                  9.63,
+                  -19.46
+                ]
+              ],
+              "hole_to_copper_after_25um": 444.795,
+              "hole_to_copper_um": 469.795,
+              "land_to_copper_um": 344.795,
+              "net": "USB_DP"
+            },
+            "via_land": {
+              "feature": [
+                9.3,
+                -20.3,
+                null
+              ],
+              "hole_to_copper_after_25um": 316.202,
+              "hole_to_copper_um": 341.202,
+              "land_to_copper_um": 216.202,
+              "net": "GND"
+            }
+          },
+          "foreign_min": {
+            "feature": [
+              9.3,
+              -20.3,
+              null
+            ],
+            "hole_to_copper_after_25um": 316.202,
+            "hole_to_copper_um": 341.202,
+            "land_to_copper_um": 216.202,
+            "net": "GND"
+          },
+          "ring_after_25um": 100.0,
+          "ring_nominal_um": 125.0
+        },
+        "In3": {
+          "aperture_diameter_mm": 0.45,
+          "by_feature": {
+            "component_pad": {
+              "feature": [
+                7.13,
+                -24.32,
+                null
+              ],
+              "hole_to_copper_after_25um": 3507.538,
+              "hole_to_copper_um": 3532.538,
+              "land_to_copper_um": 3407.538,
+              "net": "USB_SHIELD"
+            },
+            "track": {
+              "feature": [
+                [
+                  8.0,
+                  -19.9
+                ],
+                [
+                  8.0,
+                  -20.65
+                ]
+              ],
+              "hole_to_copper_after_25um": 410.0,
+              "hole_to_copper_um": 435.0,
+              "land_to_copper_um": 310.0,
+              "net": "+3V3_AON"
+            },
+            "via_land": {
+              "feature": [
+                9.3,
+                -20.3,
+                null
+              ],
+              "hole_to_copper_after_25um": 316.202,
+              "hole_to_copper_um": 341.202,
+              "land_to_copper_um": 216.202,
+              "net": "GND"
+            }
+          },
+          "foreign_min": {
+            "feature": [
+              9.3,
+              -20.3,
+              null
+            ],
+            "hole_to_copper_after_25um": 316.202,
+            "hole_to_copper_um": 341.202,
+            "land_to_copper_um": 216.202,
+            "net": "GND"
+          },
+          "ring_after_25um": 100.0,
+          "ring_nominal_um": 125.0
+        },
+        "In4": {
+          "aperture_diameter_mm": 0.45,
+          "by_feature": {
+            "component_pad": {
+              "feature": [
+                7.13,
+                -24.32,
+                null
+              ],
+              "hole_to_copper_after_25um": 3507.538,
+              "hole_to_copper_um": 3532.538,
+              "land_to_copper_um": 3407.538,
+              "net": "USB_SHIELD"
+            },
+            "plane": {
+              "feature": "GND region",
+              "hole_to_copper_after_25um": 300.5,
+              "hole_to_copper_um": 325.5,
+              "land_to_copper_um": 200.5,
+              "net": "GND"
+            },
+            "track": {
+              "feature": [
+                [
+                  24.05,
+                  -29.15
+                ],
+                [
+                  24.0,
+                  -29.2
+                ]
+              ],
+              "hole_to_copper_after_25um": 17551.581,
+              "hole_to_copper_um": 17576.581,
+              "land_to_copper_um": 17451.581,
+              "net": "LCD_DC"
+            },
+            "via_land": {
+              "feature": [
+                9.3,
+                -20.3,
+                null
+              ],
+              "hole_to_copper_after_25um": 316.202,
+              "hole_to_copper_um": 341.202,
+              "land_to_copper_um": 216.202,
+              "net": "GND"
+            }
+          },
+          "foreign_min": {
+            "feature": "GND region",
+            "hole_to_copper_after_25um": 300.5,
+            "hole_to_copper_um": 325.5,
+            "land_to_copper_um": 200.5,
+            "net": "GND"
+          },
+          "ring_after_25um": 100.0,
+          "ring_nominal_um": 125.0
+        }
+      }
+    }
+  },
+  "stages": {
+    "combined": {
+      "added": [],
+      "islands": 571,
+      "nets": 189,
+      "opens": 286,
+      "previous": 921,
+      "rail_pad_uuids": [
+        "06275073-ab0d-4b58-a573-9b5f7356add9",
+        "0c747b9a-0d5d-404f-a4dc-23c4f7d2fa7a",
+        "4d2c6342-e2ec-40ec-ad30-8239def717de",
+        "55ea3298-7021-4b6f-b5d7-fd7df32da281",
+        "56eeec1e-87e5-439d-b477-95dd8f90dd6d",
+        "5b7a3bb3-d268-44bc-82c9-d3ee705f465f",
+        "62a0afb5-fb62-414a-829a-40db08042dbb",
+        "6fe8fbf9-4b61-4dbb-9638-0a16af90ee1c",
+        "72f365ef-1087-44e9-b0c1-a557ee70665a",
+        "7686d523-dae0-4ec8-baff-add6ec8afee6",
+        "7df2e49c-e73f-48bd-8808-dd6151c97ba9",
+        "8cb891cc-e139-4635-a72e-6c4a08863cc7",
+        "90febafd-9524-462c-a789-4ce317363280",
+        "9124d89a-ecdd-4fd6-8153-d75bd52c1c05",
+        "939985f5-43a1-43fc-9add-7939e4f96c44",
+        "9a6435b4-7ec9-458a-a584-e5d38da37aa1",
+        "9d74d0b3-edd0-450b-9edf-ec04b6a78c00",
+        "b00f16b8-a9db-429a-ad1b-0b96ea334557",
+        "d0e558ba-478d-4ac9-9390-b87d4a3adcb5",
+        "dde0803e-b53d-46e1-beda-cc4e6ad1ecfb",
+        "f010b956-80e0-42c1-9073-3178b29886e0"
+      ],
+      "removed": [],
+      "selector": {
+        "pairs": [
+          [
+            "U14.2",
+            "R1104.2"
+          ],
+          [
+            "U14.2",
+            "R1105.2"
+          ],
+          [
+            "U6.26",
+            "R1104.1"
+          ],
+          [
+            "U14.3",
+            "R1105.1"
+          ]
+        ],
+        "previous": 921,
+        "sha256": "70c789f639ebfe10d70be4d23651d96bb3fa4735f22d15fd1bd083968ccc340d"
+      },
+      "sha256": "926e61c7243b7e23cc838d88699718fdcc832981a949cd307c3354a69af0ce04",
+      "signatures": 122,
+      "usb_open_islands_in_window": {
+        "ADDON_USB_DM": [],
+        "ADDON_USB_DP": [],
+        "MUX_TX1_N": [],
+        "MUX_TX1_P": [],
+        "MUX_TX2_N": [],
+        "MUX_TX2_P": [],
+        "SOC_USB_RX_N": [],
+        "SOC_USB_RX_P": [],
+        "SOC_USB_TX_N": [],
+        "SOC_USB_TX_P": [],
+        "SOC_VBUS_DET": [],
+        "USB_AVDD_0V9": [],
+        "USB_AVDD_1V8": [],
+        "USB_DM": [
+          1
+        ],
+        "USB_DP": [],
+        "USB_RX1_N": [],
+        "USB_RX1_P": [],
+        "USB_RX2_N": [],
+        "USB_RX2_P": [],
+        "USB_TX1_N": [],
+        "USB_TX1_P": [],
+        "USB_TX2_N": [],
+        "USB_TX2_P": []
+      },
+      "via_reachable": true
+    },
+    "control": {
+      "added": [],
+      "islands": 571,
+      "nets": 189,
+      "opens": 286,
+      "previous": 921,
+      "rail_pad_uuids": [
+        "06275073-ab0d-4b58-a573-9b5f7356add9",
+        "0c747b9a-0d5d-404f-a4dc-23c4f7d2fa7a",
+        "4d2c6342-e2ec-40ec-ad30-8239def717de",
+        "55ea3298-7021-4b6f-b5d7-fd7df32da281",
+        "56eeec1e-87e5-439d-b477-95dd8f90dd6d",
+        "5b7a3bb3-d268-44bc-82c9-d3ee705f465f",
+        "62a0afb5-fb62-414a-829a-40db08042dbb",
+        "6fe8fbf9-4b61-4dbb-9638-0a16af90ee1c",
+        "72f365ef-1087-44e9-b0c1-a557ee70665a",
+        "7686d523-dae0-4ec8-baff-add6ec8afee6",
+        "7df2e49c-e73f-48bd-8808-dd6151c97ba9",
+        "8cb891cc-e139-4635-a72e-6c4a08863cc7",
+        "90febafd-9524-462c-a789-4ce317363280",
+        "9124d89a-ecdd-4fd6-8153-d75bd52c1c05",
+        "939985f5-43a1-43fc-9add-7939e4f96c44",
+        "9a6435b4-7ec9-458a-a584-e5d38da37aa1",
+        "9d74d0b3-edd0-450b-9edf-ec04b6a78c00",
+        "b00f16b8-a9db-429a-ad1b-0b96ea334557",
+        "d0e558ba-478d-4ac9-9390-b87d4a3adcb5",
+        "dde0803e-b53d-46e1-beda-cc4e6ad1ecfb",
+        "f010b956-80e0-42c1-9073-3178b29886e0"
+      ],
+      "removed": [],
+      "selector": {
+        "pairs": [
+          [
+            "U14.2",
+            "R1104.2"
+          ],
+          [
+            "U14.2",
+            "R1105.2"
+          ],
+          [
+            "U6.26",
+            "R1104.1"
+          ],
+          [
+            "U14.3",
+            "R1105.1"
+          ]
+        ],
+        "previous": 921,
+        "sha256": "1d38538a52476b0d7c4bc15bd4e97f62332716d6d5cc49cadcc8f46f38bf00c6"
+      },
+      "sha256": "d1d99a33d85e3613f8d60efdbf9d019db29858bbd971cb67974e065782a970db",
+      "signatures": 122,
+      "usb_open_islands_in_window": {
+        "ADDON_USB_DM": [],
+        "ADDON_USB_DP": [],
+        "MUX_TX1_N": [],
+        "MUX_TX1_P": [],
+        "MUX_TX2_N": [],
+        "MUX_TX2_P": [],
+        "SOC_USB_RX_N": [],
+        "SOC_USB_RX_P": [],
+        "SOC_USB_TX_N": [],
+        "SOC_USB_TX_P": [],
+        "SOC_VBUS_DET": [],
+        "USB_AVDD_0V9": [],
+        "USB_AVDD_1V8": [],
+        "USB_DM": [
+          1
+        ],
+        "USB_DP": [],
+        "USB_RX1_N": [],
+        "USB_RX1_P": [],
+        "USB_RX2_N": [],
+        "USB_RX2_P": [],
+        "USB_TX1_N": [],
+        "USB_TX1_P": [],
+        "USB_TX2_N": [],
+        "USB_TX2_P": []
+      },
+      "via_reachable": true
+    },
+    "cut": {
+      "added": [],
+      "islands": 571,
+      "nets": 189,
+      "opens": 287,
+      "previous": 921,
+      "rail_pad_uuids": [
+        "06275073-ab0d-4b58-a573-9b5f7356add9",
+        "0c747b9a-0d5d-404f-a4dc-23c4f7d2fa7a",
+        "4d2c6342-e2ec-40ec-ad30-8239def717de",
+        "55ea3298-7021-4b6f-b5d7-fd7df32da281",
+        "56eeec1e-87e5-439d-b477-95dd8f90dd6d",
+        "5b7a3bb3-d268-44bc-82c9-d3ee705f465f",
+        "62a0afb5-fb62-414a-829a-40db08042dbb",
+        "6fe8fbf9-4b61-4dbb-9638-0a16af90ee1c",
+        "72f365ef-1087-44e9-b0c1-a557ee70665a",
+        "7686d523-dae0-4ec8-baff-add6ec8afee6",
+        "7df2e49c-e73f-48bd-8808-dd6151c97ba9",
+        "8cb891cc-e139-4635-a72e-6c4a08863cc7",
+        "90febafd-9524-462c-a789-4ce317363280",
+        "9124d89a-ecdd-4fd6-8153-d75bd52c1c05",
+        "939985f5-43a1-43fc-9add-7939e4f96c44",
+        "9a6435b4-7ec9-458a-a584-e5d38da37aa1",
+        "9d74d0b3-edd0-450b-9edf-ec04b6a78c00",
+        "b00f16b8-a9db-429a-ad1b-0b96ea334557",
+        "d0e558ba-478d-4ac9-9390-b87d4a3adcb5",
+        "dde0803e-b53d-46e1-beda-cc4e6ad1ecfb",
+        "f010b956-80e0-42c1-9073-3178b29886e0"
+      ],
+      "removed": [],
+      "selector": {
+        "dm_opens": 3,
+        "isolated_via": "5714d848-bd47-5f6e-8e60-edb1e958cd12",
+        "opens": 287,
+        "pairs": [
+          [
+            "U14.2",
+            "R1104.2"
+          ],
+          [
+            "U14.2",
+            "R1105.2"
+          ],
+          [
+            "U6.26",
+            "R1104.1"
+          ],
+          [
+            "U14.3",
+            "R1105.1"
+          ]
+        ],
+        "previous": 921,
+        "sha256": "67fb716b392a31b4228c12d74b976b5423815d509203a3c3b204e17c4276e023"
+      },
+      "sha256": "59e9f8d15fe6ba094bb25a1a724228e71d7cfb47e89a77f49470735d82aaeff1",
+      "signatures": 122,
+      "usb_open_islands_in_window": {
+        "ADDON_USB_DM": [],
+        "ADDON_USB_DP": [],
+        "MUX_TX1_N": [],
+        "MUX_TX1_P": [],
+        "MUX_TX2_N": [],
+        "MUX_TX2_P": [],
+        "SOC_USB_RX_N": [],
+        "SOC_USB_RX_P": [],
+        "SOC_USB_TX_N": [],
+        "SOC_USB_TX_P": [],
+        "SOC_VBUS_DET": [],
+        "USB_AVDD_0V9": [],
+        "USB_AVDD_1V8": [],
+        "USB_DM": [
+          1
+        ],
+        "USB_DP": [],
+        "USB_RX1_N": [],
+        "USB_RX1_P": [],
+        "USB_RX2_N": [],
+        "USB_RX2_P": [],
+        "USB_TX1_N": [],
+        "USB_TX1_P": [],
+        "USB_TX2_N": [],
+        "USB_TX2_P": []
+      },
+      "via_reachable": false
+    },
+    "inverse": {
+      "added": [],
+      "islands": 571,
+      "nets": 189,
+      "opens": 286,
+      "previous": 921,
+      "rail_pad_uuids": [
+        "06275073-ab0d-4b58-a573-9b5f7356add9",
+        "0c747b9a-0d5d-404f-a4dc-23c4f7d2fa7a",
+        "4d2c6342-e2ec-40ec-ad30-8239def717de",
+        "55ea3298-7021-4b6f-b5d7-fd7df32da281",
+        "56eeec1e-87e5-439d-b477-95dd8f90dd6d",
+        "5b7a3bb3-d268-44bc-82c9-d3ee705f465f",
+        "62a0afb5-fb62-414a-829a-40db08042dbb",
+        "6fe8fbf9-4b61-4dbb-9638-0a16af90ee1c",
+        "72f365ef-1087-44e9-b0c1-a557ee70665a",
+        "7686d523-dae0-4ec8-baff-add6ec8afee6",
+        "7df2e49c-e73f-48bd-8808-dd6151c97ba9",
+        "8cb891cc-e139-4635-a72e-6c4a08863cc7",
+        "90febafd-9524-462c-a789-4ce317363280",
+        "9124d89a-ecdd-4fd6-8153-d75bd52c1c05",
+        "939985f5-43a1-43fc-9add-7939e4f96c44",
+        "9a6435b4-7ec9-458a-a584-e5d38da37aa1",
+        "9d74d0b3-edd0-450b-9edf-ec04b6a78c00",
+        "b00f16b8-a9db-429a-ad1b-0b96ea334557",
+        "d0e558ba-478d-4ac9-9390-b87d4a3adcb5",
+        "dde0803e-b53d-46e1-beda-cc4e6ad1ecfb",
+        "f010b956-80e0-42c1-9073-3178b29886e0"
+      ],
+      "removed": [],
+      "selector": {
+        "pairs": [
+          [
+            "U14.2",
+            "R1104.2"
+          ],
+          [
+            "U14.2",
+            "R1105.2"
+          ],
+          [
+            "U6.26",
+            "R1104.1"
+          ],
+          [
+            "U14.3",
+            "R1105.1"
+          ]
+        ],
+        "previous": 921,
+        "sha256": "1d38538a52476b0d7c4bc15bd4e97f62332716d6d5cc49cadcc8f46f38bf00c6"
+      },
+      "sha256": "d1d99a33d85e3613f8d60efdbf9d019db29858bbd971cb67974e065782a970db",
+      "signatures": 122,
+      "usb_open_islands_in_window": {
+        "ADDON_USB_DM": [],
+        "ADDON_USB_DP": [],
+        "MUX_TX1_N": [],
+        "MUX_TX1_P": [],
+        "MUX_TX2_N": [],
+        "MUX_TX2_P": [],
+        "SOC_USB_RX_N": [],
+        "SOC_USB_RX_P": [],
+        "SOC_USB_TX_N": [],
+        "SOC_USB_TX_P": [],
+        "SOC_VBUS_DET": [],
+        "USB_AVDD_0V9": [],
+        "USB_AVDD_1V8": [],
+        "USB_DM": [
+          1
+        ],
+        "USB_DP": [],
+        "USB_RX1_N": [],
+        "USB_RX1_P": [],
+        "USB_RX2_N": [],
+        "USB_RX2_P": [],
+        "USB_TX1_N": [],
+        "USB_TX1_P": [],
+        "USB_TX2_N": [],
+        "USB_TX2_P": []
+      },
+      "via_reachable": true
+    }
+  }
+}
