@@ -1,17 +1,18 @@
-SOSPESO
-Ripristinata la continuità U17.4–R1301.1–TP14.1 e verificati tutti i 15 pad VBUS. Superate 921 verifiche pregresse e quattro controlli USB. Zero nuove chiusure su copia e zero sull’adottato.
+SOSPESO  
+J1.A6–U9.1 chiuso su copia privata dopo il ripristino di J1.B5–U9.5–U6.1. Superate 921 verifiche pregresse e quattro controlli USB. Una nuova chiusura su copia, zero sull’adottato.
 
-La riposa di SYS_3V3_PG da In1 a In3 recupera **1,398408 mm² di riferimento GND** sotto la dorsale VBUS. Restano scoperti 0,019705 mm², tutti nell’antipad della presa R601.1. Il raccordo passa da 10,193860 a 7,814823 mm. Il distacco minimo è 300 µm dal rame estraneo e 450 µm dal foro estraneo. La copertura In4 è completa fuori dai due antipad terminali. Le piste fisse conservano il riferimento e i file di foratura PTH e NPTH coincidono.
+CANDIDATO_PARZIALE hardware/phoenix-g1/migration-rk3562/review/section-usb/a6-u9/combined/phy-joint.kicad_pcb
 
-Dopo refill e ricarica, la copia conserva **570 isole, 285 aperture su 189 reti e le stesse 122 firme DRC** per tipo, severità, UUID e XY. L’adottato resta a 287 aperture e 121 firme. Le due chiusure TX2 della copia risalgono al lotto U8 già in revisione CAM.
-
-Delle 45 reti dedicate, 22 hanno tutti i pad connessi. Le altre 23 contano 30 aperture USB-C e due add-on. Nessuna delle loro isole interseca la finestra autorizzata, anche considerando tutto il rame connesso. Il rapporto identifica i pad e la causa del blocco per ciascun gruppo.
-
-Il replay in directory nuova ha riprodotto byte per byte il PCB, le misure e i due archivi. L’inverso ha restituito lo SHA-256 integrale del padre. Tempo CAD osservato **7 min 41 s**. Restano da qualificare la portata della dorsale e le tolleranze CAM.
-
-| PCB privato | SHA-256 |
+| Verifica | Esito |
 |---|---|
-| Padre RX2 | `568fb0a7b39322d8e5b26848aa5eb3ea0c861fd279352bd9aefe4677fcd39c78` |
-| Combinato PG su In3 | `7940516568b3248d81f84fe97901ffd67e1a0c53a3350094b713c4d834fc7832` |
+| DRC dopo refill e ricarica | Da 570 a 569 isole e da 285 a 284 aperture su 189 reti. Conservate tutte le 122 firme per tipo, severità, UUID e XY. L’adottato resta a 287 aperture e 121 firme. |
+| Continuità e ritorni | Il taglio ha isolato J1.B5 da U9.5 e U6.1. La riposa CC2 ha ripristinato entrambe le connessioni prima della posa D+. Verificati il ponte J1.A7–B7 e i ritorni GND di U9.3/8. |
+| Gerber ed Excellon | D+ misura 8,534678 mm. Restano 235 µm fra corona A6 e CC2, 220 µm fra CC2 e corona VBUS_RAW. Il minimo rame–rame è 200 µm, quello foro–land è 377,353 µm. Aggiunti i soli due colpi PTH previsti. NPTH identico. |
+| Piani di riferimento | Copertura completa fuori dagli antipad terminali su In1 per D+ e su In4 per CC2. Perdita aggiuntiva sotto le piste fisse pari a 0 µm². |
 
-[Rapporto e inventario](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/pg-in3/README.md) · [PCB combinato](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/pg-in3/combined/phy-joint.kicad_pcb) · [Delta e firme DRC](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/pg-in3/evidence.zip) · [Replay](/home/francesco/.local/state/phoenix-queue/jobs/feature/section-usb/hardware/phoenix-g1/migration-rk3562/review/section-usb/pg-in3/replay.sh)
+Delle 45 reti dedicate, **22 hanno tutti i pad connessi**. Le altre 23 contano 29 aperture USB-C e due add-on. Nei percorsi locali esaminati, B6–A6 interseca il ponte D−, A7–U9.2 interseca CC1 e i due lanci TX1 attraversano VBUS_RAW. Il rapporto identifica pad, ostacoli e riserve per ciascun gruppo residuo. Restano da qualificare impedenza della coppia, risposta ESD e tolleranze CAM.
+
+**SHA-256 del padre** `7940516568b3248d81f84fe97901ffd67e1a0c53a3350094b713c4d834fc7832`  
+**SHA-256 del candidato** `d074092032288a0becdd1c3b67db321b77ecec3a83c7b59b27cd05cdba8eb07b`
+
+Il replay in directory nuova ha riprodotto byte per byte PCB, misure e archivi. Il delta inverso ha restituito lo SHA del padre. Tempo CAD osservato **8 min 26 s**. La consegna è locale su `feature/section-usb`. [Rapporto e inventario](hardware/phoenix-g1/migration-rk3562/review/section-usb/a6-u9/README.md) · [Delta e firme DRC](hardware/phoenix-g1/migration-rk3562/review/section-usb/a6-u9/evidence.zip) · [Gerber ed Excellon](hardware/phoenix-g1/migration-rk3562/review/section-usb/a6-u9/artwork.zip) · [Replay](hardware/phoenix-g1/migration-rk3562/review/section-usb/a6-u9/replay.sh)
