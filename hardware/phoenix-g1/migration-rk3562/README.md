@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint txd2-r503](experiments/phy-power-parallel/layout-auto-246-5a5d580c.json) adotta 1 chiusure nette. Restano **246 collegamenti aperti su 177 reti**. Replay su copia isolata dal commit 428b7cc199c6, 964 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/txd2-r503/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint rxdv-phy](experiments/phy-power-parallel/layout-auto-247-442f6db1.json) adotta 1 chiusure nette. Restano **247 collegamenti aperti su 178 reti**. Replay su copia isolata dal commit a180f7bcc24f, 963 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/rxdv-phy/verifica.json).
 
 ## Checkpoint precedente

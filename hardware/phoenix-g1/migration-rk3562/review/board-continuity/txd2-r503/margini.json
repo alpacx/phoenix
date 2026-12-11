@@ -1,0 +1,978 @@
+{
+  "holes": [
+    {
+      "ground": [
+        0.6773743425905648,
+        "91eae6b3-00d6-4c52-9eb0-a3472a8aad6a"
+      ],
+      "holes_to_other_copper": {
+        "B.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 331.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              38.3,
+              -24.525
+            ],
+            [
+              37.8,
+              -24.525
+            ],
+            [
+              37.8,
+              -25.475
+            ],
+            [
+              38.3,
+              -25.475
+            ]
+          ]
+        },
+        "F.Cu": {
+          "foreign_net": "ETH_TXEN",
+          "gap_um": 258.669309,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              37.5,
+              -23.5
+            ]
+          ]
+        },
+        "In1.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 352.374343,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              38.05,
+              -23.2
+            ]
+          ]
+        },
+        "In2.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 352.374343,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              38.05,
+              -23.2
+            ]
+          ]
+        },
+        "In3.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 352.374343,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              38.05,
+              -23.2
+            ]
+          ]
+        },
+        "In4.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 352.374343,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              38.05,
+              -23.2
+            ]
+          ]
+        }
+      },
+      "land_residual_um": [
+        8.669309,
+        250,
+        "ETH_TXEN",
+        "F.Cu"
+      ],
+      "site": [
+        37.84,
+        23.844
+      ]
+    },
+    {
+      "ground": [
+        3.5761012289922642,
+        "4ca821bc-a93e-465b-bf11-c17dc5cbab75"
+      ],
+      "holes_to_other_copper": {
+        "B.Cu": {
+          "foreign_net": "VDD_GPU",
+          "gap_um": 338.517299,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              34.0,
+              -21.4
+            ],
+            [
+              33.99,
+              -21.92
+            ]
+          ]
+        },
+        "F.Cu": {
+          "foreign_net": "ETH_TXEN",
+          "gap_um": 555.727513,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              33.355000000000004,
+              -20.685
+            ],
+            [
+              33.625,
+              -20.685
+            ],
+            [
+              33.625,
+              -20.315
+            ],
+            [
+              33.355000000000004,
+              -20.315
+            ]
+          ]
+        },
+        "In1.Cu": {
+          "foreign_net": "VDD_NPU",
+          "gap_um": 1641.646893,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              32.0,
+              -19.96
+            ]
+          ]
+        },
+        "In2.Cu": {
+          "foreign_net": "VDD_NPU",
+          "gap_um": 397.91125,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              34.64,
+              -22.16
+            ],
+            [
+              32.72,
+              -19.36
+            ]
+          ]
+        },
+        "In3.Cu": {
+          "foreign_net": "LCD_SCLK",
+          "gap_um": 251.376491,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              26.5,
+              -25.7
+            ],
+            [
+              37.6,
+              -19.6
+            ]
+          ]
+        },
+        "In4.Cu": {
+          "foreign_net": "LCD_DC",
+          "gap_um": 280.832611,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              35.25,
+              -18.8
+            ],
+            [
+              25.55,
+              -28.5
+            ]
+          ]
+        }
+      },
+      "land_residual_um": [
+        70.0,
+        100,
+        "ETH_TXD2",
+        "F.Cu"
+      ],
+      "site": [
+        33.26,
+        21.47
+      ]
+    }
+  ],
+  "lands": {
+    "R502": {
+      "courtyard_mm": [
+        0.11,
+        "R1503"
+      ],
+      "land_hole_residual_um": [
+        845.0,
+        250,
+        "1",
+        "8932bdcb-1cb4-43c3-ae44-3e78b5c714c3"
+      ]
+    },
+    "R503": {
+      "courtyard_mm": [
+        0.08,
+        "R501"
+      ],
+      "land_hole_residual_um": [
+        70.0,
+        100,
+        "1",
+        "6f9187b9-fe15-5580-a33b-fcfa741b0b75"
+      ]
+    }
+  },
+  "planes": {
+    "In1.Cu": {
+      "hits": [
+        [
+          "5c4d9ce7-87f3-5b70-b8b2-c58ffac9ef0d",
+          "ETH_TXD2",
+          "In2.Cu",
+          0.085041428396
+        ],
+        [
+          "6f04fb9c-4685-443c-80c1-a7bba2430d7b",
+          "ETH_TXD2",
+          "F.Cu",
+          0.0247957760025
+        ],
+        [
+          "76795208-15df-51fb-84df-374bf2c01e00",
+          "ETH_TXD2",
+          "F.Cu",
+          0.0748910024835
+        ],
+        [
+          "850d7d84-45f2-4ed0-a5c2-988032e3dfaa",
+          "ETH_TXD2",
+          "F.Cu",
+          0.0172689518455
+        ],
+        [
+          "884afab0-c9c0-598a-be62-3353c5033d52",
+          "ETH_TXD2",
+          "In2.Cu",
+          0.0349400644845
+        ],
+        [
+          "a7e5b086-5e8a-574e-b747-634002996685",
+          "ETH_TXD2",
+          "F.Cu",
+          0.085043513134
+        ],
+        [
+          "cf70521a-3a14-5af3-9fd1-4ffc775a95ee",
+          "ETH_TXD2",
+          "F.Cu",
+          0.0416226039115
+        ],
+        [
+          "ff42e68f-5abd-5341-ac84-defc448e2950",
+          "ETH_TXD2",
+          "In2.Cu",
+          0.0824654258295
+        ]
+      ],
+      "loss_mm2": 0.776330184009
+    },
+    "In4.Cu": {
+      "hits": [
+        [
+          "63720620-e659-5baa-8da1-f06305eb8046",
+          "USB_CC1",
+          "B.Cu",
+          1.09505e-08
+        ],
+        [
+          "d0850378-52e5-42d5-baca-b656bf768dda",
+          "LCD_SCLK",
+          "In3.Cu",
+          9.508e-09
+        ]
+      ],
+      "loss_mm2": 0.708947009904
+    }
+  },
+  "rail_before_after": {
+    "+3V3_IO": [
+      {
+        "length_mm": 21.947186,
+        "uncovered_mm2": 0.1002842519215
+      },
+      {
+        "length_mm": 23.664197,
+        "uncovered_mm2": 0.1002842519215
+      }
+    ],
+    "GND": [
+      {
+        "length_mm": 2.123875,
+        "uncovered_mm2": 0.0
+      },
+      {
+        "length_mm": 2.213059,
+        "uncovered_mm2": 0.0
+      }
+    ],
+    "VDD_GPU": [
+      {
+        "length_mm": 2.402082,
+        "uncovered_mm2": 0.485425661059
+      },
+      {
+        "length_mm": 2.401052,
+        "uncovered_mm2": 0.3614369999065
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "GND",
+        "gap_um": 201.734355,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            38.85,
+            -25.05
+          ]
+        ]
+      },
+      "id": "053493a0-fbef-5ea4-8d6d-20a92436ad36",
+      "layer": "In2.Cu",
+      "length": 0.304138126514911,
+      "net": "+3V3_IO",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "ETH_TXD2",
+        "gap_um": 215.288028,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            37.84,
+            -23.844
+          ]
+        ]
+      },
+      "id": "10e3faef-d95d-5811-966c-a1d0139a8d51",
+      "layer": "B.Cu",
+      "length": 0.06403124237432849,
+      "net": "GND",
+      "width": 0.5
+    },
+    {
+      "exposed_mm2": 0.3614369999065,
+      "gap": {
+        "foreign_net": "ETH_TXD2",
+        "gap_um": 217.345688,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            33.26,
+            -21.47
+          ]
+        ]
+      },
+      "id": "17e88d0b-d4bb-5e9d-a1d4-7ee27a26f385",
+      "layer": "B.Cu",
+      "length": 1.247397290361014,
+      "net": "VDD_GPU",
+      "width": 0.6
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "ETH_TXD2",
+        "gap_um": 216.422716,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            33.26,
+            -21.47
+          ]
+        ]
+      },
+      "id": "1d6f338c-6096-5592-8541-d9b6c8b1c241",
+      "layer": "B.Cu",
+      "length": 0.12529964086141668,
+      "net": "VDD_GPU",
+      "width": 0.6
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "GND",
+        "gap_um": 488.449445,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            38.75,
+            -24.25
+          ]
+        ]
+      },
+      "id": "38bdeb62-a620-537c-921e-81bba84033e8",
+      "layer": "In2.Cu",
+      "length": 0.3806002299736562,
+      "net": "+3V3_IO",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "ETH_TXD2",
+        "gap_um": 217.218047,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            33.26,
+            -21.47
+          ]
+        ]
+      },
+      "id": "3ab7dfa6-a2c8-504e-8ff8-b0b5d78b8fcc",
+      "layer": "B.Cu",
+      "length": 0.09848857801796104,
+      "net": "VDD_GPU",
+      "width": 0.6
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "VDD_NPU",
+        "gap_um": 216.082428,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            35.96,
+            -22.76
+          ],
+          [
+            35.12,
+            -22.68
+          ]
+        ]
+      },
+      "id": "409320ea-3426-5753-b8d6-296faf062efc",
+      "layer": "In2.Cu",
+      "length": 0.12083045973594572,
+      "net": "ETH_TXD2",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "ETH_TXD2",
+        "gap_um": 215.225616,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            33.26,
+            -21.47
+          ]
+        ]
+      },
+      "id": "46174903-5e92-5b22-b160-8eda69a2dd0d",
+      "layer": "B.Cu",
+      "length": 0.16278820596099705,
+      "net": "VDD_GPU",
+      "width": 0.6
+    },
+    {
+      "exposed_mm2": 0.085041428396,
+      "gap": {
+        "foreign_net": "VDD_NPU",
+        "gap_um": 215.781616,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            35.96,
+            -22.76
+          ],
+          [
+            35.12,
+            -22.68
+          ]
+        ]
+      },
+      "id": "5c4d9ce7-87f3-5b70-b8b2-c58ffac9ef0d",
+      "layer": "In2.Cu",
+      "length": 2.966374217795186,
+      "net": "ETH_TXD2",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "GND",
+        "gap_um": 211.013835,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            38.85,
+            -25.05
+          ]
+        ]
+      },
+      "id": "5e379edc-1a5c-5419-8756-dee4d21cf145",
+      "layer": "In2.Cu",
+      "length": 0.19924858845171275,
+      "net": "+3V3_IO",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "VDD_NPU",
+        "gap_um": 244.119009,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            33.2,
+            -22.525
+          ],
+          [
+            32.7,
+            -22.525
+          ],
+          [
+            32.7,
+            -23.475
+          ],
+          [
+            33.2,
+            -23.475
+          ]
+        ]
+      },
+      "id": "605532bc-b4b7-58e9-a486-8e4d6d63eea5",
+      "layer": "B.Cu",
+      "length": 0.2469817807045694,
+      "net": "VDD_GPU",
+      "width": 0.6
+    },
+    {
+      "exposed_mm2": 0.0748910024835,
+      "gap": {
+        "foreign_net": "ETH_TXEN",
+        "gap_um": 233.799281,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.5,
+            -23.5
+          ]
+        ]
+      },
+      "id": "76795208-15df-51fb-84df-374bf2c01e00",
+      "layer": "F.Cu",
+      "length": 0.21734994824015946,
+      "net": "ETH_TXD2",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "GND",
+        "gap_um": 222.376977,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            38.85,
+            -25.05
+          ]
+        ]
+      },
+      "id": "7d577896-d228-52de-a5a5-6c85e8bd3a01",
+      "layer": "In2.Cu",
+      "length": 1.411276018360689,
+      "net": "+3V3_IO",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "ETH_TXD2",
+        "gap_um": 221.416542,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            37.84,
+            -23.844
+          ]
+        ]
+      },
+      "id": "86f32c3e-840f-5f42-b9d1-6cb1676af03b",
+      "layer": "B.Cu",
+      "length": 0.523450093132096,
+      "net": "GND",
+      "width": 0.5
+    },
+    {
+      "exposed_mm2": 0.0349400644845,
+      "gap": {
+        "foreign_net": "VDD_NPU",
+        "gap_um": 215.685425,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            35.96,
+            -22.76
+          ],
+          [
+            35.12,
+            -22.68
+          ]
+        ]
+      },
+      "id": "884afab0-c9c0-598a-be62-3353c5033d52",
+      "layer": "In2.Cu",
+      "length": 1.9940411229460642,
+      "net": "ETH_TXD2",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "ETH_TXD2",
+        "gap_um": 213.517299,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            33.26,
+            -21.47
+          ]
+        ]
+      },
+      "id": "899b3032-4fa3-5b9d-9700-7bf6ac5f7886",
+      "layer": "B.Cu",
+      "length": 0.5200961449578337,
+      "net": "VDD_GPU",
+      "width": 0.6
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "GND",
+        "gap_um": 214.269362,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            38.85,
+            -25.05
+          ]
+        ]
+      },
+      "id": "a13bc731-1fae-5599-9d92-53d817a5871e",
+      "layer": "In2.Cu",
+      "length": 0.2308679276123039,
+      "net": "+3V3_IO",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.085043513134,
+      "gap": {
+        "foreign_net": "ETH_TXEN",
+        "gap_um": 555.727513,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            33.355000000000004,
+            -20.685
+          ],
+          [
+            33.625,
+            -20.685
+          ],
+          [
+            33.625,
+            -20.315
+          ],
+          [
+            33.355000000000004,
+            -20.315
+          ]
+        ]
+      },
+      "id": "a7e5b086-5e8a-574e-b747-634002996685",
+      "layer": "F.Cu",
+      "length": 0.5408326913195983,
+      "net": "ETH_TXD2",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "GND",
+        "gap_um": 215.513417,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            38.85,
+            -25.05
+          ]
+        ]
+      },
+      "id": "ab6fbcf6-0b37-56bd-865c-0c89a48b0d25",
+      "layer": "In2.Cu",
+      "length": 2.6334963652925367,
+      "net": "+3V3_IO",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "ETH_TXD2",
+        "gap_um": 211.04373,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            37.84,
+            -23.844
+          ]
+        ]
+      },
+      "id": "b035329a-5b69-5b72-a7b2-0afd137fdb59",
+      "layer": "B.Cu",
+      "length": 0.044721359549995794,
+      "net": "GND",
+      "width": 0.5
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "ETH_TXD2",
+        "gap_um": 211.04373,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            37.84,
+            -23.844
+          ]
+        ]
+      },
+      "id": "b37c79d0-a3db-5c2a-acd1-2aceda95df77",
+      "layer": "B.Cu",
+      "length": 0.05,
+      "net": "GND",
+      "width": 0.5
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "ETH_TXD2",
+        "gap_um": 214.690726,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            37.84,
+            -23.844
+          ]
+        ]
+      },
+      "id": "b4fe2eb4-e000-5854-ab1d-a19bd4de604c",
+      "layer": "B.Cu",
+      "length": 0.9831073186585481,
+      "net": "GND",
+      "width": 0.5
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "ETH_TXD2",
+        "gap_um": 214.651604,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            37.84,
+            -23.844
+          ]
+        ]
+      },
+      "id": "b5b3a1c3-2c94-5103-a369-1c39cd2c1b4c",
+      "layer": "B.Cu",
+      "length": 0.24020824298928628,
+      "net": "GND",
+      "width": 0.5
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "ETH_TXD2",
+        "gap_um": 214.59229,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            37.84,
+            -23.844
+          ]
+        ]
+      },
+      "id": "b6bca33f-ed2a-5326-b4d5-4f68598d816f",
+      "layer": "B.Cu",
+      "length": 0.18384776310850234,
+      "net": "GND",
+      "width": 0.5
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "VDD_NPU",
+        "gap_um": 217.288477,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            35.96,
+            -22.76
+          ],
+          [
+            35.12,
+            -22.68
+          ]
+        ]
+      },
+      "id": "cac5e988-cda3-5bf5-99a2-5a3cf510c30a",
+      "layer": "In2.Cu",
+      "length": 0.08602325267042626,
+      "net": "ETH_TXD2",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.0416226039115,
+      "gap": {
+        "foreign_net": "ETH_TXEN",
+        "gap_um": 238.276375,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.5,
+            -23.5
+          ]
+        ]
+      },
+      "id": "cf70521a-3a14-5af3-9fd1-4ffc775a95ee",
+      "layer": "F.Cu",
+      "length": 0.15692354826475216,
+      "net": "ETH_TXD2",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "VDD_GPU",
+        "gap_um": 302.528692,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            44.825,
+            -19.025
+          ]
+        ]
+      },
+      "id": "ddfdedd5-f99f-5026-b19b-873e85a1d50b",
+      "layer": "In2.Cu",
+      "length": 9.039349411704915,
+      "net": "+3V3_IO",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "ETH_TXD2",
+        "gap_um": 220.107101,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            37.84,
+            -23.844
+          ]
+        ]
+      },
+      "id": "ecdef30d-d703-5420-a0f4-c557fb3041ab",
+      "layer": "B.Cu",
+      "length": 0.12369316876852982,
+      "net": "GND",
+      "width": 0.5
+    },
+    {
+      "exposed_mm2": 0.0,
+      "gap": {
+        "foreign_net": "GND",
+        "gap_um": 215.0,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            38.85,
+            -25.05
+          ]
+        ]
+      },
+      "id": "ed69d193-5242-5c01-b032-5a9e7fc7757d",
+      "layer": "In2.Cu",
+      "length": 0.11,
+      "net": "+3V3_IO",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.1002842519215,
+      "gap": {
+        "foreign_net": "RESET_N",
+        "gap_um": 272.262511,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            35.8,
+            -26.2
+          ]
+        ]
+      },
+      "id": "fc378e95-54d8-5304-bc04-e7940a1398ba",
+      "layer": "In2.Cu",
+      "length": 9.355220524712873,
+      "net": "+3V3_IO",
+      "width": 0.2
+    },
+    {
+      "exposed_mm2": 0.0824654258295,
+      "gap": {
+        "foreign_net": "+3V3_IO",
+        "gap_um": 374.04823,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            36.025,
+            -25.35
+          ],
+          [
+            30.1,
+            -19.2
+          ]
+        ]
+      },
+      "id": "ff42e68f-5abd-5341-ac84-defc448e2950",
+      "layer": "In2.Cu",
+      "length": 0.25632011235952595,
+      "net": "ETH_TXD2",
+      "width": 0.2
+    }
+  ],
+  "txd2_outside_own_apertures_mm2": 0.0
+}
