@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint gnd-c3-lanci](experiments/phy-power-parallel/layout-auto-245-bbae385b.json) adotta 1 chiusure nette. Restano **245 collegamenti aperti su 177 reti**. Replay su copia isolata dal commit bc90545cd8f3, 965 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/gnd-c3-lanci/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint txd2-r503](experiments/phy-power-parallel/layout-auto-246-5a5d580c.json) adotta 1 chiusure nette. Restano **246 collegamenti aperti su 177 reti**. Replay su copia isolata dal commit 428b7cc199c6, 964 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/txd2-r503/verifica.json).
 
 ## Checkpoint precedente

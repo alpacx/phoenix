@@ -1,0 +1,684 @@
+{
+  "after": {
+    "GND": {
+      "length_mm": 0.5,
+      "outside_reference_mm2": 0.0
+    },
+    "LPDDR4_DQ10_A": {
+      "length_mm": 0.854297,
+      "outside_reference_mm2": 0.0296278672565
+    },
+    "LPDDR4_DQ5_A": {
+      "length_mm": 3.346487,
+      "outside_reference_mm2": 0.0297673741585
+    },
+    "LPDDR4_DQ8_A": {
+      "length_mm": 1.406853,
+      "outside_reference_mm2": 0.028990599531
+    }
+  },
+  "before": {
+    "LPDDR4_DQ10_A": {
+      "length_mm": 2.703514,
+      "outside_reference_mm2": 0.028989224611
+    },
+    "LPDDR4_DQ5_A": {
+      "length_mm": 3.268032,
+      "outside_reference_mm2": 0.0290676763725
+    },
+    "LPDDR4_DQ8_A": {
+      "length_mm": 1.405519,
+      "outside_reference_mm2": 0.029906378297
+    }
+  },
+  "drills_and_reference_planes_identical": true,
+  "terminations": {
+    "LPDDR4_DQ10_A": {
+      "land_hole_residual_um": [
+        363.152731,
+        250,
+        "LPDDR4_DQ9_A",
+        "F.Cu"
+      ],
+      "nearest_ground_via": [
+        2.4041630560342586,
+        "f75c478d-74d1-4cc7-8f5d-3fcc11657ad7"
+      ],
+      "outside_own_aperture_mm2": 0.0,
+      "pin": "B1",
+      "via": "3ef459e2-9db7-4145-acb8-5d2f7ac61dd8",
+      "xy": [
+        35.7,
+        14.25
+      ]
+    },
+    "LPDDR4_DQ5_A": {
+      "land_hole_residual_um": [
+        25.0,
+        250,
+        "N/C",
+        "F.Cu"
+      ],
+      "nearest_ground_via": [
+        1.8309833423600559,
+        "f75c478d-74d1-4cc7-8f5d-3fcc11657ad7"
+      ],
+      "outside_own_aperture_mm2": 0.0,
+      "pin": "B5",
+      "via": "343243ff-4254-4254-8f86-cc1a0e9aeaa1",
+      "xy": [
+        36.5,
+        16.0
+      ]
+    },
+    "LPDDR4_DQ8_A": {
+      "land_hole_residual_um": [
+        39.781507,
+        250,
+        "N/C",
+        "F.Cu"
+      ],
+      "nearest_ground_via": [
+        1.9729419656948888,
+        "f75c478d-74d1-4cc7-8f5d-3fcc11657ad7"
+      ],
+      "outside_own_aperture_mm2": 0.0,
+      "pin": "C2",
+      "via": "237a2388-a57e-4648-942f-70e2c67dcb47",
+      "xy": [
+        36.05,
+        15.25
+      ]
+    }
+  },
+  "tracks": [
+    {
+      "copper_gap": {
+        "foreign_net": "LPDDR4_DQ11_A",
+        "gap_um": 157.019031,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            36.05,
+            -13.75
+          ]
+        ]
+      },
+      "copper_residual_um": 80.819031,
+      "foreign_hole_gap_um": 282.019,
+      "hole_residual_um": 32.019,
+      "hole_uuid": "89739a91-9827-45f9-bc75-3a5ac27c07cd",
+      "net": "LPDDR4_DQ10_A",
+      "uuid": "01994d6b-c267-5143-a190-a1195f6470e3",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 81.9,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            36.5,
+            -15.0
+          ]
+        ]
+      },
+      "copper_residual_um": 5.7,
+      "foreign_hole_gap_um": 526.015,
+      "hole_residual_um": 276.015,
+      "hole_uuid": "120b67e2-a8ab-4e0a-825b-89b157bc26a1",
+      "net": "LPDDR4_DQ8_A",
+      "uuid": "0b0a6ccf-0dd9-5372-9005-bbdd611a4907",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 82.918292,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.0,
+            -15.5
+          ]
+        ]
+      },
+      "copper_residual_um": 6.718292,
+      "foreign_hole_gap_um": 663.788,
+      "hole_residual_um": 413.788,
+      "hole_uuid": "237a2388-a57e-4648-942f-70e2c67dcb47",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "0bbc26c2-6533-57fd-af37-3f7be1f89936",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "LPDDR4_DQ11_A",
+        "gap_um": 173.8,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            36.55,
+            -13.75
+          ],
+          [
+            36.5,
+            -13.75
+          ]
+        ]
+      },
+      "copper_residual_um": 97.6,
+      "foreign_hole_gap_um": 326.33799999999997,
+      "hole_residual_um": 76.338,
+      "hole_uuid": "89739a91-9827-45f9-bc75-3a5ac27c07cd",
+      "net": "LPDDR4_DQ10_A",
+      "uuid": "0d27f79f-7a3c-5c3a-9e5f-4fbd28bfb208",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "GND",
+        "gap_um": 85.494223,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.0,
+            -15.0
+          ]
+        ]
+      },
+      "copper_residual_um": 9.294223,
+      "foreign_hole_gap_um": 526.015,
+      "hole_residual_um": 276.015,
+      "hole_uuid": "120b67e2-a8ab-4e0a-825b-89b157bc26a1",
+      "net": "LPDDR4_DQ8_A",
+      "uuid": "30b9d858-d84a-5687-81e3-fa72cd2ddb9b",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "LPDDR4_DQ5_A",
+        "gap_um": 105.85184,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            37.35,
+            -14.305
+          ],
+          [
+            37.3,
+            -14.355
+          ]
+        ]
+      },
+      "copper_residual_um": 29.65184,
+      "foreign_hole_gap_um": 322.015,
+      "hole_residual_um": 72.015,
+      "hole_uuid": "74dc27ad-fed0-445c-b1d3-9023c046180c",
+      "net": "GND",
+      "uuid": "46c3efb5-af94-5022-8a87-ec7f6c3d8bd0",
+      "width_mm": 0.2
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 82.946323,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.0,
+            -15.5
+          ]
+        ]
+      },
+      "copper_residual_um": 6.746323,
+      "foreign_hole_gap_um": 594.7189999999999,
+      "hole_residual_um": 344.719,
+      "hole_uuid": "237a2388-a57e-4648-942f-70e2c67dcb47",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "4c20b221-c2ce-55ef-9ca0-146977c871cc",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "LPDDR4_DQ13_A",
+        "gap_um": 85.494223,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            38.0,
+            -14.0
+          ]
+        ]
+      },
+      "copper_residual_um": 9.294223,
+      "foreign_hole_gap_um": 361.9,
+      "hole_residual_um": 111.9,
+      "hole_uuid": "d4c5f20b-cf27-4183-8f2e-0eb16146e219",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "52ae289d-f540-5cde-9d39-e6319ae6e8e7",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 80.85184,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.0,
+            -15.5
+          ]
+        ]
+      },
+      "copper_residual_um": 4.65184,
+      "foreign_hole_gap_um": 619.2139999999999,
+      "hole_residual_um": 369.214,
+      "hole_uuid": "237a2388-a57e-4648-942f-70e2c67dcb47",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "532e9dc7-1ed6-56ff-86ab-809ba2fe4680",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 82.342024,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            36.5,
+            -15.0
+          ]
+        ]
+      },
+      "copper_residual_um": 6.142024,
+      "foreign_hole_gap_um": 460.8589999999999,
+      "hole_residual_um": 210.859,
+      "hole_uuid": "120b67e2-a8ab-4e0a-825b-89b157bc26a1",
+      "net": "LPDDR4_DQ8_A",
+      "uuid": "5f16113d-5b09-5e93-955e-d60538c8b722",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "GND",
+        "gap_um": 82.640151,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.5,
+            -14.5
+          ]
+        ]
+      },
+      "copper_residual_um": 6.440151,
+      "foreign_hole_gap_um": 614.5029999999999,
+      "hole_residual_um": 364.503,
+      "hole_uuid": "f75c478d-74d1-4cc7-8f5d-3fcc11657ad7",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "6e400702-f82f-5e45-b26c-6e1371f0dcf1",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 83.932387,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.0,
+            -15.5
+          ]
+        ]
+      },
+      "copper_residual_um": 7.732387,
+      "foreign_hole_gap_um": 607.453,
+      "hole_residual_um": 357.453,
+      "hole_uuid": "237a2388-a57e-4648-942f-70e2c67dcb47",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "7bbedd99-6509-5f0d-b6fb-533599ef12ca",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "LPDDR4_DQ11_A",
+        "gap_um": 154.230012,
+        "kind": "ViaPad",
+        "vertices_gerber_mm": [
+          [
+            36.05,
+            -13.75
+          ]
+        ]
+      },
+      "copper_residual_um": 78.030012,
+      "foreign_hole_gap_um": 279.22999999999996,
+      "hole_residual_um": 29.23,
+      "hole_uuid": "89739a91-9827-45f9-bc75-3a5ac27c07cd",
+      "net": "LPDDR4_DQ10_A",
+      "uuid": "8384bc44-b383-537a-ae84-b6a9974db63e",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 82.101203,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            36.5,
+            -15.0
+          ]
+        ]
+      },
+      "copper_residual_um": 5.901203,
+      "foreign_hole_gap_um": 576.077,
+      "hole_residual_um": 326.077,
+      "hole_uuid": "120b67e2-a8ab-4e0a-825b-89b157bc26a1",
+      "net": "LPDDR4_DQ8_A",
+      "uuid": "84efce76-a5bd-596c-b115-2479c229fe1b",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 82.918292,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            36.5,
+            -15.0
+          ]
+        ]
+      },
+      "copper_residual_um": 6.718292,
+      "foreign_hole_gap_um": 600.039,
+      "hole_residual_um": 350.039,
+      "hole_uuid": "120b67e2-a8ab-4e0a-825b-89b157bc26a1",
+      "net": "LPDDR4_DQ8_A",
+      "uuid": "8bb35bf0-c9d7-5355-9184-0240a0e30347",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "GND",
+        "gap_um": 80.85184,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.0,
+            -15.0
+          ]
+        ]
+      },
+      "copper_residual_um": 4.65184,
+      "foreign_hole_gap_um": 631.656,
+      "hole_residual_um": 381.656,
+      "hole_uuid": "f75c478d-74d1-4cc7-8f5d-3fcc11657ad7",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "8f88eb67-f530-5e30-b89d-9eb40d714450",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 81.9,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.0,
+            -15.5
+          ]
+        ]
+      },
+      "copper_residual_um": 5.7,
+      "foreign_hole_gap_um": 766.913,
+      "hole_residual_um": 516.913,
+      "hole_uuid": "237a2388-a57e-4648-942f-70e2c67dcb47",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "8fe981ed-0542-584f-92af-e8be0b6cd4f3",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "GND",
+        "gap_um": 81.9,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.5,
+            -14.5
+          ]
+        ]
+      },
+      "copper_residual_um": 5.7,
+      "foreign_hole_gap_um": 456.92099999999994,
+      "hole_residual_um": 206.921,
+      "hole_uuid": "74dc27ad-fed0-445c-b1d3-9023c046180c",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "9387d8c5-a302-5f5f-9a47-a0dd2bef5053",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 193.901401,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.0,
+            -16.0
+          ]
+        ]
+      },
+      "copper_residual_um": 117.701401,
+      "foreign_hole_gap_um": 539.91,
+      "hole_residual_um": 289.91,
+      "hole_uuid": "4ec7bfb5-ca8f-4dbb-8056-901d1c583884",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "98cd69ad-1c10-5322-87c0-1873ed143152",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "GND",
+        "gap_um": 82.946323,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.5,
+            -14.5
+          ]
+        ]
+      },
+      "copper_residual_um": 6.746323,
+      "foreign_hole_gap_um": 759.131,
+      "hole_residual_um": 509.131,
+      "hole_uuid": "f75c478d-74d1-4cc7-8f5d-3fcc11657ad7",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "b2b4cf05-69c2-50f8-ad3e-8839b39a9f9f",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "GND",
+        "gap_um": 80.85184,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.5,
+            -14.5
+          ]
+        ]
+      },
+      "copper_residual_um": 4.65184,
+      "foreign_hole_gap_um": 777.61,
+      "hole_residual_um": 527.61,
+      "hole_uuid": "f75c478d-74d1-4cc7-8f5d-3fcc11657ad7",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "bdf22a61-b18a-5e8d-bc19-1f80eb862be3",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 82.101203,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.0,
+            -15.5
+          ]
+        ]
+      },
+      "copper_residual_um": 5.901203,
+      "foreign_hole_gap_um": 687.6419999999999,
+      "hole_residual_um": 437.642,
+      "hole_uuid": "237a2388-a57e-4648-942f-70e2c67dcb47",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "bea198d7-6c61-55d8-bcc8-6aa621d1e250",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 83.932387,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            36.5,
+            -15.0
+          ]
+        ]
+      },
+      "copper_residual_um": 7.732387,
+      "foreign_hole_gap_um": 600.039,
+      "hole_residual_um": 350.039,
+      "hole_uuid": "120b67e2-a8ab-4e0a-825b-89b157bc26a1",
+      "net": "LPDDR4_DQ8_A",
+      "uuid": "c881637c-6fca-52df-9002-e2c00f9fe1cd",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "GND",
+        "gap_um": 83.932387,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.5,
+            -14.5
+          ]
+        ]
+      },
+      "copper_residual_um": 7.732387,
+      "foreign_hole_gap_um": 779.423,
+      "hole_residual_um": 529.423,
+      "hole_uuid": "f75c478d-74d1-4cc7-8f5d-3fcc11657ad7",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "cccded35-c7c3-5f40-b51f-f547da1be705",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "GND",
+        "gap_um": 82.101203,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.5,
+            -14.5
+          ]
+        ]
+      },
+      "copper_residual_um": 5.901203,
+      "foreign_hole_gap_um": 745.1039999999999,
+      "hole_residual_um": 495.104,
+      "hole_uuid": "f75c478d-74d1-4cc7-8f5d-3fcc11657ad7",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "d1fb6d09-b134-5cf4-a03b-974e2fa9f993",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 82.946323,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            36.5,
+            -15.0
+          ]
+        ]
+      },
+      "copper_residual_um": 6.746323,
+      "foreign_hole_gap_um": 578.855,
+      "hole_residual_um": 328.855,
+      "hole_uuid": "120b67e2-a8ab-4e0a-825b-89b157bc26a1",
+      "net": "LPDDR4_DQ8_A",
+      "uuid": "dba19e58-5787-5c24-b21e-c94912de8a93",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "GND",
+        "gap_um": 82.918292,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            37.5,
+            -14.5
+          ]
+        ]
+      },
+      "copper_residual_um": 6.718292,
+      "foreign_hole_gap_um": 774.506,
+      "hole_residual_um": 524.506,
+      "hole_uuid": "f75c478d-74d1-4cc7-8f5d-3fcc11657ad7",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "e22f0e26-f0a8-5d77-8521-393a881cf278",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 80.85184,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            36.5,
+            -15.0
+          ]
+        ]
+      },
+      "copper_residual_um": 4.65184,
+      "foreign_hole_gap_um": 600.826,
+      "hole_residual_um": 350.826,
+      "hole_uuid": "120b67e2-a8ab-4e0a-825b-89b157bc26a1",
+      "net": "LPDDR4_DQ8_A",
+      "uuid": "e34451cc-2160-53fe-a9ae-082c9266bcf1",
+      "width_mm": 0.0762
+    },
+    {
+      "copper_gap": {
+        "foreign_net": "N/C",
+        "gap_um": 84.173392,
+        "kind": "SMDPad",
+        "vertices_gerber_mm": [
+          [
+            36.5,
+            -15.5
+          ]
+        ]
+      },
+      "copper_residual_um": 7.973392,
+      "foreign_hole_gap_um": 594.7189999999999,
+      "hole_residual_um": 344.719,
+      "hole_uuid": "237a2388-a57e-4648-942f-70e2c67dcb47",
+      "net": "LPDDR4_DQ5_A",
+      "uuid": "e7109eda-f444-56e2-8b4c-e93dcbd1e342",
+      "width_mm": 0.0762
+    }
+  ]
+}
