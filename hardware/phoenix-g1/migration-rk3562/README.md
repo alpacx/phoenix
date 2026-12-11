@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint c1643-banco-soc](experiments/phy-power-parallel/layout-auto-249-a581b8c3.json) adotta 1 chiusure nette. Restano **249 collegamenti aperti su 179 reti**. Replay su copia isolata dal commit 0ee179b92d4e, 961 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/c1643-banco-soc/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint sda-b1-r415](experiments/phy-power-parallel/layout-auto-250-2f0e9e13.json) adotta 1 chiusure nette. Restano **250 collegamenti aperti su 179 reti**. Replay su copia isolata dal commit 5ffea17b1c08, 960 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/sda-b1-r415/verifica.json).
 
 ## Checkpoint precedente
