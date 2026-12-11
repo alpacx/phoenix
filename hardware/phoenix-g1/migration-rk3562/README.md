@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint sda-b1-r415](experiments/phy-power-parallel/layout-auto-250-2f0e9e13.json) adotta 1 chiusure nette. Restano **250 collegamenti aperti su 179 reti**. Replay su copia isolata dal commit 5ffea17b1c08, 960 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/sda-b1-r415/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint gnd-ag15](experiments/phy-power-parallel/layout-auto-251-7dcd3e91.json) adotta 1 chiusure nette. Restano **251 collegamenti aperti su 179 reti**. Replay su copia isolata dal commit c379f5e7811f, 959 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/gnd-ag15/verifica.json).
 
 ## Checkpoint precedente
