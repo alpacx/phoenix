@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint vbuck3-in2](experiments/phy-power-parallel/layout-auto-267-e6bdc7da.json) adotta 10 chiusure nette. Restano **267 collegamenti aperti su 180 reti**. Replay su copia isolata dal commit 9a044d76fda0, 943 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/vbuck3-in2/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint memoria e USB](experiments/phy-power-parallel/layout-memory-usb-277.json) adotta dieci chiusure nette. Restano **277 collegamenti aperti su 187 reti**. Il replay KiCad confronta il PCB ricaricato, le 921 coppie pregresse, dieci nuovi collegamenti, due ritorni U8, quattro controlli USB e 121 firme DRC. Il margine foro–pad nominale su U2.U3 supera il minimo di 3,892 µm. Restano aperte la qualifica CAM, l’impedenza e lo skew delle coppie complete, il montaggio posteriore e la risposta ESD. [Prove e limiti](review/board-continuity/RIPRESA.md).
 
 ## Checkpoint precedente C1612 + R1503
