@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint recovery-d26](experiments/phy-power-parallel/layout-auto-238-85099056.json) adotta 1 chiusure nette. Restano **238 collegamenti aperti su 173 reti**. Replay su copia isolata dal commit d46be986b175, 972 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/recovery-d26/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint cpu-tp8-ritorno](experiments/phy-power-parallel/layout-auto-239-6f842366.json) adotta 1 chiusure nette. Restano **239 collegamenti aperti su 174 reti**. Replay su copia isolata dal commit d18ed80e2bdc, 971 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/cpu-tp8-ritorno/verifica.json).
 
 ## Checkpoint precedente
