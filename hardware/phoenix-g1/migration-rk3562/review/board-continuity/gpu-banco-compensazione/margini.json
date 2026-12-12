@@ -1,0 +1,103 @@
+{
+  "bank_contact_mm2": {
+    "C452": 0.300305693008,
+    "R422": 0.286160446149
+  },
+  "copper": [
+    {
+      "copper_residual_um": 58.0,
+      "foreign": "e74f35bd-03e8-47ff-b0a7-122ef726ecf9",
+      "foreign_net": "+3V3_IO",
+      "gap_um": 258.0,
+      "hole_gap_um": 543.0,
+      "hole_residual_um": 293.0,
+      "hole_uuid": "e74f35bd-03e8-47ff-b0a7-122ef726ecf9",
+      "net": "VDD_GPU",
+      "object": "R422.1",
+      "outside_reference_mm2": 0.0,
+      "uuid": "f292e069-b1a0-4a6c-aab9-4bed9312644a"
+    },
+    {
+      "copper_residual_um": 240.0,
+      "foreign": "b587ba7d-91f5-4aaa-8ab1-4cd392a63a49",
+      "foreign_net": "VDD_GPU",
+      "gap_um": 440.0,
+      "hole_gap_um": 1478.757,
+      "hole_residual_um": 1228.757,
+      "hole_uuid": "e74f35bd-03e8-47ff-b0a7-122ef726ecf9",
+      "net": "VDD_GPU_COM",
+      "object": "R422.2",
+      "outside_reference_mm2": 0.0,
+      "uuid": "f4eaf3b1-dc52-44c6-9606-590fb4a1f09d"
+    },
+    {
+      "copper_residual_um": 200.0,
+      "foreign": "d7149ed3-7203-43f1-8043-0b0909c29c7f",
+      "foreign_net": "VDD_GPU_COM",
+      "gap_um": 400.0,
+      "hole_gap_um": 993.372,
+      "hole_residual_um": 743.372,
+      "hole_uuid": "fecda36d-b982-40a0-89ac-128d8fcd6334",
+      "net": "VDD_GPU",
+      "object": "C452.1",
+      "outside_reference_mm2": 0.0,
+      "uuid": "521c7db1-a837-437a-b246-bd8e2e2aa598"
+    },
+    {
+      "copper_residual_um": 200.0,
+      "foreign": "521c7db1-a837-437a-b246-bd8e2e2aa598",
+      "foreign_net": "VDD_GPU",
+      "gap_um": 400.0,
+      "hole_gap_um": 1666.947,
+      "hole_residual_um": 1416.947,
+      "hole_uuid": "a397c5d7-c0ec-4c98-8317-4b56595d4510",
+      "net": "VDD_GPU_COM",
+      "object": "C452.2",
+      "outside_reference_mm2": 0.0,
+      "uuid": "d7149ed3-7203-43f1-8043-0b0909c29c7f"
+    },
+    {
+      "copper_residual_um": 355.0,
+      "foreign": "521c7db1-a837-437a-b246-bd8e2e2aa598",
+      "foreign_net": "VDD_GPU",
+      "gap_um": 555.0,
+      "hole_gap_um": 1537.209,
+      "hole_residual_um": 1287.209,
+      "hole_uuid": "e74f35bd-03e8-47ff-b0a7-122ef726ecf9",
+      "net": "VDD_GPU_COM",
+      "object": "raccordo",
+      "outside_reference_mm2": 0.0,
+      "uuid": "4f931f76-4582-5a06-bb14-142a2b0d4a9c"
+    }
+  ],
+  "courtyard_um": {
+    "C452": {
+      "J3": 1040.432,
+      "nearest": [
+        180.0,
+        "R422"
+      ]
+    },
+    "R422": {
+      "J3": 830.0,
+      "nearest": [
+        180.0,
+        "C452"
+      ]
+    }
+  },
+  "feedback_length_mm": 1.100409014866745,
+  "parent": "9d75afa1c9eae1c47f774aba6879c13492ea52535e21542bdd79f9a0ee4abe56",
+  "planes": {
+    "In1.Cu": {
+      "gained_mm2": 2.28863287109,
+      "lost_mm2": 9.9e-11
+    },
+    "In4.Cu": {
+      "gained_mm2": 2.2886329161885,
+      "lost_mm2": 5.911e-09
+    }
+  },
+  "removed_vias": 4,
+  "sha256": "0bb10da7a56a8ee39388023d256cc093ded645d2999b6341bcbe3bff0e1c7146"
+}

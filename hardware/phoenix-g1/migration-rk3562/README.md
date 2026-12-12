@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint gpu-banco-compensazione](experiments/phy-power-parallel/layout-auto-232-0bb10da7.json) adotta 1 chiusure nette. Restano **232 collegamenti aperti su 172 reti**. Replay su copia isolata dal commit da0b6408d718, 978 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/gpu-banco-compensazione/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint emmc-j25-ritorni](experiments/phy-power-parallel/layout-auto-233-9d75afa1.json) adotta 1 chiusure nette. Restano **233 collegamenti aperti su 172 reti**. Replay su copia isolata dal commit ebc74786099a, 977 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/emmc-j25-ritorni/verifica.json).
 
 ## Checkpoint precedente
