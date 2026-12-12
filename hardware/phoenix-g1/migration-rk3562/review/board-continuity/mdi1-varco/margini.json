@@ -1,0 +1,1911 @@
+{
+  "launches": {},
+  "lengths_mm": [
+    {
+      "ETH_MDI0_N": 0,
+      "ETH_MDI0_P": 0,
+      "ETH_MDI1_P": 0,
+      "WIFI_HOST_WAKE": 73.415765,
+      "WIFI_REG_ON": 67.165478,
+      "WIFI_VBAT": 34.767727
+    },
+    {
+      "ETH_MDI0_N": 6.956123,
+      "ETH_MDI0_P": 7.209178,
+      "ETH_MDI1_P": 5.427925,
+      "WIFI_HOST_WAKE": 73.465687,
+      "WIFI_REG_ON": 67.313751,
+      "WIFI_VBAT": 31.187138
+    }
+  ],
+  "parent": "6a11cb793bc4519d0a55669012e8665bf1eb7f4f1a3272a0a7ddf8bae987cd9a",
+  "planes": {
+    "In1.Cu": {
+      "hits": [],
+      "loss_mm2": 0.391617817823,
+      "overlap_mm2": 7.088072923756
+    },
+    "In4.Cu": {
+      "hits": [
+        [
+          "6f805706-bf8c-4aae-a45d-0f37beb3f36e",
+          "WIFI_REG_ON",
+          "In3.Cu",
+          0.0285706500935
+        ],
+        [
+          "d87a6cab-e17a-5a43-af3a-588d8525d77d",
+          "WIFI_REG_ON",
+          "B.Cu",
+          0.0961965943405
+        ]
+      ],
+      "loss_mm2": 0.3916178096235,
+      "overlap_mm2": 7.088072923756
+    }
+  },
+  "previous_vias": 487,
+  "returns_worse": {},
+  "tracks": [
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_N",
+          "gap_um": 212.662738,
+          "kind": "ComponentPad",
+          "vertices_gerber_mm": [
+            [
+              69.81,
+              -23.18
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 12.662738
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.28284271247461906,
+      "nearest_foreign_drill_residual_um": [
+        162.04575,
+        [
+          68.9,
+          -24.5
+        ],
+        [
+          68.9,
+          -24.5
+        ]
+      ],
+      "net": "ETH_MDI0_P",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "098ba90f-e966-5f2f-b531-c4f04c0d84c7",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI1_P",
+          "gap_um": 275.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              73.915,
+              -24.963
+            ],
+            [
+              73.915,
+              -23.1
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 75.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 1.0323759005323594,
+      "nearest_foreign_drill_residual_um": [
+        340.512986,
+        [
+          72.35,
+          -24.44
+        ],
+        [
+          72.35,
+          -24.44
+        ]
+      ],
+      "net": "ETH_MDI0_N",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "0b28b9f8-1868-5a09-9b9e-3d5739ddcee3",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "EXP_I2C_SDA",
+          "gap_um": 414.68528,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              74.7,
+              -21.4
+            ],
+            [
+              74.0,
+              -29.7
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 214.68528
+      },
+      "layer": "In3.Cu",
+      "length_mm": 1.4221462653327892,
+      "nearest_foreign_drill_residual_um": [
+        329.294553,
+        [
+          72.12,
+          -28.48
+        ],
+        [
+          72.12,
+          -28.48
+        ]
+      ],
+      "net": "WIFI_HOST_WAKE",
+      "outside_ref_mm2": 0.1002588249725,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "14c03901-f229-463b-8198-4c84937c6db9",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_N",
+          "gap_um": 860.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              72.71,
+              -23.18
+            ],
+            [
+              69.81,
+              -23.18
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 660.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.28284271247461906,
+      "nearest_foreign_drill_residual_um": [
+        1275.312477,
+        [
+          69.81,
+          -23.18
+        ],
+        [
+          69.81,
+          -23.18
+        ]
+      ],
+      "net": "ETH_MDI0_P",
+      "outside_ref_mm2": 0.087989887142,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "1e306605-7a46-580a-b1b2-992336d89f84",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_N",
+          "gap_um": 240.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              72.71,
+              -23.18
+            ],
+            [
+              69.81,
+              -23.18
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 40.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.28284271247461906,
+      "nearest_foreign_drill_residual_um": [
+        844.757558,
+        [
+          69.81,
+          -23.18
+        ],
+        [
+          69.81,
+          -23.18
+        ]
+      ],
+      "net": "ETH_MDI0_P",
+      "outside_ref_mm2": 0.013552375726,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "21405031-2e86-5866-96c5-9f8a22ed290c",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "WIFI_REG_ON",
+          "gap_um": 413.178252,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              72.12,
+              -28.48
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 213.178252
+      },
+      "layer": "In3.Cu",
+      "length_mm": 4.539892619875496,
+      "nearest_foreign_drill_residual_um": [
+        288.178252,
+        [
+          72.12,
+          -28.48
+        ],
+        [
+          72.12,
+          -28.48
+        ]
+      ],
+      "net": "WIFI_HOST_WAKE",
+      "outside_ref_mm2": 0.100283979885,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "277dd79f-8209-520c-b3ce-378c683a0f2c",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "WIFI_REG_ON",
+          "gap_um": 215.0,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              72.12,
+              -28.48
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 15.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.71,
+      "nearest_foreign_drill_residual_um": [
+        90.0,
+        [
+          72.12,
+          -28.48
+        ],
+        [
+          72.12,
+          -28.48
+        ]
+      ],
+      "net": "GND",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "28a0a62d-24d0-55e5-86ae-04ce69792d45",
+      "width_mm": 0.3
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI2_P",
+          "gap_um": 215.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              74.33,
+              -23.9
+            ],
+            [
+              74.7,
+              -23.53
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 15.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 1.863,
+      "nearest_foreign_drill_residual_um": [
+        760.0,
+        [
+          72.35,
+          -24.44
+        ],
+        [
+          72.35,
+          -24.44
+        ]
+      ],
+      "net": "ETH_MDI1_P",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "28ff02f2-14a5-5905-bfc1-bebe3b1dc7ad",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 200.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              72.38,
+              -26.4025
+            ],
+            [
+              72.78,
+              -26.4025
+            ],
+            [
+              72.78,
+              -25.837500000000002
+            ],
+            [
+              72.38,
+              -25.837500000000002
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 0.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.44,
+      "nearest_foreign_drill_residual_um": [
+        464.054766,
+        [
+          72.35,
+          -24.44
+        ],
+        [
+          72.35,
+          -24.44
+        ]
+      ],
+      "net": "ETH_MDI0_N",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "2c4abda6-4747-5f16-b760-db82a07c6d6d",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_N",
+          "gap_um": 440.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              72.71,
+              -23.18
+            ],
+            [
+              69.81,
+              -23.18
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 240.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.42,
+      "nearest_foreign_drill_residual_um": [
+        1095.973435,
+        [
+          69.81,
+          -23.18
+        ],
+        [
+          69.81,
+          -23.18
+        ]
+      ],
+      "net": "ETH_MDI0_P",
+      "outside_ref_mm2": 0.094511105635,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "2d8b5ee8-184c-5b36-8bbd-cd6fa8a8f434",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "WIFI_REG_ON",
+          "gap_um": 221.824932,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              72.12,
+              -28.48
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 21.824932
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.4159326868617084,
+      "nearest_foreign_drill_residual_um": [
+        96.824932,
+        [
+          72.12,
+          -28.48
+        ],
+        [
+          72.12,
+          -28.48
+        ]
+      ],
+      "net": "GND",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "33516821-58aa-5f85-b23e-e061fd55eb67",
+      "width_mm": 0.3
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_N",
+          "gap_um": 240.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              72.71,
+              -23.18
+            ],
+            [
+              69.81,
+              -23.18
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 40.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.23,
+      "nearest_foreign_drill_residual_um": [
+        624.405471,
+        [
+          69.81,
+          -23.18
+        ],
+        [
+          69.81,
+          -23.18
+        ]
+      ],
+      "net": "ETH_MDI0_P",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "36ea9d15-a437-54bb-9d79-cbc39da6d625",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "WIFI_HOST_WAKE",
+          "gap_um": 283.352614,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              73.2,
+              -35.6
+            ],
+            [
+              74.1,
+              -32.2
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 83.352614
+      },
+      "layer": "B.Cu",
+      "length_mm": 3.122963336320169,
+      "nearest_foreign_drill_residual_um": [
+        173.126111,
+        [
+          73.0,
+          -32.4
+        ],
+        [
+          73.0,
+          -32.4
+        ]
+      ],
+      "net": "WIFI_REG_ON",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "3aeee4b0-8f55-4771-ab06-237fd39300e0",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_CENTER_TAP",
+          "gap_um": 372.258404,
+          "kind": "ComponentPad",
+          "vertices_gerber_mm": [
+            [
+              69.048,
+              -26.482
+            ],
+            [
+              70.572,
+              -26.482
+            ],
+            [
+              70.572,
+              -24.958
+            ],
+            [
+              69.048,
+              -24.958
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 172.258404
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.8021221852062191,
+      "nearest_foreign_drill_residual_um": [
+        743.967398,
+        [
+          69.81,
+          -25.72
+        ],
+        [
+          69.81,
+          -25.72
+        ]
+      ],
+      "net": "ETH_MDI0_P",
+      "outside_ref_mm2": 0.004687644894,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "43f236c6-bf82-505e-aa7e-21d69c26d71c",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI1_P",
+          "gap_um": 208.70772,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              73.08,
+              -25.798
+            ],
+            [
+              73.915,
+              -24.963
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 8.70772
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.40311288741492746,
+      "nearest_foreign_drill_residual_um": [
+        273.606052,
+        [
+          72.35,
+          -24.44
+        ],
+        [
+          72.35,
+          -24.44
+        ]
+      ],
+      "net": "ETH_MDI0_N",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "47e4b6d4-0f56-56a6-b714-b934ccdcda16",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI1_P",
+          "gap_um": 213.657467,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              73.08,
+              -25.798
+            ],
+            [
+              73.915,
+              -24.963
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 13.657467
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.3806231732304275,
+      "nearest_foreign_drill_residual_um": [
+        279.129998,
+        [
+          72.35,
+          -24.44
+        ],
+        [
+          72.35,
+          -24.44
+        ]
+      ],
+      "net": "ETH_MDI0_N",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "497f0a8b-cc94-51f9-a2b3-d05caa08ad52",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_N",
+          "gap_um": 573.426766,
+          "kind": "ComponentPad",
+          "vertices_gerber_mm": [
+            [
+              69.81,
+              -23.18
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 373.426766
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.28284271247461906,
+      "nearest_foreign_drill_residual_um": [
+        630.426766,
+        [
+          69.81,
+          -23.18
+        ],
+        [
+          69.81,
+          -23.18
+        ]
+      ],
+      "net": "ETH_MDI0_P",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "4bc73e61-0d02-5961-b630-b4f34c5e7d25",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_CENTER_TAP",
+          "gap_um": 208.0,
+          "kind": "ComponentPad",
+          "vertices_gerber_mm": [
+            [
+              69.048,
+              -26.482
+            ],
+            [
+              70.572,
+              -26.482
+            ],
+            [
+              70.572,
+              -24.958
+            ],
+            [
+              69.048,
+              -24.958
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 8.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 1.22,
+      "nearest_foreign_drill_residual_um": [
+        265.0,
+        [
+          69.81,
+          -25.72
+        ],
+        [
+          69.81,
+          -25.72
+        ]
+      ],
+      "net": "ETH_MDI0_P",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "5fd8ff5f-4d49-5ffe-8f28-17b1532fdfd9",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_P",
+          "gap_um": 240.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              71.4,
+              -23.62
+            ],
+            [
+              71.6,
+              -23.82
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 40.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 2.9,
+      "nearest_foreign_drill_residual_um": [
+        455.0,
+        [
+          72.35,
+          -24.44
+        ],
+        [
+          72.35,
+          -24.44
+        ]
+      ],
+      "net": "ETH_MDI0_N",
+      "outside_ref_mm2": 0.20820513579,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "615a5d47-4c68-5e8a-9a0a-49e850257317",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 255.595787,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              71.5,
+              -27.89
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 55.595787
+      },
+      "layer": "In3.Cu",
+      "length_mm": 1.2824975633505118,
+      "nearest_foreign_drill_residual_um": [
+        155.595787,
+        [
+          71.5,
+          -27.89
+        ],
+        [
+          71.5,
+          -27.89
+        ]
+      ],
+      "net": "WIFI_REG_ON",
+      "outside_ref_mm2": 0.1002744809345,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "6f805706-bf8c-4aae-a45d-0f37beb3f36e",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_N",
+          "gap_um": 440.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              72.71,
+              -23.18
+            ],
+            [
+              69.81,
+              -23.18
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 240.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.23,
+      "nearest_foreign_drill_residual_um": [
+        519.839613,
+        [
+          69.81,
+          -23.18
+        ],
+        [
+          69.81,
+          -23.18
+        ]
+      ],
+      "net": "ETH_MDI0_P",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "719119c1-6a52-5dd0-b7ca-8891723d0be0",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "WIFI_HOST_WAKE",
+          "gap_um": 341.893083,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              67.975,
+              -27.15
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 141.893083
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.905096679918781,
+      "nearest_foreign_drill_residual_um": [
+        216.893083,
+        [
+          67.975,
+          -27.15
+        ],
+        [
+          67.975,
+          -27.15
+        ]
+      ],
+      "net": "WIFI_VBAT",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "79273262-6633-5ef0-9e9c-50d7d58cae00",
+      "width_mm": 0.4
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 200.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              72.38,
+              -26.4025
+            ],
+            [
+              72.78,
+              -26.4025
+            ],
+            [
+              72.78,
+              -25.837500000000002
+            ],
+            [
+              72.38,
+              -25.837500000000002
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 0.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.322,
+      "nearest_foreign_drill_residual_um": [
+        736.773005,
+        [
+          72.35,
+          -24.44
+        ],
+        [
+          72.35,
+          -24.44
+        ]
+      ],
+      "net": "ETH_MDI1_P",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "7e70281d-c04a-5c02-acf0-f29a7c708bd1",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_CENTER_TAP",
+          "gap_um": 208.0,
+          "kind": "ComponentPad",
+          "vertices_gerber_mm": [
+            [
+              69.048,
+              -26.482
+            ],
+            [
+              70.572,
+              -26.482
+            ],
+            [
+              70.572,
+              -24.958
+            ],
+            [
+              69.048,
+              -24.958
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 8.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.28284271247461906,
+      "nearest_foreign_drill_residual_um": [
+        162.04575,
+        [
+          68.9,
+          -24.5
+        ],
+        [
+          68.9,
+          -24.5
+        ]
+      ],
+      "net": "ETH_MDI0_P",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "82348191-e0b7-5cef-a997-190ec7f4191b",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_P",
+          "gap_um": 203.26157,
+          "kind": "ComponentPad",
+          "vertices_gerber_mm": [
+            [
+              72.35,
+              -24.44
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 3.26157
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.4787368797157788,
+      "nearest_foreign_drill_residual_um": [
+        260.26157,
+        [
+          72.35,
+          -24.44
+        ],
+        [
+          72.35,
+          -24.44
+        ]
+      ],
+      "net": "ETH_MDI0_N",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "849aff22-6644-56b7-84e7-d0bc1cdd57bb",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "WIFI_REG_ON",
+          "gap_um": 480.862138,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              72.12,
+              -28.48
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 280.862138
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.85,
+      "nearest_foreign_drill_residual_um": [
+        355.862138,
+        [
+          72.12,
+          -28.48
+        ],
+        [
+          72.12,
+          -28.48
+        ]
+      ],
+      "net": "GND",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "8a6c9526-88c4-58de-985b-04f476e3429c",
+      "width_mm": 0.3
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_N",
+          "gap_um": 240.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              72.71,
+              -23.18
+            ],
+            [
+              69.81,
+              -23.18
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 40.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.28284271247461906,
+      "nearest_foreign_drill_residual_um": [
+        519.839613,
+        [
+          69.81,
+          -23.18
+        ],
+        [
+          69.81,
+          -23.18
+        ]
+      ],
+      "net": "ETH_MDI0_P",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "8ae0ec3c-d253-5ba0-849b-aba1856e7f6c",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_N",
+          "gap_um": 250.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              72.08,
+              -26.12
+            ],
+            [
+              72.08,
+              -25.68
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 50.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 1.58,
+      "nearest_foreign_drill_residual_um": [
+        405.538514,
+        [
+          72.12,
+          -28.48
+        ],
+        [
+          72.12,
+          -28.48
+        ]
+      ],
+      "net": "GND",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "8d1a1544-cd01-562c-aa26-fda6b220f7eb",
+      "width_mm": 0.3
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 202.589243,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              72.38,
+              -26.4025
+            ],
+            [
+              72.78,
+              -26.4025
+            ],
+            [
+              72.78,
+              -25.837500000000002
+            ],
+            [
+              72.38,
+              -25.837500000000002
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 2.589243
+      },
+      "layer": "B.Cu",
+      "length_mm": 1.1808683245815343,
+      "nearest_foreign_drill_residual_um": [
+        671.438959,
+        [
+          72.35,
+          -24.44
+        ],
+        [
+          72.35,
+          -24.44
+        ]
+      ],
+      "net": "ETH_MDI1_P",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "92cbe3f9-d0ab-5c65-9415-f2ec09a99bb3",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_N",
+          "gap_um": 300.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              72.08,
+              -26.12
+            ],
+            [
+              72.08,
+              -25.68
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 100.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 1.0,
+      "nearest_foreign_drill_residual_um": [
+        965.0,
+        [
+          69.81,
+          -25.72
+        ],
+        [
+          69.81,
+          -25.72
+        ]
+      ],
+      "net": "ETH_MDI0_P",
+      "outside_ref_mm2": 0.0038489282125,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "9cb1c1ad-ffa2-5517-b7a6-7dff32182cbd",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 1036.323432,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              74.02,
+              -21.3
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 836.323432
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.365,
+      "nearest_foreign_drill_residual_um": [
+        936.323432,
+        [
+          74.02,
+          -21.3
+        ],
+        [
+          74.02,
+          -21.3
+        ]
+      ],
+      "net": "ETH_MDI1_P",
+      "outside_ref_mm2": 0.10442103972,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "a3241087-fedb-58a4-b4ad-fc77fd4703a9",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_N",
+          "gap_um": 208.0,
+          "kind": "ComponentPad",
+          "vertices_gerber_mm": [
+            [
+              69.81,
+              -23.18
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 8.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 1.06,
+      "nearest_foreign_drill_residual_um": [
+        265.0,
+        [
+          69.81,
+          -23.18
+        ],
+        [
+          69.81,
+          -23.18
+        ]
+      ],
+      "net": "ETH_MDI0_P",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "a68bab40-0acd-510e-8e13-812d39a2de8d",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_P",
+          "gap_um": 228.0,
+          "kind": "ComponentPad",
+          "vertices_gerber_mm": [
+            [
+              72.35,
+              -24.44
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 28.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.765,
+      "nearest_foreign_drill_residual_um": [
+        285.0,
+        [
+          72.35,
+          -24.44
+        ],
+        [
+          72.35,
+          -24.44
+        ]
+      ],
+      "net": "ETH_MDI0_N",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "a936aa91-9e0b-5e77-b507-0baec181868a",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI2_P",
+          "gap_um": 585.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              74.7,
+              -23.53
+            ],
+            [
+              74.7,
+              -21.08
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 385.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 1.6970562748477143,
+      "nearest_foreign_drill_residual_um": [
+        847.038418,
+        [
+          74.02,
+          -21.3
+        ],
+        [
+          74.02,
+          -21.3
+        ]
+      ],
+      "net": "ETH_MDI1_P",
+      "outside_ref_mm2": 0.1494519616525,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "bc1f4b67-1439-57a5-bb02-fb024db7c3af",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 223.501352,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              72.38,
+              -26.4025
+            ],
+            [
+              72.78,
+              -26.4025
+            ],
+            [
+              72.78,
+              -25.837500000000002
+            ],
+            [
+              72.38,
+              -25.837500000000002
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 23.501352
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.22627416997969524,
+      "nearest_foreign_drill_residual_um": [
+        280.587399,
+        [
+          72.35,
+          -24.44
+        ],
+        [
+          72.35,
+          -24.44
+        ]
+      ],
+      "net": "ETH_MDI0_N",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "c9b73e7a-9dbe-5c25-8525-f0c9ecf7c00b",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 340.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              72.21,
+              -27.89
+            ],
+            [
+              71.5,
+              -27.89
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 140.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.97,
+      "nearest_foreign_drill_residual_um": [
+        355.862138,
+        [
+          71.5,
+          -27.89
+        ],
+        [
+          71.5,
+          -27.89
+        ]
+      ],
+      "net": "WIFI_REG_ON",
+      "outside_ref_mm2": 0.1002921554825,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "d87a6cab-e17a-5a43-af3a-588d8525d77d",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "WIFI_VBAT",
+          "gap_um": 530.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              69.2,
+              -27.71
+            ],
+            [
+              69.48,
+              -27.71
+            ],
+            [
+              69.48,
+              -27.369999999999997
+            ],
+            [
+              69.2,
+              -27.369999999999997
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 330.0
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.4949747468305833,
+      "nearest_foreign_drill_residual_um": [
+        1029.807682,
+        [
+          69.81,
+          -25.72
+        ],
+        [
+          69.81,
+          -25.72
+        ]
+      ],
+      "net": "GND",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "de959d28-631d-5210-b337-4c23150ea27d",
+      "width_mm": 0.3
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "WIFI_HOST_WAKE",
+          "gap_um": 248.145601,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              67.975,
+              -27.15
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 48.145601
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.1,
+      "nearest_foreign_drill_residual_um": [
+        123.145601,
+        [
+          67.975,
+          -27.15
+        ],
+        [
+          67.975,
+          -27.15
+        ]
+      ],
+      "net": "WIFI_VBAT",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "e3cccede-d8f3-5534-8d4e-5dea67948d60",
+      "width_mm": 0.4
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "ETH_MDI0_N",
+          "gap_um": 865.26157,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              72.94,
+              -25.36
+            ],
+            [
+              73.275,
+              -25.018
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 665.26157
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.55,
+      "nearest_foreign_drill_residual_um": [
+        1550.355599,
+        [
+          69.81,
+          -23.18
+        ],
+        [
+          69.81,
+          -23.18
+        ]
+      ],
+      "net": "ETH_MDI0_P",
+      "outside_ref_mm2": 0.14142103972,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "e4095732-edb7-5846-a4a1-682702f48d8c",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 217.5,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              72.38,
+              -26.4025
+            ],
+            [
+              72.78,
+              -26.4025
+            ],
+            [
+              72.78,
+              -25.837500000000002
+            ],
+            [
+              72.38,
+              -25.837500000000002
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 17.5
+      },
+      "layer": "B.Cu",
+      "length_mm": 0.33,
+      "nearest_foreign_drill_residual_um": [
+        275.0,
+        [
+          72.35,
+          -24.44
+        ],
+        [
+          72.35,
+          -24.44
+        ]
+      ],
+      "net": "ETH_MDI0_N",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "fc69217a-ef83-5093-bbab-b1dfd192d619",
+      "width_mm": 0.2
+    }
+  ],
+  "trial": "dd7b925c30e3baf463f97e01771efb1b7151d5984d36d6a1a86b897d9a0a1ac4",
+  "vias": [
+    {
+      "annulus": {
+        "B.Cu": {
+          "gap": {
+            "foreign_net": "WIFI_REG_ON",
+            "gap_um": 330.862138,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                72.12,
+                -28.48
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 130.862138
+        },
+        "F.Cu": {
+          "gap": {
+            "foreign_net": "WIFI_REG_ON",
+            "gap_um": 330.862138,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                72.12,
+                -28.48
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 130.862138
+        },
+        "In2.Cu": {
+          "gap": {
+            "foreign_net": "WIFI_REG_ON",
+            "gap_um": 330.862138,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                72.12,
+                -28.48
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 130.862138
+        },
+        "In3.Cu": {
+          "gap": {
+            "foreign_net": "WIFI_REG_ON",
+            "gap_um": 255.595787,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                72.12,
+                -28.48
+              ],
+              [
+                72.2,
+                -27.2
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 55.595787
+        }
+      },
+      "drill_mm": 0.3,
+      "hole_to_foreign": {
+        "B.Cu": {
+          "foreign_net": "WIFI_REG_ON",
+          "gap_um": 480.862138,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              72.12,
+              -28.48
+            ]
+          ]
+        },
+        "F.Cu": {
+          "foreign_net": "WIFI_REG_ON",
+          "gap_um": 480.862138,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              72.12,
+              -28.48
+            ]
+          ]
+        },
+        "In2.Cu": {
+          "foreign_net": "WIFI_REG_ON",
+          "gap_um": 480.862138,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              72.12,
+              -28.48
+            ]
+          ]
+        },
+        "In3.Cu": {
+          "foreign_net": "WIFI_REG_ON",
+          "gap_um": 405.595787,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              72.12,
+              -28.48
+            ],
+            [
+              72.2,
+              -27.2
+            ]
+          ]
+        }
+      },
+      "land_residual_gap_required": [
+        287.5,
+        537.5,
+        250,
+        "N/C",
+        "B.Cu"
+      ],
+      "nearest_common_ground": null,
+      "net": "GND",
+      "site": [
+        71.5,
+        27.89
+      ],
+      "uuid": "0d3062da-8b9f-464e-b877-e677492f9a32"
+    },
+    {
+      "annulus": {
+        "B.Cu": {
+          "gap": {
+            "foreign_net": "GND",
+            "gap_um": 215.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                72.21,
+                -27.89
+              ],
+              [
+                71.5,
+                -27.89
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 15.0
+        },
+        "F.Cu": {
+          "gap": {
+            "foreign_net": "GND",
+            "gap_um": 330.862138,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                71.5,
+                -27.89
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 130.862138
+        },
+        "In2.Cu": {
+          "gap": {
+            "foreign_net": "I2C0_SDA",
+            "gap_um": 328.45417,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                72.75,
+                -28.15
+              ],
+              [
+                72.875,
+                -29.775
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 128.45417
+        },
+        "In3.Cu": {
+          "gap": {
+            "foreign_net": "GND",
+            "gap_um": 330.862138,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                71.5,
+                -27.89
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 130.862138
+        }
+      },
+      "drill_mm": 0.2,
+      "hole_to_foreign": {
+        "B.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 340.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              72.21,
+              -27.89
+            ],
+            [
+              71.5,
+              -27.89
+            ]
+          ]
+        },
+        "F.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 455.862138,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              71.5,
+              -27.89
+            ]
+          ]
+        },
+        "In2.Cu": {
+          "foreign_net": "I2C0_SDA",
+          "gap_um": 453.45417,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              72.75,
+              -28.15
+            ],
+            [
+              72.875,
+              -29.775
+            ]
+          ]
+        },
+        "In3.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 455.862138,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              71.5,
+              -27.89
+            ]
+          ]
+        }
+      },
+      "land_residual_gap_required": [
+        927.5,
+        1177.5,
+        250,
+        "N/C",
+        "B.Cu"
+      ],
+      "nearest_common_ground": [
+        0.8558621384311876,
+        "0d3062da-8b9f-464e-b877-e677492f9a32"
+      ],
+      "net": "WIFI_REG_ON",
+      "site": [
+        72.12,
+        28.48
+      ],
+      "uuid": "34cc3777-2a70-4cfc-b75c-6c72c6af5d45"
+    }
+  ]
+}
