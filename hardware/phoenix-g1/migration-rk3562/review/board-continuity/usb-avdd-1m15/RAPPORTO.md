@@ -1,0 +1,9 @@
+# Alimentazione analogica USB a U1.1M15
+
+Il ramo filtrato di R1602.2 raggiunge U1.1M15 con una PTH da 0,45/0,20 mm in (47,942; 22,490) mm. Padre ufficiale a 244 aperture, SHA-256 `61628424f0e1add9fbcf369178c2bc1e4b2bf7c98af6f9a3ee327e314c6dc65e`. Dopo ricarica, 243 aperture su 175 reti, 967 coppie confermate, quattro collegamenti USB verificati e le stesse 121 segnalazioni via_dangling per oggetto. [Manifest](manifest.json) · [Verifica](verifica.json) · [Differenze DRC](drc-delta.json)
+
+C1682 è ruotato sul retro. Il suo ritorno GND largo 0,85 mm percorre 2,434 mm fino alla via comune ai due piani. Il ritorno di C1681 misura 0,557 mm. La nuova PTH sottrae 0,3882 mm² a ciascun piano. Su In1 la sua apertura interessa il lancio analogico e sfiora la proiezione della pista VDDA0V9_PMU per meno di 0,000001 mm². Su In4 interessa soltanto il ramo analogico. Le deviazioni SPI_CLK e CS0 aggiungono entrambe 0,3352 mm. WIFI_HOST_WAKE si allunga di 0,0353 mm. Su In2 la dorsale LPDDR4 da 1,4 mm si biforca in due rami da 0,6 e 0,9 mm per 5,865 e 5,613 mm. Il minimo trasversale campionato ogni 0,01 mm è 1,400 mm. Ripartizione di corrente, impedenza PDN e comportamento transitorio restano da verificare elettricamente.
+
+Sul rame modificato il margine minimo Gerber è 7,628 µm oltre la regola su WIFI_HOST_WAKE. La distanza minima da pista modificata a foro estraneo è 332,628 µm, con 82,628 µm residui. La nuova via lascia almeno 83,090 µm oltre il vincolo foro–rame estraneo e 37,199 µm oltre quello anello–rame estraneo. Fra il foro e il land posteriore C1682.1 restano 32,430 µm sul requisito da 100 µm. Il courtyard di C1682 dista almeno 70 µm dal vicino. [Misure per oggetto e piano](margini.json)
+
+Rettifica del padre a 244 aperture. Sui Gerber il minimo foro–land dei sette passivi spostati era 140 µm fra C1681.2 e la via GND in (48,450; 24,600) mm. Il margine residuo corretto è 40 µm sul requisito da 100 µm. Il rapporto del padre riportava 180 µm residui.

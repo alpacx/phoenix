@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint usb-avdd-1m15](experiments/phy-power-parallel/layout-auto-243-81e39862.json) adotta 1 chiusure nette. Restano **243 collegamenti aperti su 175 reti**. Replay su copia isolata dal commit a57185a9f8e3, 967 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/usb-avdd-1m15/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint vcca-filtro-usb](experiments/phy-power-parallel/layout-auto-244-61628424.json) adotta 1 chiusure nette. Restano **244 collegamenti aperti su 176 reti**. Replay su copia isolata dal commit a4791830c952, 966 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/vcca-filtro-usb/verifica.json).
 
 ## Checkpoint precedente
