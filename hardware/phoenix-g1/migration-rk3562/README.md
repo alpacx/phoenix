@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint emmc-j25-ritorni](experiments/phy-power-parallel/layout-auto-233-9d75afa1.json) adotta 1 chiusure nette. Restano **233 collegamenti aperti su 172 reti**. Replay su copia isolata dal commit ebc74786099a, 977 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/emmc-j25-ritorni/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint mem-u12-d0](experiments/phy-power-parallel/layout-auto-234-5d47a901.json) adotta 1 chiusure nette. Restano **234 collegamenti aperti su 173 reti**. Replay su copia isolata dal commit 5b72519d72c4, 976 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/mem-u12-d0/verifica.json).
 
 ## Checkpoint precedente
