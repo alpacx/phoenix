@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint sw2-ovest](experiments/phy-power-parallel/layout-auto-207-eb803e27.json) adotta 1 chiusure nette. Restano **207 collegamenti aperti su 169 reti**. Replay su copia isolata dal commit 98979db4c848, 1003 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/sw2-ovest/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint gpu-load](experiments/phy-power-parallel/layout-auto-208-c22a9882.json) adotta 1 chiusure nette. Restano **208 collegamenti aperti su 170 reti**. Replay su copia isolata dal commit 817ef1d9f1ce, 1002 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/gpu-load/verifica.json).
 
 ## Checkpoint precedente
