@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint cpu-c1014-banco](experiments/phy-power-parallel/layout-auto-240-03466968.json) adotta 1 chiusure nette. Restano **240 collegamenti aperti su 174 reti**. Replay su copia isolata dal commit 718413cd497c, 970 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/cpu-c1014-banco/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint io-m4-c1638](experiments/phy-power-parallel/layout-auto-241-69c748aa.json) adotta 2 chiusure nette. Restano **241 collegamenti aperti su 174 reti**. Replay su copia isolata dal commit 792988481a12, 969 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/io-m4-c1638/verifica.json).
 
 ## Checkpoint precedente
