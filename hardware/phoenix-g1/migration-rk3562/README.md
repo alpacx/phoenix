@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint rset-locale](experiments/phy-power-parallel/layout-auto-205-58492d32.json) adotta 1 chiusure nette. Restano **205 collegamenti aperti su 168 reti**. Replay su copia isolata dal commit c5d6a37ec001, 1005 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/rset-locale/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint mdio-est](experiments/phy-power-parallel/layout-auto-206-d49d2cce.json) adotta 1 chiusure nette. Restano **206 collegamenti aperti su 169 reti**. Replay su copia isolata dal commit db0a5dfc9b56, 1004 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/mdio-est/verifica.json).
 
 ## Checkpoint precedente
