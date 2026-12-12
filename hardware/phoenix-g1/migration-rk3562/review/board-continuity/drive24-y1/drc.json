@@ -1,0 +1,6683 @@
+{
+  "$schema": "https://schemas.kicad.org/drc.v1.json",
+  "coordinate_units": "mm",
+  "date": "2026-12-12T10:42:07",
+  "ignored_checks": [
+    {
+      "description": "Footprint has no courtyard defined",
+      "key": "missing_courtyard"
+    },
+    {
+      "description": "Track endpoint not centered on via",
+      "key": "track_not_centered_on_via"
+    },
+    {
+      "description": "Tuning profile track geometries",
+      "key": "tuning_profile_track_geometries"
+    },
+    {
+      "description": "Footprint doesn't match symbol's footprint filters",
+      "key": "footprint_filters_mismatch"
+    },
+    {
+      "description": "Footprint component type doesn't match footprint pads",
+      "key": "footprint_type_mismatch"
+    }
+  ],
+  "included_severities": [
+    "error",
+    "warning"
+  ],
+  "kicad_version": "10.0.7",
+  "schematic_parity": [],
+  "source": "phy-joint.kicad_pcb",
+  "unconnected_items": [
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 27 [DDR_FB] of U4 on F.Cu",
+          "pos": {
+            "x": 60.35,
+            "y": 12.41
+          },
+          "uuid": "6a7f8482-eaaf-4529-b040-61c7eb762e02"
+        },
+        {
+          "description": "Pad 1 [DDR_FB] of R432 on F.Cu",
+          "pos": {
+            "x": 72.175,
+            "y": 30.5
+          },
+          "uuid": "b0d8c2e4-e161-4ee7-95bb-734233a36964"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [DDR_FB] of R431 on F.Cu",
+          "pos": {
+            "x": 84.825,
+            "y": 6.5
+          },
+          "uuid": "ecda743f-fa9e-4848-a305-83049dfa3fd9"
+        },
+        {
+          "description": "Pad 27 [DDR_FB] of U4 on F.Cu",
+          "pos": {
+            "x": 60.35,
+            "y": 12.41
+          },
+          "uuid": "6a7f8482-eaaf-4529-b040-61c7eb762e02"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad N2 [GND] of U8001 on B.Cu",
+          "pos": {
+            "x": 35.25,
+            "y": 6.25
+          },
+          "uuid": "80d87eb8-6ecc-495b-856e-75fcf95d4459"
+        },
+        {
+          "description": "Track [GND] on F.Cu, length 1.1492 mm",
+          "pos": {
+            "x": 35.425,
+            "y": 6.075
+          },
+          "uuid": "21b2a0a0-6e33-4185-a7fb-39302438fcb3"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad C4 [GND] of U8001 on B.Cu",
+          "pos": {
+            "x": 36.25,
+            "y": 11.25
+          },
+          "uuid": "ac82df0b-44db-4bf7-acd1-e5706d303a38"
+        },
+        {
+          "description": "Track [GND] on F.Cu, length 2.3024 mm",
+          "pos": {
+            "x": 36.175,
+            "y": 11.575
+          },
+          "uuid": "d0ef105c-1dec-4f11-a805-cd6db52b5024"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad D2 [GND] of U1 on F.Cu",
+          "pos": {
+            "x": 37.0,
+            "y": 15.0
+          },
+          "uuid": "353d269f-9ce4-4868-876d-1686e78d8d3e"
+        },
+        {
+          "description": "Pad E3 [GND] of U1 on F.Cu",
+          "pos": {
+            "x": 37.5,
+            "y": 15.5
+          },
+          "uuid": "e371c75c-5514-48a7-806d-6bb8efa775c6"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [GND] on B.Cu, length 0.6915 mm",
+          "pos": {
+            "x": 37.25,
+            "y": 5.75
+          },
+          "uuid": "a0751056-bccd-4156-ac45-f62a8fb8cfe6"
+        },
+        {
+          "description": "Pad N5 [GND] of U8001 on B.Cu",
+          "pos": {
+            "x": 36.75,
+            "y": 6.25
+          },
+          "uuid": "327c9de1-da94-4b9a-951f-2edf552e08ab"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad C14 [GND] of U1 on F.Cu",
+          "pos": {
+            "x": 43.0,
+            "y": 14.5
+          },
+          "uuid": "725754ea-f54e-4f73-a6a0-dd9574ff1ed2"
+        },
+        {
+          "description": "Pad C15 [GND] of U1 on F.Cu",
+          "pos": {
+            "x": 43.5,
+            "y": 14.5
+          },
+          "uuid": "6cf6b3a0-a0a9-4204-a241-ae51c5c0cab8"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad C15 [GND] of U1 on F.Cu",
+          "pos": {
+            "x": 43.5,
+            "y": 14.5
+          },
+          "uuid": "6cf6b3a0-a0a9-4204-a241-ae51c5c0cab8"
+        },
+        {
+          "description": "Pad A16 [GND] of U1 on F.Cu",
+          "pos": {
+            "x": 44.0,
+            "y": 13.5
+          },
+          "uuid": "ff51dbe9-bc2b-43e6-b8d0-3b3eaa934f86"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad C24 [GND] of U1 on F.Cu",
+          "pos": {
+            "x": 48.0,
+            "y": 14.5
+          },
+          "uuid": "10ed4c63-26f7-4d40-846f-fe0a5c57aa5e"
+        },
+        {
+          "description": "Pad C25 [GND] of U1 on F.Cu",
+          "pos": {
+            "x": 48.5,
+            "y": 14.5
+          },
+          "uuid": "52484c28-4280-465f-a843-a71e10eb67b7"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad E25 [GND] of U1 on F.Cu",
+          "pos": {
+            "x": 48.5,
+            "y": 15.5
+          },
+          "uuid": "4b63031d-7dac-4b8b-8964-fe12b15cc1d0"
+        },
+        {
+          "description": "Pad D25 [GND] of U1 on F.Cu",
+          "pos": {
+            "x": 48.5,
+            "y": 15.0
+          },
+          "uuid": "d308f1e0-89c3-45fd-af16-f61c947b04db"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [VDD_CPU] on B.Cu, length 2.0506 mm",
+          "pos": {
+            "x": 30.25,
+            "y": 32.95
+          },
+          "uuid": "1c162a2c-c46b-51c4-9ada-cfcdaf999281"
+        },
+        {
+          "description": "Track [VDD_CPU] on B.Cu, length 1.6971 mm",
+          "pos": {
+            "x": 36.95,
+            "y": 21.2
+          },
+          "uuid": "77f76300-5f0c-4a95-8dee-aa02f9f77031"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [VDD_CPU] on F.Cu, length 1.2004 mm",
+          "pos": {
+            "x": 56.89,
+            "y": 25.2
+          },
+          "uuid": "3f10a193-7ece-4a1f-8e9f-8c5231e5eaf6"
+        },
+        {
+          "description": "Pad 1 [VDD_CPU] of C1606 on B.Cu",
+          "pos": {
+            "x": 44.05,
+            "y": 24.5
+          },
+          "uuid": "4cd07f93-daef-45be-ac80-69a24a4a9af6"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [EMMC_IO_1V8] on In3.Cu, length 0.3500 mm",
+          "pos": {
+            "x": 36.25,
+            "y": 8.0
+          },
+          "uuid": "241e1dc0-f287-471e-9b11-aed0b5fb7983"
+        },
+        {
+          "description": "Pad C6 [EMMC_IO_1V8] of U8001 on B.Cu",
+          "pos": {
+            "x": 37.25,
+            "y": 11.25
+          },
+          "uuid": "9e56bcd8-3944-41bc-8202-7fdd4bfc3cf9"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1F14 [EMMC_IO_1V8] of U1 on F.Cu",
+          "pos": {
+            "x": 46.9,
+            "y": 18.7
+          },
+          "uuid": "74e3306f-b3ea-4563-9cc5-60a2336e772b"
+        },
+        {
+          "description": "Pad 1 [EMMC_IO_1V8] of R8001 on B.Cu",
+          "pos": {
+            "x": 45.71,
+            "y": 12.2
+          },
+          "uuid": "c5a37c5c-ef17-411c-ae28-038687b5d802"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad AC2 [ETH_MDIO] of U1 on F.Cu",
+          "pos": {
+            "x": 37.0,
+            "y": 24.5
+          },
+          "uuid": "e73e18ec-ce57-4b7e-930a-23dba11eccd1"
+        },
+        {
+          "description": "Pad 1 [ETH_MDIO] of R514 on F.Cu",
+          "pos": {
+            "x": 62.507378,
+            "y": 38.068002
+          },
+          "uuid": "d8ac6b47-f8b1-41d3-81a1-6564dd92f55a"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [ETH_MDIO] of R514 on F.Cu",
+          "pos": {
+            "x": 62.507378,
+            "y": 38.068002
+          },
+          "uuid": "d8ac6b47-f8b1-41d3-81a1-6564dd92f55a"
+        },
+        {
+          "description": "Pad 14 [ETH_MDIO] of U5 on F.Cu",
+          "pos": {
+            "x": 65.4,
+            "y": 31.6
+          },
+          "uuid": "0ba08366-0987-4e82-8d75-bc2d508b1eb0"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [+1V8_SYS] on B.Cu, length 1.2406 mm",
+          "pos": {
+            "x": 30.48,
+            "y": 6.5
+          },
+          "uuid": "c296b7fc-0f99-48dd-9b94-eeee6c6389cd"
+        },
+        {
+          "description": "Pad G9 [+1V8_SYS] of U2 on F.Cu",
+          "pos": {
+            "x": 32.0,
+            "y": 6.075
+          },
+          "uuid": "4ce2d394-e7fa-4d5b-9dc9-64ef1072834c"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad T9 [+1V8_SYS] of U2 on F.Cu",
+          "pos": {
+            "x": 32.0,
+            "y": 11.925
+          },
+          "uuid": "ff4ac597-c339-4f2c-96ca-26c9b029a94e"
+        },
+        {
+          "description": "Pad U12 [+1V8_SYS] of U2 on F.Cu",
+          "pos": {
+            "x": 34.4,
+            "y": 12.575
+          },
+          "uuid": "05e477ea-672b-4f37-8e3d-cee025876dc3"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [ETH_TXEN] of R505 on F.Cu",
+          "pos": {
+            "x": 33.49,
+            "y": 20.5
+          },
+          "uuid": "8d704ce6-a2b7-470d-9188-cc1538e1946f"
+        },
+        {
+          "description": "Pad AA3 [ETH_TXEN] of U1 on F.Cu",
+          "pos": {
+            "x": 37.5,
+            "y": 23.5
+          },
+          "uuid": "46ef4788-bc3f-422c-86db-5d3491d73092"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [PHY_TXEN] of R505 on F.Cu",
+          "pos": {
+            "x": 34.51,
+            "y": 20.5
+          },
+          "uuid": "be1230e3-2395-446e-a445-d2df5a4bfe2f"
+        },
+        {
+          "description": "Pad 19 [PHY_TXEN] of U5 on F.Cu",
+          "pos": {
+            "x": 65.4,
+            "y": 29.6
+          },
+          "uuid": "be5f4853-92f8-486f-a73c-b76cbf5d20e6"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [WIFI_RF] of R2001 on F.Cu",
+          "pos": {
+            "x": 30.99,
+            "y": 35.5
+          },
+          "uuid": "e83c801f-6520-4fce-906f-2c643dbed7ce"
+        },
+        {
+          "description": "Pad 2 [WIFI_RF] of U25 on B.Cu",
+          "pos": {
+            "x": 67.1875,
+            "y": 16.4
+          },
+          "uuid": "de7a8178-bae5-4d68-9f33-13f84bb426c0"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [WIFI_ANT] of R2001 on F.Cu",
+          "pos": {
+            "x": 32.01,
+            "y": 35.5
+          },
+          "uuid": "43d1156d-1bb2-4a16-8f92-26075468cddc"
+        },
+        {
+          "description": "Pad 1 [WIFI_ANT] of J2001 on F.Cu",
+          "pos": {
+            "x": 53.0,
+            "y": 19.025
+          },
+          "uuid": "19237c73-109f-4f51-a998-ab4722f764ee"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [VDD_GPU] on F.Cu, length 0.6500 mm",
+          "pos": {
+            "x": 45.6,
+            "y": 18.7
+          },
+          "uuid": "bb0b1994-8ff5-4377-83c9-99bc4f3bc387"
+        },
+        {
+          "description": "Pad 1 [VDD_GPU] of C1616 on B.Cu",
+          "pos": {
+            "x": 49.02,
+            "y": 16.0
+          },
+          "uuid": "65854704-0e56-488d-8517-b4b26445c331"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [VDD_GPU] of L402 on F.Cu",
+          "pos": {
+            "x": 53.7,
+            "y": 14.0
+          },
+          "uuid": "2524ee95-2d2c-415e-9ece-15728a3aa42a"
+        },
+        {
+          "description": "Pad 1 [VDD_GPU] of C1616 on B.Cu",
+          "pos": {
+            "x": 49.02,
+            "y": 16.0
+          },
+          "uuid": "65854704-0e56-488d-8517-b4b26445c331"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [VDD_GPU] of L402 on F.Cu",
+          "pos": {
+            "x": 53.7,
+            "y": 14.0
+          },
+          "uuid": "2524ee95-2d2c-415e-9ece-15728a3aa42a"
+        },
+        {
+          "description": "Pad 1 [VDD_GPU] of C432 on F.Cu",
+          "pos": {
+            "x": 69.55,
+            "y": 9.0
+          },
+          "uuid": "bcd6a12f-d85c-4027-8c5b-8189036b307b"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [VDD_GPU_COM] on F.Cu, length 1.1004 mm",
+          "pos": {
+            "x": 72.5,
+            "y": 5.69
+          },
+          "uuid": "4f931f76-4582-5a06-bb14-142a2b0d4a9c"
+        },
+        {
+          "description": "Pad 8 [VDD_GPU_COM] of U4 on F.Cu",
+          "pos": {
+            "x": 56.59,
+            "y": 8.65
+          },
+          "uuid": "e491700a-f841-418d-a043-26b6a03ca71c"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [+3V3_PMU] on B.Cu, length 1.1954 mm",
+          "pos": {
+            "x": 42.539411,
+            "y": 24.439411
+          },
+          "uuid": "58db33a7-37e0-4d71-93d0-7c17a8dd9e9d"
+        },
+        {
+          "description": "Pad 1L11 [+3V3_PMU] of U1 on F.Cu",
+          "pos": {
+            "x": 44.95,
+            "y": 21.95
+          },
+          "uuid": "d9ffe646-2af4-4008-91bc-119f40e0965d"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 31 [+3V3_PMU] of U4 on F.Cu",
+          "pos": {
+            "x": 61.75,
+            "y": 12.41
+          },
+          "uuid": "d48c93d0-e6ee-4d7e-ae86-08e2e1b533c1"
+        },
+        {
+          "description": "Track [+3V3_PMU] on In3.Cu, length 3.1765 mm",
+          "pos": {
+            "x": 68.3,
+            "y": 18.7
+          },
+          "uuid": "c599e01f-6b78-4d4d-9cc3-f161a181cad6"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [I2C0_SDA] on B.Cu, length 0.5061 mm",
+          "pos": {
+            "x": 57.577,
+            "y": 23.93
+          },
+          "uuid": "d86173ce-a8bf-59d1-8de2-03eb17c32c0b"
+        },
+        {
+          "description": "Pad AE23 [I2C0_SDA] of U1 on F.Cu",
+          "pos": {
+            "x": 47.5,
+            "y": 25.5
+          },
+          "uuid": "d8ec3522-b3ed-4c1b-94df-58842c028cee"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [PHY_TXD0] of R501 on F.Cu",
+          "pos": {
+            "x": 34.19,
+            "y": 23.5
+          },
+          "uuid": "38ae89f5-c7a5-486c-ac81-90dd54149505"
+        },
+        {
+          "description": "Pad 18 [PHY_TXD0] of U5 on F.Cu",
+          "pos": {
+            "x": 65.4,
+            "y": 30.0
+          },
+          "uuid": "0f8f38d8-0378-444e-9cc0-5f88dc8fb1c4"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [VCCIO_SD] of C464 on F.Cu",
+          "pos": {
+            "x": 8.52,
+            "y": 38.0
+          },
+          "uuid": "bd5fd2b9-c3d7-484b-8b6f-799af8d9ba89"
+        },
+        {
+          "description": "Pad 29 [VCCIO_SD] of U4 on F.Cu",
+          "pos": {
+            "x": 61.05,
+            "y": 12.41
+          },
+          "uuid": "cde326b3-9a9f-4b77-8f0f-b7fd6e172e8a"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [PHY_TXCLK] of R506 on F.Cu",
+          "pos": {
+            "x": 34.8,
+            "y": 22.52
+          },
+          "uuid": "0b0ea6be-aa79-4c2e-b26c-7db60a866c75"
+        },
+        {
+          "description": "Pad 20 [PHY_TXCLK] of U5 on F.Cu",
+          "pos": {
+            "x": 65.4,
+            "y": 29.2
+          },
+          "uuid": "ce86dfdc-c20f-424b-8a6b-9830f31270bc"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad AG25 [XIN24M] of U1 on F.Cu",
+          "pos": {
+            "x": 48.5,
+            "y": 26.5
+          },
+          "uuid": "9ebee91b-c50f-4e1d-9e93-94048c3023d4"
+        },
+        {
+          "description": "Track [XIN24M] on F.Cu, length 1.3399 mm",
+          "pos": {
+            "x": 33.17,
+            "y": 34.1
+          },
+          "uuid": "f386c881-8082-560d-96af-44916fa1a102"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad Y3 [ETH_RXD3] of U1 on F.Cu",
+          "pos": {
+            "x": 37.5,
+            "y": 23.0
+          },
+          "uuid": "9cb89c04-242f-42b1-9e68-008586f692f2"
+        },
+        {
+          "description": "Pad 1 [ETH_RXD3] of R510 on F.Cu",
+          "pos": {
+            "x": 66.99,
+            "y": 30.0
+          },
+          "uuid": "0d52940d-a327-42d3-a049-dd29ded35077"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [PHY_RXD3] of R510 on F.Cu",
+          "pos": {
+            "x": 68.01,
+            "y": 30.0
+          },
+          "uuid": "a81d3804-d4ea-4103-b792-3d4b0c0e2cda"
+        },
+        {
+          "description": "Pad 22 [PHY_RXD3] of U5 on F.Cu",
+          "pos": {
+            "x": 64.4,
+            "y": 28.6
+          },
+          "uuid": "d2c87006-a120-47b4-afdf-b4c0a2fdff1b"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 25 [PMIC_SW3] of U4 on F.Cu",
+          "pos": {
+            "x": 59.65,
+            "y": 12.41
+          },
+          "uuid": "cdafc786-b944-430d-94ac-d65d0ec9d764"
+        },
+        {
+          "description": "Pad 1 [PMIC_SW3] of L403 on F.Cu",
+          "pos": {
+            "x": 65.8,
+            "y": 9.5
+          },
+          "uuid": "593ba232-2b16-453b-8a6c-33e45051c506"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [+1V1_LPDDR4] on F.Cu, length 0.3567 mm",
+          "pos": {
+            "x": 31.2,
+            "y": 5.425
+          },
+          "uuid": "c05040d8-6e91-5526-964f-87583dace159"
+        },
+        {
+          "description": "Pad F10 [+1V1_LPDDR4] of U2 on F.Cu",
+          "pos": {
+            "x": 32.8,
+            "y": 5.425
+          },
+          "uuid": "0b7987d6-2d7a-44f8-beae-67bd983e4696"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1J12 [VDD_LOGIC] of U1 on F.Cu",
+          "pos": {
+            "x": 45.6,
+            "y": 20.65
+          },
+          "uuid": "02488e0a-9cff-4673-9e5a-993cbdbf3ae8"
+        },
+        {
+          "description": "Track [VDD_LOGIC] on B.Cu, length 2.2329 mm",
+          "pos": {
+            "x": 52.65,
+            "y": 21.47
+          },
+          "uuid": "339692ae-9905-59b9-8aca-4068611cb559"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [VDD_LOGIC] on B.Cu, length 2.1900 mm",
+          "pos": {
+            "x": 45.95,
+            "y": 30.69
+          },
+          "uuid": "01bf5621-1d84-5896-9f82-d7100317f520"
+        },
+        {
+          "description": "Track [VDD_LOGIC] on F.Cu, length 0.6500 mm",
+          "pos": {
+            "x": 44.3,
+            "y": 20.65
+          },
+          "uuid": "2c9cfac3-6d5a-4470-b9d5-6bce8c0b788e"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [VDD_LOGIC] on B.Cu, length 1.0692 mm",
+          "pos": {
+            "x": 53.34,
+            "y": 17.56
+          },
+          "uuid": "2364220f-40f6-4b07-af78-8998a9ea7f99"
+        },
+        {
+          "description": "Pad 2 [VDD_LOGIC] of L401 on F.Cu",
+          "pos": {
+            "x": 66.7,
+            "y": 12.5
+          },
+          "uuid": "aeeb415d-e6c6-481b-8bdc-03c573066d2a"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [VDD_LOGIC_COM] on B.Cu, length 5.6500 mm",
+          "pos": {
+            "x": 82.43,
+            "y": 24.4
+          },
+          "uuid": "5a89cd34-d826-4e03-91fb-3a504ef7fc66"
+        },
+        {
+          "description": "Pad 13 [VDD_LOGIC_COM] of U4 on F.Cu",
+          "pos": {
+            "x": 56.59,
+            "y": 10.4
+          },
+          "uuid": "72112de9-06d5-4b0a-a44d-ee1bf15e51c3"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad AF25 [XOUT24M] of U1 on F.Cu",
+          "pos": {
+            "x": 48.5,
+            "y": 26.0
+          },
+          "uuid": "389bef89-e15e-4ea5-8b5a-9ab5af6e7d8b"
+        },
+        {
+          "description": "Pad 1 [XOUT24M] of R1501 on F.Cu",
+          "pos": {
+            "x": 31.95,
+            "y": 32.09
+          },
+          "uuid": "f83fe9b3-2e77-4294-b32f-329043343c50"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad A2 [USB_TX1_P] of J1 on F.Cu",
+          "pos": {
+            "x": 7.94,
+            "y": 17.5
+          },
+          "uuid": "7a6b480d-f436-4891-8d89-7a9231b63f0a"
+        },
+        {
+          "description": "Pad 1 [USB_TX1_P] of U7 on F.Cu",
+          "pos": {
+            "x": 10.0,
+            "y": 20.4
+          },
+          "uuid": "4c5b3ceb-945c-4e52-b9d5-2fb166acae9d"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [USB_TX1_P] of U7 on F.Cu",
+          "pos": {
+            "x": 10.0,
+            "y": 20.4
+          },
+          "uuid": "4c5b3ceb-945c-4e52-b9d5-2fb166acae9d"
+        },
+        {
+          "description": "Pad 2 [USB_TX1_P] of C601 on F.Cu",
+          "pos": {
+            "x": 20.36,
+            "y": 17.585
+          },
+          "uuid": "8e57fc03-e1fd-474a-937d-8a25ba4f818b"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad A3 [USB_TX1_N] of J1 on F.Cu",
+          "pos": {
+            "x": 7.94,
+            "y": 18.0
+          },
+          "uuid": "b237270e-5ed0-44f6-b58f-ecb3a8e55de2"
+        },
+        {
+          "description": "Pad 2 [USB_TX1_N] of U7 on F.Cu",
+          "pos": {
+            "x": 10.5,
+            "y": 20.4
+          },
+          "uuid": "34a8b465-0654-4902-a0ae-6623248908da"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [USB_TX1_N] of U7 on F.Cu",
+          "pos": {
+            "x": 10.5,
+            "y": 20.4
+          },
+          "uuid": "34a8b465-0654-4902-a0ae-6623248908da"
+        },
+        {
+          "description": "Pad 2 [USB_TX1_N] of C602 on F.Cu",
+          "pos": {
+            "x": 21.423558,
+            "y": 18.593
+          },
+          "uuid": "1ebcbd22-0ba2-43d7-85fe-c1c2419afe31"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad B11 [USB_RX1_P] of J1 on F.Cu",
+          "pos": {
+            "x": 6.24,
+            "y": 17.75
+          },
+          "uuid": "4662d711-905c-42c5-96aa-165398733c89"
+        },
+        {
+          "description": "Pad 4 [USB_RX1_P] of U7 on F.Cu",
+          "pos": {
+            "x": 11.5,
+            "y": 20.4
+          },
+          "uuid": "c2046021-4df0-42f0-8bc3-5dc5d6eec30a"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 4 [USB_RX1_P] of U7 on F.Cu",
+          "pos": {
+            "x": 11.5,
+            "y": 20.4
+          },
+          "uuid": "c2046021-4df0-42f0-8bc3-5dc5d6eec30a"
+        },
+        {
+          "description": "Pad 15 [USB_RX1_P] of U6 on F.Cu",
+          "pos": {
+            "x": 19.2,
+            "y": 19.2
+          },
+          "uuid": "781b4032-bbcd-43c7-8157-e4528ac07a6b"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad B10 [USB_RX1_N] of J1 on F.Cu",
+          "pos": {
+            "x": 6.24,
+            "y": 18.25
+          },
+          "uuid": "f9d53512-3e30-4e78-8843-e26aac4d0db3"
+        },
+        {
+          "description": "Pad 5 [USB_RX1_N] of U7 on F.Cu",
+          "pos": {
+            "x": 12.0,
+            "y": 20.4
+          },
+          "uuid": "6ec24d58-b3c5-447c-9f5b-b584a1ca733b"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 5 [USB_RX1_N] of U7 on F.Cu",
+          "pos": {
+            "x": 12.0,
+            "y": 20.4
+          },
+          "uuid": "6ec24d58-b3c5-447c-9f5b-b584a1ca733b"
+        },
+        {
+          "description": "Pad 14 [USB_RX1_N] of U6 on F.Cu",
+          "pos": {
+            "x": 19.2,
+            "y": 19.6
+          },
+          "uuid": "b26d2ab0-db53-465f-b907-1d493ccac18f"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 21 [VDDA_0V9] of U4 on F.Cu",
+          "pos": {
+            "x": 58.25,
+            "y": 12.41
+          },
+          "uuid": "43094e2c-5543-4d0f-8539-a9b086fd7156"
+        },
+        {
+          "description": "Pad 1 [VDDA_0V9] of C1634 on B.Cu",
+          "pos": {
+            "x": 46.623644,
+            "y": 20.535767
+          },
+          "uuid": "7c57715b-226d-4512-a93a-282085d5a0bb"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [VDDA_0V9] of C461 on F.Cu",
+          "pos": {
+            "x": 86.02,
+            "y": 36.0
+          },
+          "uuid": "5c99220f-3748-4e9e-acdd-19c8c078e6de"
+        },
+        {
+          "description": "Pad 21 [VDDA_0V9] of U4 on F.Cu",
+          "pos": {
+            "x": 58.25,
+            "y": 12.41
+          },
+          "uuid": "43094e2c-5543-4d0f-8539-a9b086fd7156"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad AF22 [PMIC_INT_N] of U1 on F.Cu",
+          "pos": {
+            "x": 47.0,
+            "y": 26.0
+          },
+          "uuid": "80d2f208-6a3e-4870-9156-2349ca551913"
+        },
+        {
+          "description": "Pad 7 [PMIC_INT_N] of U4 on F.Cu",
+          "pos": {
+            "x": 56.59,
+            "y": 8.3
+          },
+          "uuid": "a9ca4ad7-a94d-49a6-81a4-4a5724eed812"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [VDD_NPU] on F.Cu, length 0.6500 mm",
+          "pos": {
+            "x": 40.4,
+            "y": 19.35
+          },
+          "uuid": "eae7df9e-e23d-441e-b13c-c497ae986d85"
+        },
+        {
+          "description": "Track [VDD_NPU] on F.Cu, length 1.9092 mm",
+          "pos": {
+            "x": 77.55,
+            "y": 9.25
+          },
+          "uuid": "341bba74-b210-4308-ae35-b2038451203d"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad T2 [ETH_RESET_GPIO_N] of U1 on F.Cu",
+          "pos": {
+            "x": 37.0,
+            "y": 21.0
+          },
+          "uuid": "19cca4bc-36ce-4803-95a6-baf320e8fe57"
+        },
+        {
+          "description": "Pad 1 [ETH_RESET_GPIO_N] of R515 on F.Cu",
+          "pos": {
+            "x": 69.49,
+            "y": 30.0
+          },
+          "uuid": "2ab6e5e0-6958-4b20-9d94-a7cfe343a0b5"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1J14 [WIFI_REG_ON] of U1 on F.Cu",
+          "pos": {
+            "x": 46.9,
+            "y": 20.65
+          },
+          "uuid": "327dd99a-7ae0-452f-a2b1-0a6e0bd56982"
+        },
+        {
+          "description": "Track [WIFI_REG_ON] on B.Cu, length 4.4045 mm",
+          "pos": {
+            "x": 50.8,
+            "y": 37.4
+          },
+          "uuid": "d028b0ec-6e40-40ba-bc54-a3f9caab75f9"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [WIFI_XIN] on F.Cu, length 1.8554 mm",
+          "pos": {
+            "x": 37.9,
+            "y": 30.85
+          },
+          "uuid": "90b61dd9-74c1-53d3-ba98-005fdbc427e4"
+        },
+        {
+          "description": "Pad 10 [WIFI_XIN] of U25 on B.Cu",
+          "pos": {
+            "x": 67.1875,
+            "y": 23.6
+          },
+          "uuid": "5e0ad97d-4e04-4ad6-82e5-c091ed17e6da"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad T26 [WIFI_D3] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 21.0
+          },
+          "uuid": "cf46b0ed-fb86-42c6-9cf3-6de15d6c17cf"
+        },
+        {
+          "description": "Pad 1 [WIFI_D3] of R2013 on F.Cu",
+          "pos": {
+            "x": 24.99,
+            "y": 36.0
+          },
+          "uuid": "472885e1-611a-47e6-aadc-bea0947c1132"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 15 [WIFI_D3] of U25 on B.Cu",
+          "pos": {
+            "x": 63.3,
+            "y": 25.6875
+          },
+          "uuid": "a0fafbd5-d22a-4385-8049-baa6abe6fd32"
+        },
+        {
+          "description": "Pad T26 [WIFI_D3] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 21.0
+          },
+          "uuid": "cf46b0ed-fb86-42c6-9cf3-6de15d6c17cf"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [VCCA1V8_IMAGE] on F.Cu, length 1.2700 mm",
+          "pos": {
+            "x": 55.65,
+            "y": 8.1
+          },
+          "uuid": "3e6b352d-97df-4cf9-a4e9-13f9b1cb2fe7"
+        },
+        {
+          "description": "Track [VCCA1V8_IMAGE] on F.Cu, length 0.6192 mm",
+          "pos": {
+            "x": 43.51,
+            "y": 23.12
+          },
+          "uuid": "395250c4-4aaf-4e0b-af25-9405fd6bf66f"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [SOC_VBUS_DET] of R1506 on F.Cu",
+          "pos": {
+            "x": 37.0,
+            "y": 34.4
+          },
+          "uuid": "dd014a17-2da5-43c4-b92b-0705b004a231"
+        },
+        {
+          "description": "Pad 1P14 [SOC_VBUS_DET] of U1 on F.Cu",
+          "pos": {
+            "x": 46.9,
+            "y": 23.9
+          },
+          "uuid": "57a4af79-0006-40e1-aea1-f510a5cceeb9"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [ETH_MDI0_P] of U5 on F.Cu",
+          "pos": {
+            "x": 61.2,
+            "y": 33.4
+          },
+          "uuid": "d3e41427-9c35-4373-ba24-a090dfc4c636"
+        },
+        {
+          "description": "Pad 1 [ETH_MDI0_P] of U22 on F.Cu",
+          "pos": {
+            "x": 65.0,
+            "y": 36.4
+          },
+          "uuid": "fc5ad796-4fda-464a-bd2d-49a5645a5cc9"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [ETH_MDI0_P] of U22 on F.Cu",
+          "pos": {
+            "x": 65.0,
+            "y": 36.4
+          },
+          "uuid": "fc5ad796-4fda-464a-bd2d-49a5645a5cc9"
+        },
+        {
+          "description": "PTH pad P2 [ETH_MDI0_P] of J2",
+          "pos": {
+            "x": 72.35,
+            "y": 24.44
+          },
+          "uuid": "729da437-491b-4a11-baee-0e094232ccd5"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [ETH_MDI0_N] of U5 on F.Cu",
+          "pos": {
+            "x": 61.6,
+            "y": 33.4
+          },
+          "uuid": "55d64cea-fe60-4f8a-885a-cf8bb1d2b211"
+        },
+        {
+          "description": "Pad 2 [ETH_MDI0_N] of U22 on F.Cu",
+          "pos": {
+            "x": 65.5,
+            "y": 36.4
+          },
+          "uuid": "e2896c8d-89cc-4b0d-b373-ecb23ec9e177"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad P3 [ETH_MDI0_N] of J2",
+          "pos": {
+            "x": 69.81,
+            "y": 23.18
+          },
+          "uuid": "e30b87b6-6752-4de9-a23f-fb0c8df7e38b"
+        },
+        {
+          "description": "Pad 2 [ETH_MDI0_N] of U5 on F.Cu",
+          "pos": {
+            "x": 61.6,
+            "y": 33.4
+          },
+          "uuid": "55d64cea-fe60-4f8a-885a-cf8bb1d2b211"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 4 [ETH_MDI1_P] of U5 on F.Cu",
+          "pos": {
+            "x": 62.4,
+            "y": 33.4
+          },
+          "uuid": "01c3535b-0a7a-43fb-b35f-f86acc4ec4af"
+        },
+        {
+          "description": "Pad 4 [ETH_MDI1_P] of U22 on F.Cu",
+          "pos": {
+            "x": 66.5,
+            "y": 36.4
+          },
+          "uuid": "dc5cc526-8369-4b50-9ba7-046cd2f46725"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad P4 [ETH_MDI1_P] of J2",
+          "pos": {
+            "x": 72.35,
+            "y": 21.9
+          },
+          "uuid": "52e0c2ff-8d39-4337-881e-01d0696cf8db"
+        },
+        {
+          "description": "Pad 4 [ETH_MDI1_P] of U5 on F.Cu",
+          "pos": {
+            "x": 62.4,
+            "y": 33.4
+          },
+          "uuid": "01c3535b-0a7a-43fb-b35f-f86acc4ec4af"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 5 [ETH_MDI1_N] of U5 on F.Cu",
+          "pos": {
+            "x": 62.8,
+            "y": 33.4
+          },
+          "uuid": "d9cabe09-e981-414f-9f52-89c589ed642a"
+        },
+        {
+          "description": "Pad 5 [ETH_MDI1_N] of U22 on F.Cu",
+          "pos": {
+            "x": 67.0,
+            "y": 36.4
+          },
+          "uuid": "551672d9-3288-43c7-ad16-70a49bfffb77"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad P7 [ETH_MDI1_N] of J2",
+          "pos": {
+            "x": 69.81,
+            "y": 18.1
+          },
+          "uuid": "68265a57-8f40-4ba0-8b87-76f1f27649cc"
+        },
+        {
+          "description": "Pad 5 [ETH_MDI1_N] of U5 on F.Cu",
+          "pos": {
+            "x": 62.8,
+            "y": 33.4
+          },
+          "uuid": "d9cabe09-e981-414f-9f52-89c589ed642a"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [RESET_N] on In2.Cu, length 0.3940 mm",
+          "pos": {
+            "x": 48.74,
+            "y": 31.53
+          },
+          "uuid": "0cd91ec8-e9c0-5cec-8093-e6b03ba98219"
+        },
+        {
+          "description": "Pad 1P12 [RESET_N] of U1 on F.Cu",
+          "pos": {
+            "x": 45.6,
+            "y": 23.9
+          },
+          "uuid": "46dcbe2d-3720-4016-98ef-247392adc61d"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 67 [RESET_N] of U4 on F.Cu",
+          "pos": {
+            "x": 57.55,
+            "y": 5.59
+          },
+          "uuid": "67942dcb-5c1e-45ea-918f-5937616cd218"
+        },
+        {
+          "description": "Track [RESET_N] on F.Cu, length 4.4045 mm",
+          "pos": {
+            "x": 69.2,
+            "y": 19.4
+          },
+          "uuid": "cc279ce8-4293-4407-ae11-52021ba5cb47"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad AE27 [ADDON_USB_DP] of U1 on F.Cu",
+          "pos": {
+            "x": 49.5,
+            "y": 25.5
+          },
+          "uuid": "d7524baf-963c-4cbd-9f5c-d2496dc49624"
+        },
+        {
+          "description": "Pad 19 [ADDON_USB_DP] of J3 on F.Cu",
+          "pos": {
+            "x": 67.3,
+            "y": 1.145
+          },
+          "uuid": "a33dd36d-447c-4ea9-8825-a36ad6e0fbd2"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad AE26 [ADDON_USB_DM] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 25.5
+          },
+          "uuid": "3698c5d4-af7f-4782-936d-0e4c5b5b4905"
+        },
+        {
+          "description": "Pad 21 [ADDON_USB_DM] of J3 on F.Cu",
+          "pos": {
+            "x": 67.7,
+            "y": 1.145
+          },
+          "uuid": "a633d4c5-54e7-489b-9d21-db85f8e02f81"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad Y26 [EXP_UART_TX] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 23.0
+          },
+          "uuid": "ed694342-86c9-415e-a12e-1b682eabea8b"
+        },
+        {
+          "description": "Pad 25 [EXP_UART_TX] of J3 on F.Cu",
+          "pos": {
+            "x": 68.5,
+            "y": 1.145
+          },
+          "uuid": "edf8615c-85a1-40f7-81ff-e2e0cb37a179"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad Y25 [EXP_UART_RX] of U1 on F.Cu",
+          "pos": {
+            "x": 48.5,
+            "y": 23.0
+          },
+          "uuid": "8ed48c7a-32f8-4730-a15f-9f792b583a5e"
+        },
+        {
+          "description": "Pad 26 [EXP_UART_RX] of J3 on F.Cu",
+          "pos": {
+            "x": 68.5,
+            "y": 3.855
+          },
+          "uuid": "69f12d08-a23c-4ed4-bfaf-49ba8627948f"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad K3 [EXP_GPIO2] of U1 on F.Cu",
+          "pos": {
+            "x": 37.5,
+            "y": 18.0
+          },
+          "uuid": "4b691613-212b-4435-b84a-41d96300359c"
+        },
+        {
+          "description": "Pad 29 [EXP_GPIO2] of J3 on F.Cu",
+          "pos": {
+            "x": 69.3,
+            "y": 1.145
+          },
+          "uuid": "5c890acb-c4c9-40d2-a95d-70d683357388"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad L2 [EXP_GPIO3] of U1 on F.Cu",
+          "pos": {
+            "x": 37.0,
+            "y": 18.5
+          },
+          "uuid": "b09d51e7-a61e-4571-a89a-2c492cc915bb"
+        },
+        {
+          "description": "Pad 30 [EXP_GPIO3] of J3 on F.Cu",
+          "pos": {
+            "x": 69.3,
+            "y": 3.855
+          },
+          "uuid": "99bbab61-899d-4f9e-804f-01d7d52666f4"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad AE18 [EXP_SPI_MISO] of U1 on F.Cu",
+          "pos": {
+            "x": 45.0,
+            "y": 25.5
+          },
+          "uuid": "42f1b1a2-30ff-4d98-92a6-576411522ba2"
+        },
+        {
+          "description": "Pad 33 [EXP_SPI_MISO] of J3 on F.Cu",
+          "pos": {
+            "x": 70.1,
+            "y": 1.145
+          },
+          "uuid": "661a1a23-b266-4a27-bcc8-17b84a02b317"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 35 [EXP_SPI_CS1_N] of J3 on F.Cu",
+          "pos": {
+            "x": 70.5,
+            "y": 1.145
+          },
+          "uuid": "cf0fd0d0-72ce-401a-b4e2-727678f40d7e"
+        },
+        {
+          "description": "Pad AF15 [EXP_SPI_CS1_N] of U1 on F.Cu",
+          "pos": {
+            "x": 43.5,
+            "y": 26.0
+          },
+          "uuid": "bf2899a9-7aba-4f84-9298-00ccc567dee6"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [PMIC_SW2] of L402 on F.Cu",
+          "pos": {
+            "x": 52.3,
+            "y": 14.0
+          },
+          "uuid": "59b554f8-098a-47db-a210-aca654c2d996"
+        },
+        {
+          "description": "Pad 9 [PMIC_SW2] of U4 on F.Cu",
+          "pos": {
+            "x": 56.59,
+            "y": 9.0
+          },
+          "uuid": "ded5f9a8-5df6-4998-8ec6-a8766690bb74"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [WIFI_CMD] of R2014 on F.Cu",
+          "pos": {
+            "x": 22.49,
+            "y": 6.125
+          },
+          "uuid": "a83e0b1e-e83a-42cf-ae21-99bc3a9c1e70"
+        },
+        {
+          "description": "Pad T27 [WIFI_CMD] of U1 on F.Cu",
+          "pos": {
+            "x": 49.5,
+            "y": 21.0
+          },
+          "uuid": "342a90a2-6809-4ad0-8ba0-4021bba877e9"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad T27 [WIFI_CMD] of U1 on F.Cu",
+          "pos": {
+            "x": 49.5,
+            "y": 21.0
+          },
+          "uuid": "342a90a2-6809-4ad0-8ba0-4021bba877e9"
+        },
+        {
+          "description": "Pad 16 [WIFI_CMD] of U25 on B.Cu",
+          "pos": {
+            "x": 62.4,
+            "y": 25.6875
+          },
+          "uuid": "7520ec11-622b-493b-b576-5b44e6b4a5b6"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [EMMC_STRB] on F.Cu, length 0.6900 mm",
+          "pos": {
+            "x": 36.31,
+            "y": 9.345
+          },
+          "uuid": "1b271a04-e0ac-4dcd-bfec-0b108a30c5c9"
+        },
+        {
+          "description": "Pad L26 [EMMC_STRB] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 18.5
+          },
+          "uuid": "270af5b7-1143-4d62-8ff4-286c09efd249"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [ETH_TXD1] of R502 on F.Cu",
+          "pos": {
+            "x": 33.49,
+            "y": 25.0
+          },
+          "uuid": "a3de4de7-85f2-4fa8-9763-ba2f9b21c5a9"
+        },
+        {
+          "description": "Pad AA2 [ETH_TXD1] of U1 on F.Cu",
+          "pos": {
+            "x": 37.0,
+            "y": 23.5
+          },
+          "uuid": "b2d793c7-a35e-481b-938d-30387fc856ab"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [PHY_TXD1] of R502 on F.Cu",
+          "pos": {
+            "x": 34.51,
+            "y": 25.0
+          },
+          "uuid": "cb0f2c77-ef5a-4130-a8f2-ab0bfbc83c6b"
+        },
+        {
+          "description": "Pad 17 [PHY_TXD1] of U5 on F.Cu",
+          "pos": {
+            "x": 65.4,
+            "y": 30.4
+          },
+          "uuid": "082c5629-eff3-4258-a89a-fc99d0fae640"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [PHY_TXD3] of R504 on F.Cu",
+          "pos": {
+            "x": 34.08,
+            "y": 26.1
+          },
+          "uuid": "1998a45e-1fb8-4463-ae69-ffd59eab9167"
+        },
+        {
+          "description": "Pad 15 [PHY_TXD3] of U5 on F.Cu",
+          "pos": {
+            "x": 65.4,
+            "y": 31.2
+          },
+          "uuid": "62da6b4d-4b0b-4001-b4b6-c3ec239e36d8"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 39 [PHY_RSET] of U5 on F.Cu",
+          "pos": {
+            "x": 60.6,
+            "y": 32.4
+          },
+          "uuid": "9ed19d5b-2317-4a9f-9bf7-66fe276f829b"
+        },
+        {
+          "description": "Pad 1 [PHY_RSET] of R513 on F.Cu",
+          "pos": {
+            "x": 65.99,
+            "y": 25.5
+          },
+          "uuid": "3fbbaa93-6488-4375-9c46-24435ab985aa"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad A3 [I2C0_SCL] of U10 on F.Cu",
+          "pos": {
+            "x": 59.8,
+            "y": 22.8
+          },
+          "uuid": "3cc03903-7ea0-43ba-aa46-5a63b4e5e4fa"
+        },
+        {
+          "description": "Track [I2C0_SCL] on F.Cu, length 0.6389 mm",
+          "pos": {
+            "x": 47.53,
+            "y": 26.5
+          },
+          "uuid": "85b3b6c9-fbc5-576a-8ad2-23333c93f40f"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad U26 [WIFI_D0] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 21.5
+          },
+          "uuid": "0f92343f-ee51-49d0-818d-8a207b6aafa7"
+        },
+        {
+          "description": "Pad 1 [WIFI_D0] of R2010 on F.Cu",
+          "pos": {
+            "x": 29.99,
+            "y": 37.0
+          },
+          "uuid": "1a21320a-4a44-4f11-b9a0-e67561c50c7a"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 18 [WIFI_D0] of U25 on B.Cu",
+          "pos": {
+            "x": 60.6,
+            "y": 25.6875
+          },
+          "uuid": "492d4afc-3e12-414e-8f3f-13f03629c269"
+        },
+        {
+          "description": "Pad U26 [WIFI_D0] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 21.5
+          },
+          "uuid": "0f92343f-ee51-49d0-818d-8a207b6aafa7"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 6 [SOC_USB_TX_P] of U6 on F.Cu",
+          "pos": {
+            "x": 17.2,
+            "y": 21.2
+          },
+          "uuid": "6caae457-686a-4d0b-9252-2b8ab1926706"
+        },
+        {
+          "description": "Pad AD26 [SOC_USB_TX_P] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 25.0
+          },
+          "uuid": "d6dded07-701b-4213-a94d-faa508641719"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 7 [SOC_USB_TX_N] of U6 on F.Cu",
+          "pos": {
+            "x": 17.6,
+            "y": 21.2
+          },
+          "uuid": "97cab7ac-9f87-47c8-aae9-17dc40380c3f"
+        },
+        {
+          "description": "Pad AD27 [SOC_USB_TX_N] of U1 on F.Cu",
+          "pos": {
+            "x": 49.5,
+            "y": 25.0
+          },
+          "uuid": "b874f5f3-89cf-42a3-a3c4-4fcfbe086201"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 9 [SOC_USB_RX_P] of U6 on F.Cu",
+          "pos": {
+            "x": 18.4,
+            "y": 21.2
+          },
+          "uuid": "8695e79a-64e1-4d4b-a761-ef858111c0ac"
+        },
+        {
+          "description": "Pad AB26 [SOC_USB_RX_P] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 24.0
+          },
+          "uuid": "362eb66f-2b61-485d-b37c-081d91dc1633"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 10 [SOC_USB_RX_N] of U6 on F.Cu",
+          "pos": {
+            "x": 18.8,
+            "y": 21.2
+          },
+          "uuid": "52dc6eae-d448-4438-b39d-b173f045d0b9"
+        },
+        {
+          "description": "Pad AB27 [SOC_USB_RX_N] of U1 on F.Cu",
+          "pos": {
+            "x": 49.5,
+            "y": 24.0
+          },
+          "uuid": "9c6f7cfd-e148-4c2b-9107-f8c880987fb9"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 18 [USB_RX2_N] of U6 on F.Cu",
+          "pos": {
+            "x": 18.0,
+            "y": 18.8
+          },
+          "uuid": "a9299d51-ebe6-4683-82f6-e5cf9d63b851"
+        },
+        {
+          "description": "Track [USB_RX2_N] on F.Cu, length 0.4272 mm",
+          "pos": {
+            "x": 12.24,
+            "y": 23.42
+          },
+          "uuid": "37d44425-ce29-5195-af75-ee9a0d92e198"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 19 [USB_RX2_P] of U6 on F.Cu",
+          "pos": {
+            "x": 17.6,
+            "y": 18.8
+          },
+          "uuid": "eeb4cf81-f9a9-42fd-abbd-8c2c3cc0579d"
+        },
+        {
+          "description": "Track [USB_RX2_P] on F.Cu, length 0.3002 mm",
+          "pos": {
+            "x": 11.82,
+            "y": 23.7
+          },
+          "uuid": "02450a2d-570c-59b8-bb7e-a8f5e5bd33ac"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [VCCA1V8_PMU] of C467 on F.Cu",
+          "pos": {
+            "x": 6.02,
+            "y": 38.0
+          },
+          "uuid": "bb31c5a9-c951-4363-a9ea-f2c074cc2912"
+        },
+        {
+          "description": "Track [VCCA1V8_PMU] on B.Cu, length 1.1638 mm",
+          "pos": {
+            "x": 40.6,
+            "y": 29.9
+          },
+          "uuid": "099d3ce4-2130-4a63-b0bd-0fc9336b3dcb"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1L13 [VCCA1V8_PMU] of U1 on F.Cu",
+          "pos": {
+            "x": 46.25,
+            "y": 21.95
+          },
+          "uuid": "87563782-a3a4-4478-a879-9da13f3166fb"
+        },
+        {
+          "description": "Track [VCCA1V8_PMU] on B.Cu, length 1.1638 mm",
+          "pos": {
+            "x": 40.6,
+            "y": 29.9
+          },
+          "uuid": "099d3ce4-2130-4a63-b0bd-0fc9336b3dcb"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 5 [VCCA1V8_PMU] of U4 on F.Cu",
+          "pos": {
+            "x": 56.59,
+            "y": 7.6
+          },
+          "uuid": "0d701cbe-c9fa-417e-ad48-714d6d9aa6b0"
+        },
+        {
+          "description": "Pad 1L13 [VCCA1V8_PMU] of U1 on F.Cu",
+          "pos": {
+            "x": 46.25,
+            "y": 21.95
+          },
+          "uuid": "87563782-a3a4-4478-a879-9da13f3166fb"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [WIFI_XOUT] of R2004 on F.Cu",
+          "pos": {
+            "x": 42.07,
+            "y": 32.42
+          },
+          "uuid": "a6656c16-49e6-4a9b-9842-fcc0937f25ec"
+        },
+        {
+          "description": "Pad 11 [WIFI_XOUT] of U25 on B.Cu",
+          "pos": {
+            "x": 67.1875,
+            "y": 24.5
+          },
+          "uuid": "5fce9dee-0404-48ee-b420-9f71c76f7882"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 12 [PMIC_SW1] of U4 on F.Cu",
+          "pos": {
+            "x": 56.59,
+            "y": 10.05
+          },
+          "uuid": "297891b3-523a-460c-a6ee-0807b74857cf"
+        },
+        {
+          "description": "Pad 1 [PMIC_SW1] of L401 on F.Cu",
+          "pos": {
+            "x": 65.3,
+            "y": 12.5
+          },
+          "uuid": "f8966109-e8dd-4340-908c-b2b2c6090c62"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQS1P_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 32.8,
+            "y": 4.125
+          },
+          "uuid": "316a0333-171d-4c6e-b006-0248f94947f8"
+        },
+        {
+          "description": "Track [LPDDR4_DQS1P_A] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 38.45,
+            "y": 15.45
+          },
+          "uuid": "13da0940-617f-483c-a84f-d4ead1b38764"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQS0P_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 27.2,
+            "y": 4.125
+          },
+          "uuid": "53dfec89-0a25-42c8-8c5d-d9d808c36c95"
+        },
+        {
+          "description": "Track [LPDDR4_DQS0P_A] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 39.75,
+            "y": 15.45
+          },
+          "uuid": "263eea6e-814d-459b-9f39-439f3f35f052"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_A3_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 32.8,
+            "y": 6.725
+          },
+          "uuid": "6e679b14-7c58-47e4-9dc0-cea0baf49af9"
+        },
+        {
+          "description": "Track [LPDDR4_A3_A] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 41.7,
+            "y": 15.45
+          },
+          "uuid": "3c20a3d6-adf5-4ea3-89f6-05b15e011f4f"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad J11 [LPDDR4_A5_A] of U2 on F.Cu",
+          "pos": {
+            "x": 33.6,
+            "y": 7.375
+          },
+          "uuid": "8fd42400-4bfa-437b-a47d-58d6ff915c5e"
+        },
+        {
+          "description": "Track [LPDDR4_A5_A] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 42.35,
+            "y": 15.45
+          },
+          "uuid": "cb57cfbc-d68d-4872-ab35-a86d2ff246d2"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad P11 [LPDDR4_A5_B] of U2 on F.Cu",
+          "pos": {
+            "x": 33.6,
+            "y": 10.625
+          },
+          "uuid": "fbdaaed1-5390-4eb3-978f-d82c0a938805"
+        },
+        {
+          "description": "Track [LPDDR4_A5_B] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 43.0,
+            "y": 15.45
+          },
+          "uuid": "2ee9340b-2467-4265-aefa-27c546fa7a14"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad R11 [LPDDR4_A4_B] of U2 on F.Cu",
+          "pos": {
+            "x": 33.6,
+            "y": 11.275
+          },
+          "uuid": "ad229f2b-252a-472f-bdbc-ce7678aa57ae"
+        },
+        {
+          "description": "Track [LPDDR4_A4_B] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 43.65,
+            "y": 15.45
+          },
+          "uuid": "8762a604-282a-4acc-a0cf-409da0a8d6c0"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad R10 [LPDDR4_A3_B] of U2 on F.Cu",
+          "pos": {
+            "x": 32.8,
+            "y": 11.275
+          },
+          "uuid": "bfb50084-0df2-4267-abc2-5837e42b4452"
+        },
+        {
+          "description": "Track [LPDDR4_A3_B] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 44.3,
+            "y": 15.45
+          },
+          "uuid": "54449fe0-0dc9-4d11-8f9a-037768b501af"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQS0P_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 27.2,
+            "y": 13.875
+          },
+          "uuid": "7fe639cf-3869-485e-907c-49f48338d016"
+        },
+        {
+          "description": "Track [LPDDR4_DQS0P_B] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 46.25,
+            "y": 15.45
+          },
+          "uuid": "4cc63f0e-6c48-4be3-9c62-91469615c54c"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQS1P_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 32.8,
+            "y": 13.875
+          },
+          "uuid": "1a6c9477-d87a-40e3-bddc-a2b18fce0171"
+        },
+        {
+          "description": "Track [LPDDR4_DQS1P_B] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 47.55,
+            "y": 15.45
+          },
+          "uuid": "cbcea4d3-7f7a-416e-ae78-e20aebebaac3"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQS1N_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 32.8,
+            "y": 4.775
+          },
+          "uuid": "d476d0f7-2326-4b04-83dd-da628a077db5"
+        },
+        {
+          "description": "Track [LPDDR4_DQS1N_A] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 38.45,
+            "y": 16.1
+          },
+          "uuid": "006d4a7c-0d22-4298-8313-14a1cda6f798"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQS0N_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 27.2,
+            "y": 4.775
+          },
+          "uuid": "76701c5e-d40c-48c8-b71d-3df0d061169c"
+        },
+        {
+          "description": "Track [LPDDR4_DQS0N_A] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 39.75,
+            "y": 16.1
+          },
+          "uuid": "abb7023b-6250-41e1-b9d6-9c892b807b23"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_A4_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 33.6,
+            "y": 6.725
+          },
+          "uuid": "e3cc452f-a57b-4470-853a-c66177734329"
+        },
+        {
+          "description": "Track [LPDDR4_A4_A] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 43.0,
+            "y": 16.1
+          },
+          "uuid": "eae3f43a-3159-4cf0-b615-c7f612883c6b"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQS0N_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 27.2,
+            "y": 13.225
+          },
+          "uuid": "361c3b2c-293b-4b85-87dc-3b616f2b6372"
+        },
+        {
+          "description": "Track [LPDDR4_DQS0N_B] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 46.25,
+            "y": 16.1
+          },
+          "uuid": "0c01a66b-baf4-41b0-af19-f70e060d2490"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQS1N_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 32.8,
+            "y": 13.225
+          },
+          "uuid": "3808e369-3525-49a0-9e10-c81e91ffaca5"
+        },
+        {
+          "description": "Track [LPDDR4_DQS1N_B] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 47.55,
+            "y": 16.1
+          },
+          "uuid": "edb2bbf1-8973-46ea-b7fd-b82b1bab63d5"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [DDR_RZQ] of R1503 on F.Cu",
+          "pos": {
+            "x": 33.18,
+            "y": 25.99
+          },
+          "uuid": "6ccd4478-5534-4432-83f5-299ffa31c777"
+        },
+        {
+          "description": "Pad 1D4 [DDR_RZQ] of U1 on F.Cu",
+          "pos": {
+            "x": 40.4,
+            "y": 17.4
+          },
+          "uuid": "aac8ca0a-4fc4-41b8-8523-780376c1f446"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [VDDA0V9_IMAGE] on F.Cu, length 0.5515 mm",
+          "pos": {
+            "x": 43.2,
+            "y": 22.01
+          },
+          "uuid": "704fe537-52a6-4448-afb6-954eecf99c56"
+        },
+        {
+          "description": "Track [VDDA0V9_IMAGE] on F.Cu, length 0.2100 mm",
+          "pos": {
+            "x": 58.95,
+            "y": 12.94
+          },
+          "uuid": "9e98a3ce-1e82-5184-86c9-336b3abb3abe"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1L14 [USB_AVDD_0V9] of U1 on F.Cu",
+          "pos": {
+            "x": 46.9,
+            "y": 21.95
+          },
+          "uuid": "09b98542-3a11-4b01-86f1-a3865a7a26ef"
+        },
+        {
+          "description": "Track [USB_AVDD_0V9] on B.Cu, length 0.0250 mm",
+          "pos": {
+            "x": 38.565,
+            "y": 29.075
+          },
+          "uuid": "37473ae0-f21d-4185-8695-fc0b58b4b1ce"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1M13 [VDDA0V9_PMU] of U1 on F.Cu",
+          "pos": {
+            "x": 46.25,
+            "y": 22.6
+          },
+          "uuid": "ca0f7c7e-effd-4bb7-9cdd-fdcb6371dd41"
+        },
+        {
+          "description": "Track [VDDA0V9_PMU] on B.Cu, length 0.5524 mm",
+          "pos": {
+            "x": 57.935,
+            "y": 13.104
+          },
+          "uuid": "ce4c3a2f-a596-525f-9d68-beca58533151"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [THERMAL_SHUTDOWN] of R1507 on F.Cu",
+          "pos": {
+            "x": 31.1,
+            "y": 17.69
+          },
+          "uuid": "da151d51-a9a5-41f0-9afb-6eb4aa36edb0"
+        },
+        {
+          "description": "Pad 1R13 [THERMAL_SHUTDOWN] of U1 on F.Cu",
+          "pos": {
+            "x": 46.25,
+            "y": 24.55
+          },
+          "uuid": "42663a82-30b8-4a95-999d-68848b078182"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DM1_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 32.8,
+            "y": 3.475
+          },
+          "uuid": "6ca94982-01eb-4b24-9d9d-5aebc48211c7"
+        },
+        {
+          "description": "Track [LPDDR4_DM1_A] on F.Cu, length 0.6103 mm",
+          "pos": {
+            "x": 37.0,
+            "y": 13.5
+          },
+          "uuid": "0a4065b7-88c9-4c8a-aa4e-23baedf06cb2"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ14_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 32.0,
+            "y": 3.475
+          },
+          "uuid": "6c13d67b-624c-46eb-bc7d-32e5df59ceb3"
+        },
+        {
+          "description": "Pad A3 [LPDDR4_DQ14_A] of U1 on F.Cu",
+          "pos": {
+            "x": 37.5,
+            "y": 13.5
+          },
+          "uuid": "6c05cca0-f6fc-4064-9f2f-a45797b772db"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ12_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 31.6,
+            "y": 5.75
+          },
+          "uuid": "9b320e69-ccd1-4cf2-9d00-233b006c0c0f"
+        },
+        {
+          "description": "Via [LPDDR4_DQ12_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 37.95,
+            "y": 13.3
+          },
+          "uuid": "66b8b933-35aa-4972-b9c5-30928affb3bf"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ6_A] on F.Cu, length 0.1803 mm",
+          "pos": {
+            "x": 39.0,
+            "y": 13.5
+          },
+          "uuid": "fd3edc3d-849c-40b7-b63c-8c458dd2830d"
+        },
+        {
+          "description": "Track [LPDDR4_DQ6_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 28.0,
+            "y": 3.475
+          },
+          "uuid": "bf243471-71ff-40c5-adf0-6396910af4d0"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ2_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 26.4,
+            "y": 4.775
+          },
+          "uuid": "58bd6a10-4df4-4e29-b786-ec905b05b5b0"
+        },
+        {
+          "description": "Track [LPDDR4_DQ2_A] on F.Cu, length 0.1803 mm",
+          "pos": {
+            "x": 40.0,
+            "y": 13.5
+          },
+          "uuid": "752d56b9-6219-4c47-8f02-097ff86854cd"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_CLKN_A] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 42.5,
+            "y": 13.5
+          },
+          "uuid": "352fa90f-7dd9-46d8-b638-1110a2080d8f"
+        },
+        {
+          "description": "Pad J9 [LPDDR4_CLKN_A] of U2 on F.Cu",
+          "pos": {
+            "x": 32.0,
+            "y": 7.375
+          },
+          "uuid": "9ffb5c42-c51e-4db3-bf90-348e2742333b"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad P9 [LPDDR4_CLKN_B] of U2 on F.Cu",
+          "pos": {
+            "x": 32.0,
+            "y": 10.625
+          },
+          "uuid": "fe522329-58cb-4ce7-a6bf-fb971302bbe2"
+        },
+        {
+          "description": "Track [LPDDR4_CLKN_B] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 43.5,
+            "y": 13.5
+          },
+          "uuid": "aea86c62-a825-4f47-a8e4-326a642ef7d6"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_A1_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 26.4,
+            "y": 10.625
+          },
+          "uuid": "fce8578c-65fd-4fb8-be97-ef606a987f50"
+        },
+        {
+          "description": "Track [LPDDR4_A1_B] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 45.0,
+            "y": 13.5
+          },
+          "uuid": "b66354c8-b504-4ebb-ad12-03d4f6f0814f"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ2_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 26.4,
+            "y": 13.225
+          },
+          "uuid": "4ccd6476-8dbf-4b3f-8c2e-19febdb69437"
+        },
+        {
+          "description": "Pad A20 [LPDDR4_DQ2_B] of U1 on F.Cu",
+          "pos": {
+            "x": 46.0,
+            "y": 13.5
+          },
+          "uuid": "1738e1a7-8ce4-42e6-8e3d-2d48c2387d4d"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ7_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 28.0,
+            "y": 15.175
+          },
+          "uuid": "0d2e9790-6cfa-4129-a8f2-166f024a069a"
+        },
+        {
+          "description": "Pad A22 [LPDDR4_DQ7_B] of U1 on F.Cu",
+          "pos": {
+            "x": 47.0,
+            "y": 13.5
+          },
+          "uuid": "b3822ff1-d4c2-4298-a707-2eda45ff94d5"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad U9 [LPDDR4_DQ12_B] of U2 on F.Cu",
+          "pos": {
+            "x": 32.0,
+            "y": 12.575
+          },
+          "uuid": "86fc8146-30cf-45f1-8535-f9514926c2e6"
+        },
+        {
+          "description": "Track [LPDDR4_DQ12_B] on F.Cu, length 0.2121 mm",
+          "pos": {
+            "x": 48.0,
+            "y": 13.5
+          },
+          "uuid": "1ea5c1d8-80a6-40b5-9814-10cc041acce2"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ14_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 32.0,
+            "y": 14.525
+          },
+          "uuid": "98123769-eb04-4b5e-85e4-bc4ca083a32c"
+        },
+        {
+          "description": "Pad A25 [LPDDR4_DQ14_B] of U1 on F.Cu",
+          "pos": {
+            "x": 48.5,
+            "y": 13.5
+          },
+          "uuid": "b863014b-744b-4b68-b0f5-4a165939c197"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DM1_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 32.8,
+            "y": 14.525
+          },
+          "uuid": "09fc7e86-073d-4857-9396-033ebb9250ea"
+        },
+        {
+          "description": "Pad A26 [LPDDR4_DM1_B] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 13.5
+          },
+          "uuid": "9f3e23c5-5144-4742-9bac-55535aa6bbeb"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad AC1 [ETH_MDC] of U1 on F.Cu",
+          "pos": {
+            "x": 36.5,
+            "y": 24.5
+          },
+          "uuid": "25f32623-d177-42c9-bb60-54a162d191b5"
+        },
+        {
+          "description": "Pad 13 [ETH_MDC] of U5 on F.Cu",
+          "pos": {
+            "x": 65.4,
+            "y": 32.0
+          },
+          "uuid": "45d205dd-b90c-47f6-be71-78ac8b7cb519"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [DEBUG_TX] of TP12 on B.Cu",
+          "pos": {
+            "x": 36.0,
+            "y": 37.0
+          },
+          "uuid": "37247d9f-e0d6-42b9-93f8-5bee4e76e6e8"
+        },
+        {
+          "description": "Pad AE20 [DEBUG_TX] of U1 on F.Cu",
+          "pos": {
+            "x": 46.0,
+            "y": 25.5
+          },
+          "uuid": "9ee9ffa7-66a6-4583-af08-082631b32d33"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad AF23 [PMIC_SLEEP] of U1 on F.Cu",
+          "pos": {
+            "x": 47.5,
+            "y": 26.0
+          },
+          "uuid": "65844488-b700-4bda-9ce8-d38e9bf5a2dc"
+        },
+        {
+          "description": "Pad A1 [PMIC_SLEEP] of U10 on F.Cu",
+          "pos": {
+            "x": 60.6,
+            "y": 22.8
+          },
+          "uuid": "ecf5ecd9-781c-4689-b330-f57cc14a6243"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad A1 [PMIC_SLEEP] of U10 on F.Cu",
+          "pos": {
+            "x": 60.6,
+            "y": 22.8
+          },
+          "uuid": "ecf5ecd9-781c-4689-b330-f57cc14a6243"
+        },
+        {
+          "description": "Pad 49 [PMIC_SLEEP] of U4 on F.Cu",
+          "pos": {
+            "x": 63.41,
+            "y": 6.9
+          },
+          "uuid": "729f638f-2f78-47b5-a0d8-9e9c463a4c55"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [USB_DM] of U9 on F.Cu",
+          "pos": {
+            "x": 10.6,
+            "y": 16.6
+          },
+          "uuid": "6489e664-cf20-4c77-b990-98105c275a99"
+        },
+        {
+          "description": "Pad AF26 [USB_DM] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 26.0
+          },
+          "uuid": "9abdb8ae-a230-4c32-87ad-c0246ce96c21"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [USB_DP] on In2.Cu, length 0.5800 mm",
+          "pos": {
+            "x": 10.39,
+            "y": 18.52
+          },
+          "uuid": "5f5d5821-ff44-5ed9-83fa-6b9e2f4b8a56"
+        },
+        {
+          "description": "Pad AF27 [USB_DP] of U1 on F.Cu",
+          "pos": {
+            "x": 49.5,
+            "y": 26.0
+          },
+          "uuid": "98a41efc-290d-4051-b09a-9d85d7683a04"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ10_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 33.6,
+            "y": 4.775
+          },
+          "uuid": "15e22521-e1ff-454d-a2f6-607427374ca9"
+        },
+        {
+          "description": "Track [LPDDR4_DQ10_A] on F.Cu, length 0.3688 mm",
+          "pos": {
+            "x": 36.06,
+            "y": 14.17
+          },
+          "uuid": "01994d6b-c267-5143-a190-a1195f6470e3"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ11_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 33.6,
+            "y": 5.425
+          },
+          "uuid": "bd88f5be-cb4f-4eb4-8b23-08aecac3591c"
+        },
+        {
+          "description": "Via [LPDDR4_DQ11_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 36.05,
+            "y": 13.75
+          },
+          "uuid": "89739a91-9827-45f9-bc75-3a5ac27c07cd"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ15_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 37.25,
+            "y": 13.05
+          },
+          "uuid": "2d3b4f85-e890-4c7d-b493-e26bcb5a19e1"
+        },
+        {
+          "description": "Track [LPDDR4_DQ15_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 32.0,
+            "y": 2.825
+          },
+          "uuid": "81dace57-d21c-418d-9e4f-bea9f308ad90"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ13_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 32.0,
+            "y": 4.775
+          },
+          "uuid": "04f8956b-d389-46c0-befc-40c9f4d1d656"
+        },
+        {
+          "description": "Pad B4 [LPDDR4_DQ13_A] of U1 on F.Cu",
+          "pos": {
+            "x": 38.0,
+            "y": 14.0
+          },
+          "uuid": "3b4c0224-ad88-4135-8a46-da79458a8086"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ5_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 28.0,
+            "y": 4.775
+          },
+          "uuid": "926c00b3-515f-4bd1-aa7a-821d43421b5f"
+        },
+        {
+          "description": "Track [LPDDR4_DQ5_A] on F.Cu, length 0.0707 mm",
+          "pos": {
+            "x": 37.35,
+            "y": 14.305
+          },
+          "uuid": "bdf22a61-b18a-5e8d-bc19-1f80eb862be3"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ0_A] on F.Cu, length 0.7071 mm",
+          "pos": {
+            "x": 39.0,
+            "y": 14.0
+          },
+          "uuid": "5bdf6684-be28-464a-b6e0-64c78bd6fdda"
+        },
+        {
+          "description": "Track [LPDDR4_DQ0_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 26.4,
+            "y": 2.825
+          },
+          "uuid": "31bf7252-d40e-4774-bfda-7b16c9c963d8"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DM0_A] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 39.5,
+            "y": 14.0
+          },
+          "uuid": "271e3ddd-dacd-4b2a-98e0-fdf7b6255e81"
+        },
+        {
+          "description": "Track [LPDDR4_DM0_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 27.2,
+            "y": 3.475
+          },
+          "uuid": "e4b6b743-ffa6-4e93-8e3d-2466eacab08f"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ1_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 26.4,
+            "y": 3.475
+          },
+          "uuid": "fa21a7df-795b-4287-8154-44851246d33a"
+        },
+        {
+          "description": "Pad B8 [LPDDR4_DQ1_A] of U1 on F.Cu",
+          "pos": {
+            "x": 40.0,
+            "y": 14.0
+          },
+          "uuid": "7bdb94d8-cb18-4122-bc1a-8b6929fd640b"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_A0_A] on F.Cu, length 0.7071 mm",
+          "pos": {
+            "x": 41.0,
+            "y": 14.0
+          },
+          "uuid": "9e2187b5-71c0-44f1-ba99-bf7eabc7f4d2"
+        },
+        {
+          "description": "Track [LPDDR4_A0_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 26.4,
+            "y": 6.725
+          },
+          "uuid": "d8755c85-44e4-4c9d-b12e-e23d954c3617"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_CS0N_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 28.0,
+            "y": 6.725
+          },
+          "uuid": "039bab67-4335-4a60-b11c-21b944114068"
+        },
+        {
+          "description": "Track [LPDDR4_CS0N_A] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 41.5,
+            "y": 14.0
+          },
+          "uuid": "7f9125ed-fc23-4707-b606-a633c90288f7"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CLKP_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 43.0,
+            "y": 13.0
+          },
+          "uuid": "a741c3bd-f47b-47eb-8bee-26fcab7c7a3a"
+        },
+        {
+          "description": "Pad J8 [LPDDR4_CLKP_A] of U2 on F.Cu",
+          "pos": {
+            "x": 31.2,
+            "y": 7.375
+          },
+          "uuid": "1bf262bc-58d9-49de-987b-002489cdfb35"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_CLKP_B] on F.Cu, length 0.0707 mm",
+          "pos": {
+            "x": 43.3,
+            "y": 14.35
+          },
+          "uuid": "5c0b9e7c-5d37-4571-8a5e-caf293fe7756"
+        },
+        {
+          "description": "Pad P8 [LPDDR4_CLKP_B] of U2 on F.Cu",
+          "pos": {
+            "x": 31.2,
+            "y": 10.625
+          },
+          "uuid": "c325d562-3a0e-48ee-935b-f0940206f2e4"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_CS0N_B] on F.Cu, length 0.8631 mm",
+          "pos": {
+            "x": 44.5,
+            "y": 14.0
+          },
+          "uuid": "cc9da710-c0d7-4fdd-9089-975ffc840a23"
+        },
+        {
+          "description": "Track [LPDDR4_CS0N_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 28.0,
+            "y": 11.275
+          },
+          "uuid": "2ae04fab-54d7-42dc-9e11-03fef7d01c3d"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A0_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 43.75,
+            "y": 13.05
+          },
+          "uuid": "c39c2f4f-f580-4924-a467-af1ec37382f6"
+        },
+        {
+          "description": "Track [LPDDR4_A0_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 26.4,
+            "y": 11.275
+          },
+          "uuid": "d45a5f02-8882-46be-95e6-8cd51dd03350"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ1_B] on F.Cu, length 0.7071 mm",
+          "pos": {
+            "x": 46.0,
+            "y": 14.0
+          },
+          "uuid": "013ae08a-7ca1-45d8-989b-24971b46a46f"
+        },
+        {
+          "description": "Track [LPDDR4_DQ1_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 26.4,
+            "y": 14.525
+          },
+          "uuid": "7281f5d8-0a02-4d23-83f5-45d9fef5672b"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DM0_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 27.2,
+            "y": 14.525
+          },
+          "uuid": "8b762fd0-9801-4ca2-9b73-dc190f58b19c"
+        },
+        {
+          "description": "Pad B21 [LPDDR4_DM0_B] of U1 on F.Cu",
+          "pos": {
+            "x": 46.5,
+            "y": 14.0
+          },
+          "uuid": "434cd051-4924-430b-a99f-608dad0518b5"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad B22 [LPDDR4_DQ0_B] of U1 on F.Cu",
+          "pos": {
+            "x": 47.0,
+            "y": 14.0
+          },
+          "uuid": "28254f30-93c3-44a2-8491-32da633995f9"
+        },
+        {
+          "description": "Via [LPDDR4_DQ0_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 26.8,
+            "y": 14.85
+          },
+          "uuid": "69cc9a27-0501-47e6-a249-e61b17299ba1"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ5_B] on F.Cu, length 0.2610 mm",
+          "pos": {
+            "x": 47.5,
+            "y": 14.0
+          },
+          "uuid": "e1ec7939-f645-4b86-8a95-fbcb5c28f952"
+        },
+        {
+          "description": "Track [LPDDR4_DQ5_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 28.0,
+            "y": 13.225
+          },
+          "uuid": "1746a195-848e-4f6a-aee8-28897db87153"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ13_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 32.0,
+            "y": 13.225
+          },
+          "uuid": "0fa98680-171d-4167-9dab-91c58fde7918"
+        },
+        {
+          "description": "Pad B24 [LPDDR4_DQ13_B] of U1 on F.Cu",
+          "pos": {
+            "x": 48.0,
+            "y": 14.0
+          },
+          "uuid": "635e485f-b3fe-4767-9629-47bb583ca3c1"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ15_B] on F.Cu, length 0.0757 mm",
+          "pos": {
+            "x": 48.26,
+            "y": 13.624999
+          },
+          "uuid": "755f07a9-ae97-4a42-9979-31faaccc5caf"
+        },
+        {
+          "description": "Track [LPDDR4_DQ15_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 32.0,
+            "y": 15.175
+          },
+          "uuid": "6e8e514e-3347-4e58-8f47-cdeb83d0310c"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ11_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 33.6,
+            "y": 12.575
+          },
+          "uuid": "e6e5b69a-7e8f-470d-9f8c-3653e13b526f"
+        },
+        {
+          "description": "Via [LPDDR4_DQ11_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 48.75,
+            "y": 13.05
+          },
+          "uuid": "d99820f0-d858-43bd-9b83-d93bbc1794fc"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ10_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 33.6,
+            "y": 13.225
+          },
+          "uuid": "86652c04-91da-43e2-9a76-d66feb1a47c6"
+        },
+        {
+          "description": "Track [LPDDR4_DQ10_B] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 49.5,
+            "y": 14.0
+          },
+          "uuid": "0f4db4dd-23d6-41db-bc57-2c692b8f1471"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ9_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 33.6,
+            "y": 3.475
+          },
+          "uuid": "a85078d8-23fd-4c9c-af95-97ccdf18a45b"
+        },
+        {
+          "description": "Track [LPDDR4_DQ9_A] on F.Cu, length 0.3808 mm",
+          "pos": {
+            "x": 36.5,
+            "y": 14.5
+          },
+          "uuid": "8539fadd-d763-4455-af46-086438d56882"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ8_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 33.6,
+            "y": 2.825
+          },
+          "uuid": "5f97eb9a-8431-4267-b1c2-fea43d472124"
+        },
+        {
+          "description": "Track [LPDDR4_DQ8_A] on F.Cu, length 0.5129 mm",
+          "pos": {
+            "x": 37.0,
+            "y": 14.5
+          },
+          "uuid": "30b9d858-d84a-5687-81e3-fa72cd2ddb9b"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ4_A] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 38.5,
+            "y": 14.5
+          },
+          "uuid": "3993203b-5f4d-42f6-8a03-b46cf3f22fd7"
+        },
+        {
+          "description": "Track [LPDDR4_DQ4_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 28.0,
+            "y": 5.425
+          },
+          "uuid": "b3cc0c4b-d712-460b-8729-b77915f1f058"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ7_A] on F.Cu, length 0.3162 mm",
+          "pos": {
+            "x": 39.0,
+            "y": 14.5
+          },
+          "uuid": "ed075966-4422-4a6e-aaca-11fa9e585b72"
+        },
+        {
+          "description": "Track [LPDDR4_DQ7_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 28.0,
+            "y": 2.825
+          },
+          "uuid": "47800494-6965-4ff0-bcae-71be21f2fcb4"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ3_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 26.4,
+            "y": 5.425
+          },
+          "uuid": "56e35d49-820f-4fac-b715-5ea77a2bcbc5"
+        },
+        {
+          "description": "Track [LPDDR4_DQ3_A] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 40.0,
+            "y": 14.5
+          },
+          "uuid": "354d5b9b-b3d0-4861-b930-1f35726353d9"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_A2_A] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 41.0,
+            "y": 14.5
+          },
+          "uuid": "0a541ef7-36b8-4551-a198-38621b120217"
+        },
+        {
+          "description": "Track [LPDDR4_A2_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 32.0,
+            "y": 6.725
+          },
+          "uuid": "7923021a-280c-42af-999a-0df0732ae3d3"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_CKE0_A] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 28.0,
+            "y": 7.375
+          },
+          "uuid": "a924ff34-0b63-4788-b312-3e3bc15c5fd1"
+        },
+        {
+          "description": "Track [LPDDR4_CKE0_A] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 42.0,
+            "y": 14.5
+          },
+          "uuid": "1f3e2a5d-802b-4ca9-909a-d6f099ae4b0e"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_CKE0_B] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 44.0,
+            "y": 14.5
+          },
+          "uuid": "874aeffc-6d91-4973-99be-15e84a012629"
+        },
+        {
+          "description": "Track [LPDDR4_CKE0_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 28.0,
+            "y": 10.625
+          },
+          "uuid": "d41806c9-043a-4378-bd16-f445b7b1452c"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad R9 [LPDDR4_A2_B] of U2 on F.Cu",
+          "pos": {
+            "x": 32.0,
+            "y": 11.275
+          },
+          "uuid": "e16c0c1e-3e66-4325-a8e2-a8980b809ae1"
+        },
+        {
+          "description": "Track [LPDDR4_A2_B] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 45.0,
+            "y": 14.5
+          },
+          "uuid": "c6e46dde-d233-42c8-9a74-b1f2f9af6a72"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ3_B] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 46.0,
+            "y": 14.5
+          },
+          "uuid": "25a68b84-16a6-4f61-b04c-ab1c04bcd616"
+        },
+        {
+          "description": "Track [LPDDR4_DQ3_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 26.4,
+            "y": 12.575
+          },
+          "uuid": "68707b68-b4fd-4443-a822-b52d6a19832f"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ6_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 28.0,
+            "y": 14.525
+          },
+          "uuid": "b222dc5a-1875-45f9-8836-a953655437cc"
+        },
+        {
+          "description": "Track [LPDDR4_DQ6_B] on F.Cu, length 0.3162 mm",
+          "pos": {
+            "x": 47.0,
+            "y": 14.5
+          },
+          "uuid": "f67de49c-8b9d-4335-8303-81e32e1c6762"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ4_B] on F.Cu, length 0.2512 mm",
+          "pos": {
+            "x": 47.5,
+            "y": 14.5
+          },
+          "uuid": "7a2f0dc0-03d5-401b-9392-6323a5392984"
+        },
+        {
+          "description": "Track [LPDDR4_DQ4_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 28.0,
+            "y": 12.575
+          },
+          "uuid": "e0e1c60c-cd2a-48f7-a903-9509b8286041"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ8_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 33.6,
+            "y": 15.175
+          },
+          "uuid": "600bb9c9-3fa6-4ff1-b2f0-33a9ebbe1e09"
+        },
+        {
+          "description": "Pad C26 [LPDDR4_DQ8_B] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 14.5
+          },
+          "uuid": "1f6a663b-cf96-4a0b-9b6f-f6b94cd40c5b"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [LPDDR4_DQ9_B] on F.Cu, length 0.5154 mm",
+          "pos": {
+            "x": 33.6,
+            "y": 14.525
+          },
+          "uuid": "89001e1c-8139-4e4e-9094-1e270503d541"
+        },
+        {
+          "description": "Track [LPDDR4_DQ9_B] on F.Cu, length 0.1500 mm",
+          "pos": {
+            "x": 49.5,
+            "y": 14.5
+          },
+          "uuid": "5031a1f7-446c-4356-bc60-98980ef86d3b"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad A5 [EMMC_D2] of U8001 on B.Cu",
+          "pos": {
+            "x": 36.75,
+            "y": 12.25
+          },
+          "uuid": "e0d894e8-553f-43b4-b7fe-7974946a4f63"
+        },
+        {
+          "description": "Pad H25 [EMMC_D2] of U1 on F.Cu",
+          "pos": {
+            "x": 48.5,
+            "y": 17.0
+          },
+          "uuid": "9f2babf8-e5f4-4278-87d4-22891ea299fb"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad B5 [EMMC_D6] of U8001 on B.Cu",
+          "pos": {
+            "x": 36.75,
+            "y": 11.75
+          },
+          "uuid": "eeacae08-4c77-4139-81f7-2bcb5c15c176"
+        },
+        {
+          "description": "Pad H26 [EMMC_D6] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 17.0
+          },
+          "uuid": "1dc6dbd1-971c-4901-bbe5-f1281d360b83"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad B6 [EMMC_D7] of U8001 on B.Cu",
+          "pos": {
+            "x": 37.25,
+            "y": 11.75
+          },
+          "uuid": "83ec93db-dcd2-4205-97b1-ca2612fd5e9e"
+        },
+        {
+          "description": "Pad H27 [EMMC_D7] of U1 on F.Cu",
+          "pos": {
+            "x": 49.5,
+            "y": 17.0
+          },
+          "uuid": "bff8e22c-ad25-4eb4-b4c4-ecdd1b6d05ad"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad A4 [EMMC_D1] of U8001 on B.Cu",
+          "pos": {
+            "x": 36.25,
+            "y": 12.25
+          },
+          "uuid": "d3143fef-9f44-4996-854a-f878d587e753"
+        },
+        {
+          "description": "Pad J26 [EMMC_D1] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 17.5
+          },
+          "uuid": "0a533cc5-f508-4686-a0d4-cf3ca256d2fd"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad B4 [EMMC_D5] of U8001 on B.Cu",
+          "pos": {
+            "x": 36.25,
+            "y": 11.75
+          },
+          "uuid": "1579314a-7df5-44f5-b1d3-9a702806d37a"
+        },
+        {
+          "description": "Pad K25 [EMMC_D5] of U1 on F.Cu",
+          "pos": {
+            "x": 48.5,
+            "y": 18.0
+          },
+          "uuid": "d04256b9-559a-4811-aabd-cf741cd1fcae"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad B3 [EMMC_D4] of U8001 on B.Cu",
+          "pos": {
+            "x": 35.75,
+            "y": 11.75
+          },
+          "uuid": "f3d770a3-a9a4-4725-8c5b-9586db2384f7"
+        },
+        {
+          "description": "Pad K26 [EMMC_D4] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 18.0
+          },
+          "uuid": "fb0d9bba-163a-4d23-b6be-c012bbc0a684"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad B2 [EMMC_D3] of U8001 on B.Cu",
+          "pos": {
+            "x": 35.25,
+            "y": 11.75
+          },
+          "uuid": "81a3a17d-8832-4733-b72f-88db9bff72b5"
+        },
+        {
+          "description": "Pad K27 [EMMC_D3] of U1 on F.Cu",
+          "pos": {
+            "x": 49.5,
+            "y": 18.0
+          },
+          "uuid": "8e0dc494-26fd-47d4-8cb2-efc63329624a"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [EMMC_CMD] of R8002 on B.Cu",
+          "pos": {
+            "x": 45.99,
+            "y": 2.0
+          },
+          "uuid": "336ecfff-f3f5-4dda-893d-64bef9681b0f"
+        },
+        {
+          "description": "Pad M5 [EMMC_CMD] of U8001 on B.Cu",
+          "pos": {
+            "x": 36.75,
+            "y": 6.75
+          },
+          "uuid": "3e09f84a-d1d8-4f1b-83ba-5dce4ec00860"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad M26 [EMMC_CMD] of U1 on F.Cu",
+          "pos": {
+            "x": 49.0,
+            "y": 19.0
+          },
+          "uuid": "22e92dfa-251b-4bed-a174-d9bcb20795b5"
+        },
+        {
+          "description": "Pad 2 [EMMC_CMD] of R8002 on B.Cu",
+          "pos": {
+            "x": 45.99,
+            "y": 2.0
+          },
+          "uuid": "336ecfff-f3f5-4dda-893d-64bef9681b0f"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Track [WIFI_D2] on B.Cu, length 0.4900 mm",
+          "pos": {
+            "x": 64.2,
+            "y": 25.6875
+          },
+          "uuid": "caedaa15-871d-4dcc-baeb-a5281a79f7b4"
+        },
+        {
+          "description": "Pad T25 [WIFI_D2] of U1 on F.Cu",
+          "pos": {
+            "x": 48.5,
+            "y": 21.0
+          },
+          "uuid": "95fdd922-3689-49a8-ac9b-313f4924ade2"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad U2 [ETH_RXCLK] of U1 on F.Cu",
+          "pos": {
+            "x": 37.0,
+            "y": 21.5
+          },
+          "uuid": "6c64e527-5fda-4e2e-9ca3-ca909345f13f"
+        },
+        {
+          "description": "Pad 1 [ETH_RXCLK] of R512 on B.Cu",
+          "pos": {
+            "x": 60.95,
+            "y": 27.17
+          },
+          "uuid": "62025029-da00-4b02-a49e-d0b8232ce4cc"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad U25 [WIFI_CLK] of U1 on F.Cu",
+          "pos": {
+            "x": 48.5,
+            "y": 21.5
+          },
+          "uuid": "5ae33ed1-8b08-43f5-89d4-24e36228dd84"
+        },
+        {
+          "description": "Pad 17 [WIFI_CLK] of U25 on B.Cu",
+          "pos": {
+            "x": 61.5,
+            "y": 25.6875
+          },
+          "uuid": "1339a7be-accb-4934-9ced-a7b436fe602c"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad V2 [ETH_RXDV_CRS] of U1 on F.Cu",
+          "pos": {
+            "x": 37.0,
+            "y": 22.0
+          },
+          "uuid": "ac260976-7889-45a0-87ab-13d09f88c450"
+        },
+        {
+          "description": "Pad 1 [ETH_RXDV_CRS] of R511 on B.Cu",
+          "pos": {
+            "x": 62.49,
+            "y": 28.25
+          },
+          "uuid": "ea6a1807-42ee-4f5b-a19a-77dc6bf24f33"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [WIFI_D1] of R2011 on B.Cu",
+          "pos": {
+            "x": 49.7,
+            "y": 21.99
+          },
+          "uuid": "6b5cc8d4-38fc-4c15-89ee-66d4a34fd5a6"
+        },
+        {
+          "description": "Pad V25 [WIFI_D1] of U1 on F.Cu",
+          "pos": {
+            "x": 48.5,
+            "y": 22.0
+          },
+          "uuid": "5f6cbc53-9988-4fb8-a955-029bd50b534a"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 19 [WIFI_D1] of U25 on B.Cu",
+          "pos": {
+            "x": 59.7,
+            "y": 25.6875
+          },
+          "uuid": "a8c098e4-3186-41a3-ad37-f4157a7ad030"
+        },
+        {
+          "description": "Pad 1 [WIFI_D1] of R2011 on B.Cu",
+          "pos": {
+            "x": 49.7,
+            "y": 21.99
+          },
+          "uuid": "6b5cc8d4-38fc-4c15-89ee-66d4a34fd5a6"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad W1 [ETH_RXD1] of U1 on F.Cu",
+          "pos": {
+            "x": 36.5,
+            "y": 22.5
+          },
+          "uuid": "2121fc7f-e87a-4f5f-9229-ac5bded116fd"
+        },
+        {
+          "description": "Pad 1 [ETH_RXD1] of R508 on B.Cu",
+          "pos": {
+            "x": 65.66,
+            "y": 29.375
+          },
+          "uuid": "783ece8b-b0a5-4847-96c3-54305d97bf67"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad W2 [ETH_RXD2] of U1 on F.Cu",
+          "pos": {
+            "x": 37.0,
+            "y": 22.5
+          },
+          "uuid": "59375457-4e3b-4952-b7fa-7434741c37f2"
+        },
+        {
+          "description": "Pad 1 [ETH_RXD2] of R509 on F.Cu",
+          "pos": {
+            "x": 66.109999,
+            "y": 26.8
+          },
+          "uuid": "c9392114-0f05-47f5-880b-d0eecdd40da0"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad W3 [ETH_RXD0] of U1 on F.Cu",
+          "pos": {
+            "x": 37.5,
+            "y": 22.5
+          },
+          "uuid": "4c695e8a-a753-4b78-8a35-61198a16ab1e"
+        },
+        {
+          "description": "Pad 1 [ETH_RXD0] of R507 on B.Cu",
+          "pos": {
+            "x": 64.575,
+            "y": 31.735
+          },
+          "uuid": "d0c156ea-55c9-43f9-8979-625b2076ae70"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [+3V3_SD] of C469 on F.Cu",
+          "pos": {
+            "x": 3.52,
+            "y": 36.0
+          },
+          "uuid": "44bf2041-fe57-42ee-951a-6b3139ef7815"
+        },
+        {
+          "description": "Pad 58 [+3V3_SD] of U4 on F.Cu",
+          "pos": {
+            "x": 60.7,
+            "y": 5.59
+          },
+          "uuid": "f4093b2e-4d93-423d-aa4d-518c9f46a009"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 65 [PMIC_SW4] of U4 on F.Cu",
+          "pos": {
+            "x": 58.25,
+            "y": 5.59
+          },
+          "uuid": "2aa1bc17-0890-4a67-81b3-6f4bd3852684"
+        },
+        {
+          "description": "Pad 1 [PMIC_SW4] of L404 on F.Cu",
+          "pos": {
+            "x": 81.8,
+            "y": 9.0
+          },
+          "uuid": "29cf470e-286b-438f-8f60-4911b72bca7a"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [PHY_TXD2] of R503 on F.Cu",
+          "pos": {
+            "x": 33.23,
+            "y": 23.03
+          },
+          "uuid": "f98c8816-d776-4bb3-b29c-d3e620a6e730"
+        },
+        {
+          "description": "Pad 16 [PHY_TXD2] of U5 on F.Cu",
+          "pos": {
+            "x": 65.4,
+            "y": 30.8
+          },
+          "uuid": "0006305d-30ac-4b10-b24c-27dd06e56048"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 6 [ETH_MDI2_P] of U5 on F.Cu",
+          "pos": {
+            "x": 63.2,
+            "y": 33.4
+          },
+          "uuid": "7bc7d35c-9c83-4680-a8b6-bbe01838c7f3"
+        },
+        {
+          "description": "Pad 1 [ETH_MDI2_P] of U23 on B.Cu",
+          "pos": {
+            "x": 74.5,
+            "y": 25.1
+          },
+          "uuid": "8ece67f3-23cc-45d3-a1ac-e3e7a117c17a"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [ETH_MDI2_P] of U23 on B.Cu",
+          "pos": {
+            "x": 74.5,
+            "y": 25.1
+          },
+          "uuid": "8ece67f3-23cc-45d3-a1ac-e3e7a117c17a"
+        },
+        {
+          "description": "PTH pad P5 [ETH_MDI2_P] of J2",
+          "pos": {
+            "x": 69.81,
+            "y": 20.64
+          },
+          "uuid": "84168bf8-ac5d-48e1-b477-1de695a5b833"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 7 [ETH_MDI2_N] of U5 on F.Cu",
+          "pos": {
+            "x": 63.6,
+            "y": 33.4
+          },
+          "uuid": "1f3f47ff-10bb-492c-a773-1df5aca472a0"
+        },
+        {
+          "description": "Pad 2 [ETH_MDI2_N] of U23 on B.Cu",
+          "pos": {
+            "x": 75.0,
+            "y": 25.1
+          },
+          "uuid": "d4e6c7d5-db4a-476e-b3b6-b96ac9f72be9"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [ETH_MDI2_N] of U23 on B.Cu",
+          "pos": {
+            "x": 75.0,
+            "y": 25.1
+          },
+          "uuid": "d4e6c7d5-db4a-476e-b3b6-b96ac9f72be9"
+        },
+        {
+          "description": "PTH pad P6 [ETH_MDI2_N] of J2",
+          "pos": {
+            "x": 72.35,
+            "y": 19.36
+          },
+          "uuid": "d3ed6222-5c3c-4242-931f-f776d797f832"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 9 [ETH_MDI3_P] of U5 on F.Cu",
+          "pos": {
+            "x": 64.4,
+            "y": 33.4
+          },
+          "uuid": "fb20abaf-d8b5-4661-b93f-15bfa2a28179"
+        },
+        {
+          "description": "Pad 4 [ETH_MDI3_P] of U23 on B.Cu",
+          "pos": {
+            "x": 76.0,
+            "y": 25.1
+          },
+          "uuid": "703cc5a6-8853-42ea-9cd8-dd3cda131ca8"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 4 [ETH_MDI3_P] of U23 on B.Cu",
+          "pos": {
+            "x": 76.0,
+            "y": 25.1
+          },
+          "uuid": "703cc5a6-8853-42ea-9cd8-dd3cda131ca8"
+        },
+        {
+          "description": "PTH pad P8 [ETH_MDI3_P] of J2",
+          "pos": {
+            "x": 72.35,
+            "y": 16.82
+          },
+          "uuid": "0b156703-5770-4781-8716-2c8a999b4943"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 10 [ETH_MDI3_N] of U5 on F.Cu",
+          "pos": {
+            "x": 64.8,
+            "y": 33.4
+          },
+          "uuid": "9522340f-8dda-455a-abc3-534ebf1cf1c3"
+        },
+        {
+          "description": "Pad 5 [ETH_MDI3_N] of U23 on B.Cu",
+          "pos": {
+            "x": 76.5,
+            "y": 25.1
+          },
+          "uuid": "c46f6528-2d49-4490-aed2-c44e577d295d"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 5 [ETH_MDI3_N] of U23 on B.Cu",
+          "pos": {
+            "x": 76.5,
+            "y": 25.1
+          },
+          "uuid": "c46f6528-2d49-4490-aed2-c44e577d295d"
+        },
+        {
+          "description": "PTH pad P9 [ETH_MDI3_N] of J2",
+          "pos": {
+            "x": 69.81,
+            "y": 15.56
+          },
+          "uuid": "93bf369e-dcf6-446c-95bd-bf64d59f4e27"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad P10 [CHASSIS] of J2",
+          "pos": {
+            "x": 72.35,
+            "y": 14.28
+          },
+          "uuid": "1aa0b31e-3491-44dd-b766-2d682bec9e76"
+        },
+        {
+          "description": "PTH pad SHIELD1 [CHASSIS] of J2",
+          "pos": {
+            "x": 75.64,
+            "y": 27.74
+          },
+          "uuid": "bf8f7714-7a15-4061-b382-88289b61002c"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "PTH pad SHIELD0 [CHASSIS] of J2",
+          "pos": {
+            "x": 75.64,
+            "y": 12.26
+          },
+          "uuid": "4ca2842a-500c-40c7-bda0-e18920f251ae"
+        },
+        {
+          "description": "PTH pad P10 [CHASSIS] of J2",
+          "pos": {
+            "x": 72.35,
+            "y": 14.28
+          },
+          "uuid": "1aa0b31e-3491-44dd-b766-2d682bec9e76"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 2 [VDD_NPU_COM] of R424 on B.Cu",
+          "pos": {
+            "x": 36.7,
+            "y": 25.24
+          },
+          "uuid": "6a2a8e39-eb91-4d26-92c6-80733ec18152"
+        },
+        {
+          "description": "Pad 64 [VDD_NPU_COM] of U4 on F.Cu",
+          "pos": {
+            "x": 58.6,
+            "y": 5.59
+          },
+          "uuid": "f7a5f6a5-00e4-4434-a900-e75c41adf1c1"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 25 [PHY_RXD0] of U5 on F.Cu",
+          "pos": {
+            "x": 63.2,
+            "y": 28.6
+          },
+          "uuid": "cab2c99c-efcd-4ebe-b8e0-05ccf1ca7d84"
+        },
+        {
+          "description": "Track [PHY_RXD0] on B.Cu, length 0.1971 mm",
+          "pos": {
+            "x": 64.714376,
+            "y": 30.854376
+          },
+          "uuid": "a9a65379-0270-4111-81b3-6085d23db3ff"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad 1 [EMMC_VDDI] of C8001 on B.Cu",
+          "pos": {
+            "x": 30.48,
+            "y": 13.5
+          },
+          "uuid": "dfc3beab-5adc-417c-9963-26fcc81c96e4"
+        },
+        {
+          "description": "Pad C2 [EMMC_VDDI] of U8001 on B.Cu",
+          "pos": {
+            "x": 35.25,
+            "y": 11.25
+          },
+          "uuid": "be9f26c8-8890-4a72-95f2-15bddcb60cd2"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    },
+    {
+      "description": "Missing connection between items",
+      "items": [
+        {
+          "description": "Pad M6 [EMMC_CLK] of U8001 on B.Cu",
+          "pos": {
+            "x": 37.25,
+            "y": 6.75
+          },
+          "uuid": "1edfdd3d-fc59-4bf4-b614-e2ea91922c68"
+        },
+        {
+          "description": "Pad 2 [EMMC_CLK] of R8004 on B.Cu",
+          "pos": {
+            "x": 49.634,
+            "y": 19.16
+          },
+          "uuid": "fa8f621c-6a23-4afe-ade3-83b8508320ee"
+        }
+      ],
+      "severity": "error",
+      "type": "unconnected_items"
+    }
+  ],
+  "violations": [
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS1P_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 32.4,
+            "y": 4.45
+          },
+          "uuid": "73b2e9af-9c31-4194-9c64-086f82be6269"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS1P_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 38.3,
+            "y": 15.45
+          },
+          "uuid": "e9659de3-acd4-411d-9020-9c2af7bce133"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS0P_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 39.6,
+            "y": 15.45
+          },
+          "uuid": "2491beeb-7d38-4b45-8c75-2df1b93066bf"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS0P_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 27.6,
+            "y": 4.45
+          },
+          "uuid": "b840609f-c0dc-4f05-a792-05b180098a23"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A3_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 32.4,
+            "y": 7.05
+          },
+          "uuid": "1411ad8a-092c-40cb-b8fe-e8c9c31cfb79"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A3_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 41.549999,
+            "y": 15.45
+          },
+          "uuid": "965ba9c2-ca24-420d-b333-e95c35baed89"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A5_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 42.2,
+            "y": 15.45
+          },
+          "uuid": "9d10f549-f17a-4b02-b51f-d24c8cfb98ae"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A5_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 33.2,
+            "y": 7.699999
+          },
+          "uuid": "b3e6a299-6989-42e8-98f3-6876ce823ef7"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A5_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 42.85,
+            "y": 15.45
+          },
+          "uuid": "3301f0c1-a55c-40a2-b9ea-ee417f7a264e"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A5_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 33.2,
+            "y": 10.3
+          },
+          "uuid": "736bec16-71a4-4511-86a9-543f628ee8bc"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A4_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 33.2,
+            "y": 10.95
+          },
+          "uuid": "6c53e1f0-e35e-4e89-b97b-c739e9a87479"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A4_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 43.5,
+            "y": 15.45
+          },
+          "uuid": "bac6f921-91c9-462e-9214-56d8f5bf4eba"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A3_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 32.4,
+            "y": 10.95
+          },
+          "uuid": "6974fe14-fe54-4bfb-a365-522c118d1694"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A3_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 44.15,
+            "y": 15.45
+          },
+          "uuid": "8bafe7f6-5386-4425-a627-574fb59a7075"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS0P_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 27.6,
+            "y": 13.55
+          },
+          "uuid": "1b7af2fc-d411-4570-bd5e-70e92f48df68"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS0P_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 46.1,
+            "y": 15.45
+          },
+          "uuid": "5bd9cbd4-df3d-4ad5-b400-5f249794d25d"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS1P_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 47.4,
+            "y": 15.45
+          },
+          "uuid": "69a4f763-9627-4610-9ae3-b0d73e91af93"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS1P_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 32.4,
+            "y": 13.55
+          },
+          "uuid": "b61961b4-760e-4fbc-a117-044c4bd1af1b"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS1N_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 32.4,
+            "y": 5.1
+          },
+          "uuid": "57501f16-a461-4438-864c-714379598eed"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS1N_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 38.3,
+            "y": 16.1
+          },
+          "uuid": "991ef768-f1a4-46d5-8d17-56e50a83c1d1"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS0N_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 27.6,
+            "y": 5.1
+          },
+          "uuid": "4150760d-d9ef-4212-aab7-4af319719a25"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS0N_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 39.6,
+            "y": 16.1
+          },
+          "uuid": "87b312ca-3443-47d0-a66e-1ddd7723a98a"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A4_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 42.85,
+            "y": 16.1
+          },
+          "uuid": "aa769f34-e88b-4ba1-b76e-358d9d0d6755"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A4_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 33.2,
+            "y": 7.05
+          },
+          "uuid": "fd2d7720-008f-48c0-8d38-92df3174495a"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS0N_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 46.1,
+            "y": 16.1
+          },
+          "uuid": "291dd667-b53f-4101-9b69-89087274c777"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS0N_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 27.6,
+            "y": 12.9
+          },
+          "uuid": "67e527b1-c50d-47ff-b694-44bf1ba8765a"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS1N_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 32.4,
+            "y": 12.9
+          },
+          "uuid": "15ec3ce2-697d-4a68-8f44-b299662deee7"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQS1N_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 47.4,
+            "y": 16.1
+          },
+          "uuid": "bd011c4e-f7ef-47c0-827a-6d60ef7058ab"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DM1_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 32.4,
+            "y": 3.8
+          },
+          "uuid": "3ca8962b-d9c0-48fa-b163-7f409392747a"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DM1_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 36.65,
+            "y": 13.0
+          },
+          "uuid": "f7422d4f-71ca-49ce-aa10-c88e72305728"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ14_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 31.6,
+            "y": 3.8
+          },
+          "uuid": "db122e67-9a0a-4ed0-bc12-252fff264a93"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ12_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 37.95,
+            "y": 13.3
+          },
+          "uuid": "66b8b933-35aa-4972-b9c5-30928affb3bf"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ12_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 31.6,
+            "y": 5.75
+          },
+          "uuid": "9b320e69-ccd1-4cf2-9d00-233b006c0c0f"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ6_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 28.4,
+            "y": 3.8
+          },
+          "uuid": "a565e466-2d94-439a-b635-f4fa52044d2d"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ6_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 39.1,
+            "y": 13.35
+          },
+          "uuid": "bb915513-84fa-4415-9308-a3043f041214"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ2_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 39.9,
+            "y": 13.35
+          },
+          "uuid": "6c246d2e-85c3-4a14-ae56-ae1fee7ca2e6"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ2_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 26.8,
+            "y": 5.1
+          },
+          "uuid": "84443181-31d0-43d3-8a9a-3d81e859bf17"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CLKN_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 42.5,
+            "y": 13.35
+          },
+          "uuid": "2cbaea33-3346-4204-9592-1dd1d66570c9"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CLKN_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 31.6,
+            "y": 7.699999
+          },
+          "uuid": "2e73e01c-3ebe-4516-a2df-25369402f97e"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CLKN_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 31.6,
+            "y": 10.3
+          },
+          "uuid": "334cb3ff-5cf3-4021-b174-12aa6f1f7eca"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CLKN_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 43.35,
+            "y": 13.5
+          },
+          "uuid": "61a418c3-840a-408a-a1c7-01e721384ded"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A1_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 44.85,
+            "y": 13.5
+          },
+          "uuid": "6154642e-2f67-4566-9650-503d4d84c4cf"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A1_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 26.8,
+            "y": 10.3
+          },
+          "uuid": "7365480a-4f7a-4c8d-8879-f9bf121f7642"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ2_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 46.1,
+            "y": 13.35
+          },
+          "uuid": "0712077c-a820-46ef-b75c-3875fc30db98"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ2_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 26.8,
+            "y": 12.9
+          },
+          "uuid": "ec504dc0-5033-40b1-be72-99bce42b1e94"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ7_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 47.0,
+            "y": 13.35
+          },
+          "uuid": "6fd70686-6635-4fa7-b1b4-f14fd3293816"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ7_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 28.4,
+            "y": 14.85
+          },
+          "uuid": "a003725a-eeb6-4f96-bfee-8b5d28e9ce78"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ12_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 47.85,
+            "y": 13.35
+          },
+          "uuid": "b566056c-5783-4cb5-84db-c8b65c537954"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ12_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 31.6,
+            "y": 12.25
+          },
+          "uuid": "d940b99d-dfd8-4fcb-9e71-8e692010e184"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ14_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 31.6,
+            "y": 14.2
+          },
+          "uuid": "9f49fdaf-89e1-4af2-ab76-1eefc4b3341a"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DM1_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 49.35,
+            "y": 13.0
+          },
+          "uuid": "0233ce1c-4c58-4989-938f-3299b5c0b9af"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DM1_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 32.4,
+            "y": 14.2
+          },
+          "uuid": "6a4b1478-1566-4a45-a6cf-b7352f35f94e"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ10_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 35.7,
+            "y": 14.25
+          },
+          "uuid": "3ef459e2-9db7-4145-acb8-5d2f7ac61dd8"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ10_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 33.2,
+            "y": 5.1
+          },
+          "uuid": "9f6bb881-fffc-4a90-b974-cd8abd69e671"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ11_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 33.2,
+            "y": 5.75
+          },
+          "uuid": "1bdcb438-fd45-480f-a66f-188cbfb746da"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ11_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 36.05,
+            "y": 13.75
+          },
+          "uuid": "89739a91-9827-45f9-bc75-3a5ac27c07cd"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ15_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 37.25,
+            "y": 13.05
+          },
+          "uuid": "2d3b4f85-e890-4c7d-b493-e26bcb5a19e1"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ15_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 31.6,
+            "y": 3.15
+          },
+          "uuid": "c848a81a-227c-462c-81af-c0d3a72310b4"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ13_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 31.6,
+            "y": 5.1
+          },
+          "uuid": "f803a150-df94-4fba-b8c3-28a0a6765a90"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ5_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 36.5,
+            "y": 16.0
+          },
+          "uuid": "343243ff-4254-4254-8f86-cc1a0e9aeaa1"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ5_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 28.4,
+            "y": 5.1
+          },
+          "uuid": "e6a5dbed-c670-47e9-b59d-0f03435ccfeb"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ0_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 38.5,
+            "y": 13.5
+          },
+          "uuid": "d4c5f20b-cf27-4183-8f2e-0eb16146e219"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ0_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 26.8,
+            "y": 3.15
+          },
+          "uuid": "e398de43-dd1f-4ee4-989a-f37dc7a20417"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DM0_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 39.5,
+            "y": 13.85
+          },
+          "uuid": "16e15de3-48a3-4595-9dc8-ee3f5b10897d"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DM0_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 27.6,
+            "y": 3.8
+          },
+          "uuid": "3e227285-5d94-4ca1-80ac-056f7ef306d5"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ1_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 26.8,
+            "y": 3.8
+          },
+          "uuid": "32cd8aa3-c7b4-490c-bd92-6b1ace5f1e00"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A0_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 26.8,
+            "y": 7.05
+          },
+          "uuid": "e2ee3223-07f7-47fc-bd9f-7ec56db5cfd8"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A0_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 40.5,
+            "y": 13.5
+          },
+          "uuid": "e8e760e8-7d0d-46d1-9b51-54267f50433b"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CS0N_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 28.4,
+            "y": 7.05
+          },
+          "uuid": "3a2063fc-47da-489e-a21d-d5f0a4c45bbd"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CS0N_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 41.5,
+            "y": 13.85
+          },
+          "uuid": "ce59aa49-a16f-4d05-8a7a-eda3545d92b4"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CLKP_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 30.8,
+            "y": 7.699999
+          },
+          "uuid": "475b52ed-eae8-4004-b9a9-dd10401aedc3"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CLKP_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 43.0,
+            "y": 13.0
+          },
+          "uuid": "a741c3bd-f47b-47eb-8bee-26fcab7c7a3a"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CLKP_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 43.2,
+            "y": 14.95
+          },
+          "uuid": "45cc55a9-7be5-4f98-8c42-3658a972536a"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CLKP_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 30.8,
+            "y": 10.3
+          },
+          "uuid": "55ea583d-0b7a-41fd-9bae-babd368ab1c4"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CS0N_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 28.4,
+            "y": 10.95
+          },
+          "uuid": "80dc1f40-649a-45be-95b7-6d5afe8ea6b4"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CS0N_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 44.35,
+            "y": 13.15
+          },
+          "uuid": "8b68e721-0140-49da-9c11-92d4ae9cfa09"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A0_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 26.8,
+            "y": 10.95
+          },
+          "uuid": "16b5a003-bd01-4b83-afe1-cb13fbb622eb"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A0_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 43.75,
+            "y": 13.05
+          },
+          "uuid": "c39c2f4f-f580-4924-a467-af1ec37382f6"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ1_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 26.8,
+            "y": 14.2
+          },
+          "uuid": "34c47fed-acae-410b-a697-dfdfbdfb08cc"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ1_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 45.5,
+            "y": 13.5
+          },
+          "uuid": "4e096641-af01-4f0c-9f20-f28a30abf226"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DM0_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 27.6,
+            "y": 14.2
+          },
+          "uuid": "42b6e615-4079-404d-96a8-e6e6508437d0"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DM0_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 46.5,
+            "y": 13.85
+          },
+          "uuid": "ceb2e8c2-0992-4889-ad15-724ca5d74efd"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ0_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 26.8,
+            "y": 14.85
+          },
+          "uuid": "69cc9a27-0501-47e6-a249-e61b17299ba1"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ0_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 48.0,
+            "y": 15.0
+          },
+          "uuid": "dcc7a183-0219-4ddf-9679-59b7e8a608df"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ5_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 47.425,
+            "y": 13.75
+          },
+          "uuid": "7e65b016-9ddb-4ea0-8f11-96c1eea9a79d"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ5_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 28.4,
+            "y": 12.9
+          },
+          "uuid": "8965c486-2c6a-4514-8720-8f056b39cb2e"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ13_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 48.0,
+            "y": 15.65
+          },
+          "uuid": "5b04fb4f-d17f-4cf2-9214-f0c9109154cc"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ13_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 31.6,
+            "y": 12.9
+          },
+          "uuid": "6cf21eec-f4b9-47f7-8f7c-f3a03cf56249"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ15_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 31.6,
+            "y": 14.85
+          },
+          "uuid": "1b797b8b-cf9e-4273-80f5-8486319afdc4"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ15_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 48.25,
+            "y": 12.7
+          },
+          "uuid": "9bec51ff-e8b5-44e3-bf2e-97d28dee2dda"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ11_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 33.2,
+            "y": 12.25
+          },
+          "uuid": "6a70c9c3-8192-4373-983d-2a90bfb08de3"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ11_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 48.75,
+            "y": 13.05
+          },
+          "uuid": "d99820f0-d858-43bd-9b83-d93bbc1794fc"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ10_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 33.2,
+            "y": 12.9
+          },
+          "uuid": "4951f674-df66-4b4b-85ae-af7a1096c2f9"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ10_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 50.0,
+            "y": 14.0
+          },
+          "uuid": "f89b2666-064d-48b3-821d-7c0439b8420c"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ9_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 36.15,
+            "y": 14.65
+          },
+          "uuid": "120b67e2-a8ab-4e0a-825b-89b157bc26a1"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ9_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 33.2,
+            "y": 3.8
+          },
+          "uuid": "6eb3f56a-bff6-4a93-aa70-847213b7e899"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ8_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 33.2,
+            "y": 3.15
+          },
+          "uuid": "1daba8df-5cb6-4ffe-8ac6-2f2b2395b85a"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ8_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 36.05,
+            "y": 15.25
+          },
+          "uuid": "237a2388-a57e-4648-942f-70e2c67dcb47"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ4_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 38.5,
+            "y": 14.65
+          },
+          "uuid": "74dc27ad-fed0-445c-b1d3-9023c046180c"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ4_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 28.4,
+            "y": 5.75
+          },
+          "uuid": "c326dc36-c790-4cb1-be04-918f5ce42317"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ7_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 39.1,
+            "y": 14.8
+          },
+          "uuid": "1a0b7632-efae-4585-b7bc-6398c77f3196"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ7_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 28.4,
+            "y": 3.15
+          },
+          "uuid": "468f9b90-a47f-495a-a9f5-1ed06b7529c8"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ3_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 40.03,
+            "y": 14.646969
+          },
+          "uuid": "5bbc61c5-9bf8-475e-9c74-ffa76a832d7d"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ3_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 26.8,
+            "y": 5.75
+          },
+          "uuid": "74317f14-1783-411f-a21e-62a1a2da173a"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A2_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 41.0,
+            "y": 14.65
+          },
+          "uuid": "66d3bd13-851b-48db-a213-70515d70eec4"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A2_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 31.6,
+            "y": 7.05
+          },
+          "uuid": "72b33027-4e59-41c8-acbf-74712c962c1d"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CKE0_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 28.4,
+            "y": 7.699999
+          },
+          "uuid": "6dd809ab-eff2-41de-9c53-84164f8e5082"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CKE0_A] on F.Cu - B.Cu",
+          "pos": {
+            "x": 42.0,
+            "y": 14.65
+          },
+          "uuid": "aab5640e-50fc-4939-af1d-f4c10358c257"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CKE0_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 28.4,
+            "y": 10.3
+          },
+          "uuid": "273fe446-3ea5-456e-a9f7-64675513c199"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_CKE0_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 44.0,
+            "y": 14.65
+          },
+          "uuid": "6a758a7f-7d5f-4dce-bf57-46643248886b"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A2_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 31.6,
+            "y": 10.95
+          },
+          "uuid": "0deb44db-30a5-4f9e-b57f-a0b4cdb7239d"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_A2_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 45.0,
+            "y": 14.65
+          },
+          "uuid": "ad3dbc77-ef8c-4125-a251-f8758431c5ad"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ3_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 26.8,
+            "y": 12.25
+          },
+          "uuid": "4df0707f-ab36-4828-9858-390a17d6953c"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ3_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 46.0,
+            "y": 14.65
+          },
+          "uuid": "61ed9cf1-e8d8-47e8-8f46-5e08b6ce1cac"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ6_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 46.9,
+            "y": 14.8
+          },
+          "uuid": "d2ffed99-3181-46f9-8d1d-a21ef0e462ac"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ6_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 28.4,
+            "y": 14.2
+          },
+          "uuid": "ebd15138-8aec-41d1-b09e-d1e5ce876f36"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ4_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 47.475,
+            "y": 14.75
+          },
+          "uuid": "6f7f3738-7468-4917-860b-43071e16b0c2"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ4_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 28.4,
+            "y": 12.25
+          },
+          "uuid": "b1c08b49-54db-4267-b902-9c080b700536"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ8_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 33.2,
+            "y": 14.85
+          },
+          "uuid": "7b40aa1e-ae6b-4cf7-b46b-7f80f9886936"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ9_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 49.5,
+            "y": 14.65
+          },
+          "uuid": "418602c2-fff1-458b-bc77-cf2f5d1f2c6f"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [LPDDR4_DQ9_B] on F.Cu - B.Cu",
+          "pos": {
+            "x": 33.2,
+            "y": 14.2
+          },
+          "uuid": "64cd09b4-7c46-4bea-9fc9-bd410da52bff"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    }
+  ]
+}

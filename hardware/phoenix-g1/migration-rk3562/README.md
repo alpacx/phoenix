@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint drive24-y1](experiments/phy-power-parallel/layout-auto-210-74c03e8d.json) adotta 1 chiusure nette. Restano **210 collegamenti aperti su 170 reti**. Replay su copia isolata dal commit b3adf4c9166d, 1000 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/drive24-y1/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint wifi-carichi-y2002](experiments/phy-power-parallel/layout-auto-211-656c0ff0.json) adotta 4 chiusure nette. Restano **211 collegamenti aperti su 171 reti**. Replay su copia isolata dal commit bc1de7a312fb, 999 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/wifi-carichi-y2002/verifica.json).
 
 ## Checkpoint precedente
