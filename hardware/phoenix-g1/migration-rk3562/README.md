@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint wifi-carichi-y2002](experiments/phy-power-parallel/layout-auto-211-656c0ff0.json) adotta 4 chiusure nette. Restano **211 collegamenti aperti su 171 reti**. Replay su copia isolata dal commit bc1de7a312fb, 999 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/wifi-carichi-y2002/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint drive-c1502-y1](experiments/phy-power-parallel/layout-auto-215-381b7b63.json) adotta 4 chiusure nette. Restano **215 collegamenti aperti su 172 reti**. Replay su copia isolata dal commit d174266e31b2, 995 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/drive-c1502-y1/verifica.json).
 
 ## Checkpoint precedente

@@ -1,0 +1,1816 @@
+{
+  "launches": {
+    "35cdfd97-bdac-4dc4-8b94-575f876eed84": {
+      "max_radius_mm": 0.42917186580669525,
+      "via": "d89016e0-cd28-4cad-a0b3-49e43ce20b9a"
+    },
+    "5111f12e-a678-4c73-8c15-6e0bfbd9b468": {
+      "max_radius_mm": 0.42917178516067683,
+      "via": "7340d82d-0837-4241-9762-26f862f03c6f"
+    },
+    "c4817be3-649c-4fc4-a123-2a7c433f8ff2": {
+      "max_radius_mm": 0.4291343713570385,
+      "via": "d89016e0-cd28-4cad-a0b3-49e43ce20b9a"
+    },
+    "f5f7db46-3e2c-4906-aebe-806fe8ce968d": {
+      "max_radius_mm": 0.42917174929624674,
+      "via": "7340d82d-0837-4241-9762-26f862f03c6f"
+    }
+  },
+  "moved_pad_drill_residual_mm": [
+    [
+      "R1501",
+      "1",
+      [
+        1.2200000000000017,
+        [
+          31.8,
+          -30.25
+        ]
+      ]
+    ],
+    [
+      "R1501",
+      "2",
+      [
+        0.19999999999999873,
+        [
+          31.8,
+          -30.25
+        ]
+      ]
+    ],
+    [
+      "R1502",
+      "1",
+      [
+        2.2200000000000055,
+        [
+          31.8,
+          -30.25
+        ]
+      ]
+    ],
+    [
+      "R1502",
+      "2",
+      [
+        1.774341718288761,
+        [
+          31.625,
+          -36.5
+        ]
+      ]
+    ],
+    [
+      "R2004",
+      "1",
+      [
+        0.14562471303942504,
+        [
+          41.25,
+          -32.04
+        ]
+      ]
+    ],
+    [
+      "R2004",
+      "2",
+      [
+        0.2301470446914079,
+        [
+          41.87,
+          -30.5
+        ]
+      ]
+    ],
+    [
+      "C2008",
+      "1",
+      [
+        0.17370174024180063,
+        [
+          39.1,
+          -33.3
+        ]
+      ]
+    ],
+    [
+      "C2008",
+      "2",
+      [
+        0.18475921631348802,
+        [
+          39.8,
+          -33.4
+        ]
+      ]
+    ],
+    [
+      "C2009",
+      "1",
+      [
+        0.1000847396772735,
+        [
+          41.56,
+          -28.72
+        ]
+      ]
+    ],
+    [
+      "C2009",
+      "2",
+      [
+        0.00924929555354298,
+        [
+          42.0,
+          -27.4
+        ]
+      ]
+    ]
+  ],
+  "parent": "381b7b635ea4a2b99a0197a13a8bebfdd2982ed3dd0758993b0ee6837eb22fe8",
+  "planes": {
+    "In1.Cu": {
+      "hits": [
+        [
+          "35cdfd97-bdac-4dc4-8b94-575f876eed84",
+          "WIFI_HOST_WAKE",
+          "In2.Cu",
+          0.0280368225275
+        ],
+        [
+          "f5f7db46-3e2c-4906-aebe-806fe8ce968d",
+          "EXP_I2C_SDA",
+          "In2.Cu",
+          0.005251313552
+        ]
+      ],
+      "loss_mm2": 0.2663927436315
+    },
+    "In4.Cu": {
+      "hits": [
+        [
+          "5111f12e-a678-4c73-8c15-6e0bfbd9b468",
+          "EXP_I2C_SDA",
+          "In3.Cu",
+          0.0074295964555
+        ],
+        [
+          "c4817be3-649c-4fc4-a123-2a7c433f8ff2",
+          "WIFI_HOST_WAKE",
+          "In3.Cu",
+          1.42101e-05
+        ]
+      ],
+      "loss_mm2": 0.2663927456705
+    }
+  },
+  "previous_vias": 481,
+  "returns_worse": {},
+  "tracks": [
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "PMIC_INT_N",
+          "gap_um": 290.1829,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              42.6,
+              -29.6
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 90.1829
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.8343860018001261,
+      "nearest_foreign_drill_residual_um": [
+        165.1829,
+        [
+          42.6,
+          -29.6
+        ],
+        [
+          42.6,
+          -29.6
+        ]
+      ],
+      "net": "WIFI_XTAL_OUT",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "0d96af30-21f5-5297-9a07-bf2524f68206",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 261.395321,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              42.0,
+              -27.4
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 61.395321
+      },
+      "layer": "In2.Cu",
+      "length_mm": 1.097679370308106,
+      "nearest_foreign_drill_residual_um": [
+        161.395321,
+        [
+          42.0,
+          -27.4
+        ],
+        [
+          42.0,
+          -27.4
+        ]
+      ],
+      "net": "WIFI_HOST_WAKE",
+      "outside_ref_mm2": 0.1002867012205,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "35cdfd97-bdac-4dc4-8b94-575f876eed84",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "WIFI_XTAL_OUT",
+          "gap_um": 580.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              42.49,
+              -29.01
+            ],
+            [
+              42.49,
+              -28.73
+            ],
+            [
+              42.15,
+              -28.73
+            ],
+            [
+              42.15,
+              -29.01
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 380.0
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.6020797289396147,
+      "nearest_foreign_drill_residual_um": [
+        630.886748,
+        [
+          43.138,
+          -27.18
+        ],
+        [
+          43.138,
+          -27.18
+        ]
+      ],
+      "net": "GND",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "45c9269f-21ad-5e4e-9795-83b2ffe83028",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 510.823803,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              41.87,
+              -30.5
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 310.823803
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.53,
+      "nearest_foreign_drill_residual_um": [
+        410.823803,
+        [
+          41.87,
+          -30.5
+        ],
+        [
+          41.87,
+          -30.5
+        ]
+      ],
+      "net": "WIFI_XTAL_OUT",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "472c12a7-f3e4-5e7f-9dcf-9e36a49ea3e8",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "WIFI_HOST_WAKE",
+          "gap_um": 316.692011,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              39.8,
+              -33.4
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 116.692011
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.8820430828479979,
+      "nearest_foreign_drill_residual_um": [
+        191.692011,
+        [
+          39.8,
+          -33.4
+        ],
+        [
+          39.8,
+          -33.4
+        ]
+      ],
+      "net": "GND",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "4908cdce-c639-510c-8808-95e606d68f79",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 358.023746,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              40.02,
+              -31.85
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 158.023746
+      },
+      "layer": "In3.Cu",
+      "length_mm": 2.8367763394388357,
+      "nearest_foreign_drill_residual_um": [
+        258.023746,
+        [
+          40.02,
+          -31.85
+        ],
+        [
+          40.02,
+          -31.85
+        ]
+      ],
+      "net": "EXP_I2C_SDA",
+      "outside_ref_mm2": 0.100268583597,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "5111f12e-a678-4c73-8c15-6e0bfbd9b468",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 213.198643,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              40.02,
+              -31.85
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 13.198643
+      },
+      "layer": "In3.Cu",
+      "length_mm": 1.4000357138301864,
+      "nearest_foreign_drill_residual_um": [
+        113.198643,
+        [
+          40.02,
+          -31.85
+        ],
+        [
+          40.02,
+          -31.85
+        ]
+      ],
+      "net": "EXP_I2C_SDA",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "5a4ce83b-b767-40ca-b61e-3585afa100b7",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "EXP_I2C_SDA",
+          "gap_um": 592.060521,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              41.56,
+              -28.72
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 392.060521
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.65,
+      "nearest_foreign_drill_residual_um": [
+        467.060521,
+        [
+          41.56,
+          -28.72
+        ],
+        [
+          41.56,
+          -28.72
+        ]
+      ],
+      "net": "WIFI_XTAL_OUT",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "740e57a7-dcfc-5494-92d6-c53cd7657ad6",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 215.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              29.59,
+              -34.42
+            ],
+            [
+              29.87,
+              -34.42
+            ],
+            [
+              29.87,
+              -34.08
+            ],
+            [
+              29.59,
+              -34.08
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 15.0
+      },
+      "layer": "F.Cu",
+      "length_mm": 1.5990153220028882,
+      "nearest_foreign_drill_residual_um": [
+        1105.622932,
+        [
+          28.77,
+          -34.8
+        ],
+        [
+          28.77,
+          -34.8
+        ]
+      ],
+      "net": "LCD_CS_N",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "74422296-b098-4132-b592-f14877ae38b6",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "PMIC_INT_N",
+          "gap_um": 375.0,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              42.2,
+              -33.2
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 175.0
+      },
+      "layer": "In3.Cu",
+      "length_mm": 0.9484724561103501,
+      "nearest_foreign_drill_residual_um": [
+        250.0,
+        [
+          42.2,
+          -33.2
+        ],
+        [
+          42.2,
+          -33.2
+        ]
+      ],
+      "net": "EXP_I2C_SDA",
+      "outside_ref_mm2": 0.1002563178475,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "74a40448-9e64-48b5-8963-4b62e301e3ea",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "EXP_I2C_SDA",
+          "gap_um": 551.812409,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              41.56,
+              -28.72
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 351.812409
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.6363961030678928,
+      "nearest_foreign_drill_residual_um": [
+        426.812409,
+        [
+          41.56,
+          -28.72
+        ],
+        [
+          41.56,
+          -28.72
+        ]
+      ],
+      "net": "WIFI_XTAL_OUT",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "83fa13f2-bb1b-54d4-9679-43b891c72a51",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 270.0,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              41.87,
+              -30.5
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 70.0
+      },
+      "layer": "F.Cu",
+      "length_mm": 1.15,
+      "nearest_foreign_drill_residual_um": [
+        170.0,
+        [
+          41.87,
+          -30.5
+        ],
+        [
+          41.87,
+          -30.5
+        ]
+      ],
+      "net": "WIFI_XTAL_OUT",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "8df1369c-b03e-5b6c-a01b-9a61c83c4f44",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 377.084143,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              37.52,
+              -31.95
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 177.084143
+      },
+      "layer": "F.Cu",
+      "length_mm": 1.8553975315279472,
+      "nearest_foreign_drill_residual_um": [
+        277.084143,
+        [
+          37.52,
+          -31.95
+        ],
+        [
+          37.52,
+          -31.95
+        ]
+      ],
+      "net": "WIFI_XIN",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "90b61dd9-74c1-53d3-ba98-005fdbc427e4",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "PMIC_INT_N",
+          "gap_um": 470.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              42.74,
+              -29.78
+            ],
+            [
+              42.74,
+              -32.92
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 270.0
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.22,
+      "nearest_foreign_drill_residual_um": [
+        377.268488,
+        [
+          41.25,
+          -32.04
+        ],
+        [
+          41.25,
+          -32.04
+        ]
+      ],
+      "net": "WIFI_XTAL_OUT",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "93130c96-02f3-51f3-a3d7-e2cca4fa94d7",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "LCD_CS_N",
+          "gap_um": 460.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              31.29,
+              -33.125
+            ],
+            [
+              31.29,
+              -31.875
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 260.0
+      },
+      "layer": "F.Cu",
+      "length_mm": 1.0,
+      "nearest_foreign_drill_residual_um": [
+        1396.104006,
+        [
+          31.8,
+          -30.25
+        ],
+        [
+          31.8,
+          -30.25
+        ]
+      ],
+      "net": "XOUT24M",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "987c541e-0bd8-5f7a-afb5-c04825d41c17",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 309.146276,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              45.8,
+              -33.2
+            ],
+            [
+              38.02,
+              -34.4
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 109.146276
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.26,
+      "nearest_foreign_drill_residual_um": [
+        250.0,
+        [
+          41.5,
+          -33.2
+        ],
+        [
+          41.5,
+          -33.2
+        ]
+      ],
+      "net": "PMIC_INT_N",
+      "outside_ref_mm2": 0.08342103972,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "9b93ec78-8eb2-5ead-90ed-164822d78119",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "XOUT24M",
+          "gap_um": 246.689734,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              32.135,
+              -32.225
+            ],
+            [
+              32.135,
+              -31.955000000000002
+            ],
+            [
+              31.765,
+              -31.955000000000002
+            ],
+            [
+              31.765,
+              -32.225
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 46.689734
+      },
+      "layer": "F.Cu",
+      "length_mm": 1.4940214188558343,
+      "nearest_foreign_drill_residual_um": [
+        927.657625,
+        [
+          31.8,
+          -30.25
+        ],
+        [
+          31.8,
+          -30.25
+        ]
+      ],
+      "net": "LCD_CS_N",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "9f455652-395a-4609-8ae3-97855e1a7a88",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "EXP_I2C_SCL",
+          "gap_um": 235.357029,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              43.3,
+              -32.9
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 35.357029
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.39597979746446665,
+      "nearest_foreign_drill_residual_um": [
+        110.357029,
+        [
+          43.3,
+          -32.9
+        ],
+        [
+          43.3,
+          -32.9
+        ]
+      ],
+      "net": "PMIC_INT_N",
+      "outside_ref_mm2": 0.0548697859175,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "baf7ce93-7c6c-5d58-b7b8-094f55fe84e0",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "PMIC_INT_N",
+          "gap_um": 328.069675,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              42.6,
+              -29.6
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 128.069675
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.14,
+      "nearest_foreign_drill_residual_um": [
+        203.069675,
+        [
+          42.6,
+          -29.6
+        ],
+        [
+          42.6,
+          -29.6
+        ]
+      ],
+      "net": "WIFI_XTAL_OUT",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "bdc53410-2e40-5270-82ce-6c624cb4361e",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 250.538239,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              41.87,
+              -30.5
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 50.538239
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.9192388155425119,
+      "nearest_foreign_drill_residual_um": [
+        150.538239,
+        [
+          41.87,
+          -30.5
+        ],
+        [
+          41.87,
+          -30.5
+        ]
+      ],
+      "net": "WIFI_XTAL_OUT",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "bdf2b3f3-ba9e-587d-96eb-e8146894f420",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 224.57755,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              40.02,
+              -31.85
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 24.57755
+      },
+      "layer": "In3.Cu",
+      "length_mm": 3.9274546464599687,
+      "nearest_foreign_drill_residual_um": [
+        124.57755,
+        [
+          40.02,
+          -31.85
+        ],
+        [
+          40.02,
+          -31.85
+        ]
+      ],
+      "net": "WIFI_HOST_WAKE",
+      "outside_ref_mm2": 0.100261754814,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "c4817be3-649c-4fc4-a123-2a7c433f8ff2",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "WIFI_XTAL_OUT",
+          "gap_um": 360.166644,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              42.49,
+              -29.01
+            ],
+            [
+              42.49,
+              -28.73
+            ],
+            [
+              42.15,
+              -28.73
+            ],
+            [
+              42.15,
+              -29.01
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 160.166644
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.22803508501982758,
+      "nearest_foreign_drill_residual_um": [
+        629.291813,
+        [
+          41.87,
+          -30.5
+        ],
+        [
+          41.87,
+          -30.5
+        ]
+      ],
+      "net": "PMIC_INT_N",
+      "outside_ref_mm2": 0.077028152946,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "cecd4947-e54d-5dfd-a383-92a56b2b1cdc",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "XOUT24M",
+          "gap_um": 240.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              32.135,
+              -32.225
+            ],
+            [
+              32.135,
+              -31.955000000000002
+            ],
+            [
+              31.765,
+              -31.955000000000002
+            ],
+            [
+              31.765,
+              -32.225
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 40.0
+      },
+      "layer": "F.Cu",
+      "length_mm": 1.25,
+      "nearest_foreign_drill_residual_um": [
+        1253.151491,
+        [
+          31.8,
+          -30.25
+        ],
+        [
+          31.8,
+          -30.25
+        ]
+      ],
+      "net": "LCD_CS_N",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "e7c9882c-097a-41a9-ab9c-6d8c151802ac",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "EXP_I2C_SCL",
+          "gap_um": 235.0,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              43.3,
+              -32.9
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 35.0
+      },
+      "layer": "F.Cu",
+      "length_mm": 3.14,
+      "nearest_foreign_drill_residual_um": [
+        110.0,
+        [
+          43.3,
+          -32.9
+        ],
+        [
+          43.3,
+          -32.9
+        ]
+      ],
+      "net": "PMIC_INT_N",
+      "outside_ref_mm2": 0.059387569293,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "ee818762-5ad7-509c-bbec-2c699373f1bf",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 536.817481,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              32.8,
+              -35.0
+            ],
+            [
+              33.4,
+              -34.8
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 336.817481
+      },
+      "layer": "F.Cu",
+      "length_mm": 1.2200409829181968,
+      "nearest_foreign_drill_residual_um": [
+        1961.996061,
+        [
+          31.625,
+          -36.5
+        ],
+        [
+          31.625,
+          -36.5
+        ]
+      ],
+      "net": "XIN24M",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "eea8c377-dcfd-59d1-9aa5-4626321e7254",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 270.645773,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              43.15,
+              -28.5
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 70.645773
+      },
+      "layer": "In2.Cu",
+      "length_mm": 1.7088007490635062,
+      "nearest_foreign_drill_residual_um": [
+        170.645773,
+        [
+          43.15,
+          -28.5
+        ],
+        [
+          43.15,
+          -28.5
+        ]
+      ],
+      "net": "EXP_I2C_SDA",
+      "outside_ref_mm2": 0.100283016566,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "f5f7db46-3e2c-4906-aebe-806fe8ce968d",
+      "width_mm": 0.2
+    }
+  ],
+  "trial": "656c0ff0e73f6a5eb3c0e4ec87220a57fe09ef3a36b209a25346f38b118b5b26",
+  "vias": [
+    {
+      "annulus": {
+        "B.Cu": {
+          "gap": {
+            "foreign_net": "+3V3_PMU",
+            "gap_um": 292.039845,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                43.6,
+                -36.5
+              ],
+              [
+                39.4,
+                -32.2
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 92.039845
+        },
+        "F.Cu": {
+          "gap": {
+            "foreign_net": "PMIC_INT_N",
+            "gap_um": 295.243866,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                42.2,
+                -33.2
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 95.243866
+        },
+        "In2.Cu": {
+          "gap": {
+            "foreign_net": "EXP_I2C_SDA",
+            "gap_um": 226.38485,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                41.8,
+                -37.9
+              ],
+              [
+                41.5,
+                -33.2
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 26.38485
+        },
+        "In3.Cu": {
+          "gap": {
+            "foreign_net": "+5V_MAIN",
+            "gap_um": 230.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                20.1,
+                -35.3
+              ],
+              [
+                48.35,
+                -35.3
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 30.0
+        }
+      },
+      "drill_mm": 0.3,
+      "hole_spacing_residual_um": 320.243866,
+      "hole_to_foreign": {
+        "B.Cu": {
+          "foreign_net": "+3V3_PMU",
+          "gap_um": 442.039845,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              43.6,
+              -36.5
+            ],
+            [
+              39.4,
+              -32.2
+            ]
+          ]
+        },
+        "F.Cu": {
+          "foreign_net": "PMIC_INT_N",
+          "gap_um": 445.243866,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              42.2,
+              -33.2
+            ]
+          ]
+        },
+        "In2.Cu": {
+          "foreign_net": "EXP_I2C_SDA",
+          "gap_um": 376.38485,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              41.8,
+              -37.9
+            ],
+            [
+              41.5,
+              -33.2
+            ]
+          ]
+        },
+        "In3.Cu": {
+          "foreign_net": "+5V_MAIN",
+          "gap_um": 380.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              20.1,
+              -35.3
+            ],
+            [
+              48.35,
+              -35.3
+            ]
+          ]
+        }
+      },
+      "land_residual_gap_required": [
+        930.0,
+        1180.0,
+        250,
+        "WIFI_XOUT",
+        "F.Cu"
+      ],
+      "nearest_common_ground": null,
+      "net": "GND",
+      "site": [
+        42.18,
+        34.02
+      ],
+      "uuid": "82489833-6438-5a42-9aa2-aaa9986efdef"
+    },
+    {
+      "annulus": {
+        "B.Cu": {
+          "gap": {
+            "foreign_net": "VCCA1V8_PMU",
+            "gap_um": 439.659025,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                41.12,
+                -30.83
+              ],
+              [
+                40.839999999999996,
+                -30.83
+              ],
+              [
+                40.839999999999996,
+                -31.17
+              ],
+              [
+                41.12,
+                -31.17
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 239.659025
+        },
+        "F.Cu": {
+          "gap": {
+            "foreign_net": "WIFI_XOUT",
+            "gap_um": 245.624713,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                42.255,
+                -32.555
+              ],
+              [
+                42.255,
+                -32.285000000000004
+              ],
+              [
+                41.885,
+                -32.285000000000004
+              ],
+              [
+                41.885,
+                -32.555
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 45.624713
+        },
+        "In2.Cu": {
+          "gap": {
+            "foreign_net": "RESET_N",
+            "gap_um": 510.0,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                48.38,
+                -31.37
+              ],
+              [
+                41.6,
+                -31.2
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 310.0
+        },
+        "In3.Cu": {
+          "gap": {
+            "foreign_net": "EXP_I2C_SDA",
+            "gap_um": 215.412872,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                40.64,
+                -32.8
+              ],
+              [
+                40.63,
+                -31.4
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 15.412872
+        }
+      },
+      "drill_mm": 0.3,
+      "hole_spacing_residual_um": 686.633895,
+      "hole_to_foreign": {
+        "B.Cu": {
+          "foreign_net": "VCCA1V8_PMU",
+          "gap_um": 589.659025,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              41.12,
+              -30.83
+            ],
+            [
+              40.839999999999996,
+              -30.83
+            ],
+            [
+              40.839999999999996,
+              -31.17
+            ],
+            [
+              41.12,
+              -31.17
+            ]
+          ]
+        },
+        "F.Cu": {
+          "foreign_net": "WIFI_XOUT",
+          "gap_um": 395.624713,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              42.255,
+              -32.555
+            ],
+            [
+              42.255,
+              -32.285000000000004
+            ],
+            [
+              41.885,
+              -32.285000000000004
+            ],
+            [
+              41.885,
+              -32.555
+            ]
+          ]
+        },
+        "In2.Cu": {
+          "foreign_net": "RESET_N",
+          "gap_um": 660.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              48.38,
+              -31.37
+            ],
+            [
+              41.6,
+              -31.2
+            ]
+          ]
+        },
+        "In3.Cu": {
+          "foreign_net": "EXP_I2C_SDA",
+          "gap_um": 365.412872,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              40.64,
+              -32.8
+            ],
+            [
+              40.63,
+              -31.4
+            ]
+          ]
+        }
+      },
+      "land_residual_gap_required": [
+        145.624713,
+        395.624713,
+        250,
+        "WIFI_XOUT",
+        "F.Cu"
+      ],
+      "nearest_common_ground": null,
+      "net": "GND",
+      "site": [
+        41.25,
+        32.04
+      ],
+      "uuid": "d0b7e3bb-a43f-4513-a86c-b002c80e36d3"
+    },
+    {
+      "annulus": {
+        "B.Cu": {
+          "gap": {
+            "foreign_net": "WIFI_HOST_WAKE",
+            "gap_um": 295.184541,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                41.08,
+                -28.15
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 95.184541
+        },
+        "F.Cu": {
+          "gap": {
+            "foreign_net": "WIFI_XTAL_OUT",
+            "gap_um": 225.08474,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                42.49,
+                -29.01
+              ],
+              [
+                42.49,
+                -28.73
+              ],
+              [
+                42.15,
+                -28.73
+              ],
+              [
+                42.15,
+                -29.01
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 25.08474
+        },
+        "In2.Cu": {
+          "gap": {
+            "foreign_net": "WIFI_HOST_WAKE",
+            "gap_um": 295.184541,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                41.08,
+                -28.15
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 95.184541
+        },
+        "In3.Cu": {
+          "gap": {
+            "foreign_net": "WIFI_HOST_WAKE",
+            "gap_um": 295.184541,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                41.08,
+                -28.15
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 95.184541
+        }
+      },
+      "drill_mm": 0.2,
+      "hole_spacing_residual_um": 295.184541,
+      "hole_to_foreign": {
+        "B.Cu": {
+          "foreign_net": "WIFI_HOST_WAKE",
+          "gap_um": 420.184541,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              41.08,
+              -28.15
+            ]
+          ]
+        },
+        "F.Cu": {
+          "foreign_net": "WIFI_XTAL_OUT",
+          "gap_um": 350.08474,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              42.49,
+              -29.01
+            ],
+            [
+              42.49,
+              -28.73
+            ],
+            [
+              42.15,
+              -28.73
+            ],
+            [
+              42.15,
+              -29.01
+            ]
+          ]
+        },
+        "In2.Cu": {
+          "foreign_net": "WIFI_HOST_WAKE",
+          "gap_um": 420.184541,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              41.08,
+              -28.15
+            ]
+          ]
+        },
+        "In3.Cu": {
+          "foreign_net": "WIFI_HOST_WAKE",
+          "gap_um": 420.184541,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              41.08,
+              -28.15
+            ]
+          ]
+        }
+      },
+      "land_residual_gap_required": [
+        100.08474,
+        350.08474,
+        250,
+        "WIFI_XTAL_OUT",
+        "F.Cu"
+      ],
+      "nearest_common_ground": [
+        1.3914021704740864,
+        "e5fb3420-b7eb-42e3-83c9-0db0633e3190"
+      ],
+      "net": "EXP_I2C_SDA",
+      "site": [
+        41.56,
+        28.72
+      ],
+      "uuid": "7340d82d-0837-4241-9762-26f862f03c6f"
+    },
+    {
+      "annulus": {
+        "B.Cu": {
+          "gap": {
+            "foreign_net": "EXP_I2C_SDA",
+            "gap_um": 295.184541,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                41.56,
+                -28.72
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 95.184541
+        },
+        "F.Cu": {
+          "gap": {
+            "foreign_net": "WIFI_XTAL_OUT",
+            "gap_um": 263.262225,
+            "kind": "SMDPad",
+            "vertices_gerber_mm": [
+              [
+                39.4,
+                -29.75
+              ],
+              [
+                40.800000000000004,
+                -29.75
+              ],
+              [
+                40.800000000000004,
+                -28.549999999999997
+              ],
+              [
+                39.4,
+                -28.549999999999997
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 63.262225
+        },
+        "In2.Cu": {
+          "gap": {
+            "foreign_net": "EXP_I2C_SDA",
+            "gap_um": 295.184541,
+            "kind": "ViaPad",
+            "vertices_gerber_mm": [
+              [
+                41.56,
+                -28.72
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 95.184541
+        },
+        "In3.Cu": {
+          "gap": {
+            "foreign_net": "PMIC_SDA",
+            "gap_um": 221.717477,
+            "kind": "track",
+            "vertices_gerber_mm": [
+              [
+                41.5,
+                -27.8
+              ],
+              [
+                46.4,
+                -32.4
+              ]
+            ]
+          },
+          "required_um": 200.0,
+          "residual_um": 21.717477
+        }
+      },
+      "drill_mm": 0.2,
+      "hole_spacing_residual_um": 295.184541,
+      "hole_to_foreign": {
+        "B.Cu": {
+          "foreign_net": "EXP_I2C_SDA",
+          "gap_um": 420.184541,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              41.56,
+              -28.72
+            ]
+          ]
+        },
+        "F.Cu": {
+          "foreign_net": "WIFI_XTAL_OUT",
+          "gap_um": 388.262225,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              39.4,
+              -29.75
+            ],
+            [
+              40.800000000000004,
+              -29.75
+            ],
+            [
+              40.800000000000004,
+              -28.549999999999997
+            ],
+            [
+              39.4,
+              -28.549999999999997
+            ]
+          ]
+        },
+        "In2.Cu": {
+          "foreign_net": "EXP_I2C_SDA",
+          "gap_um": 420.184541,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              41.56,
+              -28.72
+            ]
+          ]
+        },
+        "In3.Cu": {
+          "foreign_net": "PMIC_SDA",
+          "gap_um": 346.717477,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              41.5,
+              -27.8
+            ],
+            [
+              46.4,
+              -32.4
+            ]
+          ]
+        }
+      },
+      "land_residual_gap_required": [
+        138.262225,
+        388.262225,
+        250,
+        "WIFI_XTAL_OUT",
+        "F.Cu"
+      ],
+      "nearest_common_ground": [
+        1.1869709347747328,
+        "e5fb3420-b7eb-42e3-83c9-0db0633e3190"
+      ],
+      "net": "WIFI_HOST_WAKE",
+      "site": [
+        41.08,
+        28.15
+      ],
+      "uuid": "d89016e0-cd28-4cad-a0b3-49e43ce20b9a"
+    }
+  ]
+}
