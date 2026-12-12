@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint sdio-cmd-u25](experiments/phy-power-parallel/layout-auto-187-5bd0bb31.json) adotta 1 chiusure nette. Restano **187 collegamenti aperti su 163 reti**. Replay su copia isolata dal commit f3494634b603, 1023 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/sdio-cmd-u25/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint sdio-d1-v25](experiments/phy-power-parallel/layout-auto-188-df0f4763.json) adotta 1 chiusure nette. Restano **188 collegamenti aperti su 164 reti**. Replay su copia isolata dal commit b30bed38b900, 1022 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/sdio-d1-v25/verifica.json).
 
 ## Checkpoint precedente

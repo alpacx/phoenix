@@ -1,0 +1,14 @@
+# WIFI_CMD da T27 al modulo
+
+Da `layout-auto-188-df0f4763.json` in `f3494634b603`, SHA-256 manifest `aa2d1ec9fdcb0a50793558029bd487c0f87fbc6fb888d441bcc3f9171b56070d` e PCB `df0f47633171020c18254d2c3f93a3ab40a6f8db94f2ee3b8aa7169ff44fa298`. Candidato `5bd0bb31164b09a69b2dfcee3a475210c496ff263896268d43d26f31062c13cc`.
+
+**187 aperture su 163 reti.** U1.T27 raggiunge U25.16 sul fronte, In3 e retro. Due PTH 450/200 µm e un ramo verso R2014 sul retro. Totale planare CMD con derivazione 16,789 mm. La terza PTH nuova alimenta il pull-up da In2. Su In3 WIFI_VBAT mantiene 1 mm e cresce di 0,143 mm. Il doppietto 600/300 µm del PHY passa a est liberando U25.16 e il pad di C515.1. Riposati anche C1612, C517 e R524. Solo anelli connessi su due PTH esistenti di D1 e LPO. Fissi gli integrati, le interfacce e le riserve.
+
+## Riscontri
+
+- Ricarica e refill, unica fusione dichiarata. 1.022 coppie pregresse più una, 131 controlli locali e 195 di banco, 1.349 in totale. Le 42 coppie mirate passano anche sul padre. Quattro prove USB sul combinato. Restano tutte le 121 firme ereditate per tipo, gravità, UUID e XY senza differenze. Progetto, regole e librerie invariati.
+- 301 masse comuni a In1 e In4. Nessuna delle 488 vie non GND pregresse si allontana dal ritorno più vicino. Sul PHY le distanze scendono da 2,183 e 1,831 a 1,929 e 1,375 mm. Su CMD sono 0,795 e **2,594 mm**. Sul pull-up 1,004 mm. Un contorno per piano. Saldi −0,340 e −0,426 mm². CMD sempre riferito salvo antipad propri. Per il doppietto di potenza si controllano la sola apertura delle due PTH per UUID e l'ingombro, con 2 nm per gli arrotondamenti. Su SDA il residuo numerico di 0,000666 µm² sparisce entro 1 nm, con guadagno netto di 1.967 µm².
+- Sui tratti già sopra VDD_CPU o +3V3_SYS diminuisce l'area senza massa. In mm² passa da 0,2420 a 0,2375 sul raccordo GND del convertitore, da 0,3725 a 0,3698 sul ritorno di C1612 e da 0,7543 a 0,6643 sulla sua alimentazione.
+- 17 prove di sezione per erosione. Raggi 99 µm su CMD, 124 sul pull-up, 174 su VDD_LOGIC, 499 su VBAT, 524 sulle dorsali PHY e 299 sul collegamento della seconda via. Residui minimi Gerber X2 ed Excellon in µm oltre le regole applicabili. **GND 0,521**, **VBAT 1,249**, CMD 19,262, piste–foro 6,546, piazzole 10,634, anelli 3,322, fra fori 12,250. Sulle PTH modificate 25 µm oltre la guardia di 100 µm da pad della stessa rete. Cortili separati di almeno 10 µm.
+
+Dalla root con TMPDIR impostata e il commit storico nel registro eseguire `bash hardware/phoenix-g1/migration-rk3562/review/board-continuity/replay-sdio-cmd-u25.sh`. Dettagli per UUID in `margini.json`, Y invertita su Gerber ed Excellon. Da migliorare il ritorno lato modulo e i residui GND e VBAT. Restano da qualificare tempi del bus, rumore, SI/PI, impedenze, maschere e tolleranze CAM. Il controllo CAD non abilita la produzione.
