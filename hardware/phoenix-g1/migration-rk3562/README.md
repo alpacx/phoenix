@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint drive-c1502-y1](experiments/phy-power-parallel/layout-auto-215-381b7b63.json) adotta 4 chiusure nette. Restano **215 collegamenti aperti su 172 reti**. Replay su copia isolata dal commit d174266e31b2, 995 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/drive-c1502-y1/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint logic-c1609-ovest](experiments/phy-power-parallel/layout-auto-219-aa4bbf24.json) adotta 1 chiusure nette. Restano **219 collegamenti aperti su 172 reti**. Replay su copia isolata dal commit 09f18b446ee5, 991 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/logic-c1609-ovest/verifica.json).
 
 ## Checkpoint precedente
