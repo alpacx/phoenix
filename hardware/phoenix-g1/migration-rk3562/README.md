@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint io-m4-c1638](experiments/phy-power-parallel/layout-auto-241-69c748aa.json) adotta 2 chiusure nette. Restano **241 collegamenti aperti su 174 reti**. Replay su copia isolata dal commit 792988481a12, 969 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/io-m4-c1638/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint usb-avdd-1m15](experiments/phy-power-parallel/layout-auto-243-81e39862.json) adotta 1 chiusure nette. Restano **243 collegamenti aperti su 175 reti**. Replay su copia isolata dal commit a57185a9f8e3, 967 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/usb-avdd-1m15/verifica.json).
 
 ## Checkpoint precedente

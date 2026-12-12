@@ -1,0 +1,519 @@
+{
+  "annulus": {
+    "B.Cu": {
+      "gap": {
+        "foreign_net": "VDD_NPU",
+        "gap_um": 207.839431,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            39.28,
+            -21.73
+          ],
+          [
+            39.3,
+            -20.92
+          ]
+        ]
+      },
+      "required_um": 200.0,
+      "residual_um": 7.839431
+    },
+    "F.Cu": {
+      "gap": {
+        "foreign_net": "GND",
+        "gap_um": 205.0,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            40.57,
+            -21.4
+          ],
+          [
+            40.57,
+            -21.73
+          ]
+        ]
+      },
+      "required_um": 200.0,
+      "residual_um": 5.0
+    },
+    "In2.Cu": {
+      "gap": {
+        "foreign_net": "VDD_NPU",
+        "gap_um": 251.483908,
+        "kind": "track",
+        "vertices_gerber_mm": [
+          [
+            40.0,
+            -19.84
+          ],
+          [
+            39.12,
+            -21.56
+          ]
+        ]
+      },
+      "required_um": 200.0,
+      "residual_um": 51.483908
+    }
+  },
+  "board": "69c748aabf9c0e6bfd7a638d55d09b5b458fcbfae610affe06de90f927085792",
+  "c1621_return_mm": 0.5434208774053496,
+  "cap_courtyard": [
+    0.3400000000000034,
+    "C1601"
+  ],
+  "cap_residual_gap_required": [
+    27.5,
+    127.5,
+    100,
+    "2",
+    "7330d828-6d1f-49da-8ccf-ec7b998ead77"
+  ],
+  "changed_length": {
+    "+3V3_IO": {
+      "drawn_mm": 3.50911,
+      "replaced_mm": 0
+    },
+    "GND": {
+      "drawn_mm": 1.15145,
+      "replaced_mm": 2.453848
+    },
+    "VDD_NPU": {
+      "drawn_mm": 2.79368,
+      "replaced_mm": 2.479401
+    }
+  },
+  "drill_mm": 0.2,
+  "hole_to_foreign": {
+    "B.Cu": {
+      "foreign_net": "VDD_NPU",
+      "gap_um": 332.839431,
+      "kind": "track",
+      "vertices_gerber_mm": [
+        [
+          39.28,
+          -21.73
+        ],
+        [
+          39.3,
+          -20.92
+        ]
+      ]
+    },
+    "F.Cu": {
+      "foreign_net": "GND",
+      "gap_um": 330.0,
+      "kind": "track",
+      "vertices_gerber_mm": [
+        [
+          40.57,
+          -21.4
+        ],
+        [
+          40.57,
+          -21.73
+        ]
+      ]
+    },
+    "In2.Cu": {
+      "foreign_net": "VDD_NPU",
+      "gap_um": 376.483908,
+      "kind": "track",
+      "vertices_gerber_mm": [
+        [
+          40.0,
+          -19.84
+        ],
+        [
+          39.12,
+          -21.56
+        ]
+      ]
+    },
+    "In3.Cu": {
+      "foreign_net": "GND",
+      "gap_um": 753.775347,
+      "kind": "ViaPad",
+      "vertices_gerber_mm": [
+        [
+          40.7,
+          -20.9375
+        ]
+      ]
+    }
+  },
+  "land_residual_gap_required": {
+    "B.Cu": [
+      590.0,
+      840.0,
+      250,
+      "VDD_NPU",
+      [
+        39.82,
+        -20.4
+      ]
+    ],
+    "F.Cu": [
+      6.058907,
+      106.058907,
+      100,
+      "+3V3_IO",
+      [
+        39.75,
+        -21.95
+      ]
+    ]
+  },
+  "nearby_ground_via": [
+    1.0787753473267738,
+    "7330d828-6d1f-49da-8ccf-ec7b998ead77"
+  ],
+  "parent": "81e3986296716116bd27cf0cfffd1bd7299c278ff483a848cfc9dda9f3e00ca9",
+  "planes": {
+    "In1.Cu": {
+      "hits": [
+        [
+          "01c78ce8-4d7e-4a53-811c-91e9fdd791e4",
+          "+3V3_IO",
+          "F.Cu",
+          0.0277821358765
+        ],
+        [
+          "0fe47e51-4e23-539e-9508-4801051f68a7",
+          "+3V3_IO",
+          "In2.Cu",
+          0.137475291084
+        ],
+        [
+          "acbd702e-e735-42e1-8e09-88b98f7e2f6f",
+          "+3V3_IO",
+          "F.Cu",
+          0.0166039150185
+        ],
+        [
+          "b0d1d5a8-7f00-4705-86b0-ea9e58a079a4",
+          "+3V3_IO",
+          "F.Cu",
+          0.27007489035
+        ],
+        [
+          "f81d7c9f-4d69-5d9f-8f7c-f8ba1c527ff4",
+          "+3V3_IO",
+          "F.Cu",
+          0.0850575344345
+        ]
+      ],
+      "loss_mm2": 0.3881650703885
+    },
+    "In4.Cu": {
+      "hits": [
+        [
+          "1c352d09-5e2f-5e02-945c-ab1f4c9ca499",
+          "+3V3_IO",
+          "B.Cu",
+          0.0850634159715
+        ]
+      ],
+      "loss_mm2": 0.3881650703885
+    }
+  },
+  "site": [
+    39.89,
+    21.65
+  ],
+  "tracks": [
+    {
+      "copper": {
+        "gap": {
+          "foreign_net": "VDD_NPU",
+          "gap_um": 326.483908,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              40.0,
+              -19.84
+            ],
+            [
+              39.12,
+              -21.56
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 126.483908
+      },
+      "foreign_hole_gap_um": 768.696,
+      "layer": "In2.Cu",
+      "length_mm": 1.821806591012339,
+      "nearest_hole": "de19a521-8185-4090-888f-d945175aab42",
+      "net": "+3V3_IO",
+      "outside_reference_mm2": 0.137475291084,
+      "uuid": "0fe47e51-4e23-539e-9508-4801051f68a7",
+      "width_mm": 0.3
+    },
+    {
+      "copper": {
+        "gap": {
+          "foreign_net": "VDD_NPU",
+          "gap_um": 290.347783,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              39.325,
+              -23.175
+            ],
+            [
+              39.375,
+              -22.2
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 90.347783
+      },
+      "foreign_hole_gap_um": 706.862,
+      "layer": "B.Cu",
+      "length_mm": 1.356244815658294,
+      "nearest_hole": "381a86f3-3710-4bf3-ac48-da008eef5955",
+      "net": "+3V3_IO",
+      "outside_reference_mm2": 0.0850634159715,
+      "uuid": "1c352d09-5e2f-5e02-945c-ab1f4c9ca499",
+      "width_mm": 0.2
+    },
+    {
+      "copper": {
+        "gap": {
+          "foreign_net": "+3V3_IO",
+          "gap_um": 205.0,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              39.89,
+              -21.65
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 5.0
+      },
+      "foreign_hole_gap_um": 330.0,
+      "layer": "F.Cu",
+      "length_mm": 0.33,
+      "nearest_hole": "752ec0d8-0edc-5859-845a-42e084516a51",
+      "net": "GND",
+      "outside_reference_mm2": 0.0,
+      "uuid": "204ca8ca-5206-46fa-bf87-d56429749224",
+      "width_mm": 0.5
+    },
+    {
+      "copper": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 452.141256,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              40.64,
+              -20.57
+            ],
+            [
+              40.92,
+              -20.57
+            ],
+            [
+              40.92,
+              -20.229999999999997
+            ],
+            [
+              40.64,
+              -20.229999999999997
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 252.141256
+      },
+      "foreign_hole_gap_um": 806.167,
+      "layer": "B.Cu",
+      "length_mm": 0.7685375722760729,
+      "nearest_hole": "7330d828-6d1f-49da-8ccf-ec7b998ead77",
+      "net": "VDD_NPU",
+      "outside_reference_mm2": 0.1296845293675,
+      "uuid": "2cc48468-d8e9-5476-afb6-6760e70a36e9",
+      "width_mm": 0.25
+    },
+    {
+      "copper": {
+        "gap": {
+          "foreign_net": "+3V3_IO",
+          "gap_um": 207.839431,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              39.89,
+              -21.65
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 7.839431
+      },
+      "foreign_hole_gap_um": 332.839,
+      "layer": "B.Cu",
+      "length_mm": 0.810246875958186,
+      "nearest_hole": "752ec0d8-0edc-5859-845a-42e084516a51",
+      "net": "VDD_NPU",
+      "outside_reference_mm2": 0.0,
+      "uuid": "50dadb87-9325-52bc-9e6c-fe152adeca0b",
+      "width_mm": 0.35
+    },
+    {
+      "copper": {
+        "gap": {
+          "foreign_net": "VCCA_1V8",
+          "gap_um": 247.114365,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              38.7,
+              -21.7
+            ],
+            [
+              38.76,
+              -20.0
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 47.114365
+      },
+      "foreign_hole_gap_um": 663.616,
+      "layer": "B.Cu",
+      "length_mm": 0.7353910524340095,
+      "nearest_hole": "752ec0d8-0edc-5859-845a-42e084516a51",
+      "net": "VDD_NPU",
+      "outside_reference_mm2": 0.0,
+      "uuid": "663a64b5-f19d-5f7a-ad9f-c9fb690cbf86",
+      "width_mm": 0.35
+    },
+    {
+      "copper": {
+        "gap": {
+          "foreign_net": "+3V3_IO",
+          "gap_um": 216.692488,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              39.89,
+              -21.65
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 16.692488
+      },
+      "foreign_hole_gap_um": 341.692,
+      "layer": "F.Cu",
+      "length_mm": 0.2780287754891569,
+      "nearest_hole": "752ec0d8-0edc-5859-845a-42e084516a51",
+      "net": "GND",
+      "outside_reference_mm2": 0.0,
+      "uuid": "854e41b0-c02b-5cfc-b135-8fc1cc09c4a4",
+      "width_mm": 0.3
+    },
+    {
+      "copper": {
+        "gap": {
+          "foreign_net": "VDD_NPU",
+          "gap_um": 471.038994,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              39.68,
+              -20.57
+            ],
+            [
+              39.96,
+              -20.57
+            ],
+            [
+              39.96,
+              -20.229999999999997
+            ],
+            [
+              39.68,
+              -20.229999999999997
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 271.038994
+      },
+      "foreign_hole_gap_um": 736.261,
+      "layer": "B.Cu",
+      "length_mm": 0.5434208774053496,
+      "nearest_hole": "5a65c0e8-193e-46c0-88ef-65b18bd86155",
+      "net": "GND",
+      "outside_reference_mm2": 0.0,
+      "uuid": "a101f7ea-ae55-55d5-92be-75fbbca63f09",
+      "width_mm": 0.35
+    },
+    {
+      "copper": {
+        "gap": {
+          "foreign_net": "+3V3_IO",
+          "gap_um": 213.757998,
+          "kind": "ViaPad",
+          "vertices_gerber_mm": [
+            [
+              39.89,
+              -21.65
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 13.757998
+      },
+      "foreign_hole_gap_um": 338.757,
+      "layer": "B.Cu",
+      "length_mm": 0.4795049530505394,
+      "nearest_hole": "752ec0d8-0edc-5859-845a-42e084516a51",
+      "net": "VDD_NPU",
+      "outside_reference_mm2": 0.0,
+      "uuid": "bc1f3371-8400-550f-8d4d-cfbe7477aaa8",
+      "width_mm": 0.35
+    },
+    {
+      "copper": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 330.0,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              40.57,
+              -21.4
+            ],
+            [
+              40.57,
+              -21.73
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 130.0
+      },
+      "foreign_hole_gap_um": 878.775,
+      "layer": "F.Cu",
+      "length_mm": 0.33105890714493696,
+      "nearest_hole": "7330d828-6d1f-49da-8ccf-ec7b998ead77",
+      "net": "+3V3_IO",
+      "outside_reference_mm2": 0.0850575344345,
+      "uuid": "f81d7c9f-4d69-5d9f-8f7c-f8ba1c527ff4",
+      "width_mm": 0.2
+    }
+  ],
+  "via_diameter_mm": 0.45
+}

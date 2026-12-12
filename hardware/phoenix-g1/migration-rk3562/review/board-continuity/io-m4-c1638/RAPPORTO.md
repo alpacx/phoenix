@@ -1,0 +1,7 @@
+# Alimentazione di U1.1M4 e bypass C1638
+
+La dorsale +3V3_IO su In2 raggiunge il gruppo di U1.1M4 attraverso U1.1L3 e alimenta C1638.1 sul retro. Il PCB ricaricato passa da 243 a 241 aperture su 174 reti. Le uniche fusioni di isole corrispondono alle due coppie dichiarate. Passano 969 coppie, 136 controlli locali e le quattro coppie del selettore USB. Le 121 firme DRC coincidono per oggetto e coordinate. [Manifest](manifest.json) · [Verifiche](verifica.json) · [Delta DRC](drc-delta.json)
+
+La PTH da 0,45/0,20 mm è in (39,890; 21,650) mm. Il raccordo su In2 è largo 0,30 mm, il lancio frontale e il ramo verso C1638 sono larghi 0,20 mm. La via GND comune a In1 e In4 dista 1,079 mm. C1621 si sposta sul retro in (40,30; 20,40) mm. Il suo raccordo GND da 0,35 mm misura 0,543 mm. La distanza minima fra courtyard è 0,340 mm. Il rame VDD_NPU ricostruito conserva le larghezze da 0,25 e 0,35 mm e passa complessivamente da 2,479 a 2,794 mm.
+
+L’antipad sottrae 0,3882 mm² a ciascun piano di massa. Il rame sovrapposto alla nuova apertura appartiene soltanto a +3V3_IO. Sul ramo VDD_NPU resta la proiezione dell’antipad della propria via esistente. Il margine Gerber minimo fra rame estraneo e corona è 5 µm sul fronte e 7,839 µm sul retro. Per il foro nuovo restano almeno 80 µm oltre la distanza da rame estraneo. Fra foro e land sulla stessa rete restano 6,059 µm oltre il minimo da 100 µm. I margini sono nominali. Tolleranze di fabbricazione, impedenza del PDN e comportamento transitorio restano da qualificare. [Misure per strato e oggetto](margini.json)
