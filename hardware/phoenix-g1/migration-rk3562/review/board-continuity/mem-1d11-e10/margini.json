@@ -1,0 +1,232 @@
+{
+  "candidate": "0381591e97de00bc8d1cd08882efb92cf30e3ab018459a8011986b24bc161aae",
+  "common_returns_checked": 469,
+  "contacts": {
+    "1D10": {
+      "contact_area_mm2": 0.0318366069245,
+      "land_area_mm2": 0.049093563738,
+      "net": "GND"
+    },
+    "1D11": {
+      "contact_area_mm2": 0.046934355786,
+      "land_area_mm2": 0.049093563738,
+      "net": "+1V1_LPDDR4"
+    },
+    "1D12": {
+      "contact_area_mm2": 0.037701441399,
+      "land_area_mm2": 0.049093563738,
+      "net": "GND"
+    },
+    "1E10": {
+      "contact_area_mm2": 0.046934311663,
+      "land_area_mm2": 0.049093563738,
+      "net": "+1V1_LPDDR4"
+    },
+    "1E11": {
+      "contact_area_mm2": 0.037701413389,
+      "land_area_mm2": 0.049093563738,
+      "net": "GND"
+    },
+    "1E12": {
+      "contact_area_mm2": 0.0437015073385,
+      "land_area_mm2": 0.049093563738,
+      "net": "VDD_GPU"
+    }
+  },
+  "parent": "0bb10da7a56a8ee39388023d256cc093ded645d2999b6341bcbe3bff0e1c7146",
+  "tracks": [
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 213.363094,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              43.75,
+              -17.325
+            ],
+            [
+              44.2,
+              -17.325
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 13.363094
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.9192388155425119,
+      "nearest_foreign_drill_residual_um": [
+        637.36173,
+        [
+          44.825,
+          -19.025
+        ],
+        [
+          44.825,
+          -19.025
+        ]
+      ],
+      "net": "+1V1_LPDDR4",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "0cc79f59-cdc6-502f-8e27-d338ae19fbbf",
+      "width_mm": 0.24
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "+1V1_LPDDR4",
+          "gap_um": 238.111832,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              44.95,
+              -17.4
+            ],
+            [
+              44.3,
+              -18.05
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 38.111832
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.44,
+      "nearest_foreign_drill_residual_um": [
+        220.060973,
+        [
+          44.8,
+          -16.1
+        ],
+        [
+          44.8,
+          -16.1
+        ]
+      ],
+      "net": "GND",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "3c951189-a184-486b-a10d-70ded9832e3a",
+      "width_mm": 0.5
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "VDD_GPU",
+          "gap_um": 222.756493,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              45.6,
+              -18.21
+            ],
+            [
+              45.6,
+              -18.7
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 22.756493
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.9192388155425119,
+      "nearest_foreign_drill_residual_um": [
+        532.980163,
+        [
+          44.825,
+          -19.025
+        ],
+        [
+          44.825,
+          -19.025
+        ]
+      ],
+      "net": "GND",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "5276de20-e44b-55a6-8308-65471a143511",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "LPDDR4_RESETN",
+          "gap_um": 100.0,
+          "kind": "SMDPad",
+          "vertices_gerber_mm": [
+            [
+              44.95,
+              -16.1
+            ]
+          ]
+        },
+        "required_um": 76.2,
+        "residual_um": 23.8
+      },
+      "layer": "F.Cu",
+      "length_mm": 1.0,
+      "nearest_foreign_drill_residual_um": [
+        25.0,
+        [
+          44.8,
+          -16.1
+        ],
+        [
+          44.8,
+          -16.1
+        ]
+      ],
+      "net": "GND",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "a48c08e5-cf8d-4627-96bc-0e29cfae6eaa",
+      "width_mm": 0.2
+    },
+    {
+      "gap": {
+        "gap": {
+          "foreign_net": "GND",
+          "gap_um": 222.756493,
+          "kind": "track",
+          "vertices_gerber_mm": [
+            [
+              44.95,
+              -18.05
+            ],
+            [
+              45.6,
+              -17.4
+            ]
+          ]
+        },
+        "required_um": 200.0,
+        "residual_um": 22.756493
+      },
+      "layer": "F.Cu",
+      "length_mm": 0.49,
+      "nearest_foreign_drill_residual_um": [
+        1330.313964,
+        [
+          47.316,
+          -19.584
+        ],
+        [
+          47.316,
+          -19.584
+        ]
+      ],
+      "net": "VDD_GPU",
+      "outside_ref_mm2": 0.0,
+      "unreferenced_outside_own_antipads_um2": 0.0,
+      "uuid": "ff4889e8-4c8b-47e9-b3b4-d0e2ecd84d70",
+      "width_mm": 0.5
+    }
+  ],
+  "unchanged_drills": true,
+  "unchanged_planes": true
+}
