@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint j2-schermi](experiments/phy-power-parallel/layout-auto-202-ea292667.json) adotta 2 chiusure nette. Restano **202 collegamenti aperti su 167 reti**. Replay su copia isolata dal commit 09fae3201245, 1008 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/j2-schermi/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint wifi-varco](experiments/phy-power-parallel/layout-auto-204-6aec6252.json) adotta 1 chiusure nette. Restano **204 collegamenti aperti su 168 reti**. Replay su copia isolata dal commit 45aff606b5db, 1006 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/wifi-varco/verifica.json).
 
 ## Checkpoint precedente

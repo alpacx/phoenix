@@ -1,0 +1,7 @@
+# J2 con entrambi gli schermi collegati
+
+Padre wifi-varco 09fae320124582295894981bdd63446ccd48bd51, layout-auto-204-6aec6252.json, SHA-256 6aec625285dc3a44c095d63f312ab1108f625788308c33ca878925d70da74781. Candidato ea29266770f7863902dd2a93ad3a694fbbc9ad8b361c2d039f828db03d6307c2. Dalla root con TMPDIR impostata eseguire `PHOENIX_REGISTRY=$HOME/.local/state/phoenix-queue/repo bash hardware/phoenix-g1/migration-rk3562/review/board-continuity/replay-j2-schermi.sh`. Ricrea entrambe le chiusure dal padre ufficiale.
+
+P10–SHIELD0 sul fronte e SHIELD0–SHIELD1 su In3 a x 76,4 mm tra i fori di J2. Larghezza 0,40 mm, lunghezza complessiva 19,970239 mm. Nessuna via nuova. Dopo ricarica 1006 coppie precedenti e due nuove, 1212 controlli, quattro USB. 121 firme DRC identiche. 202 aperture su 167 reti. Progetto, regole e librerie invariati.
+
+[Margini](margini.json) minimi residui di 200 µm sul rame e 225 µm rispetto ai fori, presso la via GND di U23. Nessun peggioramento sui 487 ritorni controllati. Piani invariati. CHASSIS resta separato da GND, con proiezione sui piani di 6,026 mm² ciascuno. In4 copre tutta la proiezione sulla piazzola ETH_MDI3_N di U23 (0,113 mm²) e su PMIC_SCL. In1 copre l'incrocio con RESET_N. Fra In3 e In2 il percorso incrocia +3V3_PMU per 0,1001 mm² senza piano interposto. Il tratto P10 sul fronte incrocia in proiezione EXP_I2C_SDA e PMIC_SCL. Valutare accoppiamento, isolamento, regione chassis e percorso di scarica col contenitore. Qualifiche EMC, ESD, surge, SI e CAM aperte.
