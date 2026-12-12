@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint mem-f8-c2306](experiments/phy-power-parallel/layout-auto-228-fb0b331a.json) adotta 1 chiusure nette. Restano **228 collegamenti aperti su 172 reti**. Replay su copia isolata dal commit 290ac0464533, 982 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/mem-f8-c2306/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint mem-d8-c2307](experiments/phy-power-parallel/layout-auto-229-e05fc6df.json) adotta 1 chiusure nette. Restano **229 collegamenti aperti su 172 reti**. Replay su copia isolata dal commit 45f005ef4cdf, 981 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/mem-d8-c2307/verifica.json).
 
 ## Checkpoint precedente
