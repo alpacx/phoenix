@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint wifi-varco](experiments/phy-power-parallel/layout-auto-204-6aec6252.json) adotta 1 chiusure nette. Restano **204 collegamenti aperti su 168 reti**. Replay su copia isolata dal commit 45aff606b5db, 1006 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/wifi-varco/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint rset-locale](experiments/phy-power-parallel/layout-auto-205-58492d32.json) adotta 1 chiusure nette. Restano **205 collegamenti aperti su 168 reti**. Replay su copia isolata dal commit c5d6a37ec001, 1005 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/rset-locale/verifica.json).
 
 ## Checkpoint precedente
