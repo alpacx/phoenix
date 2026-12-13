@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint tx1-u7-uscita](experiments/phy-power-parallel/layout-auto-163-105a1786.json) adotta 2 chiusure nette. Restano **163 collegamenti aperti su 146 reti**. Replay su copia isolata dal commit 5e3989091fad, 1047 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/tx1-u7-uscita/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint tx1-u7-fronte](experiments/phy-power-parallel/layout-auto-165-9f18f0c2.json) adotta 2 chiusure nette. Restano **165 collegamenti aperti su 148 reti**. Replay su copia isolata dal commit 018b05772ca5, 1045 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/tx1-u7-fronte/verifica.json).
 
 ## Checkpoint precedente
