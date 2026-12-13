@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint ant-io-sud](experiments/phy-power-parallel/layout-auto-148-f59cc2e6.json) adotta 1 chiusure nette. Restano **148 collegamenti aperti su 135 reti**. Replay su copia isolata dal commit 70e39997bffe, 1062 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/ant-io-sud/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint rf-u25-est](experiments/phy-power-parallel/layout-auto-149-c57002d1.json) adotta 1 chiusure nette. Restano **149 collegamenti aperti su 136 reti**. Replay su copia isolata dal commit 0958887d0e41, 1061 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/rf-u25-est/verifica.json).
 
 ## Checkpoint precedente
