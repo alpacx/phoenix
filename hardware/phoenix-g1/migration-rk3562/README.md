@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint partitore-ddr-nord](experiments/phy-power-parallel/layout-auto-156-946af05f.json) adotta 1 chiusure nette. Restano **156 collegamenti aperti su 142 reti**. Replay su copia isolata dal commit 9371a3d939b5, 1054 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/partitore-ddr-nord/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint rx2-mux-sud](experiments/phy-power-parallel/layout-auto-157-ea78e713.json) adotta 2 chiusure nette. Restano **157 collegamenti aperti su 142 reti**. Replay su copia isolata dal commit aea6361cde61, 1053 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/rx2-mux-sud/verifica.json).
 
 ## Checkpoint precedente
