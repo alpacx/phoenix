@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint emmc-io-c6](experiments/phy-power-parallel/layout-auto-179-c0513473.json) adotta 2 chiusure nette. Restano **179 collegamenti aperti su 156 reti**. Replay su copia isolata dal commit c66fb20ed978, 1031 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/emmc-io-c6/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint txen-aa3-r505](experiments/phy-power-parallel/layout-auto-181-377ef118.json) adotta 1 chiusure nette. Restano **181 collegamenti aperti su 157 reti**. Replay su copia isolata dal commit 82061ed1b7d6, 1029 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/txen-aa3-r505/verifica.json).
 
 ## Checkpoint precedente
