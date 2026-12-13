@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint sda-ae23-uscita](experiments/phy-power-parallel/layout-auto-170-9c675e10.json) adotta 1 chiusure nette. Restano **170 collegamenti aperti su 151 reti**. Replay su copia isolata dal commit 7fb50d9783ff, 1040 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/sda-ae23-uscita/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint scl-u10-r414](experiments/phy-power-parallel/layout-auto-171-e0b3e2c9.json) adotta 1 chiusure nette. Restano **171 collegamenti aperti su 152 reti**. Replay su copia isolata dal commit 70a5d47a98c3, 1039 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/scl-u10-r414/verifica.json).
 
 ## Checkpoint precedente
