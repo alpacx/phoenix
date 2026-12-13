@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint cpu-l1001-in2](experiments/phy-power-parallel/layout-auto-173-b8d1e09d.json) adotta 1 chiusure nette. Restano **173 collegamenti aperti su 153 reti**. Replay su copia isolata dal commit 6416c6802a16, 1037 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/cpu-l1001-in2/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint gpu-banco-l402](experiments/phy-power-parallel/layout-auto-174-78145b93.json) adotta 1 chiusure nette. Restano **174 collegamenti aperti su 154 reti**. Replay su copia isolata dal commit c08d8a08ec54, 1036 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/gpu-banco-l402/verifica.json).
 
 ## Checkpoint precedente
