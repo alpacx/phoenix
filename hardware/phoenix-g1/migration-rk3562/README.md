@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint rf-u25-est](experiments/phy-power-parallel/layout-auto-149-c57002d1.json) adotta 1 chiusure nette. Restano **149 collegamenti aperti su 136 reti**. Replay su copia isolata dal commit 0958887d0e41, 1061 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/rf-u25-est/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint reset-u4-est](experiments/phy-power-parallel/layout-auto-150-163651df.json) adotta 1 chiusure nette. Restano **150 collegamenti aperti su 137 reti**. Replay su copia isolata dal commit fd7a0ffb2d8e, 1060 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/reset-u4-est/verifica.json).
 
 ## Checkpoint precedente

@@ -1,0 +1,812 @@
+{
+  "components": {
+    "18c032bc-b775-46d8-a778-46c163f2c247": {
+      "after": {
+        "degrees": -90.0,
+        "layer": "F.Cu",
+        "pads": {
+          "43d1156d-1bb2-4a16-8f92-26075468cddc": [
+            "2",
+            "WIFI_ANT",
+            [
+              67.72,
+              17.51
+            ]
+          ],
+          "e83c801f-6520-4fce-906f-2c643dbed7ce": [
+            "1",
+            "WIFI_RF",
+            [
+              67.72,
+              16.49
+            ]
+          ]
+        },
+        "ref": "R2001",
+        "site": [
+          67.72,
+          17.0
+        ],
+        "value": "0R RF tuning"
+      },
+      "before": {
+        "degrees": 0.0,
+        "layer": "F.Cu",
+        "pads": {
+          "43d1156d-1bb2-4a16-8f92-26075468cddc": [
+            "2",
+            "WIFI_ANT",
+            [
+              32.01,
+              35.5
+            ]
+          ],
+          "e83c801f-6520-4fce-906f-2c643dbed7ce": [
+            "1",
+            "WIFI_RF",
+            [
+              30.99,
+              35.5
+            ]
+          ]
+        },
+        "ref": "R2001",
+        "site": [
+          31.5,
+          35.5
+        ],
+        "value": "0R RF tuning"
+      }
+    }
+  },
+  "contacts": {
+    "43d1156d-1bb2-4a16-8f92-26075468cddc": {
+      "copper": {
+        "foreign_net": "GND",
+        "gap_um": 264.035049,
+        "kind": "ViaPad",
+        "nearest_plot_centre": [
+          68.6,
+          -17.3
+        ],
+        "required_um": 200,
+        "residual_um": 64.035049
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0,
+        "terminal": []
+      },
+      "hole_residual_gap_required": [
+        164.035049,
+        414.035049,
+        250,
+        [
+          68.6,
+          -17.3
+        ],
+        [
+          68.6,
+          -17.3
+        ]
+      ],
+      "layer": "F.Cu",
+      "net": "WIFI_ANT",
+      "pad": "R2001.2"
+    },
+    "e83c801f-6520-4fce-906f-2c643dbed7ce": {
+      "copper": {
+        "foreign_net": "WIFI_ANT",
+        "gap_um": 480.0,
+        "kind": "SMDPad",
+        "nearest_plot_centre": [
+          67.72,
+          -17.51
+        ],
+        "required_um": 200,
+        "residual_um": 280.0
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 704.545203,
+        "terminal": []
+      },
+      "hole_residual_gap_required": [
+        220.0,
+        320.0,
+        100,
+        [
+          68.46,
+          -16.4
+        ],
+        [
+          68.46,
+          -16.4
+        ]
+      ],
+      "layer": "F.Cu",
+      "net": "WIFI_RF",
+      "pad": "R2001.1"
+    }
+  },
+  "courtyards": {
+    "R2001": [
+      0.060000000000002274,
+      "C1012"
+    ]
+  },
+  "edits": {
+    "b54a6821-31db-4a5e-89b2-9e737bc3ea46": {
+      "after": {
+        "at": [
+          68.6,
+          17.3
+        ],
+        "diameter": 0.6,
+        "drill": 0.3,
+        "flashed": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "net": "GND"
+      },
+      "before": {
+        "at": [
+          68.3,
+          17.3
+        ],
+        "diameter": 0.6,
+        "drill": 0.3,
+        "flashed": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "net": "GND"
+      }
+    },
+    "da811b27-314e-4951-9af7-345666223410": {
+      "after": {
+        "at": [
+          68.46,
+          16.4
+        ],
+        "diameter": 0.45,
+        "drill": 0.2,
+        "flashed": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "net": "WIFI_RF"
+      },
+      "before": null
+    },
+    "da811b27-314e-4951-9af7-345666223420": {
+      "after": {
+        "end": [
+          68.46,
+          16.4
+        ],
+        "layer": "B.Cu",
+        "net": "WIFI_RF",
+        "start": [
+          67.188,
+          16.4
+        ],
+        "width": 0.2
+      },
+      "before": null
+    },
+    "da811b27-314e-4951-9af7-345666223421": {
+      "after": {
+        "end": [
+          67.72,
+          16.49
+        ],
+        "layer": "F.Cu",
+        "net": "WIFI_RF",
+        "start": [
+          68.46,
+          16.4
+        ],
+        "width": 0.2
+      },
+      "before": null
+    },
+    "fff256ed-845c-4efc-b558-0af7b2882ad6": {
+      "after": {
+        "end": [
+          68.6,
+          17.3
+        ],
+        "layer": "B.Cu",
+        "net": "GND",
+        "start": [
+          67.2,
+          17.3
+        ],
+        "width": 0.3
+      },
+      "before": {
+        "end": [
+          68.3,
+          17.3
+        ],
+        "layer": "B.Cu",
+        "net": "GND",
+        "start": [
+          67.2,
+          17.3
+        ],
+        "width": 0.3
+      }
+    }
+  },
+  "lengths": {
+    "GND": [
+      662.667757,
+      662.967757
+    ],
+    "WIFI_ANT": [
+      0,
+      0
+    ],
+    "WIFI_RF": [
+      0,
+      2.017453
+    ]
+  },
+  "planes": {
+    "In1.Cu": {
+      "gain_mm2": 2.39405e-08,
+      "hits": {
+        "da811b27-314e-4951-9af7-345666223421": {
+          "current": {
+            "outside_local_antipads_um2": 0.0,
+            "outside_single_24gons_um2": 0.0,
+            "raw_um2": 100230.1597595,
+            "terminal": []
+          },
+          "loss_um2": 100230.1597595,
+          "net": "WIFI_RF"
+        },
+        "e83c801f-6520-4fce-906f-2c643dbed7ce": {
+          "current": {
+            "outside_local_antipads_um2": 0.0,
+            "outside_single_24gons_um2": 0.0,
+            "raw_um2": 704.545203,
+            "terminal": []
+          },
+          "loss_um2": 704.545203,
+          "net": "WIFI_RF"
+        }
+      },
+      "loss_mm2": 0.572057966691
+    },
+    "In4.Cu": {
+      "gain_mm2": 2.39405e-08,
+      "hits": {
+        "153dd8fc-ce7a-5674-9fa5-587335a36ad9": {
+          "current": {
+            "outside_local_antipads_um2": 0.0,
+            "outside_single_24gons_um2": 0.0,
+            "raw_um2": 195398.819554,
+            "terminal": []
+          },
+          "loss_um2": 0.0001215,
+          "net": "+3V3_PMU"
+        },
+        "da811b27-314e-4951-9af7-345666223420": {
+          "current": {
+            "outside_local_antipads_um2": 0.0,
+            "outside_single_24gons_um2": 0.0,
+            "raw_um2": 100292.265432,
+            "terminal": []
+          },
+          "loss_um2": 100292.265432,
+          "net": "WIFI_RF"
+        }
+      },
+      "loss_mm2": 0.572057966691
+    }
+  },
+  "returns": {
+    "changed": {
+      "45a37f71-4f89-4e93-9ba4-6e1c9ee6d83b": [
+        [
+          2.801785145224377,
+          "b54a6821-31db-4a5e-89b2-9e737bc3ea46"
+        ],
+        [
+          2.86356421265527,
+          "6bee9121-042d-4280-b59f-13d9f77c4063"
+        ]
+      ],
+      "905151b4-82c1-42a0-87de-8daa908986cb": [
+        [
+          1.3999999999999986,
+          "b54a6821-31db-4a5e-89b2-9e737bc3ea46"
+        ],
+        [
+          1.4317821063276333,
+          "b54a6821-31db-4a5e-89b2-9e737bc3ea46"
+        ]
+      ],
+      "da811b27-314e-4951-9af7-345666223410": [
+        null,
+        [
+          0.9108238029388582,
+          "b54a6821-31db-4a5e-89b2-9e737bc3ea46"
+        ]
+      ]
+    },
+    "common_ground": 315,
+    "previous_common_ground": 315,
+    "previous_non_ground": 549,
+    "worse": {
+      "45a37f71-4f89-4e93-9ba4-6e1c9ee6d83b": [
+        [
+          2.801785145224377,
+          "b54a6821-31db-4a5e-89b2-9e737bc3ea46"
+        ],
+        [
+          2.86356421265527,
+          "6bee9121-042d-4280-b59f-13d9f77c4063"
+        ]
+      ],
+      "905151b4-82c1-42a0-87de-8daa908986cb": [
+        [
+          1.3999999999999986,
+          "b54a6821-31db-4a5e-89b2-9e737bc3ea46"
+        ],
+        [
+          1.4317821063276333,
+          "b54a6821-31db-4a5e-89b2-9e737bc3ea46"
+        ]
+      ]
+    }
+  },
+  "sha256": "c57002d1612dcbe18d3a95fa869db6b921c338a7617b9b7883bab64962406335",
+  "tracks": {
+    "da811b27-314e-4951-9af7-345666223420": {
+      "copper": {
+        "foreign_net": "GND",
+        "gap_um": 510.823803,
+        "kind": "ViaPad",
+        "nearest_plot_centre": [
+          68.6,
+          -17.3
+        ],
+        "required_um": 200,
+        "residual_um": 310.823803
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 100292.265432,
+        "terminal": []
+      },
+      "hole_residual_gap_required": [
+        410.823803,
+        660.823803,
+        250,
+        [
+          68.6,
+          -17.3
+        ],
+        [
+          68.6,
+          -17.3
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "WIFI_RF"
+    },
+    "da811b27-314e-4951-9af7-345666223421": {
+      "copper": {
+        "foreign_net": "GND",
+        "gap_um": 510.823803,
+        "kind": "ViaPad",
+        "nearest_plot_centre": [
+          68.6,
+          -17.3
+        ],
+        "required_um": 200,
+        "residual_um": 310.823803
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 100230.1597595,
+        "terminal": []
+      },
+      "hole_residual_gap_required": [
+        410.823803,
+        660.823803,
+        250,
+        [
+          68.6,
+          -17.3
+        ],
+        [
+          68.6,
+          -17.3
+        ]
+      ],
+      "layer": "F.Cu",
+      "net": "WIFI_RF"
+    },
+    "fff256ed-845c-4efc-b558-0af7b2882ad6": {
+      "copper": {
+        "foreign_net": "N/C",
+        "gap_um": 500.0,
+        "kind": "SMDPad",
+        "nearest_plot_centre": [
+          67.1875,
+          -18.2
+        ],
+        "required_um": 200,
+        "residual_um": 300.0
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0,
+        "terminal": []
+      },
+      "hole_residual_gap_required": [
+        400.0,
+        650.0,
+        250,
+        [
+          68.46,
+          -16.4
+        ],
+        [
+          68.46,
+          -16.4
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "GND"
+    }
+  },
+  "vias": {
+    "b54a6821-31db-4a5e-89b2-9e737bc3ea46": {
+      "drill_residual_gap_required": [
+        410.823803,
+        660.823803,
+        250,
+        [
+          68.46,
+          -16.4
+        ],
+        [
+          68.46,
+          -16.4
+        ]
+      ],
+      "hole_to_copper": {
+        "B.Cu": {
+          "foreign_net": "WIFI_RF",
+          "gap_um": 535.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.46,
+            -16.4
+          ],
+          "required_um": 250,
+          "residual_um": 285.823803
+        },
+        "F.Cu": {
+          "foreign_net": "WIFI_ANT",
+          "gap_um": 414.035049,
+          "kind": "SMDPad",
+          "nearest_plot_centre": [
+            67.72,
+            -17.51
+          ],
+          "required_um": 250,
+          "residual_um": 164.035049
+        },
+        "In1.Cu": {
+          "foreign_net": "WIFI_RF",
+          "gap_um": 535.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.46,
+            -16.4
+          ],
+          "required_um": 250,
+          "residual_um": 285.823803
+        },
+        "In2.Cu": {
+          "foreign_net": "WIFI_RF",
+          "gap_um": 535.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.46,
+            -16.4
+          ],
+          "required_um": 250,
+          "residual_um": 285.823803
+        },
+        "In3.Cu": {
+          "foreign_net": "WIFI_RF",
+          "gap_um": 535.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.46,
+            -16.4
+          ],
+          "required_um": 250,
+          "residual_um": 285.823803
+        },
+        "In4.Cu": {
+          "foreign_net": "WIFI_RF",
+          "gap_um": 535.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.46,
+            -16.4
+          ],
+          "required_um": 250,
+          "residual_um": 285.823803
+        }
+      },
+      "land_residual_gap_required": [
+        164.035049,
+        414.035049,
+        250,
+        "WIFI_ANT",
+        "F.Cu"
+      ],
+      "nearest_ground_mm": null,
+      "radial_annulus_um": 150.0,
+      "rings": {
+        "B.Cu": {
+          "foreign_net": "WIFI_RF",
+          "gap_um": 385.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.46,
+            -16.4
+          ],
+          "required_um": 200,
+          "residual_um": 185.823803
+        },
+        "F.Cu": {
+          "foreign_net": "WIFI_ANT",
+          "gap_um": 264.035049,
+          "kind": "SMDPad",
+          "nearest_plot_centre": [
+            67.72,
+            -17.51
+          ],
+          "required_um": 200,
+          "residual_um": 64.035049
+        },
+        "In1.Cu": {
+          "foreign_net": "WIFI_RF",
+          "gap_um": 385.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.46,
+            -16.4
+          ],
+          "required_um": 200,
+          "residual_um": 185.823803
+        },
+        "In2.Cu": {
+          "foreign_net": "WIFI_RF",
+          "gap_um": 385.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.46,
+            -16.4
+          ],
+          "required_um": 200,
+          "residual_um": 185.823803
+        },
+        "In3.Cu": {
+          "foreign_net": "WIFI_RF",
+          "gap_um": 385.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.46,
+            -16.4
+          ],
+          "required_um": 200,
+          "residual_um": 185.823803
+        },
+        "In4.Cu": {
+          "foreign_net": "WIFI_RF",
+          "gap_um": 385.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.46,
+            -16.4
+          ],
+          "required_um": 200,
+          "residual_um": 185.823803
+        }
+      }
+    },
+    "da811b27-314e-4951-9af7-345666223410": {
+      "drill_residual_gap_required": [
+        410.823803,
+        660.823803,
+        250,
+        [
+          68.6,
+          -17.3
+        ],
+        [
+          68.6,
+          -17.3
+        ]
+      ],
+      "hole_to_copper": {
+        "B.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 510.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.6,
+            -17.3
+          ],
+          "required_um": 250,
+          "residual_um": 260.823803
+        },
+        "F.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 510.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.6,
+            -17.3
+          ],
+          "required_um": 250,
+          "residual_um": 260.823803
+        },
+        "In1.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 325.499748,
+          "kind": "edge",
+          "nearest_plot_centre": [
+            68.87049,
+            -16.28795
+          ],
+          "required_um": 250,
+          "residual_um": 75.499748
+        },
+        "In2.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 510.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.6,
+            -17.3
+          ],
+          "required_um": 250,
+          "residual_um": 260.823803
+        },
+        "In3.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 510.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.6,
+            -17.3
+          ],
+          "required_um": 250,
+          "residual_um": 260.823803
+        },
+        "In4.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 325.499748,
+          "kind": "edge",
+          "nearest_plot_centre": [
+            68.87049,
+            -16.28795
+          ],
+          "required_um": 250,
+          "residual_um": 75.499748
+        }
+      },
+      "land_residual_gap_required": [
+        220.0,
+        320.0,
+        100,
+        "WIFI_RF",
+        "F.Cu"
+      ],
+      "nearest_ground_mm": [
+        0.9108238029388582,
+        "b54a6821-31db-4a5e-89b2-9e737bc3ea46"
+      ],
+      "radial_annulus_um": 125.0,
+      "rings": {
+        "B.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 385.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.6,
+            -17.3
+          ],
+          "required_um": 200,
+          "residual_um": 185.823803
+        },
+        "F.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 385.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.6,
+            -17.3
+          ],
+          "required_um": 200,
+          "residual_um": 185.823803
+        },
+        "In1.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 200.499748,
+          "kind": "edge",
+          "nearest_plot_centre": [
+            68.87049,
+            -16.28795
+          ],
+          "required_um": 200,
+          "residual_um": 0.499748
+        },
+        "In2.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 385.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.6,
+            -17.3
+          ],
+          "required_um": 200,
+          "residual_um": 185.823803
+        },
+        "In3.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 385.823803,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            68.6,
+            -17.3
+          ],
+          "required_um": 200,
+          "residual_um": 185.823803
+        },
+        "In4.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 200.499748,
+          "kind": "edge",
+          "nearest_plot_centre": [
+            68.87049,
+            -16.28795
+          ],
+          "required_um": 200,
+          "residual_um": 0.499748
+        }
+      }
+    }
+  }
+}
