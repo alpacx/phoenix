@@ -1,0 +1,2591 @@
+{
+  "components": {
+    "73ee9f53-08b8-45e2-a23c-28e6187da5d3": {
+      "after": {
+        "degrees": 0.0,
+        "layer": "B.Cu",
+        "pads": {
+          "7d6db127-2a66-4962-9394-106ea2b12a09": [
+            "2",
+            "VDD_NPU_COM",
+            [
+              36.68,
+              24.0
+            ]
+          ],
+          "9f7d996e-e4bd-4421-9723-0ec657403a80": [
+            "1",
+            "VDD_NPU",
+            [
+              35.72,
+              24.0
+            ]
+          ]
+        },
+        "ref": "C454",
+        "site": [
+          36.2,
+          24.0
+        ],
+        "value": "100n"
+      },
+      "before": {
+        "degrees": 90.0,
+        "layer": "B.Cu",
+        "pads": {
+          "7d6db127-2a66-4962-9394-106ea2b12a09": [
+            "2",
+            "VDD_NPU_COM",
+            [
+              34.95,
+              25.02
+            ]
+          ],
+          "9f7d996e-e4bd-4421-9723-0ec657403a80": [
+            "1",
+            "VDD_NPU",
+            [
+              34.95,
+              25.98
+            ]
+          ]
+        },
+        "ref": "C454",
+        "site": [
+          34.95,
+          25.5
+        ],
+        "value": "100n"
+      }
+    },
+    "7b60838d-fdd3-4126-89a7-14ce72b052c2": {
+      "after": {
+        "degrees": 180.0,
+        "layer": "B.Cu",
+        "pads": {
+          "b550da88-cdb3-4b57-98df-2bbbdad85ea6": [
+            "1",
+            "VDD_GPU",
+            [
+              33.73,
+              24.59
+            ]
+          ],
+          "e876e9c1-cb78-44ab-b147-377cadf74bc2": [
+            "2",
+            "GND",
+            [
+              32.77,
+              24.59
+            ]
+          ]
+        },
+        "ref": "C1617",
+        "site": [
+          33.25,
+          24.59
+        ],
+        "value": "4.7u / 10V"
+      },
+      "before": {
+        "degrees": 0.0,
+        "layer": "B.Cu",
+        "pads": {
+          "b550da88-cdb3-4b57-98df-2bbbdad85ea6": [
+            "1",
+            "VDD_GPU",
+            [
+              35.72,
+              24.0
+            ]
+          ],
+          "e876e9c1-cb78-44ab-b147-377cadf74bc2": [
+            "2",
+            "GND",
+            [
+              36.68,
+              24.0
+            ]
+          ]
+        },
+        "ref": "C1617",
+        "site": [
+          36.2,
+          24.0
+        ],
+        "value": "4.7u / 10V"
+      }
+    },
+    "d24cb545-2394-4dee-a66d-4424ebf02e4e": {
+      "after": {
+        "degrees": -170.0,
+        "layer": "B.Cu",
+        "pads": {
+          "14e132f8-3026-4e06-a1d4-08232f207b4f": [
+            "1",
+            "+3V3_IO",
+            [
+              33.234708,
+              28.366649
+            ]
+          ],
+          "4d2b102d-3cef-41c7-95f2-cc6753755f54": [
+            "2",
+            "GND",
+            [
+              32.289292,
+              28.533351
+            ]
+          ]
+        },
+        "ref": "C1683",
+        "site": [
+          32.762,
+          28.45
+        ],
+        "value": "100n / 10V"
+      },
+      "before": {
+        "degrees": -170.0,
+        "layer": "B.Cu",
+        "pads": {
+          "14e132f8-3026-4e06-a1d4-08232f207b4f": [
+            "1",
+            "+3V3_IO",
+            [
+              33.465416,
+              28.333298
+            ]
+          ],
+          "4d2b102d-3cef-41c7-95f2-cc6753755f54": [
+            "2",
+            "GND",
+            [
+              32.52,
+              28.5
+            ]
+          ]
+        },
+        "ref": "C1683",
+        "site": [
+          32.992708,
+          28.416649
+        ],
+        "value": "100n / 10V"
+      }
+    }
+  },
+  "contacts": {
+    "14e132f8-3026-4e06-a1d4-08232f207b4f": {
+      "copper": {
+        "foreign_net": "+1V1_LPDDR4",
+        "gap_um": 330.330925,
+        "kind": "ViaPad",
+        "nearest_plot_centre": [
+          32.66,
+          -27.66
+        ],
+        "required_um": 200,
+        "residual_um": 130.330925
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 35117.053355
+      },
+      "hole_residual_gap_required": [
+        27.180991,
+        127.180991,
+        100,
+        [
+          33.19,
+          -28.92
+        ],
+        [
+          33.19,
+          -28.92
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "+3V3_IO",
+      "pad": "C1683.1"
+    },
+    "4d2b102d-3cef-41c7-95f2-cc6753755f54": {
+      "copper": {
+        "foreign_net": "+3V3_IO",
+        "gap_um": 210.546243,
+        "kind": "track",
+        "nearest_plot_centre": [
+          33.21235,
+          -28.64332
+        ],
+        "required_um": 200,
+        "residual_um": 10.546243
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        240.369811,
+        490.369811,
+        250,
+        [
+          32.66,
+          -27.66
+        ],
+        [
+          32.66,
+          -27.66
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "GND",
+      "pad": "C1683.2"
+    },
+    "7d6db127-2a66-4962-9394-106ea2b12a09": {
+      "copper": {
+        "foreign_net": "VDD_NPU",
+        "gap_um": 400.0,
+        "kind": "SMDPad",
+        "nearest_plot_centre": [
+          35.72,
+          -24.0
+        ],
+        "required_um": 200,
+        "residual_um": 200.0
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        294.091831,
+        544.091831,
+        250,
+        [
+          36.06,
+          -24.79
+        ],
+        [
+          36.06,
+          -24.79
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_NPU_COM",
+      "pad": "C454.2"
+    },
+    "9f7d996e-e4bd-4421-9723-0ec657403a80": {
+      "copper": {
+        "foreign_net": "VDD_CPU",
+        "gap_um": 355.883486,
+        "kind": "track",
+        "nearest_plot_centre": [
+          34.8285,
+          -24.945
+        ],
+        "required_um": 200,
+        "residual_um": 155.883486
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        161.459899,
+        411.459899,
+        250,
+        [
+          36.06,
+          -24.79
+        ],
+        [
+          36.06,
+          -24.79
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_NPU",
+      "pad": "C454.1"
+    },
+    "b550da88-cdb3-4b57-98df-2bbbdad85ea6": {
+      "copper": {
+        "foreign_net": "GND",
+        "gap_um": 400.0,
+        "kind": "SMDPad",
+        "nearest_plot_centre": [
+          32.77,
+          -24.59
+        ],
+        "required_um": 200,
+        "residual_um": 200.0
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        1122.862362,
+        1372.862362,
+        250,
+        [
+          32.025,
+          -25.15
+        ],
+        [
+          32.025,
+          -25.15
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_GPU",
+      "pad": "C1617.1"
+    },
+    "e876e9c1-cb78-44ab-b147-377cadf74bc2": {
+      "copper": {
+        "foreign_net": "VDD_GPU",
+        "gap_um": 280.0,
+        "kind": "track",
+        "nearest_plot_centre": [
+          33.865,
+          -24.59
+        ],
+        "required_um": 200,
+        "residual_um": 80.0
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        229.809002,
+        479.809002,
+        250,
+        [
+          32.025,
+          -25.15
+        ],
+        [
+          32.025,
+          -25.15
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "GND",
+      "pad": "C1617.2"
+    }
+  },
+  "courtyard_mm": {
+    "C1617": [
+      0.16000000000000014,
+      "C1624"
+    ],
+    "C1683": [
+      0.09704863478748559,
+      "C1619"
+    ],
+    "C454": [
+      0.11500000000000199,
+      "R505"
+    ]
+  },
+  "drills": {
+    "added": [
+      [
+        [
+          32.587,
+          -29.626
+        ],
+        [
+          32.587,
+          -29.626
+        ],
+        0.3,
+        "PTH",
+        1
+      ],
+      [
+        [
+          33.19,
+          -28.92
+        ],
+        [
+          33.19,
+          -28.92
+        ],
+        0.2,
+        "PTH",
+        1
+      ],
+      [
+        [
+          34.47,
+          -29.532
+        ],
+        [
+          34.47,
+          -29.532
+        ],
+        0.3,
+        "PTH",
+        1
+      ]
+    ],
+    "removed": [
+      [
+        [
+          32.72,
+          -29.3
+        ],
+        [
+          32.72,
+          -29.3
+        ],
+        0.3,
+        "PTH",
+        1
+      ],
+      [
+        [
+          33.6,
+          -29.0
+        ],
+        [
+          33.6,
+          -29.0
+        ],
+        0.2,
+        "PTH",
+        1
+      ],
+      [
+        [
+          34.37,
+          -29.5
+        ],
+        [
+          34.37,
+          -29.5
+        ],
+        0.3,
+        "PTH",
+        1
+      ]
+    ]
+  },
+  "edits": {
+    "05881d4d-a429-538c-86ae-c6805ac65ca0": {
+      "after": {
+        "end": [
+          34.47,
+          29.532
+        ],
+        "layer": "B.Cu",
+        "net": "GND",
+        "start": [
+          35.02,
+          29.5
+        ],
+        "width": 0.3
+      },
+      "before": null
+    },
+    "067eb6a1-3ba7-54e7-b6ce-16403fbadaae": {
+      "after": {
+        "end": [
+          31.85,
+          24.36
+        ],
+        "layer": "B.Cu",
+        "net": "GND",
+        "start": [
+          32.48,
+          24.36
+        ],
+        "width": 0.5
+      },
+      "before": null
+    },
+    "07454423-d549-40ad-95d7-92008ad51b4b": {
+      "after": null,
+      "before": {
+        "end": [
+          36.0,
+          25.7
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          36.05,
+          25.7
+        ],
+        "width": 0.2
+      }
+    },
+    "1168ab92-bb68-4b80-8c8f-9146fdd22626": {
+      "after": null,
+      "before": {
+        "end": [
+          33.6,
+          29.0
+        ],
+        "layer": "B.Cu",
+        "net": "+3V3_IO",
+        "start": [
+          33.465416,
+          28.333298
+        ],
+        "width": 0.8
+      }
+    },
+    "13de5c17-ae98-525e-b9fe-cc42856c7f00": {
+      "after": null,
+      "before": {
+        "end": [
+          38.05,
+          24.61
+        ],
+        "layer": "B.Cu",
+        "net": "GND",
+        "start": [
+          37.29,
+          24.61
+        ],
+        "width": 0.5
+      }
+    },
+    "168e3e8a-28fe-4dae-bf49-e3239906ff1b": {
+      "after": null,
+      "before": {
+        "end": [
+          35.55,
+          25.7
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.6,
+          25.7
+        ],
+        "width": 0.2
+      }
+    },
+    "180ec9b8-7f8b-4a25-a0c3-6d87e2eeb776": {
+      "after": null,
+      "before": {
+        "end": [
+          33.6,
+          29.0
+        ],
+        "layer": "In3.Cu",
+        "net": "+3V3_IO",
+        "start": [
+          33.6,
+          28.9
+        ],
+        "width": 0.8
+      }
+    },
+    "1d4a2207-6792-46e6-b908-18679405b1c0": {
+      "after": null,
+      "before": {
+        "end": [
+          33.6,
+          28.9
+        ],
+        "layer": "In3.Cu",
+        "net": "+3V3_IO",
+        "start": [
+          34.0,
+          28.5
+        ],
+        "width": 0.8
+      }
+    },
+    "1fcab9d4-4566-46b4-a5d9-9195b5bf03f1": {
+      "after": null,
+      "before": {
+        "end": [
+          36.05,
+          25.7
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          36.6,
+          26.25
+        ],
+        "width": 0.2
+      }
+    },
+    "2349e70b-b2c1-4aa4-a03e-f51887fe408d": {
+      "after": null,
+      "before": {
+        "end": [
+          34.37,
+          29.5
+        ],
+        "layer": "B.Cu",
+        "net": "GND",
+        "start": [
+          34.37,
+          30.35
+        ],
+        "width": 0.3
+      }
+    },
+    "2c72d62a-34e0-5ac6-8983-3741fb5bb8a4": {
+      "after": {
+        "end": [
+          36.68,
+          24.0
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU_COM",
+        "start": [
+          36.7,
+          25.24
+        ],
+        "width": 0.2
+      },
+      "before": null
+    },
+    "2dea8179-ff5e-4438-91bc-7e6151e23cab": {
+      "after": null,
+      "before": {
+        "end": [
+          34.95,
+          26.0
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.0,
+          25.95
+        ],
+        "width": 0.2
+      }
+    },
+    "2ef8c0f1-d074-4ac7-947d-56b1c71244c2": {
+      "after": null,
+      "before": {
+        "end": [
+          35.25,
+          25.85
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.3,
+          25.85
+        ],
+        "width": 0.2
+      }
+    },
+    "3649ddbf-f51e-5b82-aebe-d09f2cfd1392": {
+      "after": {
+        "end": [
+          34.47,
+          29.532
+        ],
+        "layer": "F.Cu",
+        "net": "GND",
+        "start": [
+          35.09,
+          29.51
+        ],
+        "width": 0.2
+      },
+      "before": null
+    },
+    "365bbfce-95ad-5eae-862e-6efef0076b16": {
+      "after": {
+        "end": [
+          34.0,
+          28.5
+        ],
+        "layer": "In3.Cu",
+        "net": "+3V3_IO",
+        "start": [
+          33.19,
+          28.92
+        ],
+        "width": 0.8
+      },
+      "before": null
+    },
+    "468b0e88-c198-4270-83cd-9072a4acad04": {
+      "after": null,
+      "before": {
+        "end": [
+          35.65,
+          25.65
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.95,
+          25.65
+        ],
+        "width": 0.2
+      }
+    },
+    "49f1944b-f867-556c-b65f-382a3b6eabb8": {
+      "after": {
+        "end": [
+          35.067,
+          22.36
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_CPU",
+        "start": [
+          34.59,
+          27.53
+        ],
+        "width": 0.3
+      },
+      "before": null
+    },
+    "4b8f24de-642c-43ed-9d54-ab33af2873da": {
+      "after": null,
+      "before": {
+        "end": [
+          36.6,
+          26.25
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          36.7,
+          26.25
+        ],
+        "width": 0.2
+      }
+    },
+    "4dcc7960-840b-4a8e-ae24-f930d8f5d7b4": {
+      "after": null,
+      "before": {
+        "end": [
+          35.35,
+          25.8
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.4,
+          25.8
+        ],
+        "width": 0.2
+      }
+    },
+    "554d6f0f-9a22-5783-b8ba-402ee715e4f0": {
+      "after": {
+        "end": [
+          32.48,
+          24.36
+        ],
+        "layer": "B.Cu",
+        "net": "GND",
+        "start": [
+          32.77,
+          24.59
+        ],
+        "width": 0.5
+      },
+      "before": null
+    },
+    "55cf5ceb-ee13-4d1f-b9ad-94b3d0bbfd3b": {
+      "after": null,
+      "before": {
+        "end": [
+          35.6,
+          25.7
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.65,
+          25.65
+        ],
+        "width": 0.2
+      }
+    },
+    "57929255-96f2-5df3-8ebc-7d438c4b5fd3": {
+      "after": {
+        "end": [
+          35.588,
+          24.132
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.588,
+          25.032
+        ],
+        "width": 0.2
+      },
+      "before": null
+    },
+    "58b5c0d9-85df-4edc-8707-6da1d50020d5": {
+      "after": null,
+      "before": {
+        "end": [
+          35.1,
+          25.95
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.15,
+          25.9
+        ],
+        "width": 0.2
+      }
+    },
+    "5e9a4e1f-f714-4136-a24f-be256746b201": {
+      "after": null,
+      "before": {
+        "end": [
+          35.15,
+          25.9
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.2,
+          25.9
+        ],
+        "width": 0.2
+      }
+    },
+    "5fc1e3e0-1ed7-4e5d-9fdc-b35071b46a81": {
+      "after": null,
+      "before": {
+        "end": [
+          36.7,
+          26.25
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          36.7,
+          26.259999
+        ],
+        "width": 0.2
+      }
+    },
+    "636ae7e8-89f2-46b6-9c73-fbaced506925": {
+      "after": null,
+      "before": {
+        "end": [
+          35.5,
+          25.75
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.55,
+          25.7
+        ],
+        "width": 0.2
+      }
+    },
+    "678f7952-0270-5ca1-9c1b-fdacef5743a5": {
+      "after": null,
+      "before": {
+        "end": [
+          34.95,
+          25.02
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU_COM",
+        "start": [
+          35.91,
+          25.247
+        ],
+        "width": 0.2
+      }
+    },
+    "6795f085-5ce8-57c2-809b-7cef11c11b3c": {
+      "after": {
+        "end": [
+          32.587,
+          29.626
+        ],
+        "layer": "B.Cu",
+        "net": "GND",
+        "start": [
+          32.289292,
+          28.533351
+        ],
+        "width": 0.3
+      },
+      "before": null
+    },
+    "67f51b1f-b1c1-4835-8153-5948efebb893": {
+      "after": null,
+      "before": {
+        "end": [
+          35.95,
+          25.65
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          36.0,
+          25.7
+        ],
+        "width": 0.2
+      }
+    },
+    "6a62bbef-067b-4e82-98a9-dae3c0de1546": {
+      "after": null,
+      "before": {
+        "end": [
+          35.45,
+          25.75
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.5,
+          25.75
+        ],
+        "width": 0.2
+      }
+    },
+    "6d483e7f-5626-58e7-b06b-70a79e3984da": {
+      "after": null,
+      "before": {
+        "end": [
+          34.37,
+          29.5
+        ],
+        "layer": "F.Cu",
+        "net": "GND",
+        "start": [
+          35.09,
+          29.51
+        ],
+        "width": 0.2
+      }
+    },
+    "7422dd7b-fc57-4561-9115-4e641676bf4b": {
+      "after": {
+        "at": [
+          33.19,
+          28.92
+        ],
+        "diameter": 0.45,
+        "drill": 0.2,
+        "flashed": [
+          "In3.Cu",
+          "B.Cu"
+        ],
+        "net": "+3V3_IO"
+      },
+      "before": {
+        "at": [
+          33.6,
+          29.0
+        ],
+        "diameter": 0.45,
+        "drill": 0.2,
+        "flashed": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "net": "+3V3_IO"
+      }
+    },
+    "75c9e6aa-e1d1-578c-9d56-7877d10725eb": {
+      "after": {
+        "end": [
+          31.05,
+          24.3
+        ],
+        "layer": "B.Cu",
+        "net": "GND",
+        "start": [
+          31.85,
+          24.36
+        ],
+        "width": 0.5
+      },
+      "before": null
+    },
+    "891009a4-9244-5ba1-8447-ed8e01e3b11c": {
+      "after": {
+        "end": [
+          35.72,
+          24.0
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.588,
+          24.132
+        ],
+        "width": 0.2
+      },
+      "before": null
+    },
+    "8f3726cb-a50d-4637-866c-cc5a7fc52a99": {
+      "after": null,
+      "before": {
+        "end": [
+          34.37,
+          29.5
+        ],
+        "layer": "B.Cu",
+        "net": "GND",
+        "start": [
+          35.02,
+          29.5
+        ],
+        "width": 0.3
+      }
+    },
+    "a407b46f-ab66-5af6-b822-2a1218b20dfe": {
+      "after": {
+        "end": [
+          33.83,
+          29.355
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_CPU",
+        "start": [
+          31.7,
+          31.5
+        ],
+        "width": 0.3
+      },
+      "before": null
+    },
+    "ac03bd84-1960-45ea-b568-633469f5ea50": {
+      "after": null,
+      "before": {
+        "end": [
+          35.4,
+          25.8
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.45,
+          25.75
+        ],
+        "width": 0.2
+      }
+    },
+    "b46e476e-08f0-4325-a2cf-9be516ce939c": {
+      "after": null,
+      "before": {
+        "end": [
+          35.2,
+          25.9
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.25,
+          25.85
+        ],
+        "width": 0.2
+      }
+    },
+    "bcedd680-62b8-415b-8b05-e7fc08bb64a5": {
+      "after": {
+        "at": [
+          34.47,
+          29.532
+        ],
+        "diameter": 0.6,
+        "drill": 0.3,
+        "flashed": [
+          "F.Cu",
+          "In1.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "net": "GND"
+      },
+      "before": {
+        "at": [
+          34.37,
+          29.5
+        ],
+        "diameter": 0.6,
+        "drill": 0.3,
+        "flashed": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "net": "GND"
+      }
+    },
+    "c383fcd5-cf5f-4dcf-a1d2-9b2936e9e9cb": {
+      "after": null,
+      "before": {
+        "end": [
+          35.0,
+          25.95
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.1,
+          25.95
+        ],
+        "width": 0.2
+      }
+    },
+    "c53ed5bf-531c-5c5a-ab99-53389fa7a08c": {
+      "after": {
+        "end": [
+          35.588,
+          25.032
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          36.7,
+          26.26
+        ],
+        "width": 0.2
+      },
+      "before": null
+    },
+    "cc06a50c-4da1-48e0-adaa-688d3a601f2d": {
+      "after": {
+        "at": [
+          32.587,
+          29.626
+        ],
+        "diameter": 0.6,
+        "drill": 0.3,
+        "flashed": [
+          "In1.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "net": "GND"
+      },
+      "before": {
+        "at": [
+          32.72,
+          29.3
+        ],
+        "diameter": 0.6,
+        "drill": 0.3,
+        "flashed": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "net": "GND"
+      }
+    },
+    "cd5cef9a-2dac-4e06-9a87-848c4fc27805": {
+      "after": null,
+      "before": {
+        "end": [
+          35.91,
+          25.247
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU_COM",
+        "start": [
+          36.7,
+          25.240001
+        ],
+        "width": 0.2
+      }
+    },
+    "cf23b50d-0258-4576-89f7-900f4c725ba1": {
+      "after": null,
+      "before": {
+        "end": [
+          35.3,
+          25.85
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          35.35,
+          25.8
+        ],
+        "width": 0.2
+      }
+    },
+    "d42475cf-ab5b-5796-bd6f-aa3a150381cb": {
+      "after": {
+        "end": [
+          34.37,
+          30.35
+        ],
+        "layer": "B.Cu",
+        "net": "GND",
+        "start": [
+          34.47,
+          29.532
+        ],
+        "width": 0.3
+      },
+      "before": null
+    },
+    "d704c214-5fe0-5ef4-9f66-0fa8d0e74963": {
+      "after": {
+        "end": [
+          33.234708,
+          28.366649
+        ],
+        "layer": "B.Cu",
+        "net": "+3V3_IO",
+        "start": [
+          33.19,
+          28.92
+        ],
+        "width": 0.8
+      },
+      "before": null
+    },
+    "dc4a4ca2-5b2f-4571-9428-334442ad4d32": {
+      "after": null,
+      "before": {
+        "end": [
+          34.95,
+          25.98
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_NPU",
+        "start": [
+          34.95,
+          26.0
+        ],
+        "width": 0.2
+      }
+    },
+    "dea3d26f-72f5-578f-b329-569ebdb75240": {
+      "after": {
+        "end": [
+          34.0,
+          24.59
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_GPU",
+        "start": [
+          33.73,
+          24.59
+        ],
+        "width": 0.8
+      },
+      "before": null
+    },
+    "e46b7e5a-9fe2-40f4-8410-d082687e624b": {
+      "after": null,
+      "before": {
+        "end": [
+          34.0,
+          23.98125
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_GPU",
+        "start": [
+          35.72,
+          24.0
+        ],
+        "width": 0.8
+      }
+    },
+    "e9f8fa4c-f97c-5acd-91ef-5272cb7bd325": {
+      "after": {
+        "end": [
+          34.59,
+          27.53
+        ],
+        "layer": "B.Cu",
+        "net": "VDD_CPU",
+        "start": [
+          33.83,
+          29.355
+        ],
+        "width": 0.3
+      },
+      "before": null
+    },
+    "f15df007-0614-4714-b6f8-cf553f35e4ac": {
+      "after": null,
+      "before": {
+        "end": [
+          32.72,
+          29.3
+        ],
+        "layer": "B.Cu",
+        "net": "GND",
+        "start": [
+          32.52,
+          28.5
+        ],
+        "width": 0.3
+      }
+    },
+    "f45192f8-4ecd-5dfa-9a99-8e3c04df8f0f": {
+      "after": null,
+      "before": {
+        "end": [
+          37.29,
+          24.61
+        ],
+        "layer": "B.Cu",
+        "net": "GND",
+        "start": [
+          36.68,
+          24.0
+        ],
+        "width": 0.5
+      }
+    }
+  },
+  "erosion": {
+    "analog_return": {
+      "erosion_radius_um": 149,
+      "items": [
+        "05881d4d-a429-538c-86ae-c6805ac65ca0",
+        "067eb6a1-3ba7-54e7-b6ce-16403fbadaae",
+        "554d6f0f-9a22-5783-b8ba-402ee715e4f0",
+        "6795f085-5ce8-57c2-809b-7cef11c11b3c",
+        "75c9e6aa-e1d1-578c-9d56-7877d10725eb",
+        "d42475cf-ab5b-5796-bd6f-aa3a150381cb",
+        "db6eb811-9fe9-439b-a3a3-8980f13511ed"
+      ],
+      "layer": "B.Cu",
+      "net": "GND",
+      "required_um": 145,
+      "witness": [
+        "C1642.2",
+        [
+          34.47,
+          29.532
+        ],
+        [
+          34.37,
+          30.35
+        ]
+      ]
+    },
+    "bank": {
+      "erosion_radius_um": 149,
+      "items": [
+        "224da382-d4ae-4961-8210-e9db9fd3d4fe",
+        "246e4dae-d4e0-417a-944b-35f5eeb7951c",
+        "49f1944b-f867-556c-b65f-382a3b6eabb8",
+        "a407b46f-ab66-5af6-b822-2a1218b20dfe",
+        "e9f8fa4c-f97c-5acd-91ef-5272cb7bd325"
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_CPU",
+      "required_um": 145,
+      "witness": [
+        "C1607.1",
+        "TP8.1"
+      ]
+    },
+    "divider": {
+      "erosion_radius_um": 100,
+      "items": [
+        "2c72d62a-34e0-5ac6-8983-3741fb5bb8a4",
+        "6a2a8e39-eb91-4d26-92c6-80733ec18152",
+        "7d6db127-2a66-4962-9394-106ea2b12a09"
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_NPU_COM",
+      "required_um": 95,
+      "witness": [
+        "C454.2",
+        "R424.2"
+      ]
+    },
+    "gpu": {
+      "erosion_radius_um": 399,
+      "items": [
+        "b550da88-cdb3-4b57-98df-2bbbdad85ea6",
+        "dea3d26f-72f5-578f-b329-569ebdb75240"
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_GPU",
+      "required_um": 395,
+      "witness": [
+        "C1617.1",
+        [
+          34.0,
+          24.59
+        ]
+      ]
+    },
+    "gpu_return": {
+      "erosion_radius_um": 249,
+      "items": [
+        "05881d4d-a429-538c-86ae-c6805ac65ca0",
+        "067eb6a1-3ba7-54e7-b6ce-16403fbadaae",
+        "554d6f0f-9a22-5783-b8ba-402ee715e4f0",
+        "6795f085-5ce8-57c2-809b-7cef11c11b3c",
+        "75c9e6aa-e1d1-578c-9d56-7877d10725eb",
+        "d42475cf-ab5b-5796-bd6f-aa3a150381cb",
+        "e876e9c1-cb78-44ab-b147-377cadf74bc2"
+      ],
+      "layer": "B.Cu",
+      "net": "GND",
+      "required_um": 245,
+      "witness": [
+        "C1617.2",
+        [
+          31.05,
+          24.3
+        ]
+      ]
+    },
+    "gpu_trunk": {
+      "erosion_radius_um": 299,
+      "items": [
+        "b550da88-cdb3-4b57-98df-2bbbdad85ea6",
+        "dea3d26f-72f5-578f-b329-569ebdb75240",
+        "f1adaa27-6cb1-4618-923d-6cb8b4d8c4cd"
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_GPU",
+      "required_um": 295,
+      "witness": [
+        "C1617.1",
+        [
+          34,
+          22.5
+        ],
+        [
+          34,
+          26.45
+        ]
+      ]
+    },
+    "io_bank": {
+      "erosion_radius_um": 399,
+      "items": [
+        "14e132f8-3026-4e06-a1d4-08232f207b4f",
+        "d704c214-5fe0-5ef4-9f66-0fa8d0e74963"
+      ],
+      "layer": "B.Cu",
+      "net": "+3V3_IO",
+      "required_um": 395,
+      "witness": [
+        "C1683.1",
+        [
+          33.19,
+          28.92
+        ]
+      ]
+    },
+    "io_inner": {
+      "erosion_radius_um": 399,
+      "items": [
+        "062344fd-cab6-4a37-8913-134a89b902dc",
+        "365bbfce-95ad-5eae-862e-6efef0076b16"
+      ],
+      "layer": "In3.Cu",
+      "net": "+3V3_IO",
+      "required_um": 395,
+      "witness": [
+        [
+          34.4,
+          28.5
+        ],
+        [
+          33.19,
+          28.92
+        ]
+      ]
+    },
+    "io_return": {
+      "erosion_radius_um": 149,
+      "items": [
+        "05881d4d-a429-538c-86ae-c6805ac65ca0",
+        "067eb6a1-3ba7-54e7-b6ce-16403fbadaae",
+        "4d2b102d-3cef-41c7-95f2-cc6753755f54",
+        "554d6f0f-9a22-5783-b8ba-402ee715e4f0",
+        "6795f085-5ce8-57c2-809b-7cef11c11b3c",
+        "75c9e6aa-e1d1-578c-9d56-7877d10725eb",
+        "d42475cf-ab5b-5796-bd6f-aa3a150381cb"
+      ],
+      "layer": "B.Cu",
+      "net": "GND",
+      "required_um": 145,
+      "witness": [
+        "C1683.2",
+        [
+          32.587,
+          29.626
+        ]
+      ]
+    },
+    "npu": {
+      "erosion_radius_um": 99,
+      "items": [
+        "0d8fc07e-81df-4b9e-8fef-6dd644e4f226",
+        "57929255-96f2-5df3-8ebc-7d438c4b5fd3",
+        "891009a4-9244-5ba1-8447-ed8e01e3b11c",
+        "9f7d996e-e4bd-4421-9723-0ec657403a80",
+        "c1b450b4-ba04-4e1b-919a-645aa190cd61",
+        "c53ed5bf-531c-5c5a-ab99-53389fa7a08c"
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_NPU",
+      "required_um": 95,
+      "witness": [
+        "C454.1",
+        "R424.1",
+        [
+          38.69,
+          26.259999
+        ]
+      ]
+    },
+    "xtal_return": {
+      "erosion_radius_um": 99,
+      "items": [
+        "3649ddbf-f51e-5b82-aebe-d09f2cfd1392",
+        "7633b2ea-48e6-490b-b4da-b3b0abc7211f"
+      ],
+      "layer": "F.Cu",
+      "net": "GND",
+      "required_um": 95,
+      "witness": [
+        "C1502.2",
+        [
+          34.47,
+          29.532
+        ]
+      ]
+    }
+  },
+  "lengths_mm": {
+    "+3V3_IO": [
+      285.800699,
+      285.922432
+    ],
+    "GND": [
+      657.82598,
+      658.088892
+    ],
+    "VDD_CPU": [
+      61.589978,
+      71.781759
+    ],
+    "VDD_GPU": [
+      45.423966,
+      43.973864
+    ],
+    "VDD_NPU": [
+      44.17497,
+      44.744806
+    ],
+    "VDD_NPU_COM": [
+      1.776504,
+      1.240161
+    ]
+  },
+  "parent": "40e99c978da829dc8d190ded4815a0b1141cb931be35e3f398acabdff9125c22",
+  "planes": {
+    "In1.Cu": {
+      "gain_mm2": 0.406719410837,
+      "hits": {},
+      "loss_mm2": 0.222826523754
+    },
+    "In4.Cu": {
+      "gain_mm2": 0.406719405438,
+      "hits": {
+        "14e132f8-3026-4e06-a1d4-08232f207b4f": {
+          "current": {
+            "outside_local_antipads_um2": 0.0,
+            "outside_single_24gons_um2": 0.0,
+            "raw_um2": 35117.053355
+          },
+          "loss_um2": 34072.7329425,
+          "net": "+3V3_IO"
+        },
+        "365bbfce-95ad-5eae-862e-6efef0076b16": {
+          "current": {
+            "outside_local_antipads_um2": 0.0,
+            "outside_single_24gons_um2": 0.0,
+            "raw_um2": 388165.098291
+          },
+          "loss_um2": 222826.523754,
+          "net": "+3V3_IO"
+        },
+        "d704c214-5fe0-5ef4-9f66-0fa8d0e74963": {
+          "current": {
+            "outside_local_antipads_um2": 0.0,
+            "outside_single_24gons_um2": 0.0,
+            "raw_um2": 388165.098291
+          },
+          "loss_um2": 222826.523754,
+          "net": "+3V3_IO"
+        }
+      },
+      "loss_mm2": 0.222826523754
+    }
+  },
+  "projected_groups": {},
+  "returns": {
+    "XTAL24_DRIVE": {
+      "7422dd7b-fc57-4561-9115-4e641676bf4b": {
+        "drill_mm": 1.0299999999999967,
+        "ring_mm": null,
+        "site": [
+          33.19,
+          28.92
+        ]
+      },
+      "bcedd680-62b8-415b-8b05-e7fc08bb64a5": {
+        "drill_mm": 0.36799999999999855,
+        "ring_mm": 0.21799999999999858,
+        "site": [
+          34.47,
+          29.532
+        ]
+      },
+      "cc06a50c-4da1-48e0-adaa-688d3a601f2d": {
+        "drill_mm": 0.2740085877158859,
+        "ring_mm": null,
+        "site": [
+          32.587,
+          29.626
+        ]
+      }
+    },
+    "changed": {
+      "7422dd7b-fc57-4561-9115-4e641676bf4b": [
+        [
+          0.9180958555619309,
+          "bcedd680-62b8-415b-8b05-e7fc08bb64a5"
+        ],
+        [
+          0.9284637849695553,
+          "cc06a50c-4da1-48e0-adaa-688d3a601f2d"
+        ]
+      ],
+      "e84e1570-c4d1-50a6-8454-f352a1ba8074": [
+        [
+          1.6410971939528756,
+          "cc06a50c-4da1-48e0-adaa-688d3a601f2d"
+        ],
+        [
+          1.967354823106397,
+          "cc06a50c-4da1-48e0-adaa-688d3a601f2d"
+        ]
+      ]
+    },
+    "common_ground": 302,
+    "previous_common_ground": 302,
+    "previous_non_ground": 515,
+    "worse": {
+      "7422dd7b-fc57-4561-9115-4e641676bf4b": [
+        [
+          0.9180958555619309,
+          "bcedd680-62b8-415b-8b05-e7fc08bb64a5"
+        ],
+        [
+          0.9284637849695553,
+          "cc06a50c-4da1-48e0-adaa-688d3a601f2d"
+        ]
+      ],
+      "e84e1570-c4d1-50a6-8454-f352a1ba8074": [
+        [
+          1.6410971939528756,
+          "cc06a50c-4da1-48e0-adaa-688d3a601f2d"
+        ],
+        [
+          1.967354823106397,
+          "cc06a50c-4da1-48e0-adaa-688d3a601f2d"
+        ]
+      ]
+    }
+  },
+  "tracks": {
+    "05881d4d-a429-538c-86ae-c6805ac65ca0": {
+      "copper": {
+        "foreign_net": "VDD_CPU",
+        "gap_um": 358.862244,
+        "kind": "track",
+        "nearest_plot_centre": [
+          34.21,
+          -28.4425
+        ],
+        "required_um": 200,
+        "residual_um": 158.862244
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        788.44868,
+        1038.44868,
+        250,
+        [
+          36.03,
+          -28.7
+        ],
+        [
+          36.03,
+          -28.7
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "GND"
+    },
+    "067eb6a1-3ba7-54e7-b6ce-16403fbadaae": {
+      "copper": {
+        "foreign_net": "LCD_MOSI",
+        "gap_um": 315.0,
+        "kind": "ViaPad",
+        "nearest_plot_centre": [
+          32.025,
+          -25.15
+        ],
+        "required_um": 200,
+        "residual_um": 115.0
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        190.0,
+        440.0,
+        250,
+        [
+          32.025,
+          -25.15
+        ],
+        [
+          32.025,
+          -25.15
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "GND"
+    },
+    "2c72d62a-34e0-5ac6-8983-3741fb5bb8a4": {
+      "copper": {
+        "foreign_net": "VDD_NPU",
+        "gap_um": 484.653963,
+        "kind": "track",
+        "nearest_plot_centre": [
+          36.144,
+          -25.646
+        ],
+        "required_um": 200,
+        "residual_um": 284.653963
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        182.659649,
+        432.659649,
+        250,
+        [
+          36.06,
+          -24.79
+        ],
+        [
+          36.06,
+          -24.79
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_NPU_COM"
+    },
+    "3649ddbf-f51e-5b82-aebe-d09f2cfd1392": {
+      "copper": {
+        "foreign_net": "XTAL24_DRIVE",
+        "gap_um": 418.0,
+        "kind": "track",
+        "nearest_plot_centre": [
+          33.755,
+          -30.15
+        ],
+        "required_um": 200,
+        "residual_um": 218.0
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        790.846485,
+        1040.846485,
+        250,
+        [
+          36.03,
+          -28.7
+        ],
+        [
+          36.03,
+          -28.7
+        ]
+      ],
+      "layer": "F.Cu",
+      "net": "GND"
+    },
+    "365bbfce-95ad-5eae-862e-6efef0076b16": {
+      "copper": {
+        "foreign_net": "RESET_N",
+        "gap_um": 214.177849,
+        "kind": "track",
+        "nearest_plot_centre": [
+          33.5,
+          -27.6
+        ],
+        "required_um": 200,
+        "residual_um": 14.177849
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 388165.098291
+      },
+      "hole_residual_gap_required": [
+        128.463785,
+        378.463785,
+        250,
+        [
+          32.587,
+          -29.626
+        ],
+        [
+          32.587,
+          -29.626
+        ]
+      ],
+      "layer": "In3.Cu",
+      "net": "+3V3_IO"
+    },
+    "49f1944b-f867-556c-b65f-382a3b6eabb8": {
+      "copper": {
+        "foreign_net": "GND",
+        "gap_um": 214.01986,
+        "kind": "SMDPad",
+        "nearest_plot_centre": [
+          35.28,
+          -27.52
+        ],
+        "required_um": 200,
+        "residual_um": 14.01986
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        582.691709,
+        832.691709,
+        250,
+        [
+          35.8,
+          -26.2
+        ],
+        [
+          35.8,
+          -26.2
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_CPU"
+    },
+    "554d6f0f-9a22-5783-b8ba-402ee715e4f0": {
+      "copper": {
+        "foreign_net": "VDD_GPU",
+        "gap_um": 310.0,
+        "kind": "track",
+        "nearest_plot_centre": [
+          33.865,
+          -24.59
+        ],
+        "required_um": 200,
+        "residual_um": 110.0
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        301.69776,
+        551.69776,
+        250,
+        [
+          32.025,
+          -25.15
+        ],
+        [
+          32.025,
+          -25.15
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "GND"
+    },
+    "57929255-96f2-5df3-8ebc-7d438c4b5fd3": {
+      "copper": {
+        "foreign_net": "VDD_CPU",
+        "gap_um": 431.595253,
+        "kind": "track",
+        "nearest_plot_centre": [
+          34.8285,
+          -24.945
+        ],
+        "required_um": 200,
+        "residual_um": 231.595253
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        22.0,
+        272.0,
+        250,
+        [
+          36.06,
+          -24.79
+        ],
+        [
+          36.06,
+          -24.79
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_NPU"
+    },
+    "6795f085-5ce8-57c2-809b-7cef11c11b3c": {
+      "copper": {
+        "foreign_net": "+3V3_IO",
+        "gap_um": 217.385628,
+        "kind": "track",
+        "nearest_plot_centre": [
+          33.21235,
+          -28.64332
+        ],
+        "required_um": 200,
+        "residual_um": 17.385628
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        267.385628,
+        517.385628,
+        250,
+        [
+          33.19,
+          -28.92
+        ],
+        [
+          33.19,
+          -28.92
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "GND"
+    },
+    "75c9e6aa-e1d1-578c-9d56-7877d10725eb": {
+      "copper": {
+        "foreign_net": "+1V1_LPDDR4",
+        "gap_um": 263.216876,
+        "kind": "track",
+        "nearest_plot_centre": [
+          30.35,
+          -24.65
+        ],
+        "required_um": 200,
+        "residual_um": 63.216876
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        209.150789,
+        459.150789,
+        250,
+        [
+          32.025,
+          -25.15
+        ],
+        [
+          32.025,
+          -25.15
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "GND"
+    },
+    "891009a4-9244-5ba1-8447-ed8e01e3b11c": {
+      "copper": {
+        "foreign_net": "VDD_CPU",
+        "gap_um": 431.595253,
+        "kind": "track",
+        "nearest_plot_centre": [
+          34.8285,
+          -24.945
+        ],
+        "required_um": 200,
+        "residual_um": 231.595253
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        359.782687,
+        609.782687,
+        250,
+        [
+          36.06,
+          -24.79
+        ],
+        [
+          36.06,
+          -24.79
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_NPU"
+    },
+    "a407b46f-ab66-5af6-b822-2a1218b20dfe": {
+      "copper": {
+        "foreign_net": "+3V3_IO",
+        "gap_um": 210.643728,
+        "kind": "track",
+        "nearest_plot_centre": [
+          33.21235,
+          -28.64332
+        ],
+        "required_um": 200,
+        "residual_um": 10.643728
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        114.024849,
+        364.024849,
+        250,
+        [
+          34.47,
+          -29.532
+        ],
+        [
+          34.47,
+          -29.532
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_CPU"
+    },
+    "c53ed5bf-531c-5c5a-ab99-53389fa7a08c": {
+      "copper": {
+        "foreign_net": "VDD_NPU_COM",
+        "gap_um": 221.906801,
+        "kind": "SMDPad",
+        "nearest_plot_centre": [
+          36.7,
+          -25.24
+        ],
+        "required_um": 200,
+        "residual_um": 21.906801
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        62.30737,
+        312.30737,
+        250,
+        [
+          36.06,
+          -24.79
+        ],
+        [
+          36.06,
+          -24.79
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_NPU"
+    },
+    "d42475cf-ab5b-5796-bd6f-aa3a150381cb": {
+      "copper": {
+        "foreign_net": "VDD_CPU",
+        "gap_um": 358.862244,
+        "kind": "track",
+        "nearest_plot_centre": [
+          34.21,
+          -28.4425
+        ],
+        "required_um": 200,
+        "residual_um": 158.862244
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        918.782577,
+        1168.782577,
+        250,
+        [
+          33.19,
+          -28.92
+        ],
+        [
+          33.19,
+          -28.92
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "GND"
+    },
+    "d704c214-5fe0-5ef4-9f66-0fa8d0e74963": {
+      "copper": {
+        "foreign_net": "VDD_CPU",
+        "gap_um": 208.046678,
+        "kind": "track",
+        "nearest_plot_centre": [
+          34.21,
+          -28.4425
+        ],
+        "required_um": 200,
+        "residual_um": 8.046678
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 388165.098291
+      },
+      "hole_residual_gap_required": [
+        128.463785,
+        378.463785,
+        250,
+        [
+          32.587,
+          -29.626
+        ],
+        [
+          32.587,
+          -29.626
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "+3V3_IO"
+    },
+    "dea3d26f-72f5-578f-b329-569ebdb75240": {
+      "copper": {
+        "foreign_net": "GND",
+        "gap_um": 280.0,
+        "kind": "SMDPad",
+        "nearest_plot_centre": [
+          32.77,
+          -24.59
+        ],
+        "required_um": 200,
+        "residual_um": 80.0
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        1044.609985,
+        1294.609985,
+        250,
+        [
+          32.025,
+          -25.15
+        ],
+        [
+          32.025,
+          -25.15
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_GPU"
+    },
+    "e9f8fa4c-f97c-5acd-91ef-5272cb7bd325": {
+      "copper": {
+        "foreign_net": "+3V3_IO",
+        "gap_um": 208.046678,
+        "kind": "track",
+        "nearest_plot_centre": [
+          33.21235,
+          -28.64332
+        ],
+        "required_um": 200,
+        "residual_um": 8.046678
+      },
+      "coverage": {
+        "outside_local_antipads_um2": 0.0,
+        "outside_single_24gons_um2": 0.0,
+        "raw_um2": 0.0
+      },
+      "hole_residual_gap_required": [
+        108.862244,
+        358.862244,
+        250,
+        [
+          34.47,
+          -29.532
+        ],
+        [
+          34.47,
+          -29.532
+        ]
+      ],
+      "layer": "B.Cu",
+      "net": "VDD_CPU"
+    }
+  },
+  "trial": "ff26d4a06833d490e5d0914cc4bf79c9249452bebe60003ee2c8ee0330964e63",
+  "vias": {
+    "7422dd7b-fc57-4561-9115-4e641676bf4b": {
+      "drill_residual_gap_required": [
+        428.463785,
+        678.463785,
+        250,
+        [
+          32.587,
+          -29.626
+        ],
+        [
+          32.587,
+          -29.626
+        ]
+      ],
+      "hole_to_copper": {
+        "B.Cu": {
+          "foreign_net": "VDD_CPU",
+          "gap_um": 508.046678,
+          "kind": "track",
+          "nearest_plot_centre": [
+            34.21,
+            -28.4425
+          ],
+          "required_um": 250,
+          "residual_um": 258.046678
+        },
+        "F.Cu": {
+          "foreign_net": "+1V1_LPDDR4",
+          "gap_um": 333.570945,
+          "kind": "track",
+          "nearest_plot_centre": [
+            34.0,
+            -27.85
+          ],
+          "required_um": 250,
+          "residual_um": 83.570945
+        },
+        "In1.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 250.499396,
+          "kind": "edge",
+          "nearest_plot_centre": [
+            32.94216,
+            -29.16784
+          ],
+          "required_um": 250,
+          "residual_um": 0.499396
+        },
+        "In2.Cu": {
+          "foreign_net": "+1V1_LPDDR4",
+          "gap_um": 1041.930869,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            32.66,
+            -27.66
+          ],
+          "required_um": 250,
+          "residual_um": 791.930869
+        },
+        "In3.Cu": {
+          "foreign_net": "RESET_N",
+          "gap_um": 514.177849,
+          "kind": "track",
+          "nearest_plot_centre": [
+            33.5,
+            -27.6
+          ],
+          "required_um": 250,
+          "residual_um": 264.177849
+        },
+        "In4.Cu": {
+          "foreign_net": "GND",
+          "gap_um": 250.499396,
+          "kind": "edge",
+          "nearest_plot_centre": [
+            32.94216,
+            -29.16784
+          ],
+          "required_um": 250,
+          "residual_um": 0.499396
+        }
+      },
+      "land_residual_gap_required": [
+        27.180991,
+        127.180991,
+        100,
+        "+3V3_IO",
+        "B.Cu"
+      ],
+      "nearest_ground_mm": [
+        0.9284637849695553,
+        "cc06a50c-4da1-48e0-adaa-688d3a601f2d"
+      ],
+      "radial_annulus_um": 125.0,
+      "rings": {
+        "B.Cu": {
+          "foreign_net": "VDD_CPU",
+          "gap_um": 383.046678,
+          "kind": "track",
+          "nearest_plot_centre": [
+            34.21,
+            -28.4425
+          ],
+          "required_um": 200,
+          "residual_um": 183.046678
+        },
+        "In3.Cu": {
+          "foreign_net": "RESET_N",
+          "gap_um": 389.177849,
+          "kind": "track",
+          "nearest_plot_centre": [
+            33.5,
+            -27.6
+          ],
+          "required_um": 200,
+          "residual_um": 189.177849
+        }
+      }
+    },
+    "bcedd680-62b8-415b-8b05-e7fc08bb64a5": {
+      "drill_residual_gap_required": [
+        918.782577,
+        1168.782577,
+        250,
+        [
+          33.19,
+          -28.92
+        ],
+        [
+          33.19,
+          -28.92
+        ]
+      ],
+      "hole_to_copper": {
+        "B.Cu": {
+          "foreign_net": "VDD_CPU",
+          "gap_um": 358.862244,
+          "kind": "track",
+          "nearest_plot_centre": [
+            34.21,
+            -28.4425
+          ],
+          "required_um": 250,
+          "residual_um": 108.862244
+        },
+        "F.Cu": {
+          "foreign_net": "XTAL24_DRIVE",
+          "gap_um": 368.0,
+          "kind": "track",
+          "nearest_plot_centre": [
+            33.755,
+            -30.15
+          ],
+          "required_um": 250,
+          "residual_um": 118.0
+        },
+        "In2.Cu": {
+          "foreign_net": "+1V1_LPDDR4",
+          "gap_um": 2228.936251,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            32.66,
+            -27.66
+          ],
+          "required_um": 250,
+          "residual_um": 1978.936251
+        },
+        "In3.Cu": {
+          "foreign_net": "+3V3_IO",
+          "gap_um": 310.37549,
+          "kind": "track",
+          "nearest_plot_centre": [
+            35.13,
+            -28.98
+          ],
+          "required_um": 250,
+          "residual_um": 60.37549
+        }
+      },
+      "land_residual_gap_required": [
+        20.0,
+        120.0,
+        100,
+        "GND",
+        "B.Cu"
+      ],
+      "nearest_ground_mm": null,
+      "radial_annulus_um": 150.0,
+      "rings": {
+        "B.Cu": {
+          "foreign_net": "VDD_CPU",
+          "gap_um": 208.862244,
+          "kind": "track",
+          "nearest_plot_centre": [
+            34.21,
+            -28.4425
+          ],
+          "required_um": 200,
+          "residual_um": 8.862244
+        },
+        "F.Cu": {
+          "foreign_net": "XTAL24_DRIVE",
+          "gap_um": 218.0,
+          "kind": "track",
+          "nearest_plot_centre": [
+            33.755,
+            -30.15
+          ],
+          "required_um": 200,
+          "residual_um": 18.0
+        }
+      }
+    },
+    "cc06a50c-4da1-48e0-adaa-688d3a601f2d": {
+      "drill_residual_gap_required": [
+        428.463785,
+        678.463785,
+        250,
+        [
+          33.19,
+          -28.92
+        ],
+        [
+          33.19,
+          -28.92
+        ]
+      ],
+      "hole_to_copper": {
+        "B.Cu": {
+          "foreign_net": "+3V3_IO",
+          "gap_um": 378.463785,
+          "kind": "track",
+          "nearest_plot_centre": [
+            33.21235,
+            -28.64332
+          ],
+          "required_um": 250,
+          "residual_um": 128.463785
+        },
+        "F.Cu": {
+          "foreign_net": "XTAL24_DRIVE",
+          "gap_um": 274.008588,
+          "kind": "track",
+          "nearest_plot_centre": [
+            32.455,
+            -30.285
+          ],
+          "required_um": 250,
+          "residual_um": 24.008588
+        },
+        "In2.Cu": {
+          "foreign_net": "LCD_CS_N",
+          "gap_um": 1049.796477,
+          "kind": "ViaPad",
+          "nearest_plot_centre": [
+            31.2,
+            -29.3
+          ],
+          "required_um": 250,
+          "residual_um": 799.796477
+        },
+        "In3.Cu": {
+          "foreign_net": "+3V3_IO",
+          "gap_um": 378.463785,
+          "kind": "track",
+          "nearest_plot_centre": [
+            33.595,
+            -28.71
+          ],
+          "required_um": 250,
+          "residual_um": 128.463785
+        }
+      },
+      "land_residual_gap_required": [
+        17.0,
+        117.0,
+        100,
+        "GND",
+        "F.Cu"
+      ],
+      "nearest_ground_mm": null,
+      "radial_annulus_um": 150.0,
+      "rings": {
+        "B.Cu": {
+          "foreign_net": "+3V3_IO",
+          "gap_um": 228.463785,
+          "kind": "track",
+          "nearest_plot_centre": [
+            33.21235,
+            -28.64332
+          ],
+          "required_um": 200,
+          "residual_um": 28.463785
+        }
+      }
+    }
+  }
+}
