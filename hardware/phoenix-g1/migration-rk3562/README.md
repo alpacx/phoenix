@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint pmu-u431-c465](experiments/phy-power-parallel/layout-auto-167-52856dae.json) adotta 1 chiusure nette. Restano **167 collegamenti aperti su 148 reti**. Replay su copia isolata dal commit bf0154669d35, 1043 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/pmu-u431-c465/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint sd-c469-uscita](experiments/phy-power-parallel/layout-auto-168-a0e88779.json) adotta 1 chiusure nette. Restano **168 collegamenti aperti su 149 reti**. Replay su copia isolata dal commit 870ad3f81c34, 1042 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/sd-c469-uscita/verifica.json).
 
 ## Checkpoint precedente
