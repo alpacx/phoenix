@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint rzq-1d4](experiments/phy-power-parallel/layout-auto-151-b2a11598.json) adotta 1 chiusure nette. Restano **151 collegamenti aperti su 137 reti**. Replay su copia isolata dal commit 7a7662ed7280, 1059 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/rzq-1d4/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint mdi2-arco-phy](experiments/phy-power-parallel/layout-auto-152-c0b71a5d.json) adotta 2 chiusure nette. Restano **152 collegamenti aperti su 138 reti**. Replay su copia isolata dal commit 23da10a88fbf, 1058 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/mdi2-arco-phy/verifica.json).
 
 ## Checkpoint precedente
