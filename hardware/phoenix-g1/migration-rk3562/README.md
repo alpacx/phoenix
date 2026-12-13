@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint mdi3-lancio-phy](experiments/phy-power-parallel/layout-auto-154-378c5754.json) adotta 2 chiusure nette. Restano **154 collegamenti aperti su 140 reti**. Replay su copia isolata dal commit 08b054b8694a, 1056 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/mdi3-lancio-phy/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint partitore-ddr-nord](experiments/phy-power-parallel/layout-auto-156-946af05f.json) adotta 1 chiusure nette. Restano **156 collegamenti aperti su 142 reti**. Replay su copia isolata dal commit 9371a3d939b5, 1054 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/partitore-ddr-nord/verifica.json).
 
 ## Checkpoint precedente
