@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint rx1-u6-corridoio](experiments/phy-power-parallel/layout-auto-159-af301d3e.json) adotta 2 chiusure nette. Restano **159 collegamenti aperti su 144 reti**. Replay su copia isolata dal commit 59e8a96f3ca7, 1051 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/rx1-u6-corridoio/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint rx1-u7-ponte](experiments/phy-power-parallel/layout-auto-161-9aa78d43.json) adotta 2 chiusure nette. Restano **161 collegamenti aperti su 146 reti**. Replay su copia isolata dal commit 05616e6683f8, 1049 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/rx1-u7-ponte/verifica.json).
 
 ## Checkpoint precedente
