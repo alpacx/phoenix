@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint logic-banco-est](experiments/phy-power-parallel/layout-auto-177-92558d10.json) adotta 1 chiusure nette. Restano **177 collegamenti aperti su 156 reti**. Replay su copia isolata dal commit c4384a27674d, 1033 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/logic-banco-est/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint logic-banco-sud](experiments/phy-power-parallel/layout-auto-178-7c753177.json) adotta 1 chiusure nette. Restano **178 collegamenti aperti su 156 reti**. Replay su copia isolata dal commit cc3725631932, 1032 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/logic-banco-sud/verifica.json).
 
 ## Checkpoint precedente
