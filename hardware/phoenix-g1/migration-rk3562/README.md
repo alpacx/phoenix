@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint gpio3-settentrione](experiments/phy-power-parallel/layout-auto-130-02bee816.json) adotta 1 chiusure nette. Restano **130 collegamenti aperti su 119 reti**. Replay su copia isolata dal commit acd22881ce05, 1080 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/gpio3-settentrione/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint miso-argine](experiments/phy-power-parallel/layout-auto-131-63e960e0.json) adotta 1 chiusure nette. Restano **131 collegamenti aperti su 120 reti**. Replay su copia isolata dal commit 6b2f8812fb29, 1079 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/miso-argine/verifica.json).
 
 ## Checkpoint precedente
