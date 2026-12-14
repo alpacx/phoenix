@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint shutdown-r13](experiments/phy-power-parallel/layout-auto-141-cfc2195f.json) adotta 1 chiusure nette. Restano **141 collegamenti aperti su 128 reti**. Replay su copia isolata dal commit c938911a9d44, 1069 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/shutdown-r13/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint wifi-y2002-est](experiments/phy-power-parallel/layout-auto-142-84aee66a.json) adotta 2 chiusure nette. Restano **142 collegamenti aperti su 129 reti**. Replay su copia isolata dal commit 51da045b56d3, 1068 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/wifi-y2002-est/verifica.json).
 
 ## Checkpoint precedente
