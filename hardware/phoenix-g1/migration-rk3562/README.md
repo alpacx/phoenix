@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint cs1-perimetro](experiments/phy-power-parallel/layout-auto-132-8e8c6a16.json) adotta 1 chiusure nette. Restano **132 collegamenti aperti su 121 reti**. Replay su copia isolata dal commit cc95836bcbd0, 1078 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/cs1-perimetro/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint uart-tx-varco](experiments/phy-power-parallel/layout-auto-133-75097682.json) adotta 1 chiusure nette. Restano **133 collegamenti aperti su 122 reti**. Replay su copia isolata dal commit 00acdd3ea7c4, 1077 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/uart-tx-varco/verifica.json).
 
 ## Checkpoint precedente
