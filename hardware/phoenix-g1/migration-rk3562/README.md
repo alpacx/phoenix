@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint cmd-portico](experiments/phy-power-parallel/layout-auto-125-f1446d06.json) adotta 1 chiusure nette. Restano **125 collegamenti aperti su 115 reti**. Replay su copia isolata dal commit fd964e9b2f6c, 1085 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/cmd-portico/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint sw4-termico](experiments/phy-power-parallel/layout-auto-126-6b589501.json) adotta 1 chiusure nette. Restano **126 collegamenti aperti su 115 reti**. Replay su copia isolata dal commit f7a37051a6f5, 1084 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/sw4-termico/verifica.json).
 
 ## Checkpoint precedente
