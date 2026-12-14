@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint reset-traforo](experiments/phy-power-parallel/layout-auto-127-0813e5e5.json) adotta 1 chiusure nette. Restano **127 collegamenti aperti su 116 reti**. Replay su copia isolata dal commit 0ece1d092115, 1083 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/reset-traforo/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint reset-ponente](experiments/phy-power-parallel/layout-auto-128-56a6e1f2.json) adotta 1 chiusure nette. Restano **128 collegamenti aperti su 117 reti**. Replay su copia isolata dal commit 7222ce2a05a2, 1082 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/reset-ponente/verifica.json).
 
 ## Checkpoint precedente
