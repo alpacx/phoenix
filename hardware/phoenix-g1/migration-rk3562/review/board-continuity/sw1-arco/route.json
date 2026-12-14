@@ -1,0 +1,111 @@
+{
+  "stage": "sw1-arco",
+  "source": "pmu-l13-banco",
+  "checkpoint": "layout-auto-140-b14ae1c1.json",
+  "checkpoint_sha256": "c381358ac16ff8d27282b5da8f2928fbc57a98ff9bdf88bd8b2a124321eafbee",
+  "sha256": "b14ae1c131763c38d64b8f8029173de201169794742edd5c3a241e92d59125b1",
+  "joins": [
+    [
+      "U4.12",
+      "L401.1"
+    ]
+  ],
+  "controls": [],
+  "cuts": [
+    [
+      "abcde003-1234-4556-8789-012345678901"
+    ],
+    [
+      "abcde003-1234-4556-8789-012345678905"
+    ]
+  ],
+  "sections": [
+    {
+      "net": "PMIC_SW1",
+      "layer": "F.Cu",
+      "radius_um": 40,
+      "ends": [
+        "U4.12",
+        [
+          55.7,
+          10.19
+        ]
+      ],
+      "label": "PMIC_SW1F.Cu0",
+      "only": []
+    },
+    {
+      "net": "PMIC_SW1",
+      "layer": "In2.Cu",
+      "radius_um": 145,
+      "ends": [
+        [
+          55.7,
+          10.19
+        ],
+        [
+          65.3,
+          11.1
+        ]
+      ],
+      "label": "PMIC_SW1In2.Cu1",
+      "only": []
+    },
+    {
+      "net": "PMIC_SW1",
+      "layer": "F.Cu",
+      "radius_um": 145,
+      "ends": [
+        "L401.1",
+        [
+          65.3,
+          11.1
+        ]
+      ],
+      "label": "PMIC_SW1F.Cu2",
+      "only": []
+    },
+    {
+      "net": "+3V3_IO",
+      "layer": "In2.Cu",
+      "radius_um": 245,
+      "ends": [
+        {
+          "point": [
+            61.8,
+            7.2
+          ]
+        },
+        {
+          "point": [
+            62.97,
+            11.63
+          ]
+        }
+      ],
+      "label": "+3V3_IOIn2.Cu3",
+      "only": []
+    },
+    {
+      "net": "+1V1_LPDDR4",
+      "layer": "In3.Cu",
+      "radius_um": 290,
+      "ends": [
+        {
+          "point": [
+            63.427273,
+            11.49
+          ]
+        },
+        {
+          "point": [
+            67.5,
+            10.8
+          ]
+        }
+      ],
+      "label": "+1V1_LPDDR4In3.Cu4",
+      "only": []
+    }
+  ]
+}
