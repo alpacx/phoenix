@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint d25-tangente](experiments/phy-power-parallel/layout-auto-138-21b444d1.json) adotta 1 chiusure nette. Restano **138 collegamenti aperti su 127 reti**. Replay su copia isolata dal commit 5970bb139b95, 1072 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/d25-tangente/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint sw1-arco](experiments/phy-power-parallel/layout-auto-139-81f809a7.json) adotta 1 chiusure nette. Restano **139 collegamenti aperti su 127 reti**. Replay su copia isolata dal commit 03b16dee18ff, 1071 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/sw1-arco/verifica.json).
 
 ## Checkpoint precedente
