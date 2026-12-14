@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint miso-argine](experiments/phy-power-parallel/layout-auto-131-63e960e0.json) adotta 1 chiusure nette. Restano **131 collegamenti aperti su 120 reti**. Replay su copia isolata dal commit 6b2f8812fb29, 1079 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/miso-argine/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint cs1-perimetro](experiments/phy-power-parallel/layout-auto-132-8e8c6a16.json) adotta 1 chiusure nette. Restano **132 collegamenti aperti su 121 reti**. Replay su copia isolata dal commit cc95836bcbd0, 1078 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/cs1-perimetro/verifica.json).
 
 ## Checkpoint precedente
