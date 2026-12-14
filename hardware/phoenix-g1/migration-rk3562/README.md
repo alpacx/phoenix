@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint pmu-l13-banco](experiments/phy-power-parallel/layout-auto-140-b14ae1c1.json) adotta 1 chiusure nette. Restano **140 collegamenti aperti su 128 reti**. Replay su copia isolata dal commit 8d73e3beecee, 1070 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/pmu-l13-banco/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint shutdown-r13](experiments/phy-power-parallel/layout-auto-141-cfc2195f.json) adotta 1 chiusure nette. Restano **141 collegamenti aperti su 128 reti**. Replay su copia isolata dal commit c938911a9d44, 1069 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/shutdown-r13/verifica.json).
 
 ## Checkpoint precedente
