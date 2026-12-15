@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint a4-ansa-sud](experiments/phy-power-parallel/layout-auto-109-07491394.json) adotta 1 chiusure nette. Restano **109 collegamenti aperti su 99 reti**. Replay su copia isolata dal commit 1f8f25072ac4, 1101 coppie conservate o verificate, quattro controlli USB e 97 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/a4-ansa-sud/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint a0-varco-clock](experiments/phy-power-parallel/layout-auto-110-768009b2.json) adotta 1 chiusure nette. Restano **110 collegamenti aperti su 100 reti**. Replay su copia isolata dal commit e2369c9c8bad, 1100 coppie conservate o verificate, quattro controlli USB e 99 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/a0-varco-clock/verifica.json).
 
 ## Checkpoint precedente
