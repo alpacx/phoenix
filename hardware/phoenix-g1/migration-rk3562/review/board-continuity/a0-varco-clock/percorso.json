@@ -1,0 +1,1770 @@
+{
+  "added_pth": 1,
+  "bridges": {
+    "b55458df-eb36-58a5-8d7c-3378fd519493": {
+      "connected": [
+        "B.Cu",
+        "In3.Cu"
+      ],
+      "direct": {
+        "81329948-2340-50b5-9d25-1b54d9bfa87c": "B.Cu",
+        "9d17e6b2-441d-5fe9-92a9-dfba1aee9796": "In3.Cu"
+      },
+      "ground": "2fd7295f-de1f-464e-9d2d-8de1d940ad8a",
+      "layers": [
+        "In3.Cu",
+        "B.Cu"
+      ],
+      "nearest_common_mm": 1.0448234300588775,
+      "net": "LPDDR4_A0_A",
+      "pads": [
+        "2b01483d-693b-4695-9f50-79f937c95602",
+        "b1b80158-e22a-474d-a1ec-eb2deabb5cef"
+      ],
+      "pos_mm": [
+        27.759,
+        9.475
+      ],
+      "prior": null,
+      "uuid": "b55458df-eb36-58a5-8d7c-3378fd519493"
+    }
+  },
+  "common_ground": 341,
+  "d0_after": {
+    "ends_nm": [
+      [
+        35520388,
+        13186629
+      ],
+      [
+        35614134,
+        12383085
+      ],
+      [
+        35635146,
+        12202980
+      ]
+    ],
+    "length_um": 1394.8175247687536,
+    "order": [
+      "67f7980f-a38f-4f42-823a-ed0eda3565d1",
+      "89dab87c-982d-46bf-bdbf-3daad1a0ba46",
+      "ffcf738a-f506-4792-94df-f722719bded8"
+    ],
+    "overlap_um": 43.673457075363615
+  },
+  "d0_before": {
+    "ends_nm": [
+      [
+        35520388,
+        13186629
+      ],
+      [
+        35614134,
+        12383085
+      ],
+      [
+        35635146,
+        12202980
+      ]
+    ],
+    "length_um": 1394.8175247687536,
+    "order": [
+      "67f7980f-a38f-4f42-823a-ed0eda3565d1",
+      "89dab87c-982d-46bf-bdbf-3daad1a0ba46",
+      "ffcf738a-f506-4792-94df-f722719bded8"
+    ],
+    "overlap_um": 43.673457075363615
+  },
+  "dimensions": {
+    "LPDDR4_A0_A": {
+      "front_included_mm": 19.640521,
+      "front_mm": 1.2224949843887551,
+      "length_um": 18418.02628577416,
+      "maximum_turn_deg": 43.026839049217386,
+      "min_leg_um": 131.87925457023178,
+      "segments": 34
+    },
+    "LPDDR4_A1_A": {
+      "front_included_mm": 18.54298,
+      "front_mm": 0.6956651363833664,
+      "length_um": 17847.315051225152,
+      "maximum_turn_deg": 26.424846805738355,
+      "min_leg_um": 62.5,
+      "segments": 29
+    },
+    "LPDDR4_CKE0_B": {
+      "front_included_mm": 25.471113,
+      "front_mm": 0.6653882032022076,
+      "length_um": 24805.72475007125,
+      "maximum_turn_deg": 44.50682437951468,
+      "min_leg_um": 161.4771319351443,
+      "segments": 26
+    }
+  },
+  "ground_contact": {
+    "before_offset_um": 100.0,
+    "common_ground": "b86a2b34-9210-4ea1-908b-af6cce5dfa11",
+    "from_pad": "U2.N4",
+    "length_mm": 1.3079965464267356,
+    "through": [
+      "e35fb16f-0793-47a3-a948-9aa92b767a48",
+      "8f1d6a05-e767-4553-ae9c-e80e97a09a6f"
+    ],
+    "width_um": 300
+  },
+  "improved_returns": {},
+  "loss_outside_aperture_um2": {
+    "In1.Cu_native": {
+      "gain_um2": 0.02444,
+      "loss_outside_capsule_um2": 0.255649,
+      "loss_um2": 361838.455001,
+      "previous_hits": {
+        "e35fb16f-0793-47a3-a948-9aa92b767a48": 11407.258437
+      },
+      "web_intersections": 0,
+      "web_um2": 3928.872708
+    },
+    "In1.Cu_selector": {
+      "gain_um2": 0.02444,
+      "loss_outside_capsule_um2": 0.255649,
+      "loss_um2": 361838.455001,
+      "previous_hits": {
+        "e35fb16f-0793-47a3-a948-9aa92b767a48": 11407.258437
+      },
+      "web_intersections": 0,
+      "web_um2": 3928.872708
+    },
+    "In4.Cu_native": {
+      "gain_um2": 0.062893,
+      "loss_outside_capsule_um2": 0.255649,
+      "loss_um2": 361838.455001,
+      "previous_hits": {},
+      "web_intersections": 0,
+      "web_um2": 3928.872708
+    },
+    "In4.Cu_selector": {
+      "gain_um2": 0.062893,
+      "loss_outside_capsule_um2": 0.255649,
+      "loss_um2": 361838.455001,
+      "previous_hits": {},
+      "web_intersections": 0,
+      "web_um2": 3928.872708
+    }
+  },
+  "ordered_path": [
+    {
+      "end_nm": [
+        27475554,
+        7659458
+      ],
+      "interrupted": "parent",
+      "layer": "B.Cu",
+      "length_um": 909.8418877365452,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        26800000,
+        7050000
+      ],
+      "uuid": "19874ec4-1511-5fe0-b254-ec30f6a6af05",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        27864627,
+        8084511
+      ],
+      "interrupted": "parent",
+      "layer": "B.Cu",
+      "length_um": 576.2359344383167,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        27475554,
+        7659458
+      ],
+      "uuid": "e6447753-aac3-5614-a957-92acd4044ce0",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        27914197,
+        8478190
+      ],
+      "interrupted": "parent",
+      "layer": "B.Cu",
+      "length_um": 396.78752493116514,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        27864627,
+        8084511
+      ],
+      "uuid": "7dc6e3ad-e85f-5c06-89da-b96cf8d80771",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        27667965,
+        8819182
+      ],
+      "interrupted": "parent",
+      "layer": "B.Cu",
+      "length_um": 420.6016427547567,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        27914197,
+        8478190
+      ],
+      "uuid": "24ff9f31-7d41-5663-9ded-ee4297469580",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        27580129,
+        9076089
+      ],
+      "interrupted": "parent",
+      "layer": "B.Cu",
+      "length_um": 271.50758653304695,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        27667965,
+        8819182
+      ],
+      "uuid": "32b19929-8b59-5b58-aeae-b0527cb1f1b6",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        27759000,
+        9475000
+      ],
+      "interrupted": "parent",
+      "layer": "B.Cu",
+      "length_um": 437.1782480430608,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        27580129,
+        9076089
+      ],
+      "uuid": "81329948-2340-50b5-9d25-1b54d9bfa87c",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        28561377,
+        9486941
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 802.4658482515003,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        27759000,
+        9475000
+      ],
+      "uuid": "9d17e6b2-441d-5fe9-92a9-dfba1aee9796",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        29062319,
+        9423237
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 504.97632318753324,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        28561377,
+        9486941
+      ],
+      "uuid": "d1b1859f-c831-5b1a-a489-9345be5de0dd",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        30445658,
+        8191415
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 1852.2991736231488,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        29062319,
+        9423237
+      ],
+      "uuid": "a088d536-d78f-518a-8dfb-089fc735099c",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        30803478,
+        8143942
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 360.9554517236165,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        30445658,
+        8191415
+      ],
+      "uuid": "f6d2464e-1a8d-5f59-98d9-763c097a7a4b",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        31018495,
+        8032755
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 242.0637504005918,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        30803478,
+        8143942
+      ],
+      "uuid": "00157c2f-18b7-580b-a45f-3bab355bb2dc",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        31160911,
+        8032935
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 142.4161137512185,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        31018495,
+        8032755
+      ],
+      "uuid": "1afc28c9-d09d-5be4-90ca-a46aede5d2fe",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        31504069,
+        8088513
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 347.62958310247416,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        31160911,
+        8032935
+      ],
+      "uuid": "f1e317c7-9303-5c5c-826b-65fd082fc0b7",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        31637599,
+        8105349
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 134.58719031170835,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        31504069,
+        8088513
+      ],
+      "uuid": "ea86a81c-e2ae-5d4f-a29c-8d7632deb7d6",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        31763224,
+        8065218
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 131.87925457023178,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        31637599,
+        8105349
+      ],
+      "uuid": "8aaab7f1-87fe-5d85-a50f-5c4ca740ab1f",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        32039123,
+        7902455
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 320.331160473033,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        31763224,
+        8065218
+      ],
+      "uuid": "3c5d7d6d-68ce-551b-b1a5-ded1f345d596",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        32216978,
+        7797567
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 206.4797655195298,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        32039123,
+        7902455
+      ],
+      "uuid": "1f120326-1dec-590c-8527-bf7d25d15fe0",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        32547920,
+        7850909
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 335.21332957983634,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        32216978,
+        7797567
+      ],
+      "uuid": "22411d32-f325-5340-9cc6-fde8a4187fd2",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        33120386,
+        8098773
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 623.821996768309,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        32547920,
+        7850909
+      ],
+      "uuid": "507b2b6c-c29c-5874-9097-4dd7981c92dd",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        33481900,
+        8094609
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 361.5379801514635,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        33120386,
+        8098773
+      ],
+      "uuid": "498f6af5-915a-5f43-a3ff-cd15e44a234e",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        33729569,
+        8115282
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 248.53029290209273,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        33481900,
+        8094609
+      ],
+      "uuid": "06c0bcb0-c421-5961-9864-9c12d8110f79",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        33997322,
+        8227507
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 290.32071857516473,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        33729569,
+        8115282
+      ],
+      "uuid": "26abfd32-73c2-5ce0-9c5d-939753f1120c",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        35032118,
+        8928433
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 1249.8399973964667,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        33997322,
+        8227507
+      ],
+      "uuid": "0c894819-7b56-5172-af75-2d3f3fd34574",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        35550000,
+        9210000
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 589.4758191927808,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        35032118,
+        8928433
+      ],
+      "uuid": "9d1c4295-e292-5f30-856b-edebb27a95be",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        36477809,
+        9702775
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 1050.5506846916048,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        35550000,
+        9210000
+      ],
+      "uuid": "5f1f5aa6-7de2-59e8-a773-2742e48a296c",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        37228751,
+        10111526
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 854.9802730852917,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        36477809,
+        9702775
+      ],
+      "uuid": "86fc03fe-d16d-51a2-8503-896943066df9",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        37521857,
+        10283521
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 339.84320982035234,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        37228751,
+        10111526
+      ],
+      "uuid": "4bcd8993-5fc7-5fea-97d9-6ff75d162944",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        37806931,
+        10455092
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 332.7217959752562,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        37521857,
+        10283521
+      ],
+      "uuid": "43575c29-f4b9-5a7b-b454-bbf9f4ec22e3",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        38196475,
+        10831690
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 541.8215403064002,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        37806931,
+        10455092
+      ],
+      "uuid": "74a5fdb8-f170-5544-aad3-fe2141304940",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        39182773,
+        11866085
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 1429.2504192159608,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        38196475,
+        10831690
+      ],
+      "uuid": "b2d3d445-0b4b-514e-89c1-60a60a4bc605",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        39913393,
+        12647025
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 1069.4264200963057,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        39182773,
+        11866085
+      ],
+      "uuid": "b75ade90-20e9-5ce5-820c-c7abcf199fc5",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        40208646,
+        12993660
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 455.3352141378921,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        39913393,
+        12647025
+      ],
+      "uuid": "e826badc-f42e-5ebd-8ef2-0eaa5a8d8796",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        40360510,
+        13199258
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 255.60362301814112,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        40208646,
+        12993660
+      ],
+      "uuid": "273518ac-217c-52d7-83ff-a6c0353fc982",
+      "width_um": 76.2
+    },
+    {
+      "end_nm": [
+        40500000,
+        13500000
+      ],
+      "interrupted": "parent",
+      "layer": "In3.Cu",
+      "length_um": 331.5165315093653,
+      "net": "LPDDR4_A0_A",
+      "start_nm": [
+        40360510,
+        13199258
+      ],
+      "uuid": "0bd7fcda-4244-5910-8a74-d02c2ef49b23",
+      "width_um": 76.2
+    }
+  ],
+  "parent": "f23ff9911fe69c552e18e789bc5380f71a4e1ae0418c975b1eb11b44f83d6196",
+  "rail_after": {
+    "along_axis_to_drills_mm": [
+      4.552403650408508,
+      4.852403650408508
+    ],
+    "barrels": [
+      "34ccd1f6-0bde-482b-84ff-1bab9150bed5",
+      "27d7c273-64d4-436b-b8cd-f628e959b61d"
+    ],
+    "bend_deg": 37.57182436697033,
+    "body_mm": 4.302403650408508,
+    "junction": "7331b460-9da2-4b6d-b9a1-4047b4cf380d",
+    "order": [
+      "750b7dbd-cfec-4f5c-ad6a-488ab607d3aa",
+      "0d150b95-53f3-4353-922a-c70da16a1686",
+      "56f53978-59cb-4ebc-8bd2-385315c03d9a"
+    ],
+    "position": [
+      26.55,
+      0.8
+    ],
+    "width_um": 600
+  },
+  "rail_before": {
+    "along_axis_to_drills_mm": [
+      4.552403650408508,
+      4.852403650408508
+    ],
+    "barrels": [
+      "34ccd1f6-0bde-482b-84ff-1bab9150bed5",
+      "27d7c273-64d4-436b-b8cd-f628e959b61d"
+    ],
+    "bend_deg": 37.57182436697033,
+    "body_mm": 4.302403650408508,
+    "junction": "7331b460-9da2-4b6d-b9a1-4047b4cf380d",
+    "order": [
+      "750b7dbd-cfec-4f5c-ad6a-488ab607d3aa",
+      "0d150b95-53f3-4353-922a-c70da16a1686",
+      "56f53978-59cb-4ebc-8bd2-385315c03d9a"
+    ],
+    "position": [
+      26.55,
+      0.8
+    ],
+    "width_um": 600
+  },
+  "retained_path": {
+    "LPDDR4_A1_A": [
+      {
+        "end_nm": [
+          27112500,
+          7612500
+        ],
+        "layer": "In3.Cu",
+        "length_um": 324.51860501518246,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          26800000,
+          7699999
+        ],
+        "uuid": "63c99be4-74b6-5027-b8b8-3c2d578c1d7a",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          27175000,
+          7612500
+        ],
+        "layer": "In3.Cu",
+        "length_um": 62.5,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          27112500,
+          7612500
+        ],
+        "uuid": "5753ef27-46ed-5b07-a77e-170ddd3d0af6",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          27600000,
+          7800000
+        ],
+        "layer": "In3.Cu",
+        "length_um": 464.5226044015512,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          27175000,
+          7612500
+        ],
+        "uuid": "1bfa2d4b-ba6c-55b7-ab2f-80ea61e1fe53",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          27687500,
+          7837500
+        ],
+        "layer": "In3.Cu",
+        "length_um": 95.19716382329885,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          27600000,
+          7800000
+        ],
+        "uuid": "ca5cbd47-e832-5f20-9f45-802ccf9d7d7e",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          27762500,
+          7887500
+        ],
+        "layer": "In3.Cu",
+        "length_um": 90.13878188659973,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          27687500,
+          7837500
+        ],
+        "uuid": "e3681925-1273-541f-bc2e-19fc165a39a6",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          28200000,
+          8137500
+        ],
+        "layer": "In3.Cu",
+        "length_um": 503.89110926865936,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          27762500,
+          7887500
+        ],
+        "uuid": "1d695b03-5717-596d-8240-d1bc8d1cbb29",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          29312500,
+          8425000
+        ],
+        "layer": "In3.Cu",
+        "length_um": 1149.0485194281398,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          28200000,
+          8137500
+        ],
+        "uuid": "6b980974-0e06-51df-ae58-62548d015c66",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          29462500,
+          8425000
+        ],
+        "layer": "In3.Cu",
+        "length_um": 150.0,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          29312500,
+          8425000
+        ],
+        "uuid": "64b8f67e-f118-5820-ab75-b68001a31578",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          29612500,
+          8387500
+        ],
+        "layer": "In3.Cu",
+        "length_um": 154.6164609606623,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          29462500,
+          8425000
+        ],
+        "uuid": "96e94419-0599-590e-8c2a-3890a0dd01f9",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          29737500,
+          8312500
+        ],
+        "layer": "In3.Cu",
+        "length_um": 145.7737973711325,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          29612500,
+          8387500
+        ],
+        "uuid": "47cb0c98-c0c3-501e-af01-1f5e3662e669",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          29825000,
+          8225000
+        ],
+        "layer": "In3.Cu",
+        "length_um": 123.74368670764582,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          29737500,
+          8312500
+        ],
+        "uuid": "89cb7fbe-90fd-5a21-a9c3-ac2ea35e24fe",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          30400000,
+          7437500
+        ],
+        "layer": "In3.Cu",
+        "length_um": 975.0801249128197,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          29825000,
+          8225000
+        ],
+        "uuid": "868fcdc8-6fdd-5679-8520-410d0d3eeb53",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          30620560,
+          7220313
+        ],
+        "layer": "In3.Cu",
+        "length_um": 309.54306092852414,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          30400000,
+          7437500
+        ],
+        "uuid": "b92ba753-8925-5831-944d-7bcf3de33042",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          30713347,
+          7128269
+        ],
+        "layer": "In3.Cu",
+        "length_um": 130.6963094543989,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          30620560,
+          7220313
+        ],
+        "uuid": "943a174c-1cc7-56ca-ac37-3d2091ee9459",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          30802341,
+          7039261
+        ],
+        "layer": "In3.Cu",
+        "length_um": 125.86642165406943,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          30713347,
+          7128269
+        ],
+        "uuid": "386d3a74-1b07-56e2-913b-8d9c4f58d650",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          30871348,
+          6969676
+        ],
+        "layer": "In3.Cu",
+        "length_um": 98.00019527531565,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          30802341,
+          7039261
+        ],
+        "uuid": "1824dd7c-8778-5925-bbe9-9a3be8636070",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          31125000,
+          6712500
+        ],
+        "layer": "In3.Cu",
+        "length_um": 361.2185378410139,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          30871348,
+          6969676
+        ],
+        "uuid": "dfcbf03d-781d-59e3-a630-3f54110bd44e",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          31525000,
+          6575000
+        ],
+        "layer": "In3.Cu",
+        "length_um": 422.97310789221575,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          31125000,
+          6712500
+        ],
+        "uuid": "733ebb3b-0a0b-5066-9355-451f629bfd79",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          32325000,
+          6575000
+        ],
+        "layer": "In3.Cu",
+        "length_um": 800.0,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          31525000,
+          6575000
+        ],
+        "uuid": "dbf83fd8-b695-5016-9085-2d6d994539a9",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          33250000,
+          6575000
+        ],
+        "layer": "In3.Cu",
+        "length_um": 925.0,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          32325000,
+          6575000
+        ],
+        "uuid": "a72bb677-7128-5cc3-928d-5c7ce4c076a0",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          33350000,
+          6600000
+        ],
+        "layer": "In3.Cu",
+        "length_um": 103.07764064044152,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          33250000,
+          6575000
+        ],
+        "uuid": "a2c3f105-0c3e-5562-afb2-c3871e85e022",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          33475000,
+          6662500
+        ],
+        "layer": "In3.Cu",
+        "length_um": 139.75424859373686,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          33350000,
+          6600000
+        ],
+        "uuid": "97c86a3e-c429-5247-9043-4792ddf84ba1",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          35537500,
+          8725000
+        ],
+        "layer": "In3.Cu",
+        "length_um": 2916.815472394508,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          33475000,
+          6662500
+        ],
+        "uuid": "8253a795-cd0f-5983-a020-07617aeb7b0c",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          36215401,
+          9269039
+        ],
+        "layer": "In3.Cu",
+        "length_um": 869.2112512628906,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          35537500,
+          8725000
+        ],
+        "uuid": "aac18868-bd9d-581a-90bb-09167e136aa9",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          37310698,
+          9895799
+        ],
+        "layer": "In3.Cu",
+        "length_um": 1261.94437904727,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          36215401,
+          9269039
+        ],
+        "uuid": "437cf2a8-c7c4-5623-aa4e-c0e72e32c273",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          37943901,
+          10276932
+        ],
+        "layer": "In3.Cu",
+        "length_um": 739.0591335596902,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          37310698,
+          9895799
+        ],
+        "uuid": "1e14e766-ddc4-57b8-8090-7ebb1a55fed4",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          39377670,
+          11663016
+        ],
+        "layer": "In3.Cu",
+        "length_um": 1994.2222545185377,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          37943901,
+          10276932
+        ],
+        "uuid": "e2197f5e-7337-5bd4-a90d-fa64d219808a",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          40837500,
+          13087500
+        ],
+        "layer": "In3.Cu",
+        "length_um": 2039.6711242639094,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          39377670,
+          11663016
+        ],
+        "uuid": "07320d3a-3fbf-5fe3-b2eb-5e0a28994c7c",
+        "width_um": 200.0
+      },
+      {
+        "end_nm": [
+          41100000,
+          13350000
+        ],
+        "layer": "In3.Cu",
+        "length_um": 371.23106012293744,
+        "net": "LPDDR4_A1_A",
+        "start_nm": [
+          40837500,
+          13087500
+        ],
+        "uuid": "d4624140-9e82-569d-aa02-08024cc8de92",
+        "width_um": 200.0
+      }
+    ],
+    "LPDDR4_CKE0_B": [
+      {
+        "end_nm": [
+          29559684,
+          9192357
+        ],
+        "layer": "In3.Cu",
+        "length_um": 1603.664551988663,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          28400000,
+          10300000
+        ],
+        "uuid": "f0a4e547-fc36-54d3-a098-32107a136d60",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          31055073,
+          8191224
+        ],
+        "layer": "In3.Cu",
+        "length_um": 1799.5709335866702,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          29559684,
+          9192357
+        ],
+        "uuid": "fdaacdc1-3069-52fb-8139-c3e771424f17",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          31718702,
+          8275277
+        ],
+        "layer": "In3.Cu",
+        "length_um": 668.9307560951282,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          31055073,
+          8191224
+        ],
+        "uuid": "fb3f9932-9f7a-590d-9237-72c1c20dc542",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          32248068,
+          7963096
+        ],
+        "layer": "In3.Cu",
+        "length_um": 614.5610943730493,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          31718702,
+          8275277
+        ],
+        "uuid": "07167974-8f76-5733-8fc6-fe353b756a4c",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          32506108,
+          8005409
+        ],
+        "layer": "In3.Cu",
+        "length_um": 261.4861976644274,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          32248068,
+          7963096
+        ],
+        "uuid": "7dbe8639-31e3-5f35-b80b-4f0d0514f3e5",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          32689644,
+          8176004
+        ],
+        "layer": "In3.Cu",
+        "length_um": 250.57557207557164,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          32506108,
+          8005409
+        ],
+        "uuid": "8fd86852-31b0-5034-a49f-e0a54dba58cc",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          32941348,
+          9577871
+        ],
+        "layer": "In3.Cu",
+        "length_um": 1424.284377961438,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          32689644,
+          8176004
+        ],
+        "uuid": "03db34fe-69f3-5aa0-9cff-b63de069d710",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          33063477,
+          9757466
+        ],
+        "layer": "In3.Cu",
+        "length_um": 217.18622577410383,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          32941348,
+          9577871
+        ],
+        "uuid": "a2dae06b-109f-590b-a59d-614c17ad2b81",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          33543813,
+          10034054
+        ],
+        "layer": "In3.Cu",
+        "length_um": 554.277542969224,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          33063477,
+          9757466
+        ],
+        "uuid": "b6fc1651-4e7a-5e47-9d15-99980b128978",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          34075260,
+          11942769
+        ],
+        "layer": "In3.Cu",
+        "length_um": 1981.319980476147,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          33543813,
+          10034054
+        ],
+        "uuid": "552137fd-3c6a-55ef-ad35-f0cbfa87b49a",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          34900263,
+          15911079
+        ],
+        "layer": "In3.Cu",
+        "length_um": 4053.16101408629,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          34075260,
+          11942769
+        ],
+        "uuid": "10c61013-129a-59ad-aeed-1a899084305d",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          35477493,
+          16914739
+        ],
+        "layer": "In3.Cu",
+        "length_um": 1157.8116722939012,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          34900263,
+          15911079
+        ],
+        "uuid": "f1638c71-14ac-5077-8e91-7aaec9b07420",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          35609507,
+          17013156
+        ],
+        "layer": "In3.Cu",
+        "length_um": 164.66208453982355,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          35477493,
+          16914739
+        ],
+        "uuid": "1400af02-1e3c-550c-aeae-38fdf5d72c1b",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          35766060,
+          17052729
+        ],
+        "layer": "In3.Cu",
+        "length_um": 161.4771319351443,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          35609507,
+          17013156
+        ],
+        "uuid": "de36d1a1-c1f1-52f3-8abc-3cab9bef0a2d",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          35959984,
+          17021249
+        ],
+        "layer": "In3.Cu",
+        "length_um": 196.4624854164275,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          35766060,
+          17052729
+        ],
+        "uuid": "b2bb983e-b0df-590a-a55a-2d300dcef25e",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          36849523,
+          16280690
+        ],
+        "layer": "In3.Cu",
+        "length_um": 1157.4572411117397,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          35959984,
+          17021249
+        ],
+        "uuid": "bf1e06d2-4f4a-55e7-8c24-d79583d76530",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          37540695,
+          14543516
+        ],
+        "layer": "In3.Cu",
+        "length_um": 1869.623555654988,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          36849523,
+          16280690
+        ],
+        "uuid": "184c4daf-16e4-571a-bd5c-e8c591d7661c",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          38400178,
+          14030259
+        ],
+        "layer": "In3.Cu",
+        "length_um": 1001.0713138123577,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          37540695,
+          14543516
+        ],
+        "uuid": "1eb18b77-a7b6-5c8f-a5db-a123dbbb3f0f",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          39475423,
+          14264194
+        ],
+        "layer": "In3.Cu",
+        "length_um": 1100.3987432971742,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          38400178,
+          14030259
+        ],
+        "uuid": "c2a30416-db18-5da2-b38d-61e8ced1b298",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          40039112,
+          14231554
+        ],
+        "layer": "In3.Cu",
+        "length_um": 564.6332068883303,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          39475423,
+          14264194
+        ],
+        "uuid": "647a94ef-f534-56d8-ae46-b9e9d6dc4cb8",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          40813560,
+          14249122
+        ],
+        "layer": "In3.Cu",
+        "length_um": 774.6472354097702,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          40039112,
+          14231554
+        ],
+        "uuid": "8e4cd644-5792-5376-be66-8074fb62b85a",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          42105689,
+          14249121
+        ],
+        "layer": "In3.Cu",
+        "length_um": 1292.129000000387,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          40813560,
+          14249122
+        ],
+        "uuid": "09465119-d4c3-5d37-9499-2b1973f0ec83",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          42908351,
+          14410797
+        ],
+        "layer": "In3.Cu",
+        "length_um": 818.7828864967806,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          42105689,
+          14249121
+        ],
+        "uuid": "8a45b2a2-6e4d-595b-ae8b-c34b49aef877",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          43201155,
+          14474283
+        ],
+        "layer": "In3.Cu",
+        "length_um": 299.60750092746343,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          42908351,
+          14410797
+        ],
+        "uuid": "fb035041-4fb8-5bf9-b66d-2c3292c83771",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          43452849,
+          14529545
+        ],
+        "layer": "In3.Cu",
+        "length_um": 257.68926690881017,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          43201155,
+          14474283
+        ],
+        "uuid": "feabeb12-293f-50ce-9a5f-9041525112cc",
+        "width_um": 76.2
+      },
+      {
+        "end_nm": [
+          44000000,
+          14650000
+        ],
+        "layer": "In3.Cu",
+        "length_um": 560.2531783274416,
+        "net": "LPDDR4_CKE0_B",
+        "start_nm": [
+          43452849,
+          14529545
+        ],
+        "uuid": "2b1977f8-de09-560a-9895-14edf62ad3b3",
+        "width_um": 76.2
+      }
+    ]
+  },
+  "selector_identical": true,
+  "selector_parent_sha256": "6730e9dabcbcb1fd0403a66ccc38200965ae649364064e20067c7bdba6c9ab98",
+  "selector_specific_return_ids": {
+    "24fe73db-efef-4618-8cd5-f6b1117562d2": "CC_OUT2_N"
+  },
+  "sha256": "768009b26d301715013b050df74ceb9309b1a6da9ee3c88b62dc914f6e4fa96c",
+  "unchanged_drills": 1010,
+  "unchanged_limits": 19,
+  "unchanged_signal_returns": 633,
+  "via_evidence": {
+    "LPDDR4_A0_A": [
+      {
+        "after": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "front_segments": [
+          "d8755c85-44e4-4c9d-b12e-e23d954c3617"
+        ],
+        "ground": "bac5c1c7-8e04-41e7-90f9-7b9e14ccbd1f",
+        "ground_mm": 1.3536976398003355,
+        "pin": "U2.H2",
+        "position_mm": [
+          26.8,
+          7.05
+        ],
+        "previous": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "uuid": "e2ee3223-07f7-47fc-bd9f-7ec56db5cfd8"
+      },
+      {
+        "after": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "front_segments": [
+          "9e2187b5-71c0-44f1-ba99-bf7eabc7f4d2"
+        ],
+        "ground": "693eb4c1-d8be-4088-a9d9-9481f87d791c",
+        "ground_mm": 1.281600561797632,
+        "pin": "U1.B10",
+        "position_mm": [
+          40.5,
+          13.5
+        ],
+        "previous": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "uuid": "e8e760e8-7d0d-46d1-9b51-54267f50433b"
+      }
+    ],
+    "LPDDR4_A1_A": [
+      {
+        "after": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "front_segments": [
+          "065c91f3-f922-47f9-923b-f03f50f1aa65"
+        ],
+        "ground": "bac5c1c7-8e04-41e7-90f9-7b9e14ccbd1f",
+        "ground_mm": 0.707106781186547,
+        "pin": "U2.J2",
+        "position_mm": [
+          26.8,
+          7.699999
+        ],
+        "previous": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "uuid": "35abb989-6ccf-4109-bed5-e214926e6b1c"
+      },
+      {
+        "after": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "front_segments": [
+          "8a4b654f-dca2-44aa-a74f-446cc0bba17e"
+        ],
+        "ground": "693eb4c1-d8be-4088-a9d9-9481f87d791c",
+        "ground_mm": 0.6708203932499377,
+        "pin": "U1.A10",
+        "position_mm": [
+          41.1,
+          13.35
+        ],
+        "previous": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "uuid": "1bb9eb94-baa6-44db-9cd2-bcc3987fe28d"
+      }
+    ],
+    "LPDDR4_CKE0_B": [
+      {
+        "after": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "front_segments": [
+          "d41806c9-043a-4378-bd16-f445b7b1452c"
+        ],
+        "ground": "63eed0b1-4688-4173-8321-b9884c8f65bf",
+        "ground_mm": 1.0230347012687286,
+        "pin": "U2.P4",
+        "position_mm": [
+          28.4,
+          10.3
+        ],
+        "previous": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "uuid": "273fe446-3ea5-456e-a9f7-64675513c199"
+      },
+      {
+        "after": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "front_segments": [
+          "874aeffc-6d91-4973-99be-15e84a012629"
+        ],
+        "ground": "2a5445b9-9a6c-4f3a-b7b8-c5f44798c50d",
+        "ground_mm": 0.7701460900374677,
+        "pin": "U1.C16",
+        "position_mm": [
+          44.0,
+          14.65
+        ],
+        "previous": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "B.Cu"
+        ],
+        "uuid": "6a758a7f-7d5f-4dce-bf57-46643248886b"
+      }
+    ]
+  }
+}

@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint a0-varco-clock](experiments/phy-power-parallel/layout-auto-110-768009b2.json) adotta 1 chiusure nette. Restano **110 collegamenti aperti su 100 reti**. Replay su copia isolata dal commit e2369c9c8bad, 1100 coppie conservate o verificate, quattro controlli USB e 99 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/a0-varco-clock/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint cke0-finestra](experiments/phy-power-parallel/layout-auto-111-f23ff991.json) adotta 1 chiusure nette. Restano **111 collegamenti aperti su 101 reti**. Replay su copia isolata dal commit 671aa6bc4ef0, 1099 coppie conservate o verificate, quattro controlli USB e 101 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/cke0-finestra/verifica.json).
 
 ## Checkpoint precedente
