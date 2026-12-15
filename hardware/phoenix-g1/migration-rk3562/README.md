@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint dq2-varco-est](experiments/phy-power-parallel/layout-auto-112-6638780e.json) adotta 1 chiusure nette. Restano **112 collegamenti aperti su 102 reti**. Replay su copia isolata dal commit c0a26cfde891, 1098 coppie conservate o verificate, quattro controlli USB e 103 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/dq2-varco-est/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint dq6-dq8-nord](experiments/phy-power-parallel/layout-auto-113-f4b68305.json) adotta 1 chiusure nette. Restano **113 collegamenti aperti su 103 reti**. Replay su copia isolata dal commit 918d3daec373, 1097 coppie conservate o verificate, quattro controlli USB e 105 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/dq6-dq8-nord/verifica.json).
 
 ## Checkpoint precedente
