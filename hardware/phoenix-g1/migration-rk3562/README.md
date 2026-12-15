@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint npu-sotto-emmc](experiments/phy-power-parallel/layout-auto-122-c46eefd5.json) adotta 1 chiusure nette. Restano **122 collegamenti aperti su 112 reti**. Replay su copia isolata dal commit 0c0d0698d030, 1088 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/npu-sotto-emmc/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint p14-divisore](experiments/phy-power-parallel/layout-auto-123-84f19144.json) adotta 1 chiusure nette. Restano **123 collegamenti aperti su 113 reti**. Replay su copia isolata dal commit 2b6f6f602da0, 1087 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/p14-divisore/verifica.json).
 
 ## Checkpoint precedente
