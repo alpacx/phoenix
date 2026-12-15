@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint clk-doppio](experiments/phy-power-parallel/layout-auto-124-10d184c1.json) adotta 1 chiusure nette. Restano **124 collegamenti aperti su 114 reti**. Replay su copia isolata dal commit 070fff13fe88, 1086 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/clk-doppio/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint cmd-portico](experiments/phy-power-parallel/layout-auto-125-f1446d06.json) adotta 1 chiusure nette. Restano **125 collegamenti aperti su 115 reti**. Replay su copia isolata dal commit fd964e9b2f6c, 1085 coppie conservate o verificate, quattro controlli USB e 121 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/cmd-portico/verifica.json).
 
 ## Checkpoint precedente
