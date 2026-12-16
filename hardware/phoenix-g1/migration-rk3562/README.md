@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint dq10b-anello-sud](experiments/phy-power-parallel/layout-auto-95-d114374a.json) adotta 1 chiusure nette. Restano **95 collegamenti aperti su 87 reti**. Replay su copia isolata dal commit f9dccec6714b, 1115 coppie conservate o verificate, quattro controlli USB e 74 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/dq10b-anello-sud/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint dq9b-doppio-fianco](experiments/phy-power-parallel/layout-auto-96-39acc6a8.json) adotta 1 chiusure nette. Restano **96 collegamenti aperti su 88 reti**. Replay su copia isolata dal commit 3f6ddb9d4194, 1114 coppie conservate o verificate, quattro controlli USB e 76 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/dq9b-doppio-fianco/verifica.json).
 
 ## Checkpoint precedente
