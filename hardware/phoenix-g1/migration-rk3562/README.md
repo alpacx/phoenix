@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint dm0a-giro-est](experiments/phy-power-parallel/layout-auto-104-267dc16f.json) adotta 1 chiusure nette. Restano **104 collegamenti aperti su 95 reti**. Replay su copia isolata dal commit 2d96527a76b8, 1106 coppie conservate o verificate, quattro controlli USB e 90 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/dm0a-giro-est/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint dq7a-ovest-k2](experiments/phy-power-parallel/layout-auto-105-21b0ff9e.json) adotta 1 chiusure nette. Restano **105 collegamenti aperti su 96 reti**. Replay su copia isolata dal commit c771d49e756a, 1105 coppie conservate o verificate, quattro controlli USB e 92 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/dq7a-ovest-k2/verifica.json).
 
 ## Checkpoint precedente
