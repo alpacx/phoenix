@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint a1b-arco-nord](experiments/phy-power-parallel/layout-auto-102-55244837.json) adotta 1 chiusure nette. Restano **102 collegamenti aperti su 93 reti**. Replay su copia isolata dal commit 6ed4c063339e, 1108 coppie conservate o verificate, quattro controlli USB e 86 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/a1b-arco-nord/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint dq5a-tronco](experiments/phy-power-parallel/layout-auto-103-493c3358.json) adotta 1 chiusure nette. Restano **103 collegamenti aperti su 94 reti**. Replay su copia isolata dal commit bea8ff6e8acb, 1107 coppie conservate o verificate, quattro controlli USB e 88 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/dq5a-tronco/verifica.json).
 
 ## Checkpoint precedente
