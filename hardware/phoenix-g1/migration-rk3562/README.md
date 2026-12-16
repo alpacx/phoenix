@@ -2,6 +2,10 @@
 
 ## Checkpoint corrente
 
+Il [checkpoint w1-varco-mdc](experiments/phy-power-parallel/layout-auto-90-ef3e7523.json) adotta 1 chiusure nette. Restano **90 collegamenti aperti su 84 reti**. Replay su copia isolata dal commit 78715415c7f8, 1120 coppie conservate o verificate, quattro controlli USB e 70 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/w1-varco-mdc/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint dq11b-arco-u11](experiments/phy-power-parallel/layout-auto-91-ca074814.json) adotta 1 chiusure nette. Restano **91 collegamenti aperti su 85 reti**. Replay su copia isolata dal commit a8c97a8c0106, 1119 coppie conservate o verificate, quattro controlli USB e 70 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/dq11b-arco-u11/verifica.json).
 
 ## Checkpoint precedente
