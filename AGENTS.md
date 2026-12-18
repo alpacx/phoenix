@@ -1,5 +1,7 @@
 # Istruzioni per agenti — Phoenix
 
+Per le assegnazioni CAD RK3562, leggere il [registro delle sezioni](hardware/phoenix-g1/migration-rk3562/BACKLOG.md). Prenotare una sezione intera e mantenere i passi intermedi sul suo feature branch.
+
 Leggere README.md e docs/PROJECT_STRUCTURE.md, poi il README della piattaforma
 interessata. NEXT_SESSION.md/PROGRESS.md contengono contesto storico: non
 assumere ancora validi IP, seriali, credenziali o dispositivi collegati.

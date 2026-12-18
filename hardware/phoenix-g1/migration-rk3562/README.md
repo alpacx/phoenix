@@ -1,5 +1,9 @@
 # Phoenix RK3562 — checkpoint del PCB
 
+Il [piano di lavoro in sette fasi](PIANO-DI-LAVORO.md) raccoglie stime, livelli di ragionamento e controlli prima dell'ordine dei prototipi.
+
+Per le assegnazioni CAD RK3562, leggere il [registro delle sezioni](BACKLOG.md). Prenotare una sezione intera e mantenere i passi intermedi sul suo feature branch.
+
 ## Checkpoint corrente
 
 Il [checkpoint dq6b-doppio-varco](experiments/phy-power-parallel/layout-auto-89-7cf1e0c7.json) adotta 1 chiusure nette. Restano **89 collegamenti aperti su 83 reti**. Replay su copia isolata dal commit 61a56163584e, 1121 coppie conservate o verificate, quattro controlli USB e 68 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/dq6b-doppio-varco/verifica.json).

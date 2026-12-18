@@ -21,3 +21,12 @@
 - [ ] Soak, RAM/CPU, throughput/latency delle quattro modalità, ottimizzazione.
 - Touch: escluso esplicitamente dall'utente; non implementare.
 - Post-quantum: ricerca fuori dal percorso operativo, nessun protocollo inventato.
+
+## Ricerca futura per Phoenix G1
+
+- [ ] Valutare [NoModem](https://github.com/jonathanmuller/NoModem) su ESP32-S3
+  come accessorio per la **telemetria LTE di emergenza** quando la connessione
+  principale cade. Provare in laboratorio autorizzato l'invio di brevi messaggi
+  di stato e allarmi. Misurare consegne riuscite, ritardo, riconnessioni e
+  consumo per messaggio. L'uso su rete pubblica resta da validare. L'esplorazione
+  è indipendente dal routing e dalla distinta base della scheda attuale.

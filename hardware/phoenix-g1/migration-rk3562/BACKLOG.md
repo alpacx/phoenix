@@ -1,4 +1,20 @@
-# Phoenix RK3562 — backlog hardware per lavori paralleli
+# Phoenix RK3562 — assegnazioni hardware per sezione
+
+## Regola operativa per le assegnazioni CAD
+
+Dal 10 dicembre 2026 si prenota **una sezione intera per volta**, con un ID, un responsabile e un feature branch. Il supervisore primario gira sul server come `phoenix-server` e passa alla sezione successiva anche a Mac spento. Il Mac può assumere una sezione solo con delega esplicita pubblicata nel registro.
+
+- **SECTION-POWER** — PMIC, convertitori, dorsali, banchi di carico e ritorni. Branch `feature/section-power`.
+- **SECTION-ETHERNET** — PHY, RGMII, MDIO, clock, strap e magnetiche. Branch `feature/section-ethernet`.
+- **SECTION-MEMORY** — LPDDR4, uscite U1/U2, byte lane, clock, comandi e distribuzione locale a 1,1 V. Branch `feature/section-memory`.
+- **SECTION-STORAGE** — eMMC, dati, comando, clock, reset e alimentazioni locali. Branch `feature/section-storage`.
+- **SECTION-USB** — USB-C, orientamento, mux, coppie differenziali, protezioni e ritorni. Branch `feature/section-usb`.
+- **SECTION-RADIO** — Wi-Fi/BLE, SDIO, clock, abilitazioni, alimentazioni locali e percorso RF. Branch `feature/section-radio`.
+- **SECTION-PERIPHERALS** — Display, comandi, espansione, bus lenti e ritorni. Branch `feature/section-peripherals`.
+
+Questo catalogo definisce i perimetri. Per sapere chi sta lavorando, consultare la **riga di presa in carico su `origin/hardware`**. Prenotare il lock dell’ID e `zona-sezione-<NOME>` (es. `zona-sezione-POWER`). Prima di intervenire sul rame controllare anche le aree XY, gli strati, le vie e i ritorni interessati. I lock locali coordinano i worktree sullo stesso host; il registro pubblicato coordina server e Mac. Le riserve pregresse restano valide fino alla decisione del titolare o dell’integratore.
+
+Ogni pad, passivo, corridoio e variante è un passo interno sul branch della sezione. Se un passo è bloccato, registrarne la causa e proseguire con i gruppi indipendenti della stessa sezione. Per una risorsa condivisa (ad esempio il passaggio da una dorsale POWER al disaccoppiamento MEMORY), concordare e registrare il confine prima di modificarla. Conservare separatamente i sottoinsiemi riproducibili. Alla consegna rendere conto di tutti i gruppi aperti sul padre, indicando per ciascuno esito e prove. Distinguere chiusure su copia, ammissibili e adottate. L’integratore mantiene il controllo del PCB condiviso.
 
 ## Registro condiviso delle prese in carico
 
@@ -252,14 +268,14 @@
 
 ### Chi aggiorna il registro e quando
 
-1. **Presa in carico — supervisore.** Scegli un pacchetto disponibile. Usa come radice dei lock la sottocartella `phoenix-task-locks` del percorso restituito da `git rev-parse --path-format=absolute --git-common-dir`. Acquisisci con `mkdir` atomico il lock `<ID>` e, per il CAD, i lock delle zone condivise. Registra nel lock proprietario, hash PCB padre, obiettivo, XY, strati, componenti e worktree. Un lock esistente rende indisponibile la risorsa anche se la tabella dice «Disponibile». In caso di conflitto libera solo i lock appena acquisiti da te.
+1. **Presa in carico — supervisore.** Scegli una sezione del catalogo verificando il registro remoto. Usa come radice dei lock la sottocartella `phoenix-task-locks` del percorso restituito da `git rev-parse --path-format=absolute --git-common-dir`. Acquisisci con `mkdir` atomico il lock `<ID>` e, per il CAD, i lock delle zone condivise. Registra nel lock proprietario, hash PCB padre, obiettivo, XY, strati, componenti e worktree. Un lock esistente rende indisponibile la risorsa anche se la tabella dice «Disponibile». In caso di conflitto libera solo i lock appena acquisiti da te.
 2. **Avvio — supervisore.** Prepara il feature branch. Aggiorna la riga con stato **In lavorazione**, obiettivo preciso, identificativo del responsabile, branch, commit di partenza, checkpoint e data/ora con fuso. Rileggi la riga dal worktree `hardware` prima di avviare l’esecutore. Se la registrazione fallisce, sospendi l’avvio.
 3. **Sospensione o consegna — supervisore.** In caso di stop scrivi **Sospeso** e il punto di ripresa. A lotto completato scrivi **Pronto per integrazione** e indica il percorso della consegna, le verifiche e i collegamenti netti chiusi. In entrambi i casi conserva la prenotazione.
 4. **Esito — integratore.** Dopo verifica e merge su `hardware`, scrivi **Integrato** con il commit e l’esito. Se servono correzioni, scrivi **Da correggere** e mantieni la prenotazione. In caso di scarto definitivo scrivi **Scartato** con il motivo. Dopo aver registrato integrazione o scarto, libera i lock del lotto. Se il pacchetto richiede altro lavoro, aggiungi una nuova riga **Disponibile** per il lotto successivo, conservando la riga precedente.
 
 **Scritture concorrenti.** Per ogni aggiornamento della tabella, anche da parte dell’integratore, acquisisci con `mkdir` il lock breve `phoenix-task-locks/_registro`. Se è occupato, attendi. Dopo averlo acquisito, rileggi il file dal disco, modifica solo la riga interessata, verifica il salvataggio e rilascia il lock breve. Se riga e lock di pacchetto discordano, il supervisore verifica con il proprietario prima di riassegnare. Questa procedura vale anche per i task di sola analisi.
 
-**Passaggio al lotto successivo.** Quando un lotto richiede un accordo sul rame, una risposta del fabbricante o una prova fisica, il supervisore registra il blocco e verifica le altre righe, comprese DFM, BOM, meccanica e preparazione prototipo. Assegna allo stesso esecutore il primo lavoro indipendente ancora utile, dopo aver verificato precedenti, risorse e prenotazione remota. Se la coda è esaurita, riporta per ogni alternativa il requisito che ne impedisce l’avvio.
+**Passaggio alla sezione successiva.** Il supervisore registra la consegna o la sospensione motivata dell’intera sezione, quindi verifica la disponibilità della successiva nel catalogo. DFM, BOM e collaudo restano attività di verifica nelle rispettive fasi.
 
 ## Base comune
 
@@ -267,9 +283,9 @@ Per nuovi lotti usa il [checkpoint corrente](README.md#checkpoint-corrente) e ve
 
 Il [checkpoint batch13](experiments/phy-power-parallel/layout-batch13.json) registra **295 collegamenti minimi aperti su 192 reti**. Il [DRC](experiments/phy-power-parallel/runs/batch13/drc.json) identifica i due estremi e le coordinate di ogni collegamento. La [verifica](experiments/phy-power-parallel/runs/batch13/verification.json) e il [README della migrazione](README.md) conservano rispettivamente le prove e le ipotesi già scartate. SHA-256 del PCB di partenza: `c0f5cbd0d09839608ac64f4faee5bc33324c5e2d9c1dd30c5398b45004ef4d90`.
 
-## Ordine di lavoro per corridoio fisico
+## Studi precedenti per corridoio fisico
 
-**L'unità di assegnazione è un corridoio completo.** Un solo responsabile gestisce nello stesso feature branch fanout, spostamento dei passivi, ripristino delle connessioni e verifiche. Le misure intermedie restano sul branch. Nel registro condiviso si pubblicano presa in carico, cambio di perimetro, consegna ed esito. Le prenotazioni esistenti continuano a valere.
+La tabella storica raccoglie prove, dipendenze e criteri tecnici da riusare all’interno delle sezioni. Per le nuove prenotazioni vale il catalogo in apertura.
 
 | Ordine | Lotto | Risultato che conclude il lotto |
 |---|---|---|
@@ -302,11 +318,9 @@ Nei due lotti CAD U2-WEST-1V8 e U2-G4-1V8 si sono osservati complessivamente 23 
 | BOM | Confrontare BOM, footprint, varianti montate e disponibilità JLCPCB. Evidenziare sostituzioni che cambiano package, pinout o caratteristiche elettriche. | Indipendente dal rame. Consegnare elenco delle eccezioni prima del congelamento della distinta. |
 | TEST | Preparare piano di prima accensione con punti di misura, sequenza rail, corrente USB-C disponibile, recovery/boot da flash, memoria, Ethernet, USB, radio e temperatura sotto carico. | Piano eseguibile subito. Misure e collaudo richiedono un prototipo. |
 
-## Un feature branch per ogni task
+## Un feature branch per sezione
 
-Quando prende in carico un task, anche di sola analisi, l’agente crea da `hardware` aggiornato un branch dedicato nel formato `feature/<id-task>-<descrizione-breve>`, per esempio `feature/eth-rgmii-mdio`. Registra il nome del branch e il commit di partenza accanto all’assegnazione. Tutto il lavoro del task, inclusi i checkpoint intermedi, resta sul suo branch.
-
-Solo a task completato l’integratore verifica la consegna rispetto a `hardware` corrente ed esegue il merge del feature branch su `hardware`. Per i task CAD valgono i controlli sotto. Per i task di analisi occorre un report che soddisfi il criterio di consegna. Un task parziale, sospeso o da correggere rimane sul proprio feature branch.
+Creare da `hardware` aggiornato il branch indicato nel catalogo e registrarne il padre. Varianti, analisi e checkpoint intermedi rimangono su quel branch. L’integratore verifica la consegna sulla base corrente e registra l’esito prima del merge. Una sezione sospesa o da correggere conserva il proprio branch.
 
 ## Come integrare senza perdere lavoro
 
@@ -322,7 +336,7 @@ Solo a task completato l’integratore verifica la consegna rispetto a `hardware
 - **Preparazione prototipo** — Dopo congelamento di stack, meccanica e BOM, confrontare Gerber, fori, file di posizionamento e disegni di assemblaggio con il PCB accettato. Chiudere i dubbi di fabbricazione con evidenza esplicita.
 - **Qualifica fisica** — Applicare TEST al prototipo, includendo avvio a freddo e replug USB, throughput bidirezionale sostenuto, stabilità termica nel case e prestazioni RF con antenna interna/esterna. Le verifiche CAD e le misure sulla ROCK restano evidenze distinte dalle misure sulla Phoenix.
 
-## Inventario dei collegamenti da assegnare
+## Inventario storico dei collegamenti (batch13)
 
 Ogni rete compare una volta. Il numero tra parentesi indica i collegamenti minimi ancora aperti nel DRC del batch13. La responsabilità primaria elencata qui serve a evitare doppi conteggi quando più pacchetti interessano lo stesso componente.
 
