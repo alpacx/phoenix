@@ -6,6 +6,10 @@ Per le assegnazioni CAD RK3562, leggere il [registro delle sezioni](BACKLOG.md).
 
 ## Checkpoint corrente
 
+Il [checkpoint dq1-ponte](experiments/phy-power-parallel/layout-auto-87-e04d5691.json) adotta 1 chiusure nette. Restano **87 collegamenti aperti su 81 reti**. Replay su copia isolata dal commit 6d5b0d813a55, 1123 coppie conservate o verificate, quattro controlli USB e 65 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/dq1-ponte/verifica.json).
+
+## Checkpoint precedente
+
 Il [checkpoint dq0a-due-livelli](experiments/phy-power-parallel/layout-auto-88-6d7f00b2.json) adotta 1 chiusure nette. Restano **88 collegamenti aperti su 82 reti**. Replay su copia isolata dal commit e9ea1fc32640, 1122 coppie conservate o verificate, quattro controlli USB e 66 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/dq0a-due-livelli/verifica.json).
 
 ## Checkpoint precedente
