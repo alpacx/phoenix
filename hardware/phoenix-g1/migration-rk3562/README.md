@@ -6,6 +6,12 @@ Per le assegnazioni CAD RK3562, leggere il [registro delle sezioni](BACKLOG.md).
 
 ## Checkpoint corrente
 
+Il [checkpoint hdi-fune359](experiments/phy-power-parallel/layout-auto-41-b0f1b3ed.json) adotta 1 chiusure nette. Restano **41 collegamenti aperti su 38 reti**. Replay su copia isolata dal commit 125da9c3da04, 1169 coppie conservate o verificate, quattro controlli USB e 10 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/hdi-fune359/verifica.json).
+
+**Sviluppo HDI su sei strati, 90 × 40 mm.** Vincoli di processo, costo, margini di fabbrica e integrità elettrica da verificare prima di qualsiasi ordine. [Transizione HDI e riferimento convenzionale](review/board-continuity/hdi-rcomune78/HDI.md).
+
+## Checkpoint precedente
+
 Il [checkpoint hdi-arco345](experiments/phy-power-parallel/layout-auto-42-262f1dff.json) adotta 1 chiusure nette. Restano **42 collegamenti aperti su 39 reti**. Replay su copia isolata dal commit 55f36f54a4d8, 1168 coppie conservate o verificate, quattro controlli USB e 10 firme DRC. Qualifiche CAM, SI ed elettriche aperte. [Prove del candidato](review/board-continuity/hdi-arco345/verifica.json).
 
 **Sviluppo HDI su sei strati, 90 × 40 mm.** Vincoli di processo, costo, margini di fabbrica e integrità elettrica da verificare prima di qualsiasi ordine. [Transizione HDI e riferimento convenzionale](review/board-continuity/hdi-rcomune78/HDI.md).
