@@ -1,0 +1,9 @@
+# Integrazione HDI · 21 dicembre 2026
+
+Il riferimento è il servizio già operativo sul server. L'integratore attuale conserva i gruppi di pad con pcbnew e rifà il DRC su una copia isolata. La funzione geometry impone l'identità delle vie pendenti risolte. Tale confronto resta esatto per ogni via ordinaria. Una sostituzione con una pila richiede l'identità elettrica fra i terminali e la verifica indipendente di ciascuna transizione.
+
+Ho controllato gli strumenti presenti e le alternative prima di adattare il servizio.
+
+- [KiCad 10](https://docs.kicad.org/10.0/en/cli/cli.html) e [sorgente](https://github.com/KiCad/kicad-source-mirror), GPL-3.0+ per il programma. Si riusano versione ARM già disponibile, DRC CLI, verifica del selettore, connettività dei pad e confronto delle firme. Il DRC nativo non descrive quale vecchia via è stata sostituita da quali UUID e a quali pad devono arrivare. Serve una verifica di questa relazione nel controllo esistente.
+- [Git](https://github.com/git/git), GPL-2.0, [diff](https://git-scm.com/docs/git-diff) e [apply](https://git-scm.com/docs/git-apply) per il delta esatto sul padre. I delta77 e delta78 del laboratorio risolvono anche la ricostruzione ma richiedono tre copie intermedie che il ramo hardware non possiede. Si verifica prima la ricostruzione originale e si esporta un unico delta, con hash in entrambi i sensi. Nessun programma di terze parti distribuito o installato. Python 3 e libreria standard PSF già presenti. La vista del costo e delle distanze è una verifica interna riproducibile dei dati del PCB. Non è un preventivo.
+- Per il processo, [FAQ HDI JLCPCB](https://jlcpcb.com/help/article/hdi-pcb-capabilities-faq) e [capacità e revisione del produttore](https://jlcpcb.com/pcb-fabrication/hdi-pcb). Non si sceglie una struttura di laminazione né si cambiano regole elettriche in assenza della conferma del fabbricante.
