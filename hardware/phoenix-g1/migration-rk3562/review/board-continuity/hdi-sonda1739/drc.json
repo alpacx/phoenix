@@ -1,0 +1,168 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T13:42:24",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [],
+    "source": "phy-joint.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VCCIO_SD] of C464 on F.Cu",
+                    "pos": {
+                        "x": 8.52,
+                        "y": 38.0
+                    },
+                    "uuid": "bd5fd2b9-c3d7-484b-8b6f-799af8d9ba89"
+                },
+                {
+                    "description": "Pad 29 [VCCIO_SD] of U4 on F.Cu",
+                    "pos": {
+                        "x": 61.05,
+                        "y": 12.41
+                    },
+                    "uuid": "cde326b3-9a9f-4b77-8f0f-b7fd6e172e8a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 25 [PMIC_SW3] of U4 on F.Cu",
+                    "pos": {
+                        "x": 59.65,
+                        "y": 12.41
+                    },
+                    "uuid": "cdafc786-b944-430d-94ac-d65d0ec9d764"
+                },
+                {
+                    "description": "Pad 1 [PMIC_SW3] of L403 on F.Cu",
+                    "pos": {
+                        "x": 65.8,
+                        "y": 9.5
+                    },
+                    "uuid": "593ba232-2b16-453b-8a6c-33e45051c506"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [VDDA_0V9] on B.Cu, length 0.6136 mm",
+                    "pos": {
+                        "x": 46.826621,
+                        "y": 20.473746
+                    },
+                    "uuid": "e20d1a4c-c109-5fd9-acd7-66e3b41d29a0"
+                },
+                {
+                    "description": "Pad 21 [VDDA_0V9] of U4 on F.Cu",
+                    "pos": {
+                        "x": 58.25,
+                        "y": 12.41
+                    },
+                    "uuid": "43094e2c-5543-4d0f-8539-a9b086fd7156"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [PMIC_INT_N] of U4 on F.Cu",
+                    "pos": {
+                        "x": 56.59,
+                        "y": 8.3
+                    },
+                    "uuid": "a9ca4ad7-a94d-49a6-81a4-4a5724eed812"
+                },
+                {
+                    "description": "Track [PMIC_INT_N] on F.Cu, length 0.8003 mm",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 26.0
+                    },
+                    "uuid": "8ce04a97-c8b6-59dc-8de7-ff480a37058f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 64 [VDD_NPU_COM] of U4 on F.Cu",
+                    "pos": {
+                        "x": 58.6,
+                        "y": 5.59
+                    },
+                    "uuid": "f7a5f6a5-00e4-4434-a900-e75c41adf1c1"
+                },
+                {
+                    "description": "Track [VDD_NPU_COM] on B.Cu, length 1.0762 mm",
+                    "pos": {
+                        "x": 36.7,
+                        "y": 25.24
+                    },
+                    "uuid": "2c72d62a-34e0-5ac6-8983-3741fb5bb8a4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [LPDDR4_DM1_B] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 49.35,
+                        "y": 13.0
+                    },
+                    "uuid": "0233ce1c-4c58-4989-938f-3299b5c0b9af"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        }
+    ]
+}
