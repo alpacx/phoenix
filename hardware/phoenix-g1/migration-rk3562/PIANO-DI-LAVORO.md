@@ -1,5 +1,20 @@
 # Phoenix RK3562 · Piano di lavoro
 
+## Ordine operativo dal 22 dicembre 2026
+
+`PMIC_SW3` (U4.25–L403.1) è chiusa. Il server ha adottato il checkpoint `hdi-sonda1891` nel commit `3ca0956f` su `hardware`, con zero aperture. Conservare come riferimento e copia di ripristino il PCB con SHA-256 `874d82163c1aaff84820c6745aac0c8a0a5e19c1dc3a5e86983ca29627512f85`.
+
+0. **Verificare la disponibilità della BOM prima di consolidare il progetto.** Il [controllo del 22 dicembre](review/jlc-disponibilita-2026-12-22.md) lascia aperti U6, Y2002, R1201 e cinque passivi da qualificare. Confermare le quantità per due e cinque schede nel BOM Tool di JLCPCB, inclusi minimi e sfridi. Risolvere prima le eventuali sostituzioni che cambiano il circuito o il footprint. Ripetere il controllo sulla revisione finale prima dell’ordine.
+1. **Riesaminare la [variante SE-01](#modifica-pianificata--secure-element-atecc608c)** prima dell’adozione. Schema, PCB e distinta incrementale sono disponibili su copia separata. Il punto decisionale è l’esposizione del bus agli accessori su J3.
+2. Ottimizzare alimentazioni e ritorni di massa sulla variante adottata, includendo alimentazione e disaccoppiamento del Secure Element.
+3. Verificare l’integrità dei segnali LPDDR4, USB ed Ethernet e i tempi di salita del bus I²C con il nuovo carico.
+4. Confermare con JLCPCB lo stack-up HDI e la producibilità. Ripetere i controlli elettrici interessati se cambiano strati, dielettrici o geometrie delle vie.
+5. Verificare BOM, CPL e file di produzione sulla stessa revisione e completare la checklist prima dell’ordine.
+
+Lo [studio del case AL01 e dei dissipatori](review/pre-ordine-2026-12-22/README.md) include lo STEP e le tavole per il solo preventivo.
+
+## Piano iniziale e stime
+
 Piano del 17 dicembre 2026. Le durate sono stime di lavoro per le sette fasi. I livelli di ragionamento indicano la modalità prevista per ciascuna fase. Il [checkpoint corrente](README.md#checkpoint-corrente) resta il riferimento per riprendere il CAD.
 
 | Fase | Attività | Durata stimata | Ragionamento |
@@ -14,6 +29,43 @@ Piano del 17 dicembre 2026. Le durate sono stime di lavoro per le sette fasi. I 
 | **Totale** | | **20–36 h** | |
 
 I [materiali per riprodurre le prove](review/diagnosi-89/README.md) comprendono gli input fino alla 4L e lo studio 5A. I percorsi storici sotto `results/` si riferiscono ai file estratti.
+
+## Modifica pianificata · Secure Element ATECC608C
+
+**Variante SE-01 del 22 dicembre 2026.** Nel worktree server `feature/section-security`, cartella `review/section-security`, U8201 **Microchip ATECC608C-MAHDA-S** e C8201 da 100 nF sono sul retro della scheda da 90 × 40 mm. [Verifiche e materiali per la revisione](review/pre-ordine-2026-12-22/README.md#variante-se-01) · [Posizione](review/pre-ordine-2026-12-22/SE-01/posizione.png) · [Schema](review/pre-ordine-2026-12-22/SE-01/SE-01.pdf) · [Pacchetto KiCad](review/pre-ordine-2026-12-22/SE-01/Phoenix-SE-01.zip).
+
+La candidata con SHA-256 `0f6c1f082ebd41462d7a23c1c66bd0284d043088b137f5876bc4aeacba137dff` è riproducibile byte per byte su Mac e Linux ARM64. Restano zero aperture, con 1.210 coppie conservate, sette nuove connessioni verificate e quattro controlli USB superati. Nessuna nuova segnalazione DRC o ERC. La base conserva un avviso DRC su DM1_B, 17 errori ERC di alimentazione e l’avviso su USB_SHIELD. DS1 resta presente solo nello schema. Nessuna qualifica fisica o attivazione delle chiavi.
+
+Il chip custodirà un segreto AES-128 per proteggere la chiave che cifra i dati sensibili sulla eMMC, incluse le chiavi private post-quantum. ML-KEM e ML-DSA resteranno sul RK3562. Le chiavi private in uso potranno quindi essere presenti nella RAM di Linux.
+
+**Acquisto.** [JLCPCB C23291019](https://jlcpcb.com/partdetail/MicrochipTech-ATECC608C_MAHDAS/C23291019). Alla verifica del 22 dicembre il listino indicava 2,66 USD per un pezzo e 1,61 USD per pezzo da 1.000 unità, esclusi montaggio e personalizzazione. La prevendita è passata da 17 a 19 pezzi nel [controllo delle 17:34 CET](review/jlc-disponibilita-2026-12-22.md). La disponibilità per l’assemblaggio è da confermare.
+
+- [x] Verificare l’ingombro CAD sul retro. La zona intorno a X 37,72 e Y 36,49 mm permette derivazioni SDA e SCL di 4,78 e 6,34 mm senza spostare componenti o piste esistenti.
+- [x] Verificare i collegamenti a +3V3_IO, i pull-up da 4,7 kΩ e il budget RC. Riservare 0x60 a 7 bit sul bus I²C2 condiviso con J3. Il connettore resta utilizzabile con un accessorio fidato.
+- [ ] Confermare sequenza di alimentazione, indirizzo configurato e fronti con e senza modulo. Per accessori non fidati rivalutare l’isolamento elettrico del bus prima di usare chiavi reali.
+- [ ] Definire la configurazione degli slot per la variante MAHDA-S, la personalizzazione per dispositivo e il recupero dei dati. Verificare su prototipo la protezione del trasferimento I²C e che una copia della eMMC su un secondo dispositivo non basti a recuperare i segreti.
+- [x] Ricaricare entrambe le configurazioni, confrontare schema e netlist, ripetere ERC, DRC, continuità, controlli USB e verifica geometrica dei ritorni.
+- [ ] Dopo l’adozione aggiornare BOM e CPL principali. I CSV della SE-01 riguardano solo i due nuovi componenti.
+
+## Risultato della fase 5C · 19 dicembre
+
+[Studio locale di T9 e G9](../../../results/phase5c-87/README.md) · [Confronto del rame](../../../results/phase5c-87/confronto.png) · [Verifiche](../../../results/phase5c-87/risultato.json) · [Pacchetto locale 5B e 5C](../../../results/Phoenix-fase5c-86.zip)
+
+**Una chiusura netta sulla copia, zero adottate.** E07 collega U2.T9 a L405.2 con una via passante da 450/200 µm. Da 5B `e334df24` a 5C `ecb677ab` si passa da 87 a **86 aperture su 81 reti**, mantenendo 90 × 40 mm e sei strati. Restano E59 ed E60 della 4L. La 5A con foro cieco è una variante distinta. Il PCB adottato `7cf1e0c7` rimane a 89 aperture su 83 reti.
+
+Il nuovo ramo misura 3,979 mm. La fusione dei tratti sovrapposti presso L405 e la revisione delle terminazioni riducono la somma delle lunghezze di +1V8_SYS di 0,098 mm, compreso il ramo. Riproduzione identica, 3.382 controlli storici e quattro controlli USB superati. Conservate tutte le 186.158 coppie precedenti. Dei 65 avvisi DRC, 64 coincidono e uno segue lo spostamento della via di DQ12_B, ancora collegata a U2.U9. L’uscita si allunga di 0,942 mm. E49 fino a U1.A24 resta aperta. Verificati anche piani, Gerber e foratura. Restano da qualificare alimentazioni, integrità dei segnali e costruzione.
+
+**Decisione.** Per E06, ultimo collegamento di +1V8_SYS, la sola finestra locale per una via di U2.G9 a vie esistenti fisse interrompe A1_A su In3. La verifica fra i due estremi di A1_A a 200 µm esclude una deviazione della sola pista. Tra 136 coppie di reti liberate virtualmente solo A0_A con CKE0_B riapre il passaggio nel modello. Spostando invece una via, le candidate sono DQ12_A e A2_A. Nelle finestre a ovest richiedono rispettivamente tre e cinque combinazioni di rete e strato da rivedere. Riprendere da 5C con DQ12_A, GND e alimentazioni presso F8, G8, C2304 e C2306, ripristinando U2.F9–U1.A4 e il ritorno. Il limite rilevato è locale e non giustifica un aumento del contorno.
+
+## Risultato della fase 5B · 19 dicembre
+
+[Studio locale delle uscite U4](../../../results/phase5b-87/README.md) · [Grafico](../../../results/phase5b-87/confronto.png) · [Limiti per pin](../../../results/phase5b-87/accesso.csv) · [Pacchetto locale](../../../results/Phoenix-fase5b-87.zip)
+
+**0 chiusure nette.** La copia 5B `e334df24` deriva da 4L `2a5c53a3` senza HDI e resta a 87 aperture su 81 reti. Il PCB adottato `7cf1e0c7` resta a 89 su 83. La prova 5A con foro cieco rimane separata.
+
+Su undici contatti esistenti di U4 il minimo raggio di erosione conservato sale da 23 a 63 µm. Su U4.23 e U4.44 due piste da 200 µm conservano la continuità anche togliendo i raccordi. U4.3 e U4.46 dipendono ancora dalle sagome presenti nei Gerber. I tratti di U4.22 e U4.24 mantengono 127 µm di larghezza e almeno 201,232 µm di distanza. Riproduzione identica dei due PCB, 3.382 controlli pregressi e quattro controlli USB superati, 65 firme DRC invariate. Nessuna qualifica di portata, fabbricazione o prova fisica.
+
+**Decisione.** A 100 µm oltre il bordo dei pad, U4.25–29 richiede 1.800 µm per cinque piste parallele a piena larghezza. Restano al massimo 1.675,736 µm fra i pad esterni anche ignorando vie e piste. Per questa uscita serve una disposizione diversa fin dai pad. Il limite locale resta spostando solo C464 o il bordo scheda. Mantenere 90 × 40 mm. Per le prossime chiusure su +1V8_SYS verificare E06 ed E07 (U2.G9 e U2.T9 verso il gruppo U2.F1), dove la prova 4L isolava un ostacolo sulle piste vicine. Ripristinare gli eventuali tratti deviati e verificare separatamente il ritorno e i vincoli LPDDR4.
 
 ## Risultato della fase 5A · 18 dicembre
 
@@ -170,7 +222,7 @@ Al termine della fase 7 registrare sulla stessa revisione del PCB l'esito dei co
 - [ ] Verificare che siano chiusi tutti i collegamenti richiesti. Riconciliare schema, netlist e PCB. Eseguire ERC, DRC, continuità e controlli del selettore USB. Risolvere o motivare singolarmente le segnalazioni residue, incluse le vie senza collegamento utile.
 - [ ] Riesaminare avvio e programmazione eMMC, sequenze di alimentazione, corrente disponibile dalla USB-C, cadute di tensione e ritorni. Verificare vincoli di lunghezza, temporizzazione e impedenza delle interfacce veloci sullo stack-up scelto.
 - [ ] Confermare con il produttore la fattibilità delle geometrie BGA, fori, vie, maschera e assemblaggio. Controllare ingombri, orientamenti, polarità, accessibilità dei punti di test e collegamenti del display.
-- [ ] Rigenerare e ricontrollare Gerber, forature, distinta e file di posizionamento (CPL). Verificare nel BOM Tool di JLCPCB disponibilità per il lotto e alternative approvate. Il controllo locale del 16 dicembre riguardava una revisione precedente. Ricontrollare in particolare U8001, Y2002, R1903 e R1201.
+- [ ] Rigenerare e ricontrollare Gerber, forature, distinta e file di posizionamento (CPL). Ripetere il punto 0 sulla BOM finale nel BOM Tool di JLCPCB. Confermare disponibilità per il lotto, quantità raccomandate, tempi e alternative approvate. Ricontrollare U6, Y2002, R1201 e la disponibilità di U8001, U2 e dell’eventuale U8201.
 - [ ] Preparare la procedura di prima accensione, recupero e collaudo. Registrare la decisione di ordinabilità sul preciso hash esaminato.
 
 Solo i prototipi assemblati permetteranno di misurare avvio, stabilità della memoria, assorbimenti, temperature e prestazioni reali di rete. La decisione sulla serie seguirà quei collaudi.
